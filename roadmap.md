@@ -4,8 +4,7 @@
 - [x] Testar os contratos migrados (suite: 1.171 testes passam, 7 ignorados; 77 testes focados repetidos após última revisão) e um pedido real no navegador: OpenAI negou acesso; o aluno mantém a resposta e pode tentar de novo.
 - [x] Dono libertou os modelos (19:46 UTC): texto, voz gerada e transcrição respondem com a chave, também pelo adaptador do aplicativo; sem alterações de código.
 - [ ] Confirmar gpt-live-1.1 numa conversa por voz real no aplicativo (depende do dono, com microfone).
-- [ ] Escolha do dono: a chave lista só gpt-4o-mini; modelos registados, Live, transcrição e voz dinâmica não têm acesso confirmado. Sem substituição não autorizada nem retorno ao Lovable.
-- [ ] Confirmar resposta e áudio reais após resolver acesso/modelos; publicar e implantar a mesma revisão no Cloudflare quando o dono autorizar.
+- [ ] Publicar e implantar a mesma revisão no Cloudflare quando o dono autorizar.
 
 ## Cópia fiel do projeto original — 13/12/2026
 - [x] Código, 28 migrações, 584 ficheiros de média, buckets, início de sessão e tarefa de notificações (15 min) copiados para este projeto.
