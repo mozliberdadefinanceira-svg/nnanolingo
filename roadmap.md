@@ -1,3 +1,8 @@
+## Ajustes do teste no telemóvel — 13/12/2026
+- [ ] Microfone abre mas não grava: só sinalizar "pode falar" quando o áudio abre; não ficar preso sem resultado.
+- [ ] Ecrã de pronúncia: sem espaço vazio nem rolagem; microfone sempre visível.
+- [ ] Preparação offline trava perto de 22 e é lenta: achar a causa, tornar retomável e mais rápida.
+
 ## OpenAI com chave própria — 13/12/2026
 - [x] Pedir e guardar OPENAI_API_KEY pelo campo seguro; preservar áudios gravados.
 - [x] Migrar respostas, avaliações, comprovativos, transcrição, voz dinâmica e Live sem fallback Lovable.
