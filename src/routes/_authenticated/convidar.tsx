@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Copy, Share2, Users } from "lucide-react";
 import { Shell } from "@/components/Shell";
+import { AreaInbox } from "@/components/AreaInbox";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { displayContact, inviteLink } from "@/lib/referral";
@@ -52,7 +53,8 @@ function Invite() {
   }
   return (
     <Shell>
-      <h1 className="font-display text-3xl font-bold">Convidar amigos</h1>
+      <h1 className="mb-4 font-display text-3xl font-bold">Convidar amigos</h1>
+      <AreaInbox area="partner" />
       {(error || codeError) && <p role="alert" className="mt-3 text-sm text-destructive">{error || "Não consegui carregar o teu código. Verifica a internet e tenta novamente."}</p>}
       <section className="mt-5 rounded-3xl border-2 border-primary/25 bg-card p-5 shadow-[var(--shadow-pop)]">
         <p className="text-xs font-extrabold uppercase tracking-widest text-muted-foreground">O teu código</p>

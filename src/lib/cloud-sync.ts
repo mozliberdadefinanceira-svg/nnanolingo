@@ -5,6 +5,7 @@ import { mergeProgress } from "./account";
 import { readProgress, replaceProgress, subscribeProgress, type Progress } from "./progress";
 import { activateLocalAccount, forgetLocalAccount, localAccountId } from "./local-account";
 import { purgeVoiceDatabase } from "./voice-capsules";
+import { pingAreaNotifications } from "./area-notifications.functions";
 
 export type CloudSyncStatus = { userId: string | null; phase: "waiting" | "saving" | "saved" };
 const initialSync: CloudSyncStatus = { userId: null, phase: "waiting" };
@@ -19,6 +20,14 @@ let current: string | null = null;
 async function push(userId: string, p: Progress) {
   const { error } = await supabase.from("user_progress").upsert({ user_id: userId, data: p as unknown as NonNullable<Json>, updated_at: new Date().toISOString() });
   return !error;
+}
+
+let lastAreaWake = 0;
+/** Throttled so frequent progress saves never flood the server. */
+async function wakeAreaNotifications(minGap = 20000) {
+  if (typeof navigator === "undefined" || !navigator.onLine || Date.now() - lastAreaWake < minGap) return;
+  lastAreaWake = Date.now();
+  try { await pingAreaNotifications(); } catch { /* The scheduled job delivers it later. */ }
 }
 
 /** Signed-in progress: merge the cloud copy once, then save every change (retrying when back online). */
@@ -40,6 +49,8 @@ export async function startCloudSync(userId: string) {
     if (!success) dirty = true;
     reportSync(userId, success && !dirty ? "saved" : "waiting");
     if (success) {
+      // Exams, level changes and ranking moves just saved may owe the administrator a notice.
+      void wakeAreaNotifications();
       // Fresh offline progress supersedes absence reminders; close any already delivered on this device.
       void import("./push-client").then(({ cancelAwayNotificationsAfterSync }) => cancelAwayNotificationsAfterSync()).catch(() => undefined);
     }
@@ -75,6 +86,8 @@ export async function startCloudSync(userId: string) {
   document.addEventListener("visibilitychange", onHide);
   stop = () => { unsub(); clearTimeout(timer); window.removeEventListener("online", onOnline); window.removeEventListener("offline", onOffline); document.removeEventListener("visibilitychange", onHide); };
   void recordVisit(); await restore();
+  // A new account or invitation has just been recorded: deliver its notice without waiting for the scheduled job.
+  void wakeAreaNotifications(0);
 }
 
 export function stopCloudSync() { stop?.(); stop = null; current = null; reportSync(null, "waiting"); }

@@ -94,6 +94,7 @@ export const submitLilasPurchase = createServerFn({ method: "POST" }).middleware
     }).select("id").single();
     if (inserted.error || !inserted.data) throw new Error(inserted.error?.code === "23505" ? "Já tens um pedido à espera de análise." : "Não foi possível enviar o pedido.");
 
+    await (await import("./area-notifications.server")).flushAreaNotificationsQuietly();
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
     let note = "IA indisponível; verificação manual pelo administrador.";
     let aiName = "", aiAmount: number | null = null, aiLilas: number | null = null;

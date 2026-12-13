@@ -496,3 +496,10 @@
 - [x] Exportação de produção sem chaves privadas gera sw.js/Workbox e Worker; teste local de instalação/reabertura offline passou. No teste local somente, RPCs são encaminhadas ao dev server porque o bridge não está publicado; isso não valida a ligação pública Cloudflare.
 - [x] Suite completa nesta retoma: 97 ficheiros, 1.102 testes passaram e 1 legado suspenso.
 - Permanecem bloqueados: telefone/microfone e voz Premium/defesas reais; publicação/redirect de login/domínio; dados reais de pagamento; exportação dos alunos antigos; arte lateral oficial; novas gravações não autorizadas. Pesquisa de notícias parada por decisão do dono.
+
+## Oito atualizações do dono — 13/12/2026 (interrompido: créditos terminaram)
+- [x] Escrito, por verificar: cartão da oferta compacto; criar conta sem ecrã de país e sem voltar atrás; seletor de país compacto; exame/conversa de nível repostos depois da escolha do nível; avisos do administrador e dos parceiros com contador vermelho.
+- [ ] Verificar a compilação e corrigir erros; correr os testes; testar no navegador (criar conta, cartão em ecrã pequeno, painel de administração, contadores).
+- [ ] Voz de orientação: no teste a voz tocou na página de boas-vindas; falta descobrir porque fica em silêncio no telemóvel do dono.
+- [ ] Conversa de nível com IA: confirmar que responde e coloca o aluno na classe certa.
+- [ ] Testes para as regras novas (país pré-selecionado, avisos).

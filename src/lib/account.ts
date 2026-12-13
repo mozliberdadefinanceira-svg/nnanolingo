@@ -14,6 +14,15 @@ export const COUNTRIES: Country[] = [
   { code: "ST", name: "São Tomé e Príncipe", flag: "🇸🇹", dial: "239", locale: "mz", phoneLengths: [7] },
   { code: "TL", name: "Timor-Leste", flag: "🇹🇱", dial: "670", locale: "mz", phoneLengths: [7, 8] },
 ];
+const ZONE_COUNTRY: Record<string, string> = { "Africa/Maputo": "MZ", "Africa/Luanda": "AO", "Europe/Lisbon": "PT", "Atlantic/Madeira": "PT", "Atlantic/Azores": "PT", "Atlantic/Cape_Verde": "CV", "Africa/Bissau": "GW", "Africa/Sao_Tome": "ST", "Asia/Dili": "TL" };
+const BRAZIL_ZONES = /^America\/(Sao_Paulo|Rio_Branco|Manaus|Belem|Fortaleza|Recife|Bahia|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Maceio|Araguaina|Santarem|Noronha|Eirunepe)$/;
+/** Preselects the sign-up country from the device region, so nobody has to pass a country screen. */
+export function guessCountry(timeZone: string | undefined, language: string | undefined): string {
+  const zone = timeZone ?? "";
+  if (ZONE_COUNTRY[zone]) return ZONE_COUNTRY[zone];
+  if (BRAZIL_ZONES.test(zone) || /^pt-BR$/i.test(language ?? "")) return "BR";
+  return "MZ";
+}
 export const countryOf = (code: string) => COUNTRIES.find((c) => c.code === code) ?? COUNTRIES[0]!;
 
 /** Full international digits: "+258 84…" / "00258…" stay as typed, local numbers get the country code. */

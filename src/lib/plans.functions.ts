@@ -68,6 +68,8 @@ export const submitPaymentRequest = createServerFn({ method: "POST" }).middlewar
   await supabaseAdmin.from("payment_requests").delete().eq("user_id", context.userId).eq("status", "pending").is("ai_approved_at", null);
   const { data: row, error } = await context.supabase.from("payment_requests").insert({ user_id: context.userId, plan: data.plan, country: data.country, method: data.method, reference: data.reference, proof_path: data.proofPath, amount }).select("id, amount").single();
   if (error || !row) throw new Error(error?.code === "23505" ? "O teu pagamento já foi pré-aprovado. Aguarda a confirmação do administrador." : "Não foi possível enviar. Confirma os dados e tenta novamente.");
+  // The administrator hears about the receipt at once, even with the app closed.
+  await (await import("./area-notifications.server")).flushAreaNotificationsQuietly();
   let aiApproved = false;
   const profile = await supabaseAdmin.from("profiles").select("name").eq("id",context.userId).maybeSingle();
   if (profile.data?.name) {

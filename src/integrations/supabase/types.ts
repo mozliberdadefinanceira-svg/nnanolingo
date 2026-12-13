@@ -42,6 +42,57 @@ export type Database = {
         }
         Relationships: []
       }
+      area_notifications: {
+        Row: {
+          area: string
+          body: string
+          created_at: string
+          dedupe_key: string
+          id: string
+          kind: string
+          pushed_at: string | null
+          read_at: string | null
+          title: string
+          url: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          area: string
+          body: string
+          created_at?: string
+          dedupe_key: string
+          id?: string
+          kind: string
+          pushed_at?: string | null
+          read_at?: string | null
+          title: string
+          url?: string
+          user_id: string
+        }
+        Update: {
+          area?: string
+          body?: string
+          created_at?: string
+          dedupe_key?: string
+          id?: string
+          kind?: string
+          pushed_at?: string | null
+          read_at?: string | null
+          title?: string
+          url?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "area_notifications_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       campaign_visits: {
         Row: {
           ended_at: string | null
@@ -216,6 +267,28 @@ export type Database = {
             referencedColumns: ["id"]
           },
         ]
+      }
+      learning_leader: {
+        Row: {
+          id: number
+          updated_at: string
+          user_id: string | null
+          xp: number
+        }
+        ComputedFields: never
+        Insert: {
+          id?: number
+          updated_at?: string
+          user_id?: string | null
+          xp?: number
+        }
+        Update: {
+          id?: number
+          updated_at?: string
+          user_id?: string | null
+          xp?: number
+        }
+        Relationships: []
       }
       level_exam_attempts: {
         Row: {
@@ -1351,6 +1424,7 @@ export type Database = {
       admin_partner_finance: { Args: Record<PropertyKey, never>; Returns: Json }
       admin_partner_network: { Args: Record<PropertyKey, never>; Returns: Json }
       admin_students: { Args: Record<PropertyKey, never>; Returns: Json }
+      area_person_name: { Args: { _user: string }; Returns: string }
       begin_level_exam_part: {
         Args: { _level: number; _part: string; _user: string }
         Returns: string
@@ -1427,6 +1501,10 @@ export type Database = {
           score: number
         }[]
       }
+      mark_area_notifications_read: {
+        Args: { _area: string }
+        Returns: undefined
+      }
       money: { Args: { t: string }; Returns: number }
       my_defense_results: {
         Args: Record<PropertyKey, never>
@@ -1453,6 +1531,28 @@ export type Database = {
           joined_at: string
           name: string
         }[]
+      }
+      notify_admins: {
+        Args: {
+          _body: string
+          _dedupe: string
+          _kind: string
+          _title: string
+          _url: string
+        }
+        Returns: undefined
+      }
+      notify_partner: {
+        Args: {
+          _body: string
+          _dedupe: string
+          _kind: string
+          _pushed: boolean
+          _title: string
+          _url: string
+          _user: string
+        }
+        Returns: undefined
       }
       partner_wallet: { Args: { _cur: string; _uid: string }; Returns: Json }
       prepare_class_voice: {

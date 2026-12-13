@@ -9,7 +9,7 @@ export type NotificationKind =
   | "away_1d" | "away_2d" | "away_4d" | "away_7d" | "away_14d" | "away_monthly"
   | "daily_goal" | "review_due" | "progress_milestone"
   | "payment_approved" | "payment_rejected" | "lilas_released" | "lilas_adjusted"
-  | "referral_pending" | "referral_available" | "plan_renewal_7d" | "plan_expired" | "admin_test";
+  | "referral_pending" | "referral_available" | "plan_renewal_7d" | "plan_expired" | "admin_test" | "area_event";
 
 export type NotificationLogSummary = { dedupeKey: string; kind: string; sentAt: string };
 export type NotificationCandidate = {
@@ -76,6 +76,7 @@ export const NOTIFICATION_COPY: Record<NotificationKind, Copy> = {
   referral_available: C("Comissão disponível 💰", "{name}, a tua comissão já está disponível. 💰", "{name}, a comissão do teu convidado foi confirmada e já está disponível. 💰", "{name}, boas notícias: já podes consultar a tua comissão disponível. 💰"),
   plan_renewal_7d: C("O teu plano vence em 7 dias", "{name}, o teu plano vence em 7 dias. Renova para manter o acesso.", "{name}, restam 7 dias de plano. Um novo comprovativo mantém a tua trilha aberta.", "{name}, prepara a renovação: o plano termina em 7 dias e o progresso fica guardado."),
   plan_expired: C("O teu progresso continua guardado", "{name}, o teu plano terminou. O progresso está guardado: renova para continuar.", "{name}, renova o plano para voltares às aulas; tudo o que aprendeste está guardado.", "{name}, o plano chegou ao fim, mas o teu percurso não se perdeu. Renova quando puderes."),
+  area_event: C("Aviso NanoLingo", "{name}, tens um novo aviso no NanoLingo.", "{name}, há uma novidade à tua espera.", "{name}, abre o NanoLingo para ver o aviso."),
   admin_test: C("Teste de notificação NanoLingo", "{name}, este é um teste: as notificações estão ligadas neste aparelho.", "{name}, teste concluído: o NanoLingo já pode avisar-te aqui.", "{name}, esta mensagem confirma que o aviso chegou ao teu aparelho."),
 };
 
@@ -144,7 +145,7 @@ function draft(candidate: NotificationCandidate, kind: NotificationKind, now: Da
   const variant = Math.min(2, Math.floor((options?.random ?? Math.random()) * 3));
   const render = (text: string) => text.replace(/\{([a-z]+)\}/gi, (_match, key: string) => String(variables[key] ?? ""));
   const local = localParts(now, candidate.timezone);
-  const category: NotificationCategory = ["payment_approved", "payment_rejected", "lilas_released", "lilas_adjusted", "referral_pending", "referral_available", "plan_renewal_7d", "plan_expired", "admin_test"].includes(kind) ? "account" : ["away_1d", "away_2d", "away_4d", "away_7d", "away_14d", "away_monthly", "daily_goal", "review_due", "progress_milestone"].includes(kind) ? "study" : "sales";
+  const category: NotificationCategory = ["payment_approved", "payment_rejected", "lilas_released", "lilas_adjusted", "referral_pending", "referral_available", "plan_renewal_7d", "plan_expired", "admin_test", "area_event"].includes(kind) ? "account" : ["away_1d", "away_2d", "away_4d", "away_7d", "away_14d", "away_monthly", "daily_goal", "review_due", "progress_milestone"].includes(kind) ? "study" : "sales";
   return {
     kind, category,
     dedupeKey: options?.dedupeKey ?? `${kind}:${local.day}`,
@@ -180,7 +181,7 @@ export function scheduledNotifications(candidate: NotificationCandidate, now = n
   const used = new Set(candidate.recentLogs.map(log => log.dedupeKey));
   const fresh = (item: NotificationDraft) => !used.has(item.dedupeKey);
   const accounts = accountSchedule(candidate, now).filter(fresh);
-  const todayUsed = candidate.recentLogs.some(log => localParts(new Date(log.sentAt), candidate.timezone).day === local.day && !/^(payment_|lilas_|referral_|plan_|admin_test)/.test(log.kind));
+  const todayUsed = candidate.recentLogs.some(log => localParts(new Date(log.sentAt), candidate.timezone).day === local.day && !/^(payment_|lilas_|referral_|plan_|admin_test|area_event)/.test(log.kind));
   if (todayUsed) return accounts;
   const lastActivity = [candidate.lastActivityAt, candidate.progressUpdatedAt].filter((value): value is string => !!value).sort().at(-1) ?? null;
   const away = lastActivity ? Math.max(0, calendarDaysBetween(localParts(new Date(lastActivity), candidate.timezone).day, local.day)) : 0;

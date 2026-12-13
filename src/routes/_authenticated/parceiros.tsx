@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { Check, Copy, Pencil, Wallet as WalletIcon } from "lucide-react";
 import { Shell } from "@/components/Shell";
+import { AreaInbox } from "@/components/AreaInbox";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { inviteLink } from "@/lib/referral";
@@ -95,6 +96,7 @@ function Partners() {
   if (data.isAdmin) return <Shell><div className="mx-auto max-w-xl p-6"><h1 className="font-display text-3xl font-bold">Parceiros</h1><p className="mt-3 text-muted-foreground">Administradores não participam como parceiros. Usa o painel “Parceiros e caixa” na Administração.</p></div></Shell>;
   return <Shell><div className="mx-auto w-full min-w-0 max-w-2xl space-y-6 py-5">
     <div><h1 className="font-display text-3xl font-bold">Parceiros</h1><p className="mt-1 text-muted-foreground">Ganha comissão por cada plano vendido com o teu convite: Básico 100 MT / R$ 10,00 · Avançado 165 MT / R$ 16,90.</p></div>
+    <AreaInbox area="partner" />
     <section className="rounded-2xl border border-border bg-card p-5">
       <p className="text-sm text-muted-foreground">O teu código</p><p className="font-display text-3xl font-black tracking-widest">{data.code ?? "—"}</p>
       <p className="mt-2 break-all text-sm">{link}</p>

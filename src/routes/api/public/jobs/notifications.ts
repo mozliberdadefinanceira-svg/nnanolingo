@@ -12,6 +12,9 @@ export const Route = createFileRoute("/api/public/jobs/notifications")({
         if (!body.success) return Response.json({ ok: false }, { status: 400 });
         const { runNotificationScheduler } = await import("@/lib/notifications.server");
         const result = await runNotificationScheduler();
+        // Backup delivery for administrator/partner notices that no app action has pushed yet.
+        const { flushAreaNotificationsQuietly } = await import("@/lib/area-notifications.server");
+        await flushAreaNotificationsQuietly();
         return Response.json({ ok: true, ...result });
       },
     },

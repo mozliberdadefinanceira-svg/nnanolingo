@@ -3,6 +3,7 @@ import { Home, MessageCircle, Gamepad2, CalendarCheck, Settings, GraduationCap }
 import { useEffect, useState, type ReactNode } from "react";
 import { FirstVisitGuide } from "@/components/FirstVisitGuide";
 import { AdminLink } from "@/components/AdminLink";
+import { UnreadBadge } from "@/components/AreaInbox";
 import { AppNotifications } from "@/components/AppNotifications";
 import { PaymentNotice } from "@/components/PaymentNotice";
 import { useProgress } from "@/lib/progress";
@@ -39,7 +40,7 @@ export function Shell({ children, nav = true, fullScreen = false, guide = true, 
           <Link to="/dialogos" className={item}><MessageCircle className="h-6 w-6" />Diálogos</Link>
           <Link to="/jogos" className={item}><Gamepad2 className="h-6 w-6" />Jogos</Link>
           <Link to="/coisas" className={item}><CalendarCheck className="h-6 w-6" />Exercícios</Link>
-          <Link to="/definicoes" className={item}><Settings className="h-6 w-6" />Definições</Link>
+          <Link to="/definicoes" className={`${item} relative`}><Settings className="h-6 w-6" /><UnreadBadge area="partner" className="absolute -top-1.5 left-1/2 ml-1" />Definições</Link>
         </nav>
       )}
     </div>

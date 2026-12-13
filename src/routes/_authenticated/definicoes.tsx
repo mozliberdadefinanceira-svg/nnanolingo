@@ -1,4 +1,5 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { UnreadBadge } from "@/components/AreaInbox";
 import { useEffect, useState } from "react";
 import { useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
 import { Volume2, VolumeX } from "lucide-react";
@@ -196,7 +197,7 @@ function Settings() {
       />
 
       <MicCheck lang="en-US" />
-      <Link to="/convidar" className="mt-6 block border-t border-border py-4 font-bold text-primary">🎁 Convidar amigos</Link>
+      <Link to="/convidar" className="mt-6 flex items-center gap-2 border-t border-border py-4 font-bold text-primary">🎁 Convidar amigos<UnreadBadge area="partner" /></Link>
       <Link to="/voz" className="block border-t border-border py-4 font-bold text-primary">🎙️ Cápsula da Minha Voz · antes e depois</Link>
       <div className="mt-8 rounded-2xl bg-secondary p-4">
         <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Inglês da trilha</p>

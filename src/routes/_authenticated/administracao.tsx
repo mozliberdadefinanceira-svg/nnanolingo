@@ -16,6 +16,7 @@ import { enteredToday, filterStudents, studentClass, studentSummary, studentActi
 import { AdminStudentControls } from "@/components/AdminStudentControls";
 import { studentWhatsAppLink } from "@/lib/student-controls";
 import { AdminNotifications } from "@/components/AdminNotifications";
+import { AreaInbox } from "@/components/AreaInbox";
 
 const studentsQuery = queryOptions({ queryKey: ["admin-students"], queryFn: () => getAdminStudents(), staleTime: 0, refetchInterval: 60000, retry: false });
 const pendingPaymentsQuery = queryOptions({ queryKey: ["admin-pending-payments"], queryFn: () => getPendingPaymentCount(), staleTime: 0, refetchInterval: 60000, retry: false });
@@ -63,6 +64,7 @@ function AdminPanel() {
         <div className="flex items-center gap-3"><span className="grid size-10 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground"><CreditCard className="size-5" /></span><div><h3 className="font-display text-xl font-bold">{pendingPayments} {pendingPayments === 1 ? "pagamento pendente" : "pagamentos pendentes"}</h3><p className="text-sm text-muted-foreground">Há comprovativos à espera de confirmação.</p></div></div>
         <Button asChild><Link to="/administracao/solicitacoes"><CircleCheck />Rever solicitações</Link></Button>
       </section>}
+      <AreaInbox area="admin" />
       <AdminNotifications />
       <section aria-label="Resumo dos alunos" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {[{ label: "Alunos cadastrados", value: summary.total, Icon: Users }, { label: "Entraram hoje", value: summary.active, Icon: CircleCheck }, { label: "Acesso total liberado", value: summary.full, Icon: UnlockKeyhole }, { label: "Acesso gratuito", value: summary.free, Icon: LockKeyhole }].map(({ label, value, Icon }) => <article key={label} className="rounded-lg border border-border bg-card p-5"><div className="flex items-center justify-between gap-2"><p className="text-sm font-semibold text-muted-foreground">{label}</p><Icon className="size-5 text-primary" /></div><p className="mt-3 font-display text-4xl font-bold">{value}</p></article>)}

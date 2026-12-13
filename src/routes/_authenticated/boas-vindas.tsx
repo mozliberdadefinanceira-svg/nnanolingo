@@ -41,8 +41,10 @@ function Welcome() {
   async function finish() {
     const level = answers["level"] ?? "zero";
     update((q) => ({ ...q, profile: { reason: answers["reason"] ?? "", dailyMinutes: Number(answers["dailyMinutes"] ?? 10), level } }));
-    // The chosen starting class opens immediately; placement remains an optional separate activity.
-    await nav({ to: "/", replace: true });
+    // 🥚 starts at Class 1; 🐣/🐥 take the short level test; 🦅 talks with the teacher who places them.
+    if (level === "pouco" || level === "basico") await nav({ to: "/teste-de-nivel", replace: true });
+    else if (level === "conversa") await nav({ to: "/entrevista-de-nivel", replace: true });
+    else await nav({ to: "/", replace: true });
   }
 
   if (step === STEPS.length) return <div className="mx-auto flex min-h-dvh max-w-md items-center bg-background px-5 py-8"><InstallInvitation onContinue={() => setStep(STEPS.length + 1)} /></div>;
