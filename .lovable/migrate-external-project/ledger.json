@@ -1,0 +1,16 @@
+[
+ {"capability":"code","source":"code archive iving8780-main.zip (Lovable TanStack Start, NanoLingo)","outcome":"migrate","status":"pending","next_action":"copy source verbatim, install dependencies, build"},
+ {"capability":"schema","source":"drizzle/migrations 0000-0027","outcome":"migrate","status":"pending","next_action":"apply all 28 migrations in order"},
+ {"capability":"records","source":"none in archive","outcome":"migrate","status":"pending","next_action":"request table exports from the original project's Lovable Cloud"},
+ {"capability":"auth identities","source":"Cloud email/password (phone-derived addresses), auto-confirm","outcome":"migrate","status":"pending","next_action":"configure sign-in; existing users need an export"},
+ {"capability":"authorization","source":"user_roles + has_role + security-definer RPCs","outcome":"migrate","status":"pending","next_action":"apply with schema; owner account must be granted admin after sign-up"},
+ {"capability":"uploaded file bytes","source":"584 CDN asset pointers owned by original project; payment-proofs/payment-images buckets","outcome":"migrate","status":"pending","next_action":"re-upload assets to this project and rewrite pointers; create buckets"},
+ {"capability":"external providers","source":"Lovable AI Gateway (responses + live voice), Web Push (VAPID)","outcome":"preserve","status":"pending","next_action":"enable gateway; set push keys"},
+ {"capability":"public endpoints","source":"/api/live websocket relay, /api/public/cloud/*, /api/public/push/clicked, /api/public/jobs/notifications","outcome":"preserve","status":"pending","next_action":"copy and exercise"},
+ {"capability":"callbacks","source":"none detected","outcome":"n/a","status":"pending","next_action":"confirm from code"},
+ {"capability":"webhooks","source":"none detected","outcome":"n/a","status":"pending","next_action":"confirm from code"},
+ {"capability":"schedules","source":"notifications job endpoint (cron caller)","outcome":"migrate","status":"pending","next_action":"inspect migration 0027 and recreate the schedule"},
+ {"capability":"secrets","source":"LOVABLE_API_KEY (managed) and any push/cron secrets","outcome":"preserve","status":"pending","next_action":"list required names from code"},
+ {"capability":"cutover","source":"original project stays live","outcome":"pending","status":"pending","next_action":"user decides when to publish"},
+ {"capability":"verification","source":"build, tests, sign-up flow","outcome":"pending","status":"pending","next_action":"run after migration"}
+]

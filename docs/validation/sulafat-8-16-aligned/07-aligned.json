@@ -1,0 +1,3875 @@
+[
+  {
+    "id": "sulafat-c8-c16-00601",
+    "text": "Eles mesmos construíram a casa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles mesmos construíram a casa.\",\"pt-PT\"]]",
+      "[[\"Eles mesmos construíram a casa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "07",
+    "start": 0,
+    "end": 2.58,
+    "words": [
+      {
+        "text": "Eles",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "text": "mesmos",
+        "start": 0.42,
+        "end": 0.96
+      },
+      {
+        "text": "construíram",
+        "start": 0.96,
+        "end": 1.72
+      },
+      {
+        "text": "a",
+        "start": 1.72,
+        "end": 1.86
+      },
+      {
+        "text": "casa.",
+        "start": 1.86,
+        "end": 2.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00603",
+    "text": "Nós mesmos cozinhámos a comida",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós mesmos cozinhámos a comida\",\"pt-PT\"]]",
+      "[[\"Nós mesmos cozinhámos a comida\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "07",
+    "start": 2.58,
+    "end": 5.67,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.36,
+        "end": 0.88
+      },
+      {
+        "text": "mesmos",
+        "start": 0.88,
+        "end": 1.54
+      },
+      {
+        "text": "cozinhamos",
+        "start": 1.54,
+        "end": 2.12
+      },
+      {
+        "text": "a",
+        "start": 2.12,
+        "end": 2.3
+      },
+      {
+        "text": "comida.",
+        "start": 2.3,
+        "end": 2.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00605",
+    "text": "Eles mesmos o fizeram",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles mesmos o fizeram\",\"pt-PT\"]]",
+      "[[\"Eles mesmos o fizeram\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "07",
+    "start": 5.67,
+    "end": 8.17,
+    "words": [
+      {
+        "text": "Eles",
+        "start": 0.49,
+        "end": 0.81
+      },
+      {
+        "text": "mesmos",
+        "start": 0.81,
+        "end": 1.37
+      },
+      {
+        "text": "o",
+        "start": 1.37,
+        "end": 1.55
+      },
+      {
+        "text": "fizeram.",
+        "start": 1.55,
+        "end": 2.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00606",
+    "text": "Nós mesmos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós mesmos\",\"pt-PT\"]]",
+      "[[\"Nós mesmos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "07",
+    "start": 8.17,
+    "end": 9.93,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.45,
+        "end": 0.79
+      },
+      {
+        "text": "mesmos,",
+        "start": 0.79,
+        "end": 1.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00607",
+    "text": "Vocês mesmos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vocês mesmos\",\"pt-PT\"]]",
+      "[[\"Vocês mesmos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "07",
+    "start": 9.93,
+    "end": 11.7,
+    "words": [
+      {
+        "text": "vocês",
+        "start": 0.27,
+        "end": 0.73
+      },
+      {
+        "text": "mesmos,",
+        "start": 0.73,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00608",
+    "text": "Eles mesmos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles mesmos\",\"pt-PT\"]]",
+      "[[\"Eles mesmos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "07",
+    "start": 11.7,
+    "end": 13.5,
+    "words": [
+      {
+        "text": "eles",
+        "start": 0.2,
+        "end": 0.62
+      },
+      {
+        "text": "mesmos.",
+        "start": 0.62,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00609",
+    "text": "Tema 12. Would like e would you like. Já usas I'd like como frase pronta. I'd é I would. Would like é uma forma educada de want.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 12. Would like e would you like. Já usas I'd like como frase pronta. I'd é I would. Would like é uma forma educada de want.\",\"pt-PT\"]]",
+      "[[\"Tema 12. Would like e would you like. Já usas I'd like como frase pronta. I'd é I would. Would like é uma forma educada de want.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 13.5,
+    "end": 27.58,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.42,
+        "end": 0.68
+      },
+      {
+        "text": "12.",
+        "start": 0.68,
+        "end": 1.0
+      },
+      {
+        "text": "Would",
+        "start": 1.68,
+        "end": 1.96
+      },
+      {
+        "text": "like",
+        "start": 1.96,
+        "end": 2.36
+      },
+      {
+        "text": "e",
+        "start": 2.36,
+        "end": 3.0
+      },
+      {
+        "text": "would",
+        "start": 3.0,
+        "end": 3.52
+      },
+      {
+        "text": "you",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "like.",
+        "start": 3.76,
+        "end": 4.1
+      },
+      {
+        "text": "Já",
+        "start": 4.78,
+        "end": 5.14
+      },
+      {
+        "text": "usas",
+        "start": 5.14,
+        "end": 5.54
+      },
+      {
+        "text": "I'd",
+        "start": 5.54,
+        "end": 6.1
+      },
+      {
+        "text": "like",
+        "start": 6.1,
+        "end": 6.4
+      },
+      {
+        "text": "como",
+        "start": 6.4,
+        "end": 6.88
+      },
+      {
+        "text": "frase",
+        "start": 6.88,
+        "end": 7.24
+      },
+      {
+        "text": "pronta.",
+        "start": 7.24,
+        "end": 7.68
+      },
+      {
+        "text": "I'd",
+        "start": 8.28,
+        "end": 8.74
+      },
+      {
+        "text": "é",
+        "start": 8.74,
+        "end": 9.08
+      },
+      {
+        "text": "I",
+        "start": 9.08,
+        "end": 9.56
+      },
+      {
+        "text": "would.",
+        "start": 9.56,
+        "end": 9.88
+      },
+      {
+        "text": "would",
+        "start": 10.44,
+        "end": 10.96
+      },
+      {
+        "text": "like",
+        "start": 10.96,
+        "end": 11.34
+      },
+      {
+        "text": "é",
+        "start": 11.34,
+        "end": 11.8
+      },
+      {
+        "text": "uma",
+        "start": 11.8,
+        "end": 11.96
+      },
+      {
+        "text": "forma",
+        "start": 11.96,
+        "end": 12.24
+      },
+      {
+        "text": "educada",
+        "start": 12.24,
+        "end": 12.82
+      },
+      {
+        "text": "de",
+        "start": 12.82,
+        "end": 13.12
+      },
+      {
+        "text": "want.",
+        "start": 13.12,
+        "end": 13.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00611",
+    "text": "I would like some water significa Eu queria um pouco de água. Forma educada de pedir.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I would like some water significa Eu queria um pouco de água. Forma educada de pedir.\",\"pt-PT\"]]",
+      "[[\"I would like some water significa Eu queria um pouco de água. Forma educada de pedir.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 27.58,
+    "end": 33.49,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.64
+      },
+      {
+        "text": "would",
+        "start": 0.64,
+        "end": 0.76
+      },
+      {
+        "text": "like",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "text": "some",
+        "start": 0.96,
+        "end": 1.16
+      },
+      {
+        "text": "water",
+        "start": 1.16,
+        "end": 1.54
+      },
+      {
+        "text": "significa",
+        "start": 1.54,
+        "end": 2.04
+      },
+      {
+        "text": "eu",
+        "start": 2.04,
+        "end": 2.8
+      },
+      {
+        "text": "queria",
+        "start": 2.8,
+        "end": 3.02
+      },
+      {
+        "text": "um",
+        "start": 3.02,
+        "end": 3.18
+      },
+      {
+        "text": "pouco",
+        "start": 3.18,
+        "end": 3.34
+      },
+      {
+        "text": "d",
+        "start": 3.34,
+        "end": 3.52
+      },
+      {
+        "text": "'água,",
+        "start": 3.52,
+        "end": 3.72
+      },
+      {
+        "text": "forma",
+        "start": 4.14,
+        "end": 4.48
+      },
+      {
+        "text": "educada",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "de",
+        "start": 4.96,
+        "end": 5.14
+      },
+      {
+        "text": "pedir.",
+        "start": 5.14,
+        "end": 5.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00613",
+    "text": "I'd like to go significa Eu gostava de ir. Antes de um verbo, usa to: I'd like to go.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'd like to go significa Eu gostava de ir. Antes de um verbo, usa to: I'd like to go.\",\"pt-PT\"]]",
+      "[[\"I'd like to go significa Eu gostava de ir. Antes de um verbo, usa to: I'd like to go.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 33.49,
+    "end": 40.98,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.47,
+        "end": 0.63
+      },
+      {
+        "text": "like",
+        "start": 0.63,
+        "end": 0.75
+      },
+      {
+        "text": "to",
+        "start": 0.75,
+        "end": 0.93
+      },
+      {
+        "text": "go.",
+        "start": 0.93,
+        "end": 1.15
+      },
+      {
+        "text": "Significa",
+        "start": 1.73,
+        "end": 2.25
+      },
+      {
+        "text": "eu",
+        "start": 2.25,
+        "end": 2.59
+      },
+      {
+        "text": "gostava",
+        "start": 2.59,
+        "end": 3.03
+      },
+      {
+        "text": "de",
+        "start": 3.03,
+        "end": 3.21
+      },
+      {
+        "text": "ir.",
+        "start": 3.21,
+        "end": 3.41
+      },
+      {
+        "text": "Antes",
+        "start": 3.89,
+        "end": 4.13
+      },
+      {
+        "text": "de",
+        "start": 4.13,
+        "end": 4.29
+      },
+      {
+        "text": "um",
+        "start": 4.29,
+        "end": 4.39
+      },
+      {
+        "text": "verbo,",
+        "start": 4.39,
+        "end": 4.75
+      },
+      {
+        "text": "usa",
+        "start": 4.89,
+        "end": 5.07
+      },
+      {
+        "text": "to.",
+        "start": 5.07,
+        "end": 5.51
+      },
+      {
+        "text": "I'd",
+        "start": 6.15,
+        "end": 6.29
+      },
+      {
+        "text": "like",
+        "start": 6.29,
+        "end": 6.53
+      },
+      {
+        "text": "to",
+        "start": 6.53,
+        "end": 6.83
+      },
+      {
+        "text": "go.",
+        "start": 6.83,
+        "end": 7.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00615",
+    "text": "Would you like some tea? significa Queres um pouco de chá?. Forma educada de oferecer.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Would you like some tea? significa Queres um pouco de chá?. Forma educada de oferecer.\",\"pt-PT\"]]",
+      "[[\"Would you like some tea? significa Queres um pouco de chá?. Forma educada de oferecer.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 40.98,
+    "end": 46.87,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.42,
+        "end": 0.52
+      },
+      {
+        "text": "you",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "text": "like",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "some",
+        "start": 0.8,
+        "end": 0.98
+      },
+      {
+        "text": "tea?",
+        "start": 0.98,
+        "end": 1.24
+      },
+      {
+        "text": "Significa",
+        "start": 1.7,
+        "end": 2.22
+      },
+      {
+        "text": "queres",
+        "start": 2.22,
+        "end": 2.88
+      },
+      {
+        "text": "um",
+        "start": 2.88,
+        "end": 2.96
+      },
+      {
+        "text": "pouco",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "de",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "chá?",
+        "start": 3.28,
+        "end": 3.5
+      },
+      {
+        "text": "Forma",
+        "start": 4.08,
+        "end": 4.42
+      },
+      {
+        "text": "educada",
+        "start": 4.42,
+        "end": 4.88
+      },
+      {
+        "text": "de",
+        "start": 4.88,
+        "end": 5.06
+      },
+      {
+        "text": "oferecer.",
+        "start": 5.06,
+        "end": 5.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00617",
+    "text": "Yes, please significa Sim, por favor. Para aceitar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Yes, please significa Sim, por favor. Para aceitar.\",\"pt-PT\"]]",
+      "[[\"Yes, please significa Sim, por favor. Para aceitar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 46.87,
+    "end": 51.32,
+    "words": [
+      {
+        "text": "Yes,",
+        "start": 0.39,
+        "end": 0.63
+      },
+      {
+        "text": "please.",
+        "start": 0.83,
+        "end": 0.99
+      },
+      {
+        "text": "Significa",
+        "start": 1.45,
+        "end": 1.97
+      },
+      {
+        "text": "sim,",
+        "start": 1.97,
+        "end": 2.57
+      },
+      {
+        "text": "por",
+        "start": 2.83,
+        "end": 2.85
+      },
+      {
+        "text": "favor,",
+        "start": 2.85,
+        "end": 3.15
+      },
+      {
+        "text": "para",
+        "start": 3.53,
+        "end": 3.77
+      },
+      {
+        "text": "aceitar.",
+        "start": 3.77,
+        "end": 4.15
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00619",
+    "text": "No, thank you significa Não, obrigado. Para recusar com educação.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"No, thank you significa Não, obrigado. Para recusar com educação.\",\"pt-PT\"]]",
+      "[[\"No, thank you significa Não, obrigado. Para recusar com educação.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 51.32,
+    "end": 56.4,
+    "words": [
+      {
+        "text": "No,",
+        "start": 0.3,
+        "end": 0.7
+      },
+      {
+        "text": "thank",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "text": "you.",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "Significa",
+        "start": 1.28,
+        "end": 2.2
+      },
+      {
+        "text": "não",
+        "start": 2.2,
+        "end": 2.66
+      },
+      {
+        "text": "obrigado,",
+        "start": 2.66,
+        "end": 3.08
+      },
+      {
+        "text": "para",
+        "start": 3.4,
+        "end": 3.66
+      },
+      {
+        "text": "recusar",
+        "start": 3.66,
+        "end": 4.12
+      },
+      {
+        "text": "com",
+        "start": 4.12,
+        "end": 4.22
+      },
+      {
+        "text": "a",
+        "start": 4.22,
+        "end": 4.32
+      },
+      {
+        "text": "educação.",
+        "start": 4.32,
+        "end": 4.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00621",
+    "text": "Queres um pouco de café? Sim, por favor",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Queres um pouco de café? Sim, por favor\",\"pt-PT\"]]",
+      "[[\"Queres um pouco de café? Sim, por favor\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 56.4,
+    "end": 59.93,
+    "words": [
+      {
+        "text": "Queres",
+        "start": 0.34,
+        "end": 0.9
+      },
+      {
+        "text": "um",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "text": "pouco",
+        "start": 1.0,
+        "end": 1.14
+      },
+      {
+        "text": "de",
+        "start": 1.14,
+        "end": 1.26
+      },
+      {
+        "text": "café?",
+        "start": 1.26,
+        "end": 1.48
+      },
+      {
+        "text": "Sim,",
+        "start": 2.46,
+        "end": 2.62
+      },
+      {
+        "text": "por",
+        "start": 2.72,
+        "end": 2.82
+      },
+      {
+        "text": "favor.",
+        "start": 2.82,
+        "end": 3.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00623",
+    "text": "Eu gostava de visitar a tua cidade",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu gostava de visitar a tua cidade\",\"pt-PT\"]]",
+      "[[\"Eu gostava de visitar a tua cidade\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 59.93,
+    "end": 62.41,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.45,
+        "end": 0.59
+      },
+      {
+        "text": "gostava",
+        "start": 0.59,
+        "end": 0.91
+      },
+      {
+        "text": "de",
+        "start": 0.91,
+        "end": 1.05
+      },
+      {
+        "text": "visitar",
+        "start": 1.05,
+        "end": 1.43
+      },
+      {
+        "text": "a",
+        "start": 1.43,
+        "end": 1.61
+      },
+      {
+        "text": "tua",
+        "start": 1.61,
+        "end": 1.61
+      },
+      {
+        "text": "cidade.",
+        "start": 1.61,
+        "end": 2.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00624",
+    "text": "Eu queria um pouco de água",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu queria um pouco de água\",\"pt-PT\"]]",
+      "[[\"Eu queria um pouco de água\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 62.41,
+    "end": 64.26,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.47,
+        "end": 0.59
+      },
+      {
+        "text": "queria",
+        "start": 0.59,
+        "end": 0.75
+      },
+      {
+        "text": "um",
+        "start": 0.75,
+        "end": 0.91
+      },
+      {
+        "text": "pouco",
+        "start": 0.91,
+        "end": 1.05
+      },
+      {
+        "text": "d",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "text": "'água.",
+        "start": 1.25,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00625",
+    "text": "Eu gostava de ir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu gostava de ir\",\"pt-PT\"]]",
+      "[[\"Eu gostava de ir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 64.26,
+    "end": 65.85,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.52
+      },
+      {
+        "text": "gostava",
+        "start": 0.52,
+        "end": 0.86
+      },
+      {
+        "text": "de",
+        "start": 0.86,
+        "end": 1.04
+      },
+      {
+        "text": "ir.",
+        "start": 1.04,
+        "end": 1.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00626",
+    "text": "Queres um pouco de chá?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Queres um pouco de chá?\",\"pt-PT\"]]",
+      "[[\"Queres um pouco de chá?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 65.85,
+    "end": 67.5,
+    "words": [
+      {
+        "text": "Queres",
+        "start": 0.37,
+        "end": 0.71
+      },
+      {
+        "text": "um",
+        "start": 0.71,
+        "end": 0.83
+      },
+      {
+        "text": "pouco",
+        "start": 0.83,
+        "end": 0.97
+      },
+      {
+        "text": "de",
+        "start": 0.97,
+        "end": 1.13
+      },
+      {
+        "text": "chá?",
+        "start": 1.13,
+        "end": 1.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00627",
+    "text": "Sim, por favor",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sim, por favor\",\"pt-PT\"]]",
+      "[[\"Sim, por favor\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 67.5,
+    "end": 68.97,
+    "words": [
+      {
+        "text": "Sim,",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "por",
+        "start": 0.8,
+        "end": 0.84
+      },
+      {
+        "text": "favor.",
+        "start": 0.84,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00628",
+    "text": "Não, obrigado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não, obrigado\",\"pt-PT\"]]",
+      "[[\"Não, obrigado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "07",
+    "start": 68.97,
+    "end": 70.49,
+    "words": [
+      {
+        "text": "Não,",
+        "start": 0.35,
+        "end": 0.67
+      },
+      {
+        "text": "obrigado.",
+        "start": 0.73,
+        "end": 1.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00629",
+    "text": "Tema 13. Situação real: convites e telefone. Vais convidar, aceitar, recusar com simpatia e pedir que te liguem de volta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 13. Situação real: convites e telefone. Vais convidar, aceitar, recusar com simpatia e pedir que te liguem de volta.\",\"pt-PT\"]]",
+      "[[\"Tema 13. Situação real: convites e telefone. Vais convidar, aceitar, recusar com simpatia e pedir que te liguem de volta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 70.49,
+    "end": 79.9,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.51,
+        "end": 0.77
+      },
+      {
+        "text": "13.",
+        "start": 0.77,
+        "end": 1.11
+      },
+      {
+        "text": "Situação",
+        "start": 1.63,
+        "end": 2.01
+      },
+      {
+        "text": "real.",
+        "start": 2.01,
+        "end": 2.35
+      },
+      {
+        "text": "Convites",
+        "start": 2.85,
+        "end": 3.35
+      },
+      {
+        "text": "e",
+        "start": 3.35,
+        "end": 3.69
+      },
+      {
+        "text": "telefone.",
+        "start": 3.69,
+        "end": 4.19
+      },
+      {
+        "text": "Vai",
+        "start": 4.81,
+        "end": 5.03
+      },
+      {
+        "text": "convidar,",
+        "start": 5.03,
+        "end": 5.51
+      },
+      {
+        "text": "aceitar,",
+        "start": 5.87,
+        "end": 6.27
+      },
+      {
+        "text": "recusar",
+        "start": 6.75,
+        "end": 7.17
+      },
+      {
+        "text": "com",
+        "start": 7.17,
+        "end": 7.31
+      },
+      {
+        "text": "simpatia",
+        "start": 7.31,
+        "end": 7.93
+      },
+      {
+        "text": "e",
+        "start": 7.93,
+        "end": 8.27
+      },
+      {
+        "text": "pedir",
+        "start": 8.27,
+        "end": 8.47
+      },
+      {
+        "text": "que",
+        "start": 8.47,
+        "end": 8.63
+      },
+      {
+        "text": "te",
+        "start": 8.63,
+        "end": 8.79
+      },
+      {
+        "text": "liguem",
+        "start": 8.79,
+        "end": 8.99
+      },
+      {
+        "text": "de",
+        "start": 8.99,
+        "end": 9.13
+      },
+      {
+        "text": "volta.",
+        "start": 9.13,
+        "end": 9.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00631",
+    "text": "Would you like to come? significa Queres vir?. Convite educado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Would you like to come? significa Queres vir?. Convite educado.\",\"pt-PT\"]]",
+      "[[\"Would you like to come? significa Queres vir?. Convite educado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 79.9,
+    "end": 84.98,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "you",
+        "start": 0.94,
+        "end": 1.08
+      },
+      {
+        "text": "like",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "text": "to",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "come?",
+        "start": 1.36,
+        "end": 1.62
+      },
+      {
+        "text": "Significa",
+        "start": 2.1,
+        "end": 2.64
+      },
+      {
+        "text": "queres",
+        "start": 2.64,
+        "end": 3.22
+      },
+      {
+        "text": "vir?",
+        "start": 3.22,
+        "end": 3.4
+      },
+      {
+        "text": "Convite",
+        "start": 4.0,
+        "end": 4.3
+      },
+      {
+        "text": "educado.",
+        "start": 4.3,
+        "end": 4.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00633",
+    "text": "Sounds great! significa Parece ótimo!. Para aceitar com entusiasmo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sounds great! significa Parece ótimo!. Para aceitar com entusiasmo.\",\"pt-PT\"]]",
+      "[[\"Sounds great! significa Parece ótimo!. Para aceitar com entusiasmo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 84.98,
+    "end": 90.13,
+    "words": [
+      {
+        "text": "Sounds",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "great!",
+        "start": 0.64,
+        "end": 1.08
+      },
+      {
+        "text": "Significa",
+        "start": 1.48,
+        "end": 2.12
+      },
+      {
+        "text": "parece",
+        "start": 2.12,
+        "end": 2.56
+      },
+      {
+        "text": "ótimo",
+        "start": 2.56,
+        "end": 3.16
+      },
+      {
+        "text": "para",
+        "start": 3.16,
+        "end": 3.68
+      },
+      {
+        "text": "aceitar",
+        "start": 3.68,
+        "end": 4.04
+      },
+      {
+        "text": "com",
+        "start": 4.04,
+        "end": 4.24
+      },
+      {
+        "text": "entusiasmo.",
+        "start": 4.24,
+        "end": 4.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00635",
+    "text": "Maybe another time significa Talvez noutra altura. Para recusar sem fechar a porta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Maybe another time significa Talvez noutra altura. Para recusar sem fechar a porta.\",\"pt-PT\"]]",
+      "[[\"Maybe another time significa Talvez noutra altura. Para recusar sem fechar a porta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 90.13,
+    "end": 95.99,
+    "words": [
+      {
+        "text": "Maybe",
+        "start": 0.31,
+        "end": 0.55
+      },
+      {
+        "text": "another",
+        "start": 0.55,
+        "end": 0.81
+      },
+      {
+        "text": "time.",
+        "start": 0.81,
+        "end": 1.29
+      },
+      {
+        "text": "Significa",
+        "start": 1.63,
+        "end": 2.27
+      },
+      {
+        "text": "talvez",
+        "start": 2.27,
+        "end": 2.69
+      },
+      {
+        "text": "na",
+        "start": 2.69,
+        "end": 2.95
+      },
+      {
+        "text": "outra",
+        "start": 2.95,
+        "end": 3.09
+      },
+      {
+        "text": "altura",
+        "start": 3.09,
+        "end": 3.39
+      },
+      {
+        "text": "para",
+        "start": 3.39,
+        "end": 4.09
+      },
+      {
+        "text": "recusar",
+        "start": 4.09,
+        "end": 4.61
+      },
+      {
+        "text": "sem",
+        "start": 4.61,
+        "end": 4.77
+      },
+      {
+        "text": "fechar",
+        "start": 4.77,
+        "end": 5.07
+      },
+      {
+        "text": "a",
+        "start": 5.07,
+        "end": 5.19
+      },
+      {
+        "text": "porta.",
+        "start": 5.19,
+        "end": 5.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00637",
+    "text": "Call me back significa Liga-me de volta. Back aqui é de volta, como na 6ª Classe.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Call me back significa Liga-me de volta. Back aqui é de volta, como na 6ª Classe.\",\"pt-PT\"]]",
+      "[[\"Call me back significa Liga-me de volta. Back aqui é de volta, como na 6ª Classe.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 95.99,
+    "end": 102.61,
+    "words": [
+      {
+        "text": "Call",
+        "start": 0.47,
+        "end": 0.61
+      },
+      {
+        "text": "me",
+        "start": 0.61,
+        "end": 0.73
+      },
+      {
+        "text": "back.",
+        "start": 0.73,
+        "end": 0.99
+      },
+      {
+        "text": "Significa",
+        "start": 1.29,
+        "end": 1.91
+      },
+      {
+        "text": "liga",
+        "start": 1.91,
+        "end": 2.33
+      },
+      {
+        "text": "-me",
+        "start": 2.33,
+        "end": 2.43
+      },
+      {
+        "text": "de",
+        "start": 2.43,
+        "end": 2.53
+      },
+      {
+        "text": "volta.",
+        "start": 2.53,
+        "end": 2.77
+      },
+      {
+        "text": "Back",
+        "start": 3.49,
+        "end": 3.77
+      },
+      {
+        "text": "aqui",
+        "start": 3.77,
+        "end": 4.29
+      },
+      {
+        "text": "é",
+        "start": 4.29,
+        "end": 4.59
+      },
+      {
+        "text": "de",
+        "start": 4.59,
+        "end": 4.69
+      },
+      {
+        "text": "volta,",
+        "start": 4.69,
+        "end": 5.01
+      },
+      {
+        "text": "como",
+        "start": 5.21,
+        "end": 5.49
+      },
+      {
+        "text": "na",
+        "start": 5.49,
+        "end": 5.65
+      },
+      {
+        "text": "sexta",
+        "start": 5.65,
+        "end": 5.97
+      },
+      {
+        "text": "classe.",
+        "start": 5.97,
+        "end": 6.31
+      }
+    ],
+    "ratio": 0.9375
+  },
+  {
+    "id": "sulafat-c8-c16-00639",
+    "text": "I'm sorry, I can't significa Desculpa, não posso. Recusa simples e educada.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'm sorry, I can't significa Desculpa, não posso. Recusa simples e educada.\",\"pt-PT\"]]",
+      "[[\"I'm sorry, I can't significa Desculpa, não posso. Recusa simples e educada.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 102.61,
+    "end": 107.8,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.31,
+        "end": 0.43
+      },
+      {
+        "text": "sorry",
+        "start": 0.43,
+        "end": 0.67
+      },
+      {
+        "text": "I",
+        "start": 0.67,
+        "end": 0.87
+      },
+      {
+        "text": "can't.",
+        "start": 0.87,
+        "end": 1.35
+      },
+      {
+        "text": "Significa",
+        "start": 1.49,
+        "end": 2.09
+      },
+      {
+        "text": "desculpa",
+        "start": 2.09,
+        "end": 2.73
+      },
+      {
+        "text": "não",
+        "start": 2.73,
+        "end": 2.95
+      },
+      {
+        "text": "posso.",
+        "start": 2.95,
+        "end": 3.29
+      },
+      {
+        "text": "Recusa",
+        "start": 3.83,
+        "end": 4.15
+      },
+      {
+        "text": "simples",
+        "start": 4.15,
+        "end": 4.57
+      },
+      {
+        "text": "e",
+        "start": 4.57,
+        "end": 4.79
+      },
+      {
+        "text": "educada.",
+        "start": 4.79,
+        "end": 5.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00641",
+    "text": "Queres vir? Parece ótimo!",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Queres vir? Parece ótimo!\",\"pt-PT\"]]",
+      "[[\"Queres vir? Parece ótimo!\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 107.8,
+    "end": 110.76,
+    "words": [
+      {
+        "text": "Queres",
+        "start": 0.0,
+        "end": 1.0
+      },
+      {
+        "text": "vir?",
+        "start": 1.0,
+        "end": 1.16
+      },
+      {
+        "text": "Parece",
+        "start": 1.86,
+        "end": 2.06
+      },
+      {
+        "text": "ótimo.",
+        "start": 2.06,
+        "end": 2.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00643",
+    "text": "Desculpa, não posso. Talvez noutra altura",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Desculpa, não posso. Talvez noutra altura\",\"pt-PT\"]]",
+      "[[\"Desculpa, não posso. Talvez noutra altura\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 110.76,
+    "end": 113.76,
+    "words": [
+      {
+        "text": "Desculpa,",
+        "start": 0.36,
+        "end": 0.8
+      },
+      {
+        "text": "não",
+        "start": 0.88,
+        "end": 0.94
+      },
+      {
+        "text": "posso.",
+        "start": 0.94,
+        "end": 1.28
+      },
+      {
+        "text": "Talvez",
+        "start": 1.8,
+        "end": 2.14
+      },
+      {
+        "text": "na",
+        "start": 2.14,
+        "end": 2.3
+      },
+      {
+        "text": "outra",
+        "start": 2.3,
+        "end": 2.4
+      },
+      {
+        "text": "altura.",
+        "start": 2.4,
+        "end": 2.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00644",
+    "text": "Queres vir?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Queres vir?\",\"pt-PT\"]]",
+      "[[\"Queres vir?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 113.76,
+    "end": 115.01,
+    "words": [
+      {
+        "text": "Queres",
+        "start": 0.34,
+        "end": 0.74
+      },
+      {
+        "text": "vir?",
+        "start": 0.74,
+        "end": 0.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00645",
+    "text": "Parece ótimo!",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Parece ótimo!\",\"pt-PT\"]]",
+      "[[\"Parece ótimo!\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 115.01,
+    "end": 116.51,
+    "words": [
+      {
+        "text": "Parece",
+        "start": 0.35,
+        "end": 0.67
+      },
+      {
+        "text": "ótimo.",
+        "start": 0.67,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00646",
+    "text": "Talvez noutra altura",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Talvez noutra altura\",\"pt-PT\"]]",
+      "[[\"Talvez noutra altura\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 116.51,
+    "end": 118.13,
+    "words": [
+      {
+        "text": "Talvez",
+        "start": 0.31,
+        "end": 0.63
+      },
+      {
+        "text": "na",
+        "start": 0.63,
+        "end": 0.81
+      },
+      {
+        "text": "outra",
+        "start": 0.81,
+        "end": 0.93
+      },
+      {
+        "text": "altura.",
+        "start": 0.93,
+        "end": 1.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00647",
+    "text": "Liga-me de volta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Liga-me de volta\",\"pt-PT\"]]",
+      "[[\"Liga-me de volta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 118.76,
+    "end": 119.63,
+    "words": [
+      {
+        "text": "-me",
+        "start": 0.0,
+        "end": 0.1
+      },
+      {
+        "text": "de",
+        "start": 0.1,
+        "end": 0.2
+      },
+      {
+        "text": "volta.",
+        "start": 0.2,
+        "end": 0.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00648",
+    "text": "Desculpa, não posso",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Desculpa, não posso\",\"pt-PT\"]]",
+      "[[\"Desculpa, não posso\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "07",
+    "start": 119.63,
+    "end": 121.29,
+    "words": [
+      {
+        "text": "Desculpa,",
+        "start": 0.45,
+        "end": 0.83
+      },
+      {
+        "text": "não",
+        "start": 0.89,
+        "end": 0.95
+      },
+      {
+        "text": "posso.",
+        "start": 0.95,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00649",
+    "text": "Tema 14. Dar opiniões. Vais dizer o que pensas e concordar ou discordar com respeito.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 14. Dar opiniões. Vais dizer o que pensas e concordar ou discordar com respeito.\",\"pt-PT\"]]",
+      "[[\"Tema 14. Dar opiniões. Vais dizer o que pensas e concordar ou discordar com respeito.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 121.29,
+    "end": 128.43,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.35,
+        "end": 0.49
+      },
+      {
+        "text": "14.",
+        "start": 0.49,
+        "end": 0.81
+      },
+      {
+        "text": "Dar",
+        "start": 1.51,
+        "end": 1.69
+      },
+      {
+        "text": "opiniões.",
+        "start": 1.69,
+        "end": 2.25
+      },
+      {
+        "text": "Vais",
+        "start": 2.79,
+        "end": 3.03
+      },
+      {
+        "text": "dizer",
+        "start": 3.03,
+        "end": 3.29
+      },
+      {
+        "text": "o",
+        "start": 3.29,
+        "end": 3.43
+      },
+      {
+        "text": "que",
+        "start": 3.43,
+        "end": 3.51
+      },
+      {
+        "text": "pensas",
+        "start": 3.51,
+        "end": 4.15
+      },
+      {
+        "text": "e",
+        "start": 4.15,
+        "end": 4.41
+      },
+      {
+        "text": "concordar",
+        "start": 4.41,
+        "end": 5.11
+      },
+      {
+        "text": "ou",
+        "start": 5.11,
+        "end": 5.29
+      },
+      {
+        "text": "discordar",
+        "start": 5.29,
+        "end": 5.97
+      },
+      {
+        "text": "com",
+        "start": 5.97,
+        "end": 6.17
+      },
+      {
+        "text": "respeito.",
+        "start": 6.17,
+        "end": 6.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00651",
+    "text": "I think it is good significa Eu acho que é bom. I think abre uma opinião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I think it is good significa Eu acho que é bom. I think abre uma opinião.\",\"pt-PT\"]]",
+      "[[\"I think it is good significa Eu acho que é bom. I think abre uma opinião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 128.43,
+    "end": 134.12,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.35,
+        "end": 0.53
+      },
+      {
+        "text": "think",
+        "start": 0.53,
+        "end": 0.73
+      },
+      {
+        "text": "it",
+        "start": 0.73,
+        "end": 0.93
+      },
+      {
+        "text": "is",
+        "start": 0.93,
+        "end": 1.05
+      },
+      {
+        "text": "good.",
+        "start": 1.05,
+        "end": 1.37
+      },
+      {
+        "text": "Significa,",
+        "start": 1.87,
+        "end": 2.41
+      },
+      {
+        "text": "eu",
+        "start": 2.63,
+        "end": 2.85
+      },
+      {
+        "text": "acho",
+        "start": 2.85,
+        "end": 3.13
+      },
+      {
+        "text": "que",
+        "start": 3.13,
+        "end": 3.29
+      },
+      {
+        "text": "é",
+        "start": 3.29,
+        "end": 3.37
+      },
+      {
+        "text": "bom.",
+        "start": 3.37,
+        "end": 3.55
+      },
+      {
+        "text": "I",
+        "start": 4.11,
+        "end": 4.29
+      },
+      {
+        "text": "think,",
+        "start": 4.29,
+        "end": 4.61
+      },
+      {
+        "text": "abre",
+        "start": 4.85,
+        "end": 5.07
+      },
+      {
+        "text": "uma",
+        "start": 5.07,
+        "end": 5.25
+      },
+      {
+        "text": "opinião.",
+        "start": 5.25,
+        "end": 5.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00653",
+    "text": "In my opinion significa Na minha opinião. Forma mais cuidada de começar uma opinião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"In my opinion significa Na minha opinião. Forma mais cuidada de começar uma opinião.\",\"pt-PT\"]]",
+      "[[\"In my opinion significa Na minha opinião. Forma mais cuidada de começar uma opinião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 134.12,
+    "end": 140.95,
+    "words": [
+      {
+        "text": "Em",
+        "start": 0.0,
+        "end": 1.02
+      },
+      {
+        "text": "minha",
+        "start": 1.02,
+        "end": 1.18
+      },
+      {
+        "text": "opinião,",
+        "start": 1.18,
+        "end": 1.64
+      },
+      {
+        "text": "significa",
+        "start": 2.0,
+        "end": 2.24
+      },
+      {
+        "text": "na",
+        "start": 2.24,
+        "end": 2.92
+      },
+      {
+        "text": "minha",
+        "start": 2.92,
+        "end": 3.18
+      },
+      {
+        "text": "opinião,",
+        "start": 3.18,
+        "end": 3.78
+      },
+      {
+        "text": "forma",
+        "start": 4.1,
+        "end": 4.42
+      },
+      {
+        "text": "mais",
+        "start": 4.42,
+        "end": 4.78
+      },
+      {
+        "text": "cuidada",
+        "start": 4.78,
+        "end": 5.28
+      },
+      {
+        "text": "de",
+        "start": 5.28,
+        "end": 5.5
+      },
+      {
+        "text": "começar",
+        "start": 5.5,
+        "end": 5.9
+      },
+      {
+        "text": "uma",
+        "start": 5.9,
+        "end": 6.1
+      },
+      {
+        "text": "opinião.",
+        "start": 6.1,
+        "end": 6.58
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-00655",
+    "text": "I agree significa Eu concordo. Atenção: não se diz I am agree.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I agree significa Eu concordo. Atenção: não se diz I am agree.\",\"pt-PT\"]]",
+      "[[\"I agree significa Eu concordo. Atenção: não se diz I am agree.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 140.95,
+    "end": 147.26,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.25,
+        "end": 0.73
+      },
+      {
+        "text": "agree",
+        "start": 0.73,
+        "end": 1.07
+      },
+      {
+        "text": "significa",
+        "start": 1.07,
+        "end": 1.67
+      },
+      {
+        "text": "eu",
+        "start": 1.67,
+        "end": 2.41
+      },
+      {
+        "text": "concordo.",
+        "start": 2.41,
+        "end": 2.97
+      },
+      {
+        "text": "Atenção,",
+        "start": 3.49,
+        "end": 3.85
+      },
+      {
+        "text": "não",
+        "start": 4.19,
+        "end": 4.37
+      },
+      {
+        "text": "se",
+        "start": 4.37,
+        "end": 4.53
+      },
+      {
+        "text": "diz",
+        "start": 4.53,
+        "end": 4.79
+      },
+      {
+        "text": "I",
+        "start": 4.79,
+        "end": 5.23
+      },
+      {
+        "text": "am",
+        "start": 5.23,
+        "end": 5.49
+      },
+      {
+        "text": "agree.",
+        "start": 5.49,
+        "end": 5.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00657",
+    "text": "I don't agree significa Eu não concordo. Também podes dizer I disagree.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I don't agree significa Eu não concordo. Também podes dizer I disagree.\",\"pt-PT\"]]",
+      "[[\"I don't agree significa Eu não concordo. Também podes dizer I disagree.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 147.26,
+    "end": 153.01,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "text": "don't",
+        "start": 0.58,
+        "end": 0.84
+      },
+      {
+        "text": "agree",
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "text": "significa",
+        "start": 1.12,
+        "end": 1.66
+      },
+      {
+        "text": "eu",
+        "start": 1.66,
+        "end": 2.34
+      },
+      {
+        "text": "não",
+        "start": 2.34,
+        "end": 2.5
+      },
+      {
+        "text": "concordo.",
+        "start": 2.5,
+        "end": 3.1
+      },
+      {
+        "text": "Também",
+        "start": 3.46,
+        "end": 3.82
+      },
+      {
+        "text": "pode",
+        "start": 3.82,
+        "end": 4.0
+      },
+      {
+        "text": "dizer",
+        "start": 4.0,
+        "end": 4.38
+      },
+      {
+        "text": "I",
+        "start": 4.38,
+        "end": 4.96
+      },
+      {
+        "text": "disagree.",
+        "start": 4.96,
+        "end": 5.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00659",
+    "text": "What do you think? significa O que achas?. Para pedir a opinião do outro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What do you think? significa O que achas?. Para pedir a opinião do outro.\",\"pt-PT\"]]",
+      "[[\"What do you think? significa O que achas?. Para pedir a opinião do outro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 153.01,
+    "end": 157.94,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.47,
+        "end": 0.73
+      },
+      {
+        "text": "do",
+        "start": 0.73,
+        "end": 0.83
+      },
+      {
+        "text": "you",
+        "start": 0.83,
+        "end": 0.93
+      },
+      {
+        "text": "think?",
+        "start": 0.93,
+        "end": 1.23
+      },
+      {
+        "text": "Significa",
+        "start": 1.69,
+        "end": 2.29
+      },
+      {
+        "text": "o",
+        "start": 2.29,
+        "end": 2.57
+      },
+      {
+        "text": "que",
+        "start": 2.57,
+        "end": 2.71
+      },
+      {
+        "text": "achas",
+        "start": 2.71,
+        "end": 3.21
+      },
+      {
+        "text": "pra",
+        "start": 3.21,
+        "end": 3.73
+      },
+      {
+        "text": "pedir",
+        "start": 3.73,
+        "end": 3.97
+      },
+      {
+        "text": "opinião",
+        "start": 3.97,
+        "end": 4.47
+      },
+      {
+        "text": "do",
+        "start": 4.47,
+        "end": 4.61
+      },
+      {
+        "text": "outro.",
+        "start": 4.61,
+        "end": 4.93
+      }
+    ],
+    "ratio": 0.9286
+  },
+  {
+    "id": "sulafat-c8-c16-00661",
+    "text": "Na minha opinião, este é o melhor",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Na minha opinião, este é o melhor\",\"pt-PT\"]]",
+      "[[\"Na minha opinião, este é o melhor\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 157.94,
+    "end": 161.36,
+    "words": [
+      {
+        "text": "Na",
+        "start": 0.0,
+        "end": 0.96
+      },
+      {
+        "text": "minha",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "opinião,",
+        "start": 1.2,
+        "end": 1.74
+      },
+      {
+        "text": "este",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "text": "é",
+        "start": 2.3,
+        "end": 2.5
+      },
+      {
+        "text": "o",
+        "start": 2.5,
+        "end": 2.58
+      },
+      {
+        "text": "melhor.",
+        "start": 2.58,
+        "end": 2.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00663",
+    "text": "Eu concordo contigo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu concordo contigo\",\"pt-PT\"]]",
+      "[[\"Eu concordo contigo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 161.36,
+    "end": 163.39,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.48,
+        "end": 0.6
+      },
+      {
+        "text": "concordo",
+        "start": 0.6,
+        "end": 1.06
+      },
+      {
+        "text": "contigo.",
+        "start": 1.06,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00664",
+    "text": "Eu acho que é bom",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu acho que é bom\",\"pt-PT\"]]",
+      "[[\"Eu acho que é bom\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 163.39,
+    "end": 165.08,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.45,
+        "end": 0.59
+      },
+      {
+        "text": "acho",
+        "start": 0.59,
+        "end": 0.83
+      },
+      {
+        "text": "que",
+        "start": 0.83,
+        "end": 1.01
+      },
+      {
+        "text": "é",
+        "start": 1.01,
+        "end": 1.09
+      },
+      {
+        "text": "bom.",
+        "start": 1.09,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00665",
+    "text": "Na minha opinião",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Na minha opinião\",\"pt-PT\"]]",
+      "[[\"Na minha opinião\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 165.08,
+    "end": 166.68,
+    "words": [
+      {
+        "text": "Na",
+        "start": 0.4,
+        "end": 0.54
+      },
+      {
+        "text": "minha",
+        "start": 0.54,
+        "end": 0.74
+      },
+      {
+        "text": "opinião,",
+        "start": 0.74,
+        "end": 1.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00666",
+    "text": "Eu concordo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu concordo\",\"pt-PT\"]]",
+      "[[\"Eu concordo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 166.68,
+    "end": 168.26,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.34,
+        "end": 0.64
+      },
+      {
+        "text": "concordo.",
+        "start": 0.64,
+        "end": 1.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00667",
+    "text": "Eu não concordo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não concordo\",\"pt-PT\"]]",
+      "[[\"Eu não concordo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 168.26,
+    "end": 170.07,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "text": "não",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "concordo.",
+        "start": 0.8,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00668",
+    "text": "O que achas?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que achas?\",\"pt-PT\"]]",
+      "[[\"O que achas?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "07",
+    "start": 170.07,
+    "end": 171.54,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.43,
+        "end": 0.51
+      },
+      {
+        "text": "que",
+        "start": 0.51,
+        "end": 0.65
+      },
+      {
+        "text": "achas?",
+        "start": 0.65,
+        "end": 1.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00669",
+    "text": "Tema 15. Conversa final: combinar um encontro. Vais juntar planos, convites e comparações para combinar um encontro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 15. Conversa final: combinar um encontro. Vais juntar planos, convites e comparações para combinar um encontro.\",\"pt-PT\"]]",
+      "[[\"Tema 15. Conversa final: combinar um encontro. Vais juntar planos, convites e comparações para combinar um encontro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 171.54,
+    "end": 180.86,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "text": "15.",
+        "start": 0.68,
+        "end": 1.06
+      },
+      {
+        "text": "Conversa",
+        "start": 1.5,
+        "end": 1.96
+      },
+      {
+        "text": "final.",
+        "start": 1.96,
+        "end": 2.3
+      },
+      {
+        "text": "Combinar",
+        "start": 2.76,
+        "end": 3.2
+      },
+      {
+        "text": "um",
+        "start": 3.2,
+        "end": 3.38
+      },
+      {
+        "text": "encontro.",
+        "start": 3.38,
+        "end": 3.88
+      },
+      {
+        "text": "Vai",
+        "start": 4.62,
+        "end": 4.82
+      },
+      {
+        "text": "juntar",
+        "start": 4.82,
+        "end": 5.16
+      },
+      {
+        "text": "planos,",
+        "start": 5.16,
+        "end": 5.78
+      },
+      {
+        "text": "convites",
+        "start": 6.0,
+        "end": 6.54
+      },
+      {
+        "text": "e",
+        "start": 6.54,
+        "end": 6.86
+      },
+      {
+        "text": "comparações",
+        "start": 6.86,
+        "end": 7.62
+      },
+      {
+        "text": "para",
+        "start": 7.62,
+        "end": 7.88
+      },
+      {
+        "text": "combinar",
+        "start": 7.88,
+        "end": 8.28
+      },
+      {
+        "text": "um",
+        "start": 8.28,
+        "end": 8.44
+      },
+      {
+        "text": "encontro.",
+        "start": 8.44,
+        "end": 8.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00671",
+    "text": "What are you doing on Saturday? significa O que vais fazer no sábado?. Abre a conversa antes do convite.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What are you doing on Saturday? significa O que vais fazer no sábado?. Abre a conversa antes do convite.\",\"pt-PT\"]]",
+      "[[\"What are you doing on Saturday? significa O que vais fazer no sábado?. Abre a conversa antes do convite.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 180.86,
+    "end": 188.17,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.38,
+        "end": 0.64
+      },
+      {
+        "text": "are",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "you",
+        "start": 0.78,
+        "end": 0.9
+      },
+      {
+        "text": "doing",
+        "start": 0.9,
+        "end": 1.14
+      },
+      {
+        "text": "on",
+        "start": 1.14,
+        "end": 1.36
+      },
+      {
+        "text": "Saturday?",
+        "start": 1.36,
+        "end": 1.82
+      },
+      {
+        "text": "Significa",
+        "start": 2.36,
+        "end": 2.96
+      },
+      {
+        "text": "o",
+        "start": 2.96,
+        "end": 3.4
+      },
+      {
+        "text": "que",
+        "start": 3.4,
+        "end": 3.5
+      },
+      {
+        "text": "vais",
+        "start": 3.5,
+        "end": 3.68
+      },
+      {
+        "text": "fazer",
+        "start": 3.68,
+        "end": 3.96
+      },
+      {
+        "text": "no",
+        "start": 3.96,
+        "end": 4.14
+      },
+      {
+        "text": "sábado.",
+        "start": 4.14,
+        "end": 4.56
+      },
+      {
+        "text": "Abre",
+        "start": 4.56,
+        "end": 5.42
+      },
+      {
+        "text": "a",
+        "start": 5.42,
+        "end": 5.52
+      },
+      {
+        "text": "conversa",
+        "start": 5.52,
+        "end": 6.04
+      },
+      {
+        "text": "antes",
+        "start": 6.04,
+        "end": 6.36
+      },
+      {
+        "text": "do",
+        "start": 6.36,
+        "end": 6.54
+      },
+      {
+        "text": "convite.",
+        "start": 6.54,
+        "end": 6.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00673",
+    "text": "Would you like to have lunch? significa Queres almoçar?. Have lunch é almoçar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Would you like to have lunch? significa Queres almoçar?. Have lunch é almoçar.\",\"pt-PT\"]]",
+      "[[\"Would you like to have lunch? significa Queres almoçar?. Have lunch é almoçar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 188.17,
+    "end": 194.22,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.35,
+        "end": 0.67
+      },
+      {
+        "text": "you",
+        "start": 0.67,
+        "end": 0.83
+      },
+      {
+        "text": "like",
+        "start": 0.83,
+        "end": 0.93
+      },
+      {
+        "text": "to",
+        "start": 0.93,
+        "end": 1.07
+      },
+      {
+        "text": "have",
+        "start": 1.07,
+        "end": 1.21
+      },
+      {
+        "text": "lunch?",
+        "start": 1.21,
+        "end": 1.51
+      },
+      {
+        "text": "Significa",
+        "start": 2.01,
+        "end": 2.57
+      },
+      {
+        "text": "queres",
+        "start": 2.57,
+        "end": 3.15
+      },
+      {
+        "text": "almoçar?",
+        "start": 3.15,
+        "end": 3.53
+      },
+      {
+        "text": "Have",
+        "start": 4.05,
+        "end": 4.35
+      },
+      {
+        "text": "lunch",
+        "start": 4.35,
+        "end": 4.69
+      },
+      {
+        "text": "é",
+        "start": 4.69,
+        "end": 5.11
+      },
+      {
+        "text": "almoçar.",
+        "start": 5.11,
+        "end": 5.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00675",
+    "text": "Where are we going to meet? significa Onde nos vamos encontrar?. Going to para o plano.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Where are we going to meet? significa Onde nos vamos encontrar?. Going to para o plano.\",\"pt-PT\"]]",
+      "[[\"Where are we going to meet? significa Onde nos vamos encontrar?. Going to para o plano.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 194.22,
+    "end": 200.9,
+    "words": [
+      {
+        "text": "Where",
+        "start": 0.36,
+        "end": 0.66
+      },
+      {
+        "text": "are",
+        "start": 0.66,
+        "end": 0.84
+      },
+      {
+        "text": "we",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "text": "going",
+        "start": 0.96,
+        "end": 1.14
+      },
+      {
+        "text": "to",
+        "start": 1.14,
+        "end": 1.34
+      },
+      {
+        "text": "meet?",
+        "start": 1.34,
+        "end": 1.58
+      },
+      {
+        "text": "Significa",
+        "start": 2.06,
+        "end": 2.66
+      },
+      {
+        "text": "onde",
+        "start": 2.66,
+        "end": 3.2
+      },
+      {
+        "text": "nos",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "vamos",
+        "start": 3.44,
+        "end": 3.64
+      },
+      {
+        "text": "encontrar?",
+        "start": 3.64,
+        "end": 4.1
+      },
+      {
+        "text": "Going",
+        "start": 4.76,
+        "end": 5.1
+      },
+      {
+        "text": "to,",
+        "start": 5.1,
+        "end": 5.42
+      },
+      {
+        "text": "para",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "o",
+        "start": 5.92,
+        "end": 6.04
+      },
+      {
+        "text": "plano.",
+        "start": 6.04,
+        "end": 6.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00677",
+    "text": "This restaurant is cheaper significa Este restaurante é mais barato. Comparação para escolher o lugar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"This restaurant is cheaper significa Este restaurante é mais barato. Comparação para escolher o lugar.\",\"pt-PT\"]]",
+      "[[\"This restaurant is cheaper significa Este restaurante é mais barato. Comparação para escolher o lugar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 200.9,
+    "end": 208.14,
+    "words": [
+      {
+        "text": "This",
+        "start": 0.38,
+        "end": 0.7
+      },
+      {
+        "text": "restaurant",
+        "start": 0.7,
+        "end": 1.1
+      },
+      {
+        "text": "is",
+        "start": 1.1,
+        "end": 1.34
+      },
+      {
+        "text": "cheaper.",
+        "start": 1.34,
+        "end": 1.68
+      },
+      {
+        "text": "Significa",
+        "start": 2.22,
+        "end": 2.84
+      },
+      {
+        "text": "este",
+        "start": 2.84,
+        "end": 3.32
+      },
+      {
+        "text": "restaurante",
+        "start": 3.32,
+        "end": 3.92
+      },
+      {
+        "text": "é",
+        "start": 3.92,
+        "end": 4.12
+      },
+      {
+        "text": "mais",
+        "start": 4.12,
+        "end": 4.34
+      },
+      {
+        "text": "barato.",
+        "start": 4.34,
+        "end": 4.76
+      },
+      {
+        "text": "Comparação",
+        "start": 5.24,
+        "end": 5.84
+      },
+      {
+        "text": "para",
+        "start": 5.84,
+        "end": 6.04
+      },
+      {
+        "text": "escolher",
+        "start": 6.04,
+        "end": 6.44
+      },
+      {
+        "text": "o",
+        "start": 6.44,
+        "end": 6.58
+      },
+      {
+        "text": "lugar.",
+        "start": 6.58,
+        "end": 6.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00679",
+    "text": "I'll see you at noon significa Vejo-te ao meio-dia. Will para a promessa final.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'll see you at noon significa Vejo-te ao meio-dia. Will para a promessa final.\",\"pt-PT\"]]",
+      "[[\"I'll see you at noon significa Vejo-te ao meio-dia. Will para a promessa final.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 208.14,
+    "end": 214.1,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.42,
+        "end": 0.68
+      },
+      {
+        "text": "see",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "text": "you",
+        "start": 0.8,
+        "end": 0.94
+      },
+      {
+        "text": "at",
+        "start": 0.94,
+        "end": 1.06
+      },
+      {
+        "text": "noon.",
+        "start": 1.06,
+        "end": 1.32
+      },
+      {
+        "text": "Significa",
+        "start": 2.05,
+        "end": 2.38
+      },
+      {
+        "text": "vejo",
+        "start": 2.38,
+        "end": 2.94
+      },
+      {
+        "text": "-te",
+        "start": 2.94,
+        "end": 3.1
+      },
+      {
+        "text": "ao",
+        "start": 3.1,
+        "end": 3.32
+      },
+      {
+        "text": "meio",
+        "start": 3.32,
+        "end": 3.6
+      },
+      {
+        "text": "-dia.",
+        "start": 3.6,
+        "end": 3.96
+      },
+      {
+        "text": "Will,",
+        "start": 4.56,
+        "end": 4.92
+      },
+      {
+        "text": "para",
+        "start": 5.2,
+        "end": 5.3
+      },
+      {
+        "text": "promessa",
+        "start": 5.3,
+        "end": 5.7
+      },
+      {
+        "text": "final.",
+        "start": 5.7,
+        "end": 5.96
+      }
+    ],
+    "ratio": 0.9286
+  },
+  {
+    "id": "sulafat-c8-c16-00681",
+    "text": "Queres almoçar no sábado?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Queres almoçar no sábado?\",\"pt-PT\"]]",
+      "[[\"Queres almoçar no sábado?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 214.1,
+    "end": 216.56,
+    "words": [
+      {
+        "text": "Queres",
+        "start": 0.0,
+        "end": 1.14
+      },
+      {
+        "text": "almoçar",
+        "start": 1.14,
+        "end": 1.56
+      },
+      {
+        "text": "no",
+        "start": 1.56,
+        "end": 1.72
+      },
+      {
+        "text": "sábado?",
+        "start": 1.72,
+        "end": 2.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00682",
+    "text": "Vejo-te ao meio-dia",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vejo-te ao meio-dia\",\"pt-PT\"]]",
+      "[[\"Vejo-te ao meio-dia\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 217.4,
+    "end": 218.51,
+    "words": [
+      {
+        "text": "-te",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "text": "ao",
+        "start": 0.14,
+        "end": 0.26
+      },
+      {
+        "text": "meio",
+        "start": 0.26,
+        "end": 0.46
+      },
+      {
+        "text": "-dia.",
+        "start": 0.46,
+        "end": 0.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00683",
+    "text": "O que vais fazer no sábado?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que vais fazer no sábado?\",\"pt-PT\"]]",
+      "[[\"O que vais fazer no sábado?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 218.51,
+    "end": 220.67,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.29,
+        "end": 0.63
+      },
+      {
+        "text": "que",
+        "start": 0.63,
+        "end": 0.75
+      },
+      {
+        "text": "vais",
+        "start": 0.75,
+        "end": 0.91
+      },
+      {
+        "text": "fazer",
+        "start": 0.91,
+        "end": 1.17
+      },
+      {
+        "text": "no",
+        "start": 1.17,
+        "end": 1.33
+      },
+      {
+        "text": "sábado?",
+        "start": 1.33,
+        "end": 1.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00684",
+    "text": "Queres almoçar?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Queres almoçar?\",\"pt-PT\"]]",
+      "[[\"Queres almoçar?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 220.67,
+    "end": 222.13,
+    "words": [
+      {
+        "text": "Queres",
+        "start": 0.41,
+        "end": 0.57
+      },
+      {
+        "text": "almoçar?",
+        "start": 0.57,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00685",
+    "text": "Onde nos vamos encontrar?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Onde nos vamos encontrar?\",\"pt-PT\"]]",
+      "[[\"Onde nos vamos encontrar?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 222.13,
+    "end": 224.11,
+    "words": [
+      {
+        "text": "Onde",
+        "start": 0.43,
+        "end": 0.67
+      },
+      {
+        "text": "nos",
+        "start": 0.67,
+        "end": 0.85
+      },
+      {
+        "text": "vamos",
+        "start": 0.85,
+        "end": 1.05
+      },
+      {
+        "text": "encontrar?",
+        "start": 1.05,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00686",
+    "text": "Este restaurante é mais barato",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Este restaurante é mais barato\",\"pt-PT\"]]",
+      "[[\"Este restaurante é mais barato\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "07",
+    "start": 224.11,
+    "end": 226.61,
+    "words": [
+      {
+        "text": "Este",
+        "start": 0.45,
+        "end": 0.71
+      },
+      {
+        "text": "restaurante",
+        "start": 0.71,
+        "end": 1.25
+      },
+      {
+        "text": "é",
+        "start": 1.25,
+        "end": 1.43
+      },
+      {
+        "text": "mais",
+        "start": 1.43,
+        "end": 1.67
+      },
+      {
+        "text": "barato.",
+        "start": 1.67,
+        "end": 2.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00687",
+    "text": "Tema 1. Conselhos. Para dar um conselho usa should. Had better é um conselho mais forte, muito usado nos Estados Unidos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 1. Conselhos. Para dar um conselho usa should. Had better é um conselho mais forte, muito usado nos Estados Unidos.\",\"pt-PT\"]]",
+      "[[\"Tema 1. Conselhos. Para dar um conselho usa should. Had better é um conselho mais forte, muito usado nos Estados Unidos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "07",
+    "start": 226.61,
+    "end": 235.81,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.41,
+        "end": 0.65
+      },
+      {
+        "text": "1.",
+        "start": 0.65,
+        "end": 0.89
+      },
+      {
+        "text": "Conselhos",
+        "start": 1.39,
+        "end": 1.99
+      },
+      {
+        "text": "Para",
+        "start": 1.99,
+        "end": 2.71
+      },
+      {
+        "text": "dar",
+        "start": 2.71,
+        "end": 2.89
+      },
+      {
+        "text": "um",
+        "start": 2.89,
+        "end": 2.99
+      },
+      {
+        "text": "conselho,",
+        "start": 2.99,
+        "end": 3.63
+      },
+      {
+        "text": "usa",
+        "start": 3.71,
+        "end": 4.01
+      },
+      {
+        "text": "should.",
+        "start": 4.01,
+        "end": 4.53
+      },
+      {
+        "text": "Had",
+        "start": 5.11,
+        "end": 5.37
+      },
+      {
+        "text": "better",
+        "start": 5.37,
+        "end": 5.73
+      },
+      {
+        "text": "é",
+        "start": 5.73,
+        "end": 5.97
+      },
+      {
+        "text": "um",
+        "start": 5.97,
+        "end": 6.05
+      },
+      {
+        "text": "conselho",
+        "start": 6.05,
+        "end": 6.43
+      },
+      {
+        "text": "mais",
+        "start": 6.43,
+        "end": 6.59
+      },
+      {
+        "text": "forte,",
+        "start": 6.59,
+        "end": 7.03
+      },
+      {
+        "text": "muito",
+        "start": 7.35,
+        "end": 7.51
+      },
+      {
+        "text": "usado",
+        "start": 7.51,
+        "end": 7.87
+      },
+      {
+        "text": "nos",
+        "start": 7.87,
+        "end": 8.05
+      },
+      {
+        "text": "Estados",
+        "start": 8.05,
+        "end": 8.31
+      },
+      {
+        "text": "Unidos.",
+        "start": 8.31,
+        "end": 8.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00689",
+    "text": "You should rest significa Tu devias descansar. Should mais o verbo na forma normal, sem to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"You should rest significa Tu devias descansar. Should mais o verbo na forma normal, sem to.\",\"pt-PT\"]]",
+      "[[\"You should rest significa Tu devias descansar. Should mais o verbo na forma normal, sem to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "07",
+    "start": 235.81,
+    "end": 242.74,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.51,
+        "end": 0.61
+      },
+      {
+        "text": "should",
+        "start": 0.61,
+        "end": 0.87
+      },
+      {
+        "text": "rest",
+        "start": 0.87,
+        "end": 1.31
+      },
+      {
+        "text": "significa",
+        "start": 1.31,
+        "end": 1.93
+      },
+      {
+        "text": "tu",
+        "start": 1.93,
+        "end": 2.73
+      },
+      {
+        "text": "devias",
+        "start": 2.73,
+        "end": 3.15
+      },
+      {
+        "text": "descansar.",
+        "start": 3.15,
+        "end": 3.79
+      },
+      {
+        "text": "Should",
+        "start": 4.27,
+        "end": 4.61
+      },
+      {
+        "text": "mais",
+        "start": 4.61,
+        "end": 5.05
+      },
+      {
+        "text": "o",
+        "start": 5.05,
+        "end": 5.25
+      },
+      {
+        "text": "verbo",
+        "start": 5.25,
+        "end": 5.51
+      },
+      {
+        "text": "na",
+        "start": 5.51,
+        "end": 5.63
+      },
+      {
+        "text": "forma",
+        "start": 5.63,
+        "end": 5.89
+      },
+      {
+        "text": "normal,",
+        "start": 5.89,
+        "end": 6.29
+      },
+      {
+        "text": "sem",
+        "start": 6.51,
+        "end": 6.71
+      },
+      {
+        "text": "2.",
+        "start": 6.71,
+        "end": 6.93
+      }
+    ],
+    "ratio": 0.9375
+  },
+  {
+    "id": "sulafat-c8-c16-00691",
+    "text": "You shouldn't worry significa Tu não devias preocupar-te. Shouldn't é should not.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"You shouldn't worry significa Tu não devias preocupar-te. Shouldn't é should not.\",\"pt-PT\"]]",
+      "[[\"You shouldn't worry significa Tu não devias preocupar-te. Shouldn't é should not.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "07",
+    "start": 242.74,
+    "end": 249.64,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.0,
+        "end": 1.02
+      },
+      {
+        "text": "shouldn't",
+        "start": 1.02,
+        "end": 1.48
+      },
+      {
+        "text": "worry.",
+        "start": 1.48,
+        "end": 1.78
+      },
+      {
+        "text": "Significa",
+        "start": 2.14,
+        "end": 2.86
+      },
+      {
+        "text": "tu",
+        "start": 2.86,
+        "end": 3.24
+      },
+      {
+        "text": "não",
+        "start": 3.24,
+        "end": 3.48
+      },
+      {
+        "text": "devias",
+        "start": 3.48,
+        "end": 3.94
+      },
+      {
+        "text": "preocupar",
+        "start": 3.94,
+        "end": 4.5
+      },
+      {
+        "text": "-te.",
+        "start": 4.5,
+        "end": 4.62
+      },
+      {
+        "text": "Shouldn't",
+        "start": 5.14,
+        "end": 5.78
+      },
+      {
+        "text": "é",
+        "start": 5.78,
+        "end": 5.9
+      },
+      {
+        "text": "should",
+        "start": 5.9,
+        "end": 6.2
+      },
+      {
+        "text": "not.",
+        "start": 6.2,
+        "end": 6.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00693",
+    "text": "You'd better hurry significa É melhor apressares-te. You'd better é you had better: conselho forte, quase um aviso.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"You'd better hurry significa É melhor apressares-te. You'd better é you had better: conselho forte, quase um aviso.\",\"pt-PT\"]]",
+      "[[\"You'd better hurry significa É melhor apressares-te. You'd better é you had better: conselho forte, quase um aviso.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "07",
+    "start": 249.64,
+    "end": 260.48,
+    "words": [
+      {
+        "text": "You'd",
+        "start": 0.42,
+        "end": 0.64
+      },
+      {
+        "text": "better",
+        "start": 0.64,
+        "end": 0.9
+      },
+      {
+        "text": "hurry.",
+        "start": 0.9,
+        "end": 1.32
+      },
+      {
+        "text": "Significa",
+        "start": 1.8,
+        "end": 2.58
+      },
+      {
+        "text": "é",
+        "start": 2.58,
+        "end": 3.04
+      },
+      {
+        "text": "melhor",
+        "start": 3.04,
+        "end": 3.38
+      },
+      {
+        "text": "apressar",
+        "start": 3.38,
+        "end": 3.94
+      },
+      {
+        "text": "este.",
+        "start": 3.94,
+        "end": 4.18
+      },
+      {
+        "text": "You'd",
+        "start": 4.84,
+        "end": 5.34
+      },
+      {
+        "text": "better",
+        "start": 5.34,
+        "end": 5.74
+      },
+      {
+        "text": "é",
+        "start": 5.74,
+        "end": 6.16
+      },
+      {
+        "text": "you",
+        "start": 6.16,
+        "end": 6.72
+      },
+      {
+        "text": "had",
+        "start": 6.72,
+        "end": 7.18
+      },
+      {
+        "text": "better.",
+        "start": 7.18,
+        "end": 7.68
+      },
+      {
+        "text": "Conselho",
+        "start": 8.22,
+        "end": 8.56
+      },
+      {
+        "text": "forte.",
+        "start": 8.56,
+        "end": 9.06
+      },
+      {
+        "text": "Quase",
+        "start": 9.62,
+        "end": 9.88
+      },
+      {
+        "text": "um",
+        "start": 9.88,
+        "end": 10.08
+      },
+      {
+        "text": "aviso.",
+        "start": 10.08,
+        "end": 10.46
+      }
+    ],
+    "ratio": 1.0
+  }
+]

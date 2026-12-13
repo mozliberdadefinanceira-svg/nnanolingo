@@ -1,0 +1,4081 @@
+[
+  {
+    "id": "sulafat-c8-c16-01277",
+    "text": "Assim que cheguei, eu liguei à minha mãe",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Assim que cheguei, eu liguei à minha mãe\",\"pt-PT\"]]",
+      "[[\"Assim que cheguei, eu liguei à minha mãe\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.7"
+    ],
+    "batch": "14",
+    "start": 0,
+    "end": 3.42,
+    "words": [
+      {
+        "text": "Assim",
+        "start": 0.0,
+        "end": 0.66
+      },
+      {
+        "text": "que",
+        "start": 0.66,
+        "end": 0.9
+      },
+      {
+        "text": "cheguei,",
+        "start": 0.9,
+        "end": 1.54
+      },
+      {
+        "text": "eu",
+        "start": 1.76,
+        "end": 1.8
+      },
+      {
+        "text": "liguei",
+        "start": 1.8,
+        "end": 2.18
+      },
+      {
+        "text": "a",
+        "start": 2.18,
+        "end": 2.28
+      },
+      {
+        "text": "minha",
+        "start": 2.28,
+        "end": 2.44
+      },
+      {
+        "text": "mãe.",
+        "start": 2.44,
+        "end": 2.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01279",
+    "text": "Por fim, ele encontrou um emprego",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por fim, ele encontrou um emprego\",\"pt-PT\"]]",
+      "[[\"Por fim, ele encontrou um emprego\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.7"
+    ],
+    "batch": "14",
+    "start": 3.42,
+    "end": 7.29,
+    "words": [
+      {
+        "text": "Por",
+        "start": 0.68,
+        "end": 0.82
+      },
+      {
+        "text": "fim,",
+        "start": 0.82,
+        "end": 1.18
+      },
+      {
+        "text": "ele",
+        "start": 1.46,
+        "end": 1.62
+      },
+      {
+        "text": "encontrou",
+        "start": 1.62,
+        "end": 2.16
+      },
+      {
+        "text": "um",
+        "start": 2.16,
+        "end": 2.36
+      },
+      {
+        "text": "emprego.",
+        "start": 2.36,
+        "end": 2.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01280",
+    "text": "Enquanto",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Enquanto\",\"pt-PT\"]]",
+      "[[\"Enquanto\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.7"
+    ],
+    "batch": "14",
+    "start": 7.29,
+    "end": 8.98,
+    "words": [
+      {
+        "text": "Enquanto,",
+        "start": 0.97,
+        "end": 1.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01281",
+    "text": "Assim que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Assim que\",\"pt-PT\"]]",
+      "[[\"Assim que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.7"
+    ],
+    "batch": "14",
+    "start": 8.98,
+    "end": 10.63,
+    "words": [
+      {
+        "text": "assim",
+        "start": 0.0,
+        "end": 0.72
+      },
+      {
+        "text": "que,",
+        "start": 0.72,
+        "end": 1.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01282",
+    "text": "Entretanto",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Entretanto\",\"pt-PT\"]]",
+      "[[\"Entretanto\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.7"
+    ],
+    "batch": "14",
+    "start": 10.63,
+    "end": 12.53,
+    "words": [
+      {
+        "text": "entretanto,",
+        "start": 0.55,
+        "end": 1.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01284",
+    "text": "Emprego",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Emprego\",\"pt-PT\"]]",
+      "[[\"Emprego\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.7"
+    ],
+    "batch": "14",
+    "start": 12.53,
+    "end": 14.41,
+    "words": [
+      {
+        "text": "emprego.",
+        "start": 0.51,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01285",
+    "text": "Tema 8. Situação real: casa e vizinhança. Palavras para arrendar uma casa e falar com o senhorio e os vizinhos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 8. Situação real: casa e vizinhança. Palavras para arrendar uma casa e falar com o senhorio e os vizinhos.\",\"pt-PT\"]]",
+      "[[\"Tema 8. Situação real: casa e vizinhança. Palavras para arrendar uma casa e falar com o senhorio e os vizinhos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 14.41,
+    "end": 23.5,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.65,
+        "end": 0.97
+      },
+      {
+        "text": "8.",
+        "start": 0.97,
+        "end": 1.31
+      },
+      {
+        "text": "Situação",
+        "start": 1.83,
+        "end": 2.25
+      },
+      {
+        "text": "real.",
+        "start": 2.25,
+        "end": 2.59
+      },
+      {
+        "text": "Casa",
+        "start": 3.15,
+        "end": 3.37
+      },
+      {
+        "text": "e",
+        "start": 3.37,
+        "end": 3.75
+      },
+      {
+        "text": "vizinhança.",
+        "start": 3.75,
+        "end": 4.35
+      },
+      {
+        "text": "Palavras",
+        "start": 4.93,
+        "end": 5.33
+      },
+      {
+        "text": "para",
+        "start": 5.33,
+        "end": 5.59
+      },
+      {
+        "text": "arrendar",
+        "start": 5.59,
+        "end": 5.95
+      },
+      {
+        "text": "uma",
+        "start": 5.95,
+        "end": 6.13
+      },
+      {
+        "text": "casa",
+        "start": 6.13,
+        "end": 6.53
+      },
+      {
+        "text": "e",
+        "start": 6.53,
+        "end": 6.75
+      },
+      {
+        "text": "falar",
+        "start": 6.75,
+        "end": 6.99
+      },
+      {
+        "text": "com",
+        "start": 6.99,
+        "end": 7.23
+      },
+      {
+        "text": "o",
+        "start": 7.23,
+        "end": 7.39
+      },
+      {
+        "text": "senhorio",
+        "start": 7.39,
+        "end": 7.85
+      },
+      {
+        "text": "e",
+        "start": 7.85,
+        "end": 8.03
+      },
+      {
+        "text": "os",
+        "start": 8.03,
+        "end": 8.17
+      },
+      {
+        "text": "vizinhos.",
+        "start": 8.17,
+        "end": 8.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01287",
+    "text": "Rent significa Renda. O que se paga por mês pela casa. No Brasil, aluguel.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Rent significa Renda. O que se paga por mês pela casa. No Brasil, aluguel.\",\"pt-PT\"]]",
+      "[[\"Rent significa Renda. O que se paga por mês pela casa. No Brasil, aluguel.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 23.5,
+    "end": 30.85,
+    "words": [
+      {
+        "text": "Rent",
+        "start": 0.56,
+        "end": 1.28
+      },
+      {
+        "text": "significa",
+        "start": 1.28,
+        "end": 2.0
+      },
+      {
+        "text": "renda,",
+        "start": 2.0,
+        "end": 2.68
+      },
+      {
+        "text": "o",
+        "start": 3.14,
+        "end": 3.22
+      },
+      {
+        "text": "que",
+        "start": 3.22,
+        "end": 3.3
+      },
+      {
+        "text": "se",
+        "start": 3.3,
+        "end": 3.46
+      },
+      {
+        "text": "paga",
+        "start": 3.46,
+        "end": 3.72
+      },
+      {
+        "text": "por",
+        "start": 3.72,
+        "end": 3.96
+      },
+      {
+        "text": "mês",
+        "start": 3.96,
+        "end": 4.26
+      },
+      {
+        "text": "pela",
+        "start": 4.26,
+        "end": 4.56
+      },
+      {
+        "text": "casa.",
+        "start": 4.56,
+        "end": 4.92
+      },
+      {
+        "text": "No",
+        "start": 4.92,
+        "end": 5.54
+      },
+      {
+        "text": "Brasil,",
+        "start": 5.54,
+        "end": 5.9
+      },
+      {
+        "text": "aluguel.",
+        "start": 6.2,
+        "end": 6.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01289",
+    "text": "A renda é cara.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A renda é cara.\",\"pt-PT\"]]",
+      "[[\"A renda é cara.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 30.85,
+    "end": 33.16,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.65,
+        "end": 0.65
+      },
+      {
+        "text": "renda",
+        "start": 0.65,
+        "end": 1.11
+      },
+      {
+        "text": "é",
+        "start": 1.11,
+        "end": 1.33
+      },
+      {
+        "text": "cara.",
+        "start": 1.33,
+        "end": 1.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01291",
+    "text": "Landlord significa Senhorio. O dono da casa arrendada.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Landlord significa Senhorio. O dono da casa arrendada.\",\"pt-PT\"]]",
+      "[[\"Landlord significa Senhorio. O dono da casa arrendada.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 33.16,
+    "end": 38.5,
+    "words": [
+      {
+        "text": "Landlord",
+        "start": 0.68,
+        "end": 1.2
+      },
+      {
+        "text": "significa",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "senhorio.",
+        "start": 1.68,
+        "end": 2.98
+      },
+      {
+        "text": "O",
+        "start": 3.52,
+        "end": 3.58
+      },
+      {
+        "text": "dono",
+        "start": 3.58,
+        "end": 3.92
+      },
+      {
+        "text": "da",
+        "start": 3.92,
+        "end": 4.04
+      },
+      {
+        "text": "casa",
+        "start": 4.04,
+        "end": 4.26
+      },
+      {
+        "text": "arrendada.",
+        "start": 4.26,
+        "end": 4.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01293",
+    "text": "Eu liguei ao senhorio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu liguei ao senhorio.\",\"pt-PT\"]]",
+      "[[\"Eu liguei ao senhorio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 38.5,
+    "end": 40.79,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.54,
+        "end": 0.68
+      },
+      {
+        "text": "liguei",
+        "start": 0.68,
+        "end": 1.06
+      },
+      {
+        "text": "ao",
+        "start": 1.06,
+        "end": 1.16
+      },
+      {
+        "text": "senhorio.",
+        "start": 1.16,
+        "end": 1.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01295",
+    "text": "Neighbor significa Vizinho. Quem mora ao lado. Escrita americana, sem u.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Neighbor significa Vizinho. Quem mora ao lado. Escrita americana, sem u.\",\"pt-PT\"]]",
+      "[[\"Neighbor significa Vizinho. Quem mora ao lado. Escrita americana, sem u.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 40.79,
+    "end": 47.52,
+    "words": [
+      {
+        "text": "Neighbor",
+        "start": 0.59,
+        "end": 0.99
+      },
+      {
+        "text": "significa",
+        "start": 0.99,
+        "end": 1.93
+      },
+      {
+        "text": "vizinho.",
+        "start": 1.93,
+        "end": 2.69
+      },
+      {
+        "text": "Quem",
+        "start": 3.19,
+        "end": 3.27
+      },
+      {
+        "text": "mora",
+        "start": 3.27,
+        "end": 3.57
+      },
+      {
+        "text": "ao",
+        "start": 3.57,
+        "end": 3.67
+      },
+      {
+        "text": "lado?",
+        "start": 3.67,
+        "end": 3.91
+      },
+      {
+        "text": "Escrita",
+        "start": 4.55,
+        "end": 4.91
+      },
+      {
+        "text": "americana,",
+        "start": 4.91,
+        "end": 5.49
+      },
+      {
+        "text": "senho.",
+        "start": 5.89,
+        "end": 6.21
+      }
+    ],
+    "ratio": 0.9091
+  },
+  {
+    "id": "sulafat-c8-c16-01297",
+    "text": "O meu vizinho é simpático.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu vizinho é simpático.\",\"pt-PT\"]]",
+      "[[\"O meu vizinho é simpático.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 47.52,
+    "end": 49.97,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "text": "meu",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "vizinho",
+        "start": 0.78,
+        "end": 1.22
+      },
+      {
+        "text": "é",
+        "start": 1.22,
+        "end": 1.4
+      },
+      {
+        "text": "simpático.",
+        "start": 1.4,
+        "end": 1.88
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01299",
+    "text": "Fix significa Arranjar. Consertar o que está avariado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fix significa Arranjar. Consertar o que está avariado.\",\"pt-PT\"]]",
+      "[[\"Fix significa Arranjar. Consertar o que está avariado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 49.97,
+    "end": 54.86,
+    "words": [
+      {
+        "text": "Fix",
+        "start": 0.57,
+        "end": 0.81
+      },
+      {
+        "text": "significa",
+        "start": 0.81,
+        "end": 1.85
+      },
+      {
+        "text": "arranjar.",
+        "start": 1.85,
+        "end": 2.59
+      },
+      {
+        "text": "Concertar",
+        "start": 3.09,
+        "end": 3.59
+      },
+      {
+        "text": "o",
+        "start": 3.59,
+        "end": 3.71
+      },
+      {
+        "text": "que",
+        "start": 3.71,
+        "end": 3.75
+      },
+      {
+        "text": "está",
+        "start": 3.75,
+        "end": 3.91
+      },
+      {
+        "text": "variado.",
+        "start": 3.91,
+        "end": 4.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01301",
+    "text": "Pode arranjar a porta?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Pode arranjar a porta?\",\"pt-PT\"]]",
+      "[[\"Pode arranjar a porta?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 54.86,
+    "end": 56.44,
+    "words": [
+      {
+        "text": "Pode",
+        "start": 0.48,
+        "end": 0.86
+      },
+      {
+        "text": "arranjar",
+        "start": 0.86,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "porta?",
+        "start": 1.44,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01303",
+    "text": "Lease significa Contrato de arrendamento. O contrato que assinas para arrendar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Lease significa Contrato de arrendamento. O contrato que assinas para arrendar.\",\"pt-PT\"]]",
+      "[[\"Lease significa Contrato de arrendamento. O contrato que assinas para arrendar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 56.44,
+    "end": 63.21,
+    "words": [
+      {
+        "text": "Lis",
+        "start": 0.0,
+        "end": 1.46
+      },
+      {
+        "text": "significa",
+        "start": 1.46,
+        "end": 2.54
+      },
+      {
+        "text": "contrato",
+        "start": 2.54,
+        "end": 3.32
+      },
+      {
+        "text": "de",
+        "start": 3.32,
+        "end": 3.48
+      },
+      {
+        "text": "arrendamento,",
+        "start": 3.48,
+        "end": 4.04
+      },
+      {
+        "text": "o",
+        "start": 4.3,
+        "end": 4.68
+      },
+      {
+        "text": "contrato",
+        "start": 4.68,
+        "end": 5.08
+      },
+      {
+        "text": "que",
+        "start": 5.08,
+        "end": 5.28
+      },
+      {
+        "text": "assinas",
+        "start": 5.28,
+        "end": 5.66
+      },
+      {
+        "text": "para",
+        "start": 5.66,
+        "end": 5.9
+      },
+      {
+        "text": "arrendar.",
+        "start": 5.9,
+        "end": 6.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01305",
+    "text": "Eu assinei o contrato de arrendamento.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu assinei o contrato de arrendamento.\",\"pt-PT\"]]",
+      "[[\"Eu assinei o contrato de arrendamento.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 63.21,
+    "end": 65.91,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.51,
+        "end": 0.67
+      },
+      {
+        "text": "assinei",
+        "start": 0.67,
+        "end": 1.09
+      },
+      {
+        "text": "o",
+        "start": 1.09,
+        "end": 1.13
+      },
+      {
+        "text": "contrato",
+        "start": 1.13,
+        "end": 1.51
+      },
+      {
+        "text": "de",
+        "start": 1.51,
+        "end": 1.65
+      },
+      {
+        "text": "arrendamento.",
+        "start": 1.65,
+        "end": 2.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01307",
+    "text": "Utilities significa Água, luz e gás. As contas da casa: água, eletricidade e gás.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Utilities significa Água, luz e gás. As contas da casa: água, eletricidade e gás.\",\"pt-PT\"]]",
+      "[[\"Utilities significa Água, luz e gás. As contas da casa: água, eletricidade e gás.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 65.91,
+    "end": 73.54,
+    "words": [
+      {
+        "text": "Utileris",
+        "start": 0.51,
+        "end": 1.27
+      },
+      {
+        "text": "significa",
+        "start": 1.27,
+        "end": 2.03
+      },
+      {
+        "text": "água,",
+        "start": 2.03,
+        "end": 2.69
+      },
+      {
+        "text": "luz",
+        "start": 3.07,
+        "end": 3.21
+      },
+      {
+        "text": "e",
+        "start": 3.21,
+        "end": 3.63
+      },
+      {
+        "text": "gás.",
+        "start": 3.63,
+        "end": 3.97
+      },
+      {
+        "text": "As",
+        "start": 4.51,
+        "end": 4.65
+      },
+      {
+        "text": "contas",
+        "start": 4.65,
+        "end": 4.97
+      },
+      {
+        "text": "da",
+        "start": 4.97,
+        "end": 5.07
+      },
+      {
+        "text": "casa,",
+        "start": 5.07,
+        "end": 5.35
+      },
+      {
+        "text": "a",
+        "start": 5.73,
+        "end": 5.81
+      },
+      {
+        "text": "água,",
+        "start": 5.81,
+        "end": 5.99
+      },
+      {
+        "text": "eletricidade",
+        "start": 6.09,
+        "end": 6.65
+      },
+      {
+        "text": "e",
+        "start": 6.65,
+        "end": 6.93
+      },
+      {
+        "text": "gás.",
+        "start": 6.93,
+        "end": 7.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01309",
+    "text": "A água e a luz estão incluídas?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A água e a luz estão incluídas?\",\"pt-PT\"]]",
+      "[[\"A água e a luz estão incluídas?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 73.54,
+    "end": 76.52,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.42,
+        "end": 0.7
+      },
+      {
+        "text": "água",
+        "start": 0.7,
+        "end": 1.0
+      },
+      {
+        "text": "e",
+        "start": 1.0,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "luz",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "estão",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "incluídas?",
+        "start": 1.84,
+        "end": 2.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01311",
+    "text": "O senhorio arranjou a porta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O senhorio arranjou a porta\",\"pt-PT\"]]",
+      "[[\"O senhorio arranjou a porta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 76.52,
+    "end": 79.01,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.56,
+        "end": 0.66
+      },
+      {
+        "text": "senhorio",
+        "start": 0.66,
+        "end": 1.12
+      },
+      {
+        "text": "arranjou",
+        "start": 1.12,
+        "end": 1.56
+      },
+      {
+        "text": "a",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "text": "porta.",
+        "start": 1.68,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01313",
+    "text": "Quanto é a renda?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quanto é a renda?\",\"pt-PT\"]]",
+      "[[\"Quanto é a renda?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 79.01,
+    "end": 80.84,
+    "words": [
+      {
+        "text": "Quanto",
+        "start": 0.53,
+        "end": 0.85
+      },
+      {
+        "text": "é",
+        "start": 0.85,
+        "end": 1.01
+      },
+      {
+        "text": "a",
+        "start": 1.01,
+        "end": 1.11
+      },
+      {
+        "text": "renda?",
+        "start": 1.11,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01314",
+    "text": "Renda",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Renda\",\"pt-PT\"]]",
+      "[[\"Renda\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 80.84,
+    "end": 82.11,
+    "words": [
+      {
+        "text": "Renda.",
+        "start": 0.4,
+        "end": 0.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01315",
+    "text": "Senhorio",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Senhorio\",\"pt-PT\"]]",
+      "[[\"Senhorio\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 82.11,
+    "end": 83.68,
+    "words": [
+      {
+        "text": "Senhorio.",
+        "start": 0.41,
+        "end": 1.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01316",
+    "text": "Vizinho",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vizinho\",\"pt-PT\"]]",
+      "[[\"Vizinho\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 83.68,
+    "end": 84.66,
+    "words": [
+      {
+        "text": "Visinho.",
+        "start": 0.4,
+        "end": 0.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01317",
+    "text": "Arranjar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Arranjar\",\"pt-PT\"]]",
+      "[[\"Arranjar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 84.66,
+    "end": 86.27,
+    "words": [
+      {
+        "text": "arranjar,",
+        "start": 0.0,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01318",
+    "text": "Contrato de arrendamento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Contrato de arrendamento\",\"pt-PT\"]]",
+      "[[\"Contrato de arrendamento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 86.27,
+    "end": 88.37,
+    "words": [
+      {
+        "text": "contrato",
+        "start": 0.23,
+        "end": 1.13
+      },
+      {
+        "text": "de",
+        "start": 1.13,
+        "end": 1.25
+      },
+      {
+        "text": "arrendamento,",
+        "start": 1.25,
+        "end": 1.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01319",
+    "text": "Água, luz e gás",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Água, luz e gás\",\"pt-PT\"]]",
+      "[[\"Água, luz e gás\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.8"
+    ],
+    "batch": "14",
+    "start": 88.37,
+    "end": 90.32,
+    "words": [
+      {
+        "text": "água",
+        "start": 0.27,
+        "end": 0.87
+      },
+      {
+        "text": "luz",
+        "start": 0.87,
+        "end": 1.21
+      },
+      {
+        "text": "e",
+        "start": 1.21,
+        "end": 1.37
+      },
+      {
+        "text": "gás.",
+        "start": 1.37,
+        "end": 1.67
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01320",
+    "text": "Tema 9. Quando não usar the: falar em geral. Quando falas de uma coisa em geral, o inglês não usa artigo. Em português diz-se a vida é bela; em inglês, nunca the life is beautiful.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 9. Quando não usar the: falar em geral. Quando falas de uma coisa em geral, o inglês não usa artigo. Em português diz-se a vida é bela; em inglês, nunca the life is beautiful.\",\"pt-PT\"]]",
+      "[[\"Tema 9. Quando não usar the: falar em geral. Quando falas de uma coisa em geral, o inglês não usa artigo. Em português diz-se a vida é bela; em inglês, nunca the life is beautiful.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 90.32,
+    "end": 104.82,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.28,
+        "end": 0.98
+      },
+      {
+        "text": "9.",
+        "start": 0.98,
+        "end": 1.28
+      },
+      {
+        "text": "Quando",
+        "start": 1.88,
+        "end": 2.04
+      },
+      {
+        "text": "não",
+        "start": 2.04,
+        "end": 2.44
+      },
+      {
+        "text": "usar",
+        "start": 2.44,
+        "end": 2.72
+      },
+      {
+        "text": "the,",
+        "start": 2.72,
+        "end": 3.3
+      },
+      {
+        "text": "falar",
+        "start": 3.62,
+        "end": 4.06
+      },
+      {
+        "text": "em",
+        "start": 4.06,
+        "end": 4.3
+      },
+      {
+        "text": "geral.",
+        "start": 4.3,
+        "end": 4.5
+      },
+      {
+        "text": "Quando",
+        "start": 5.08,
+        "end": 5.5
+      },
+      {
+        "text": "falas",
+        "start": 5.5,
+        "end": 5.86
+      },
+      {
+        "text": "de",
+        "start": 5.86,
+        "end": 5.96
+      },
+      {
+        "text": "uma",
+        "start": 5.96,
+        "end": 6.08
+      },
+      {
+        "text": "coisa",
+        "start": 6.08,
+        "end": 6.36
+      },
+      {
+        "text": "em",
+        "start": 6.36,
+        "end": 6.56
+      },
+      {
+        "text": "geral,",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "o",
+        "start": 7.22,
+        "end": 7.28
+      },
+      {
+        "text": "inglês",
+        "start": 7.28,
+        "end": 7.54
+      },
+      {
+        "text": "não",
+        "start": 7.54,
+        "end": 7.72
+      },
+      {
+        "text": "usar",
+        "start": 7.72,
+        "end": 7.92
+      },
+      {
+        "text": "tigo.",
+        "start": 7.92,
+        "end": 8.32
+      },
+      {
+        "text": "Em",
+        "start": 8.82,
+        "end": 8.98
+      },
+      {
+        "text": "português",
+        "start": 8.98,
+        "end": 9.42
+      },
+      {
+        "text": "disse",
+        "start": 9.42,
+        "end": 9.72
+      },
+      {
+        "text": "a",
+        "start": 9.72,
+        "end": 10.26
+      },
+      {
+        "text": "vida",
+        "start": 10.26,
+        "end": 10.54
+      },
+      {
+        "text": "é",
+        "start": 10.54,
+        "end": 10.78
+      },
+      {
+        "text": "bela.",
+        "start": 10.78,
+        "end": 11.04
+      },
+      {
+        "text": "Em",
+        "start": 11.4,
+        "end": 11.68
+      },
+      {
+        "text": "inglês",
+        "start": 11.68,
+        "end": 12.04
+      },
+      {
+        "text": "nunca",
+        "start": 12.04,
+        "end": 12.32
+      },
+      {
+        "text": "the",
+        "start": 12.32,
+        "end": 13.0
+      },
+      {
+        "text": "life",
+        "start": 13.0,
+        "end": 13.36
+      },
+      {
+        "text": "is",
+        "start": 13.36,
+        "end": 13.62
+      },
+      {
+        "text": "beautiful.",
+        "start": 13.62,
+        "end": 14.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01322",
+    "text": "Life is beautiful significa A vida é bela. Life em geral: sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Life is beautiful significa A vida é bela. Life em geral: sem the.\",\"pt-PT\"]]",
+      "[[\"Life is beautiful significa A vida é bela. Life em geral: sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 104.82,
+    "end": 111.5,
+    "words": [
+      {
+        "text": "Life",
+        "start": 0.5,
+        "end": 0.88
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.14
+      },
+      {
+        "text": "beautiful",
+        "start": 1.14,
+        "end": 1.58
+      },
+      {
+        "text": "significa",
+        "start": 1.58,
+        "end": 2.22
+      },
+      {
+        "text": "a",
+        "start": 2.22,
+        "end": 3.0
+      },
+      {
+        "text": "vida",
+        "start": 3.0,
+        "end": 3.28
+      },
+      {
+        "text": "é",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "bela.",
+        "start": 3.52,
+        "end": 3.78
+      },
+      {
+        "text": "a",
+        "start": 3.78,
+        "end": 4.5
+      },
+      {
+        "text": "música.",
+        "start": 4.5,
+        "end": 4.62
+      },
+      {
+        "text": "Life",
+        "start": 4.62,
+        "end": 4.62
+      },
+      {
+        "text": "em",
+        "start": 4.62,
+        "end": 4.86
+      },
+      {
+        "text": "geral",
+        "start": 4.86,
+        "end": 5.1
+      },
+      {
+        "text": "sem",
+        "start": 5.1,
+        "end": 5.62
+      },
+      {
+        "text": "the.",
+        "start": 5.62,
+        "end": 6.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01324",
+    "text": "People are friendly significa As pessoas são simpáticas. People em geral: sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"People are friendly significa As pessoas são simpáticas. People em geral: sem the.\",\"pt-PT\"]]",
+      "[[\"People are friendly significa As pessoas são simpáticas. People em geral: sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 111.5,
+    "end": 118.98,
+    "words": [
+      {
+        "text": "People",
+        "start": 0.5,
+        "end": 0.86
+      },
+      {
+        "text": "are",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "text": "friendly.",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "Significa",
+        "start": 2.0,
+        "end": 2.58
+      },
+      {
+        "text": "as",
+        "start": 2.58,
+        "end": 3.1
+      },
+      {
+        "text": "pessoas",
+        "start": 3.1,
+        "end": 3.5
+      },
+      {
+        "text": "são",
+        "start": 3.5,
+        "end": 3.74
+      },
+      {
+        "text": "simpáticas.",
+        "start": 3.74,
+        "end": 4.24
+      },
+      {
+        "text": "People",
+        "start": 4.9,
+        "end": 5.26
+      },
+      {
+        "text": "em",
+        "start": 5.26,
+        "end": 5.56
+      },
+      {
+        "text": "geral",
+        "start": 5.56,
+        "end": 5.82
+      },
+      {
+        "text": "sem",
+        "start": 5.82,
+        "end": 6.42
+      },
+      {
+        "text": "the.",
+        "start": 6.42,
+        "end": 7.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01326",
+    "text": "I like music significa Eu gosto de música. Música em geral: sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I like music significa Eu gosto de música. Música em geral: sem the.\",\"pt-PT\"]]",
+      "[[\"I like music significa Eu gosto de música. Música em geral: sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 118.98,
+    "end": 125.69,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "like",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "music.",
+        "start": 0.88,
+        "end": 1.22
+      },
+      {
+        "text": "Significa",
+        "start": 1.82,
+        "end": 2.32
+      },
+      {
+        "text": "eu",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "gosto",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "de",
+        "start": 3.12,
+        "end": 3.3
+      },
+      {
+        "text": "música.",
+        "start": 3.3,
+        "end": 3.68
+      },
+      {
+        "text": "Música",
+        "start": 4.22,
+        "end": 4.64
+      },
+      {
+        "text": "em",
+        "start": 4.64,
+        "end": 4.86
+      },
+      {
+        "text": "geral",
+        "start": 4.86,
+        "end": 5.14
+      },
+      {
+        "text": "sem",
+        "start": 5.14,
+        "end": 5.68
+      },
+      {
+        "text": "the.",
+        "start": 5.68,
+        "end": 6.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01328",
+    "text": "Water is important significa A água é importante. Água em geral: sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Water is important significa A água é importante. Água em geral: sem the.\",\"pt-PT\"]]",
+      "[[\"Water is important significa A água é importante. Água em geral: sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 125.69,
+    "end": 132.58,
+    "words": [
+      {
+        "text": "Water",
+        "start": 0.43,
+        "end": 0.91
+      },
+      {
+        "text": "is",
+        "start": 0.91,
+        "end": 1.17
+      },
+      {
+        "text": "important.",
+        "start": 1.17,
+        "end": 1.59
+      },
+      {
+        "text": "Significa",
+        "start": 2.11,
+        "end": 2.65
+      },
+      {
+        "text": "a",
+        "start": 2.65,
+        "end": 3.19
+      },
+      {
+        "text": "água",
+        "start": 3.19,
+        "end": 3.51
+      },
+      {
+        "text": "é",
+        "start": 3.51,
+        "end": 3.75
+      },
+      {
+        "text": "importante.",
+        "start": 3.75,
+        "end": 4.27
+      },
+      {
+        "text": "A",
+        "start": 4.91,
+        "end": 5.07
+      },
+      {
+        "text": "água",
+        "start": 5.07,
+        "end": 5.25
+      },
+      {
+        "text": "em",
+        "start": 5.25,
+        "end": 5.41
+      },
+      {
+        "text": "geral",
+        "start": 5.41,
+        "end": 5.69
+      },
+      {
+        "text": "sem",
+        "start": 5.69,
+        "end": 6.31
+      },
+      {
+        "text": "the.",
+        "start": 6.31,
+        "end": 6.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01330",
+    "text": "The music is loud significa A música está alta. Aqui falas de uma música concreta, a que está a tocar: com the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The music is loud significa A música está alta. Aqui falas de uma música concreta, a que está a tocar: com the.\",\"pt-PT\"]]",
+      "[[\"The music is loud significa A música está alta. Aqui falas de uma música concreta, a que está a tocar: com the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 132.58,
+    "end": 142.38,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "text": "music",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "is",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "text": "loud.",
+        "start": 1.84,
+        "end": 2.22
+      },
+      {
+        "text": "Significa,",
+        "start": 2.7,
+        "end": 3.26
+      },
+      {
+        "text": "a",
+        "start": 3.72,
+        "end": 3.84
+      },
+      {
+        "text": "música",
+        "start": 3.84,
+        "end": 4.14
+      },
+      {
+        "text": "está",
+        "start": 4.14,
+        "end": 4.44
+      },
+      {
+        "text": "alta.",
+        "start": 4.44,
+        "end": 4.76
+      },
+      {
+        "text": "Aqui",
+        "start": 5.38,
+        "end": 5.64
+      },
+      {
+        "text": "falas",
+        "start": 5.64,
+        "end": 6.0
+      },
+      {
+        "text": "de",
+        "start": 6.0,
+        "end": 6.1
+      },
+      {
+        "text": "uma",
+        "start": 6.1,
+        "end": 6.22
+      },
+      {
+        "text": "música",
+        "start": 6.22,
+        "end": 6.54
+      },
+      {
+        "text": "concreta.",
+        "start": 6.54,
+        "end": 7.16
+      },
+      {
+        "text": "Aqui",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "está",
+        "start": 7.68,
+        "end": 7.88
+      },
+      {
+        "text": "a",
+        "start": 7.88,
+        "end": 8.18
+      },
+      {
+        "text": "tocar",
+        "start": 8.18,
+        "end": 8.18
+      },
+      {
+        "text": "com",
+        "start": 8.18,
+        "end": 8.94
+      },
+      {
+        "text": "the.",
+        "start": 8.94,
+        "end": 9.46
+      }
+    ],
+    "ratio": 0.9545
+  },
+  {
+    "id": "sulafat-c8-c16-01332",
+    "text": "A vida é bela e as pessoas são simpáticas",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A vida é bela e as pessoas são simpáticas\",\"pt-PT\"]]",
+      "[[\"A vida é bela e as pessoas são simpáticas\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 142.38,
+    "end": 146.49,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.34,
+        "end": 0.46
+      },
+      {
+        "text": "vida",
+        "start": 0.46,
+        "end": 0.76
+      },
+      {
+        "text": "é",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "text": "bela",
+        "start": 1.04,
+        "end": 1.5
+      },
+      {
+        "text": "e",
+        "start": 1.5,
+        "end": 2.0
+      },
+      {
+        "text": "as",
+        "start": 2.0,
+        "end": 2.16
+      },
+      {
+        "text": "pessoas",
+        "start": 2.16,
+        "end": 2.52
+      },
+      {
+        "text": "são",
+        "start": 2.52,
+        "end": 2.82
+      },
+      {
+        "text": "simpáticas.",
+        "start": 2.82,
+        "end": 3.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01333",
+    "text": "Eu gosto de música",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu gosto de música\",\"pt-PT\"]]",
+      "[[\"Eu gosto de música\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 146.49,
+    "end": 148.89,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.59,
+        "end": 0.71
+      },
+      {
+        "text": "gosto",
+        "start": 0.71,
+        "end": 1.03
+      },
+      {
+        "text": "de",
+        "start": 1.03,
+        "end": 1.23
+      },
+      {
+        "text": "música.",
+        "start": 1.23,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01334",
+    "text": "A vida é bela",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A vida é bela\",\"pt-PT\"]]",
+      "[[\"A vida é bela\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 148.89,
+    "end": 151.04,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.67,
+        "end": 0.75
+      },
+      {
+        "text": "vida",
+        "start": 0.75,
+        "end": 1.03
+      },
+      {
+        "text": "é",
+        "start": 1.03,
+        "end": 1.31
+      },
+      {
+        "text": "bela.",
+        "start": 1.31,
+        "end": 1.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01335",
+    "text": "As pessoas são simpáticas",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As pessoas são simpáticas\",\"pt-PT\"]]",
+      "[[\"As pessoas são simpáticas\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 151.04,
+    "end": 153.77,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.5,
+        "end": 0.66
+      },
+      {
+        "text": "pessoas",
+        "start": 0.66,
+        "end": 1.04
+      },
+      {
+        "text": "são",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "simpáticas.",
+        "start": 1.36,
+        "end": 2.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01336",
+    "text": "A água é importante",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A água é importante\",\"pt-PT\"]]",
+      "[[\"A água é importante\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 153.77,
+    "end": 156.36,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.67,
+        "end": 0.81
+      },
+      {
+        "text": "água",
+        "start": 0.81,
+        "end": 1.19
+      },
+      {
+        "text": "é",
+        "start": 1.19,
+        "end": 1.41
+      },
+      {
+        "text": "importante.",
+        "start": 1.41,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01337",
+    "text": "A música está alta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A música está alta\",\"pt-PT\"]]",
+      "[[\"A música está alta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.9"
+    ],
+    "batch": "14",
+    "start": 156.36,
+    "end": 158.32,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.66,
+        "end": 0.76
+      },
+      {
+        "text": "música",
+        "start": 0.76,
+        "end": 1.14
+      },
+      {
+        "text": "está",
+        "start": 1.14,
+        "end": 1.56
+      },
+      {
+        "text": "alta.",
+        "start": 1.56,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01338",
+    "text": "Tema 10. Quando não usar the: expressões fixas. Algumas expressões do dia a dia nunca levam the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 10. Quando não usar the: expressões fixas. Algumas expressões do dia a dia nunca levam the.\",\"pt-PT\"]]",
+      "[[\"Tema 10. Quando não usar the: expressões fixas. Algumas expressões do dia a dia nunca levam the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 158.32,
+    "end": 168.78,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 1.46
+      },
+      {
+        "text": "10.",
+        "start": 1.46,
+        "end": 1.86
+      },
+      {
+        "text": "Quando",
+        "start": 2.32,
+        "end": 2.62
+      },
+      {
+        "text": "não",
+        "start": 2.62,
+        "end": 3.14
+      },
+      {
+        "text": "usar",
+        "start": 3.14,
+        "end": 3.66
+      },
+      {
+        "text": "the.",
+        "start": 3.66,
+        "end": 4.18
+      },
+      {
+        "text": "Expressões",
+        "start": 4.72,
+        "end": 5.4
+      },
+      {
+        "text": "fixas.",
+        "start": 5.4,
+        "end": 5.98
+      },
+      {
+        "text": "Algumas",
+        "start": 6.8,
+        "end": 7.36
+      },
+      {
+        "text": "expressões",
+        "start": 7.36,
+        "end": 7.88
+      },
+      {
+        "text": "do",
+        "start": 7.88,
+        "end": 8.1
+      },
+      {
+        "text": "dia",
+        "start": 8.1,
+        "end": 8.32
+      },
+      {
+        "text": "a",
+        "start": 8.32,
+        "end": 8.46
+      },
+      {
+        "text": "dia",
+        "start": 8.46,
+        "end": 8.68
+      },
+      {
+        "text": "nunca",
+        "start": 8.68,
+        "end": 9.2
+      },
+      {
+        "text": "levam",
+        "start": 9.2,
+        "end": 9.66
+      },
+      {
+        "text": "the.",
+        "start": 9.66,
+        "end": 10.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01340",
+    "text": "Go to school significa Ir à escola. Para estudar: sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Go to school significa Ir à escola. Para estudar: sem the.\",\"pt-PT\"]]",
+      "[[\"Go to school significa Ir à escola. Para estudar: sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 168.78,
+    "end": 174.79,
+    "words": [
+      {
+        "text": "Go",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "to",
+        "start": 0.7,
+        "end": 0.86
+      },
+      {
+        "text": "school",
+        "start": 0.86,
+        "end": 1.26
+      },
+      {
+        "text": "significa",
+        "start": 1.26,
+        "end": 1.74
+      },
+      {
+        "text": "ir",
+        "start": 1.74,
+        "end": 2.54
+      },
+      {
+        "text": "à",
+        "start": 2.54,
+        "end": 2.66
+      },
+      {
+        "text": "escola.",
+        "start": 2.66,
+        "end": 2.98
+      },
+      {
+        "text": "Para",
+        "start": 3.72,
+        "end": 4.1
+      },
+      {
+        "text": "estudar,",
+        "start": 4.1,
+        "end": 4.6
+      },
+      {
+        "text": "sem",
+        "start": 5.14,
+        "end": 5.28
+      },
+      {
+        "text": "the.",
+        "start": 5.28,
+        "end": 5.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01342",
+    "text": "As crianças vão à escola.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As crianças vão à escola.\",\"pt-PT\"]]",
+      "[[\"As crianças vão à escola.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 174.79,
+    "end": 177.38,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.47,
+        "end": 0.65
+      },
+      {
+        "text": "crianças",
+        "start": 0.65,
+        "end": 1.09
+      },
+      {
+        "text": "vão",
+        "start": 1.09,
+        "end": 1.45
+      },
+      {
+        "text": "à",
+        "start": 1.45,
+        "end": 1.65
+      },
+      {
+        "text": "escola.",
+        "start": 1.65,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01344",
+    "text": "Go to work significa Ir trabalhar. Sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Go to work significa Ir trabalhar. Sem the.\",\"pt-PT\"]]",
+      "[[\"Go to work significa Ir trabalhar. Sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 177.38,
+    "end": 182.62,
+    "words": [
+      {
+        "text": "Go",
+        "start": 0.66,
+        "end": 0.86
+      },
+      {
+        "text": "to",
+        "start": 0.86,
+        "end": 1.06
+      },
+      {
+        "text": "work",
+        "start": 1.06,
+        "end": 1.36
+      },
+      {
+        "text": "significa",
+        "start": 1.36,
+        "end": 2.14
+      },
+      {
+        "text": "ir",
+        "start": 2.14,
+        "end": 2.72
+      },
+      {
+        "text": "trabalhar.",
+        "start": 2.72,
+        "end": 3.18
+      },
+      {
+        "text": "Sem",
+        "start": 4.18,
+        "end": 4.44
+      },
+      {
+        "text": "the.",
+        "start": 4.44,
+        "end": 4.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01346",
+    "text": "Eu vou trabalhar às sete.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou trabalhar às sete.\",\"pt-PT\"]]",
+      "[[\"Eu vou trabalhar às sete.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 182.62,
+    "end": 184.62,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.54,
+        "end": 0.68
+      },
+      {
+        "text": "vou",
+        "start": 0.68,
+        "end": 0.84
+      },
+      {
+        "text": "trabalhar",
+        "start": 0.84,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.5
+      },
+      {
+        "text": "sete.",
+        "start": 1.5,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01348",
+    "text": "Go to bed significa Ir para a cama. Ir deitar-se: sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Go to bed significa Ir para a cama. Ir deitar-se: sem the.\",\"pt-PT\"]]",
+      "[[\"Go to bed significa Ir para a cama. Ir deitar-se: sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 184.62,
+    "end": 191.58,
+    "words": [
+      {
+        "text": "Go",
+        "start": 0.0,
+        "end": 1.24
+      },
+      {
+        "text": "to",
+        "start": 1.24,
+        "end": 1.44
+      },
+      {
+        "text": "bed",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "significa",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "ir",
+        "start": 2.4,
+        "end": 3.18
+      },
+      {
+        "text": "para",
+        "start": 3.18,
+        "end": 3.44
+      },
+      {
+        "text": "a",
+        "start": 3.44,
+        "end": 3.62
+      },
+      {
+        "text": "cama,",
+        "start": 3.62,
+        "end": 3.86
+      },
+      {
+        "text": "ir",
+        "start": 4.08,
+        "end": 4.74
+      },
+      {
+        "text": "deitar",
+        "start": 4.74,
+        "end": 5.08
+      },
+      {
+        "text": "-se,",
+        "start": 5.08,
+        "end": 5.36
+      },
+      {
+        "text": "sem",
+        "start": 5.9,
+        "end": 6.16
+      },
+      {
+        "text": "da.",
+        "start": 6.16,
+        "end": 6.44
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-01350",
+    "text": "Eu vou para a cama tarde.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou para a cama tarde.\",\"pt-PT\"]]",
+      "[[\"Eu vou para a cama tarde.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 191.58,
+    "end": 193.98,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "text": "vou",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "para",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "text": "a",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "cama",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "text": "tarde.",
+        "start": 1.3,
+        "end": 1.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01352",
+    "text": "At home significa Em casa. Sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"At home significa Em casa. Sem the.\",\"pt-PT\"]]",
+      "[[\"At home significa Em casa. Sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 193.98,
+    "end": 198.64,
+    "words": [
+      {
+        "text": "At",
+        "start": 0.6,
+        "end": 0.74
+      },
+      {
+        "text": "home",
+        "start": 0.74,
+        "end": 1.06
+      },
+      {
+        "text": "significa",
+        "start": 1.06,
+        "end": 1.92
+      },
+      {
+        "text": "em",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "casa,",
+        "start": 2.4,
+        "end": 2.82
+      },
+      {
+        "text": "sem",
+        "start": 3.56,
+        "end": 3.8
+      },
+      {
+        "text": "da.",
+        "start": 3.8,
+        "end": 4.08
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-01354",
+    "text": "Ela está em casa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela está em casa.\",\"pt-PT\"]]",
+      "[[\"Ela está em casa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 198.64,
+    "end": 200.77,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.58,
+        "end": 0.78
+      },
+      {
+        "text": "está",
+        "start": 0.78,
+        "end": 1.02
+      },
+      {
+        "text": "em",
+        "start": 1.02,
+        "end": 1.2
+      },
+      {
+        "text": "casa.",
+        "start": 1.2,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01356",
+    "text": "By bus significa De autocarro. Meio de transporte: by, sem artigo. No Brasil, de ônibus.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"By bus significa De autocarro. Meio de transporte: by, sem artigo. No Brasil, de ônibus.\",\"pt-PT\"]]",
+      "[[\"By bus significa De autocarro. Meio de transporte: by, sem artigo. No Brasil, de ônibus.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 200.77,
+    "end": 210.18,
+    "words": [
+      {
+        "text": "By",
+        "start": 0.61,
+        "end": 0.79
+      },
+      {
+        "text": "bus",
+        "start": 0.79,
+        "end": 1.25
+      },
+      {
+        "text": "significa",
+        "start": 1.25,
+        "end": 1.93
+      },
+      {
+        "text": "de",
+        "start": 1.93,
+        "end": 2.55
+      },
+      {
+        "text": "autocarro,",
+        "start": 2.55,
+        "end": 3.29
+      },
+      {
+        "text": "meio",
+        "start": 4.01,
+        "end": 4.21
+      },
+      {
+        "text": "de",
+        "start": 4.21,
+        "end": 4.39
+      },
+      {
+        "text": "transporte,",
+        "start": 4.39,
+        "end": 5.09
+      },
+      {
+        "text": "by,",
+        "start": 5.47,
+        "end": 5.99
+      },
+      {
+        "text": "sem",
+        "start": 6.23,
+        "end": 6.55
+      },
+      {
+        "text": "artigo.",
+        "start": 6.55,
+        "end": 7.05
+      },
+      {
+        "text": "No",
+        "start": 7.73,
+        "end": 7.95
+      },
+      {
+        "text": "Brasil,",
+        "start": 7.95,
+        "end": 8.27
+      },
+      {
+        "text": "de",
+        "start": 8.81,
+        "end": 8.91
+      },
+      {
+        "text": "ônibus.",
+        "start": 8.91,
+        "end": 9.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01358",
+    "text": "Eu vou trabalhar de autocarro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou trabalhar de autocarro.\",\"pt-PT\"]]",
+      "[[\"Eu vou trabalhar de autocarro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "ratio": 0,
+    "error": "No measured spoken words"
+  },
+  {
+    "id": "sulafat-c8-c16-01359",
+    "text": "Eu vou trabalhar de autocarro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou trabalhar de autocarro\",\"pt-PT\"]]",
+      "[[\"Eu vou trabalhar de autocarro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 210.18,
+    "end": 216.18,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "vou",
+        "start": 1.1,
+        "end": 1.28
+      },
+      {
+        "text": "trabalhar",
+        "start": 1.28,
+        "end": 1.7
+      },
+      {
+        "text": "de",
+        "start": 1.7,
+        "end": 1.98
+      },
+      {
+        "text": "autocarro.",
+        "start": 1.98,
+        "end": 5.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01361",
+    "text": "As crianças estão em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As crianças estão em casa\",\"pt-PT\"]]",
+      "[[\"As crianças estão em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 216.18,
+    "end": 219.06,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.32,
+        "end": 1.12
+      },
+      {
+        "text": "crianças",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "estão",
+        "start": 1.52,
+        "end": 1.9
+      },
+      {
+        "text": "em",
+        "start": 1.9,
+        "end": 2.08
+      },
+      {
+        "text": "casa,",
+        "start": 2.08,
+        "end": 2.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01362",
+    "text": "Ir à escola",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ir à escola\",\"pt-PT\"]]",
+      "[[\"Ir à escola\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 219.06,
+    "end": 221.17,
+    "words": [
+      {
+        "text": "ir",
+        "start": 0.46,
+        "end": 0.92
+      },
+      {
+        "text": "à",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "escola,",
+        "start": 1.06,
+        "end": 1.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01363",
+    "text": "Ir trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ir trabalhar\",\"pt-PT\"]]",
+      "[[\"Ir trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 221.17,
+    "end": 223.18,
+    "words": [
+      {
+        "text": "ir",
+        "start": 0.71,
+        "end": 0.85
+      },
+      {
+        "text": "trabalhar,",
+        "start": 0.85,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01364",
+    "text": "Ir para a cama",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ir para a cama\",\"pt-PT\"]]",
+      "[[\"Ir para a cama\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 223.18,
+    "end": 225.1,
+    "words": [
+      {
+        "text": "ir",
+        "start": 0.6,
+        "end": 0.8
+      },
+      {
+        "text": "para",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "cama,",
+        "start": 1.2,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01365",
+    "text": "Em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em casa\",\"pt-PT\"]]",
+      "[[\"Em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 225.1,
+    "end": 226.93,
+    "words": [
+      {
+        "text": "em",
+        "start": 0.46,
+        "end": 0.88
+      },
+      {
+        "text": "casa,",
+        "start": 0.88,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01366",
+    "text": "De autocarro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"De autocarro\",\"pt-PT\"]]",
+      "[[\"De autocarro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.10"
+    ],
+    "batch": "14",
+    "start": 226.93,
+    "end": 229.0,
+    "words": [
+      {
+        "text": "de",
+        "start": 0.47,
+        "end": 0.75
+      },
+      {
+        "text": "autocarro.",
+        "start": 0.75,
+        "end": 1.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01367",
+    "text": "Tema 11. Complementar: mudanças de vida. Quatro expressões para contar as grandes mudanças da vida.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 11. Complementar: mudanças de vida. Quatro expressões para contar as grandes mudanças da vida.\",\"pt-PT\"]]",
+      "[[\"Tema 11. Complementar: mudanças de vida. Quatro expressões para contar as grandes mudanças da vida.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 229.0,
+    "end": 237.4,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 0.62
+      },
+      {
+        "text": "11,",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "text": "complementar,",
+        "start": 1.32,
+        "end": 2.2
+      },
+      {
+        "text": "mudanças",
+        "start": 2.66,
+        "end": 3.24
+      },
+      {
+        "text": "de",
+        "start": 3.24,
+        "end": 3.44
+      },
+      {
+        "text": "vida.",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "4.",
+        "start": 3.76,
+        "end": 4.82
+      },
+      {
+        "text": "Quatro",
+        "start": 4.82,
+        "end": 5.08
+      },
+      {
+        "text": "expressões",
+        "start": 5.08,
+        "end": 5.62
+      },
+      {
+        "text": "para",
+        "start": 5.62,
+        "end": 5.92
+      },
+      {
+        "text": "contar",
+        "start": 5.92,
+        "end": 6.26
+      },
+      {
+        "text": "as",
+        "start": 6.26,
+        "end": 6.5
+      },
+      {
+        "text": "grandes",
+        "start": 6.5,
+        "end": 6.92
+      },
+      {
+        "text": "mudanças",
+        "start": 6.92,
+        "end": 7.56
+      },
+      {
+        "text": "da",
+        "start": 7.56,
+        "end": 7.7
+      },
+      {
+        "text": "vida.",
+        "start": 7.7,
+        "end": 7.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01369",
+    "text": "Move out significa Sair de casa. Deixar a casa onde moravas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Move out significa Sair de casa. Deixar a casa onde moravas.\",\"pt-PT\"]]",
+      "[[\"Move out significa Sair de casa. Deixar a casa onde moravas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 237.4,
+    "end": 243.34,
+    "words": [
+      {
+        "text": "Move",
+        "start": 0.44,
+        "end": 0.78
+      },
+      {
+        "text": "out",
+        "start": 0.78,
+        "end": 1.14
+      },
+      {
+        "text": "significa",
+        "start": 1.14,
+        "end": 1.62
+      },
+      {
+        "text": "sair",
+        "start": 1.62,
+        "end": 2.44
+      },
+      {
+        "text": "de",
+        "start": 2.44,
+        "end": 2.68
+      },
+      {
+        "text": "casa,",
+        "start": 2.68,
+        "end": 3.04
+      },
+      {
+        "text": "deixar",
+        "start": 3.58,
+        "end": 4.08
+      },
+      {
+        "text": "a",
+        "start": 4.08,
+        "end": 4.26
+      },
+      {
+        "text": "casa",
+        "start": 4.26,
+        "end": 4.5
+      },
+      {
+        "text": "onde",
+        "start": 4.5,
+        "end": 4.7
+      },
+      {
+        "text": "moravas.",
+        "start": 4.7,
+        "end": 5.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01371",
+    "text": "Eu saí de casa no ano passado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu saí de casa no ano passado.\",\"pt-PT\"]]",
+      "[[\"Eu saí de casa no ano passado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 243.34,
+    "end": 246.29,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.68,
+        "end": 0.78
+      },
+      {
+        "text": "saí",
+        "start": 0.78,
+        "end": 1.08
+      },
+      {
+        "text": "de",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "text": "casa",
+        "start": 1.2,
+        "end": 1.48
+      },
+      {
+        "text": "no",
+        "start": 1.48,
+        "end": 1.76
+      },
+      {
+        "text": "ano",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "passado.",
+        "start": 1.92,
+        "end": 2.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01373",
+    "text": "Graduate significa Formar-se. Terminar a escola ou a universidade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Graduate significa Formar-se. Terminar a escola ou a universidade.\",\"pt-PT\"]]",
+      "[[\"Graduate significa Formar-se. Terminar a escola ou a universidade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 246.29,
+    "end": 252.84,
+    "words": [
+      {
+        "text": "Graduate",
+        "start": 0.63,
+        "end": 1.09
+      },
+      {
+        "text": "significa",
+        "start": 1.09,
+        "end": 2.23
+      },
+      {
+        "text": "formar",
+        "start": 2.23,
+        "end": 2.87
+      },
+      {
+        "text": "-se,",
+        "start": 2.87,
+        "end": 3.07
+      },
+      {
+        "text": "terminar",
+        "start": 3.79,
+        "end": 4.05
+      },
+      {
+        "text": "a",
+        "start": 4.05,
+        "end": 4.33
+      },
+      {
+        "text": "escola",
+        "start": 4.33,
+        "end": 4.71
+      },
+      {
+        "text": "ou",
+        "start": 4.71,
+        "end": 5.19
+      },
+      {
+        "text": "a",
+        "start": 5.19,
+        "end": 5.27
+      },
+      {
+        "text": "universidade.",
+        "start": 5.27,
+        "end": 5.95
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01375",
+    "text": "Ela formou-se em 2024.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela formou-se em 2024.\",\"pt-PT\"]]",
+      "[[\"Ela formou-se em 2024.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 252.84,
+    "end": 255.93,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "text": "formou",
+        "start": 0.82,
+        "end": 1.28
+      },
+      {
+        "text": "-se",
+        "start": 1.28,
+        "end": 1.46
+      },
+      {
+        "text": "em",
+        "start": 1.46,
+        "end": 1.58
+      },
+      {
+        "text": "2024.",
+        "start": 1.58,
+        "end": 2.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01377",
+    "text": "Get married significa Casar-se. Get mais married.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Get married significa Casar-se. Get mais married.\",\"pt-PT\"]]",
+      "[[\"Get married significa Casar-se. Get mais married.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 255.93,
+    "end": 261.78,
+    "words": [
+      {
+        "text": "Get",
+        "start": 0.65,
+        "end": 0.83
+      },
+      {
+        "text": "married",
+        "start": 0.83,
+        "end": 1.27
+      },
+      {
+        "text": "significa",
+        "start": 1.27,
+        "end": 2.03
+      },
+      {
+        "text": "casar",
+        "start": 2.03,
+        "end": 2.85
+      },
+      {
+        "text": "-se.",
+        "start": 2.85,
+        "end": 3.05
+      },
+      {
+        "text": "Gat",
+        "start": 3.05,
+        "end": 4.11
+      },
+      {
+        "text": "mais",
+        "start": 4.11,
+        "end": 4.85
+      },
+      {
+        "text": "married.",
+        "start": 4.85,
+        "end": 5.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01379",
+    "text": "Eles casaram-se em maio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles casaram-se em maio.\",\"pt-PT\"]]",
+      "[[\"Eles casaram-se em maio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 261.78,
+    "end": 264.45,
+    "words": [
+      {
+        "text": "Eles",
+        "start": 0.4,
+        "end": 0.92
+      },
+      {
+        "text": "casaram",
+        "start": 0.92,
+        "end": 1.46
+      },
+      {
+        "text": "-se",
+        "start": 1.46,
+        "end": 1.68
+      },
+      {
+        "text": "em",
+        "start": 1.68,
+        "end": 1.8
+      },
+      {
+        "text": "maio.",
+        "start": 1.8,
+        "end": 2.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01381",
+    "text": "Retire significa Reformar-se. Deixar de trabalhar por causa da idade. No Brasil, aposentar-se.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Retire significa Reformar-se. Deixar de trabalhar por causa da idade. No Brasil, aposentar-se.\",\"pt-PT\"]]",
+      "[[\"Retire significa Reformar-se. Deixar de trabalhar por causa da idade. No Brasil, aposentar-se.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 264.45,
+    "end": 272.34,
+    "words": [
+      {
+        "text": "Retire",
+        "start": 0.53,
+        "end": 0.99
+      },
+      {
+        "text": "significa",
+        "start": 0.99,
+        "end": 1.83
+      },
+      {
+        "text": "reformar",
+        "start": 1.83,
+        "end": 2.83
+      },
+      {
+        "text": "-se.",
+        "start": 2.83,
+        "end": 3.03
+      },
+      {
+        "text": "Deixar",
+        "start": 3.71,
+        "end": 4.03
+      },
+      {
+        "text": "de",
+        "start": 4.03,
+        "end": 4.17
+      },
+      {
+        "text": "trabalhar",
+        "start": 4.17,
+        "end": 4.51
+      },
+      {
+        "text": "por",
+        "start": 4.51,
+        "end": 4.77
+      },
+      {
+        "text": "causa",
+        "start": 4.77,
+        "end": 4.99
+      },
+      {
+        "text": "da",
+        "start": 4.99,
+        "end": 5.19
+      },
+      {
+        "text": "idade.",
+        "start": 5.19,
+        "end": 5.55
+      },
+      {
+        "text": "No",
+        "start": 6.23,
+        "end": 6.49
+      },
+      {
+        "text": "Brasil,",
+        "start": 6.49,
+        "end": 6.81
+      },
+      {
+        "text": "aposentar",
+        "start": 7.27,
+        "end": 7.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01383",
+    "text": "O meu pai reformou-se.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu pai reformou-se.\",\"pt-PT\"]]",
+      "[[\"O meu pai reformou-se.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 273.1,
+    "end": 274.66,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.42,
+        "end": 0.56
+      },
+      {
+        "text": "meu",
+        "start": 0.56,
+        "end": 0.68
+      },
+      {
+        "text": "pai",
+        "start": 0.68,
+        "end": 0.96
+      },
+      {
+        "text": "reformou",
+        "start": 0.96,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01385",
+    "text": "Eles casaram-se e saíram de casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles casaram-se e saíram de casa\",\"pt-PT\"]]",
+      "[[\"Eles casaram-se e saíram de casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 275.41,
+    "end": 278.46,
+    "words": [
+      {
+        "text": "Eles",
+        "start": 0.53,
+        "end": 0.75
+      },
+      {
+        "text": "casaram",
+        "start": 0.75,
+        "end": 1.29
+      },
+      {
+        "text": "-se",
+        "start": 1.29,
+        "end": 1.53
+      },
+      {
+        "text": "e",
+        "start": 1.53,
+        "end": 1.71
+      },
+      {
+        "text": "saíram",
+        "start": 1.71,
+        "end": 2.03
+      },
+      {
+        "text": "de",
+        "start": 2.03,
+        "end": 2.19
+      },
+      {
+        "text": "casa.",
+        "start": 2.19,
+        "end": 2.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01387",
+    "text": "A minha mãe reformou-se",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A minha mãe reformou-se\",\"pt-PT\"]]",
+      "[[\"A minha mãe reformou-se\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 278.46,
+    "end": 280.24,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "text": "minha",
+        "start": 0.72,
+        "end": 0.86
+      },
+      {
+        "text": "mãe",
+        "start": 0.86,
+        "end": 1.18
+      },
+      {
+        "text": "reformou",
+        "start": 1.18,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01388",
+    "text": "Sair de casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sair de casa\",\"pt-PT\"]]",
+      "[[\"Sair de casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 280.92,
+    "end": 282.76,
+    "words": [
+      {
+        "text": "Sair",
+        "start": 0.46,
+        "end": 0.84
+      },
+      {
+        "text": "de",
+        "start": 0.84,
+        "end": 1.0
+      },
+      {
+        "text": "casa.",
+        "start": 1.0,
+        "end": 1.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01389",
+    "text": "Formar-se",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Formar-se\",\"pt-PT\"]]",
+      "[[\"Formar-se\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 282.76,
+    "end": 283.8,
+    "words": [
+      {
+        "text": "Formar",
+        "start": 0.5,
+        "end": 1.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01390",
+    "text": "Casar-se",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Casar-se\",\"pt-PT\"]]",
+      "[[\"Casar-se\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 284.45,
+    "end": 285.52,
+    "words": [
+      {
+        "text": "casar",
+        "start": 0.37,
+        "end": 1.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01391",
+    "text": "Reformar-se",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Reformar-se\",\"pt-PT\"]]",
+      "[[\"Reformar-se\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.11"
+    ],
+    "batch": "14",
+    "start": 286.13,
+    "end": 287.34,
+    "words": [
+      {
+        "text": "reformar",
+        "start": 0.39,
+        "end": 1.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01393",
+    "text": "Tema 12. Conversa final: como a tua vida mudou. Vais contar como a tua vida mudou nos últimos anos, com os tempos do passado desta classe.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 12. Conversa final: como a tua vida mudou. Vais contar como a tua vida mudou nos últimos anos, com os tempos do passado desta classe.\",\"pt-PT\"]]",
+      "[[\"Tema 12. Conversa final: como a tua vida mudou. Vais contar como a tua vida mudou nos últimos anos, com os tempos do passado desta classe.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.12"
+    ],
+    "batch": "14",
+    "start": 287.92,
+    "end": 299.57,
+    "words": [
+      {
+        "text": "tema",
+        "start": 0.34,
+        "end": 0.68
+      },
+      {
+        "text": "12,",
+        "start": 0.68,
+        "end": 1.06
+      },
+      {
+        "text": "conversa",
+        "start": 1.56,
+        "end": 2.18
+      },
+      {
+        "text": "final,",
+        "start": 2.18,
+        "end": 2.46
+      },
+      {
+        "text": "como",
+        "start": 3.2,
+        "end": 3.46
+      },
+      {
+        "text": "a",
+        "start": 3.46,
+        "end": 3.66
+      },
+      {
+        "text": "tua",
+        "start": 3.66,
+        "end": 3.76
+      },
+      {
+        "text": "vida",
+        "start": 3.76,
+        "end": 4.1
+      },
+      {
+        "text": "mudou?",
+        "start": 4.1,
+        "end": 4.54
+      },
+      {
+        "text": "Vais",
+        "start": 5.36,
+        "end": 6.06
+      },
+      {
+        "text": "contar",
+        "start": 6.06,
+        "end": 6.38
+      },
+      {
+        "text": "como",
+        "start": 6.38,
+        "end": 6.78
+      },
+      {
+        "text": "a",
+        "start": 6.78,
+        "end": 6.94
+      },
+      {
+        "text": "tua",
+        "start": 6.94,
+        "end": 7.04
+      },
+      {
+        "text": "vida",
+        "start": 7.04,
+        "end": 7.38
+      },
+      {
+        "text": "mudou",
+        "start": 7.38,
+        "end": 7.82
+      },
+      {
+        "text": "nos",
+        "start": 7.82,
+        "end": 7.98
+      },
+      {
+        "text": "últimos",
+        "start": 7.98,
+        "end": 8.3
+      },
+      {
+        "text": "anos,",
+        "start": 8.3,
+        "end": 8.72
+      },
+      {
+        "text": "com",
+        "start": 9.02,
+        "end": 9.18
+      },
+      {
+        "text": "os",
+        "start": 9.18,
+        "end": 9.34
+      },
+      {
+        "text": "tempos",
+        "start": 9.34,
+        "end": 9.7
+      },
+      {
+        "text": "do",
+        "start": 9.7,
+        "end": 9.84
+      },
+      {
+        "text": "passado",
+        "start": 9.84,
+        "end": 10.3
+      },
+      {
+        "text": "desta",
+        "start": 10.3,
+        "end": 10.7
+      },
+      {
+        "text": "classe.",
+        "start": 10.7,
+        "end": 11.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01395",
+    "text": "How has your life changed? significa Como mudou a tua vida?. Present perfect: a mudança chega até hoje.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"How has your life changed? significa Como mudou a tua vida?. Present perfect: a mudança chega até hoje.\",\"pt-PT\"]]",
+      "[[\"How has your life changed? significa Como mudou a tua vida?. Present perfect: a mudança chega até hoje.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.12"
+    ],
+    "batch": "14",
+    "start": 299.57,
+    "end": 307.72,
+    "words": [
+      {
+        "text": "How",
+        "start": 0.47,
+        "end": 0.69
+      },
+      {
+        "text": "has",
+        "start": 0.69,
+        "end": 1.01
+      },
+      {
+        "text": "your",
+        "start": 1.01,
+        "end": 1.19
+      },
+      {
+        "text": "life",
+        "start": 1.19,
+        "end": 1.51
+      },
+      {
+        "text": "changed",
+        "start": 1.51,
+        "end": 2.15
+      },
+      {
+        "text": "significa",
+        "start": 2.15,
+        "end": 2.97
+      },
+      {
+        "text": "como",
+        "start": 2.97,
+        "end": 3.71
+      },
+      {
+        "text": "mudou",
+        "start": 3.71,
+        "end": 4.15
+      },
+      {
+        "text": "a",
+        "start": 4.15,
+        "end": 4.25
+      },
+      {
+        "text": "tua",
+        "start": 4.25,
+        "end": 4.35
+      },
+      {
+        "text": "vida.",
+        "start": 4.35,
+        "end": 4.71
+      },
+      {
+        "text": "Present",
+        "start": 5.21,
+        "end": 5.47
+      },
+      {
+        "text": "Perfect.",
+        "start": 5.47,
+        "end": 5.87
+      },
+      {
+        "text": "A",
+        "start": 6.25,
+        "end": 6.35
+      },
+      {
+        "text": "mudança",
+        "start": 6.35,
+        "end": 6.79
+      },
+      {
+        "text": "chega",
+        "start": 6.79,
+        "end": 7.13
+      },
+      {
+        "text": "até",
+        "start": 7.13,
+        "end": 7.39
+      },
+      {
+        "text": "hoje.",
+        "start": 7.39,
+        "end": 7.73
+      }
+    ],
+    "ratio": 1.0
+  }
+]

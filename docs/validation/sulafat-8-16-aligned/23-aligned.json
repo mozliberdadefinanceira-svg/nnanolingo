@@ -1,0 +1,3366 @@
+[
+  {
+    "id": "sulafat-c8-c16-02079",
+    "text": "Se eu fosse tu, estudava mais",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu fosse tu, estudava mais\",\"pt-PT\"]]",
+      "[[\"Se eu fosse tu, estudava mais\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "23",
+    "start": 0,
+    "end": 2.69,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.0,
+        "end": 0.46
+      },
+      {
+        "text": "eu",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "text": "fosse",
+        "start": 0.58,
+        "end": 0.78
+      },
+      {
+        "text": "tu,",
+        "start": 0.78,
+        "end": 1.1
+      },
+      {
+        "text": "estudava",
+        "start": 1.3,
+        "end": 1.82
+      },
+      {
+        "text": "mais.",
+        "start": 1.82,
+        "end": 2.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02080",
+    "text": "Se eu tivesse dinheiro, viajaria",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu tivesse dinheiro, viajaria\",\"pt-PT\"]]",
+      "[[\"Se eu tivesse dinheiro, viajaria\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "23",
+    "start": 2.69,
+    "end": 5.31,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.47,
+        "end": 0.49
+      },
+      {
+        "text": "eu",
+        "start": 0.49,
+        "end": 0.57
+      },
+      {
+        "text": "tivesse",
+        "start": 0.57,
+        "end": 0.77
+      },
+      {
+        "text": "dinheiro,",
+        "start": 0.77,
+        "end": 1.27
+      },
+      {
+        "text": "viajaria.",
+        "start": 1.87,
+        "end": 2.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02081",
+    "text": "Se eu fosse tu, descansaria",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu fosse tu, descansaria\",\"pt-PT\"]]",
+      "[[\"Se eu fosse tu, descansaria\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "23",
+    "start": 5.31,
+    "end": 7.86,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.27,
+        "end": 0.55
+      },
+      {
+        "text": "eu",
+        "start": 0.55,
+        "end": 0.67
+      },
+      {
+        "text": "fosse",
+        "start": 0.67,
+        "end": 0.83
+      },
+      {
+        "text": "tu,",
+        "start": 0.83,
+        "end": 1.13
+      },
+      {
+        "text": "descansaria.",
+        "start": 1.67,
+        "end": 2.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02082",
+    "text": "Se eu tivesse tempo, podia ajudar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu tivesse tempo, podia ajudar\",\"pt-PT\"]]",
+      "[[\"Se eu tivesse tempo, podia ajudar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "23",
+    "start": 7.86,
+    "end": 10.74,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.38,
+        "end": 0.66
+      },
+      {
+        "text": "eu",
+        "start": 0.66,
+        "end": 0.76
+      },
+      {
+        "text": "tivesse",
+        "start": 0.76,
+        "end": 0.94
+      },
+      {
+        "text": "tempo,",
+        "start": 0.94,
+        "end": 1.42
+      },
+      {
+        "text": "podia",
+        "start": 1.9,
+        "end": 2.1
+      },
+      {
+        "text": "ajudar.",
+        "start": 2.1,
+        "end": 2.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02083",
+    "text": "Se chovesse, talvez ficássemos em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se chovesse, talvez ficássemos em casa\",\"pt-PT\"]]",
+      "[[\"Se chovesse, talvez ficássemos em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "23",
+    "start": 10.74,
+    "end": 14.05,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.4,
+        "end": 0.58
+      },
+      {
+        "text": "chovesse,",
+        "start": 0.58,
+        "end": 1.18
+      },
+      {
+        "text": "talvez",
+        "start": 1.58,
+        "end": 1.76
+      },
+      {
+        "text": "ficássemos",
+        "start": 1.76,
+        "end": 2.46
+      },
+      {
+        "text": "em",
+        "start": 2.46,
+        "end": 2.6
+      },
+      {
+        "text": "casa.",
+        "start": 2.6,
+        "end": 2.88
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02084",
+    "text": "Se eu ganhar, ligo-te",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu ganhar, ligo-te\",\"pt-PT\"]]",
+      "[[\"Se eu ganhar, ligo-te\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "23",
+    "start": 14.05,
+    "end": 16.28,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.43,
+        "end": 0.53
+      },
+      {
+        "text": "eu",
+        "start": 0.53,
+        "end": 0.63
+      },
+      {
+        "text": "ganhar,",
+        "start": 0.63,
+        "end": 0.89
+      },
+      {
+        "text": "liga",
+        "start": 1.55,
+        "end": 1.71
+      },
+      {
+        "text": "-te.",
+        "start": 1.71,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02085",
+    "text": "Se eu ganhasse, comprava uma casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu ganhasse, comprava uma casa\",\"pt-PT\"]]",
+      "[[\"Se eu ganhasse, comprava uma casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "23",
+    "start": 16.28,
+    "end": 18.93,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.3,
+        "end": 0.58
+      },
+      {
+        "text": "eu",
+        "start": 0.58,
+        "end": 0.66
+      },
+      {
+        "text": "ganhasse,",
+        "start": 0.66,
+        "end": 1.16
+      },
+      {
+        "text": "comprava",
+        "start": 1.52,
+        "end": 1.88
+      },
+      {
+        "text": "uma",
+        "start": 1.88,
+        "end": 2.02
+      },
+      {
+        "text": "casa.",
+        "start": 2.02,
+        "end": 2.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02086",
+    "text": "Tema 2. Desejos e preferências. Para desejar que o presente fosse diferente, usa o passado depois de I wish e if only. I'd rather diz o que preferes. It's time mais passado diz que já devia ter acontecido.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 2. Desejos e preferências. Para desejar que o presente fosse diferente, usa o passado depois de I wish e if only. I'd rather diz o que preferes. It's time mais passado diz que já devia ter acontecido.\",\"pt-PT\"]]",
+      "[[\"Tema 2. Desejos e preferências. Para desejar que o presente fosse diferente, usa o passado depois de I wish e if only. I'd rather diz o que preferes. It's time mais passado diz que já devia ter acontecido.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 18.93,
+    "end": 35.04,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.31,
+        "end": 0.57
+      },
+      {
+        "text": "2",
+        "start": 0.57,
+        "end": 0.81
+      },
+      {
+        "text": "Desejos",
+        "start": 0.81,
+        "end": 1.83
+      },
+      {
+        "text": "e",
+        "start": 1.83,
+        "end": 1.97
+      },
+      {
+        "text": "Preferências",
+        "start": 1.97,
+        "end": 2.57
+      },
+      {
+        "text": "Para",
+        "start": 3.15,
+        "end": 3.47
+      },
+      {
+        "text": "desejar",
+        "start": 3.47,
+        "end": 3.91
+      },
+      {
+        "text": "que",
+        "start": 3.91,
+        "end": 4.09
+      },
+      {
+        "text": "o",
+        "start": 4.09,
+        "end": 4.15
+      },
+      {
+        "text": "presente",
+        "start": 4.15,
+        "end": 4.39
+      },
+      {
+        "text": "fosse",
+        "start": 4.39,
+        "end": 4.69
+      },
+      {
+        "text": "diferente,",
+        "start": 4.69,
+        "end": 5.33
+      },
+      {
+        "text": "usa",
+        "start": 5.73,
+        "end": 5.97
+      },
+      {
+        "text": "o",
+        "start": 5.97,
+        "end": 6.03
+      },
+      {
+        "text": "passado",
+        "start": 6.03,
+        "end": 6.49
+      },
+      {
+        "text": "depois",
+        "start": 6.49,
+        "end": 6.97
+      },
+      {
+        "text": "de",
+        "start": 6.97,
+        "end": 7.17
+      },
+      {
+        "text": "I",
+        "start": 7.17,
+        "end": 7.43
+      },
+      {
+        "text": "wish",
+        "start": 7.43,
+        "end": 7.65
+      },
+      {
+        "text": "e",
+        "start": 7.65,
+        "end": 8.23
+      },
+      {
+        "text": "if",
+        "start": 8.23,
+        "end": 8.61
+      },
+      {
+        "text": "only.",
+        "start": 8.61,
+        "end": 8.95
+      },
+      {
+        "text": "I'd",
+        "start": 8.95,
+        "end": 9.99
+      },
+      {
+        "text": "rather,",
+        "start": 9.99,
+        "end": 10.27
+      },
+      {
+        "text": "diz",
+        "start": 10.49,
+        "end": 10.73
+      },
+      {
+        "text": "o",
+        "start": 10.73,
+        "end": 10.83
+      },
+      {
+        "text": "que",
+        "start": 10.83,
+        "end": 10.93
+      },
+      {
+        "text": "prefere.",
+        "start": 10.93,
+        "end": 11.31
+      },
+      {
+        "text": "It's",
+        "start": 11.95,
+        "end": 12.51
+      },
+      {
+        "text": "time,",
+        "start": 12.51,
+        "end": 12.87
+      },
+      {
+        "text": "mais",
+        "start": 13.03,
+        "end": 13.29
+      },
+      {
+        "text": "passado,",
+        "start": 13.29,
+        "end": 13.73
+      },
+      {
+        "text": "diz",
+        "start": 14.17,
+        "end": 14.37
+      },
+      {
+        "text": "que",
+        "start": 14.37,
+        "end": 14.53
+      },
+      {
+        "text": "já",
+        "start": 14.53,
+        "end": 14.69
+      },
+      {
+        "text": "devia",
+        "start": 14.69,
+        "end": 14.99
+      },
+      {
+        "text": "ter",
+        "start": 14.99,
+        "end": 15.13
+      },
+      {
+        "text": "acontecido.",
+        "start": 15.13,
+        "end": 15.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02088",
+    "text": "I wish I had a car significa Quem me dera ter um carro. I wish mais passado: um desejo sobre o presente. Não tenho carro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I wish I had a car significa Quem me dera ter um carro. I wish mais passado: um desejo sobre o presente. Não tenho carro.\",\"pt-PT\"]]",
+      "[[\"I wish I had a car significa Quem me dera ter um carro. I wish mais passado: um desejo sobre o presente. Não tenho carro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 35.04,
+    "end": 44.6,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "text": "wish",
+        "start": 0.68,
+        "end": 0.9
+      },
+      {
+        "text": "I",
+        "start": 0.9,
+        "end": 1.06
+      },
+      {
+        "text": "had",
+        "start": 1.06,
+        "end": 1.24
+      },
+      {
+        "text": "a",
+        "start": 1.24,
+        "end": 1.32
+      },
+      {
+        "text": "car,",
+        "start": 1.32,
+        "end": 1.64
+      },
+      {
+        "text": "significa",
+        "start": 1.82,
+        "end": 2.22
+      },
+      {
+        "text": "que",
+        "start": 2.22,
+        "end": 2.98
+      },
+      {
+        "text": "me",
+        "start": 2.98,
+        "end": 3.14
+      },
+      {
+        "text": "dera",
+        "start": 3.14,
+        "end": 3.48
+      },
+      {
+        "text": "ter",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "text": "um",
+        "start": 3.6,
+        "end": 3.72
+      },
+      {
+        "text": "carro.",
+        "start": 3.72,
+        "end": 4.04
+      },
+      {
+        "text": "I",
+        "start": 4.64,
+        "end": 4.82
+      },
+      {
+        "text": "wish,",
+        "start": 4.82,
+        "end": 5.18
+      },
+      {
+        "text": "mais",
+        "start": 5.24,
+        "end": 5.54
+      },
+      {
+        "text": "passado,",
+        "start": 5.54,
+        "end": 6.0
+      },
+      {
+        "text": "um",
+        "start": 6.44,
+        "end": 6.52
+      },
+      {
+        "text": "desejo",
+        "start": 6.52,
+        "end": 6.98
+      },
+      {
+        "text": "sobre",
+        "start": 6.98,
+        "end": 7.26
+      },
+      {
+        "text": "o",
+        "start": 7.26,
+        "end": 7.32
+      },
+      {
+        "text": "presente.",
+        "start": 7.32,
+        "end": 7.62
+      },
+      {
+        "text": "Não",
+        "start": 8.46,
+        "end": 8.56
+      },
+      {
+        "text": "tem",
+        "start": 8.56,
+        "end": 8.76
+      },
+      {
+        "text": "o",
+        "start": 8.76,
+        "end": 8.84
+      },
+      {
+        "text": "carro.",
+        "start": 8.84,
+        "end": 9.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02090",
+    "text": "If only I knew the answer significa Se ao menos eu soubesse a resposta. If only é como I wish, mas mais forte.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If only I knew the answer significa Se ao menos eu soubesse a resposta. If only é como I wish, mas mais forte.\",\"pt-PT\"]]",
+      "[[\"If only I knew the answer significa Se ao menos eu soubesse a resposta. If only é como I wish, mas mais forte.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 44.6,
+    "end": 53.75,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "only",
+        "start": 0.64,
+        "end": 1.0
+      },
+      {
+        "text": "I",
+        "start": 1.0,
+        "end": 1.22
+      },
+      {
+        "text": "knew",
+        "start": 1.22,
+        "end": 1.4
+      },
+      {
+        "text": "the",
+        "start": 1.4,
+        "end": 1.54
+      },
+      {
+        "text": "answer,",
+        "start": 1.54,
+        "end": 1.94
+      },
+      {
+        "text": "significa",
+        "start": 2.3,
+        "end": 2.72
+      },
+      {
+        "text": "se",
+        "start": 2.72,
+        "end": 3.52
+      },
+      {
+        "text": "ao",
+        "start": 3.52,
+        "end": 3.62
+      },
+      {
+        "text": "menos",
+        "start": 3.62,
+        "end": 3.92
+      },
+      {
+        "text": "eu",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "soubesse",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "a",
+        "start": 4.48,
+        "end": 4.54
+      },
+      {
+        "text": "resposta.",
+        "start": 4.54,
+        "end": 4.82
+      },
+      {
+        "text": "If",
+        "start": 5.72,
+        "end": 5.92
+      },
+      {
+        "text": "only",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "é",
+        "start": 6.32,
+        "end": 6.7
+      },
+      {
+        "text": "como",
+        "start": 6.7,
+        "end": 6.96
+      },
+      {
+        "text": "I",
+        "start": 6.96,
+        "end": 7.32
+      },
+      {
+        "text": "wish,",
+        "start": 7.32,
+        "end": 7.66
+      },
+      {
+        "text": "mais",
+        "start": 7.94,
+        "end": 8.18
+      },
+      {
+        "text": "mais",
+        "start": 8.18,
+        "end": 8.34
+      },
+      {
+        "text": "forte.",
+        "start": 8.34,
+        "end": 8.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02092",
+    "text": "I'd rather stay home significa Eu prefiro ficar em casa. I'd rather é I would rather. O verbo vem sem to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'd rather stay home significa Eu prefiro ficar em casa. I'd rather é I would rather. O verbo vem sem to.\",\"pt-PT\"]]",
+      "[[\"I'd rather stay home significa Eu prefiro ficar em casa. I'd rather é I would rather. O verbo vem sem to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 53.75,
+    "end": 62.81,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.55,
+        "end": 0.81
+      },
+      {
+        "text": "rather",
+        "start": 0.81,
+        "end": 1.01
+      },
+      {
+        "text": "stay",
+        "start": 1.01,
+        "end": 1.27
+      },
+      {
+        "text": "home.",
+        "start": 1.27,
+        "end": 1.63
+      },
+      {
+        "text": "Significa",
+        "start": 1.63,
+        "end": 2.73
+      },
+      {
+        "text": "eu",
+        "start": 2.73,
+        "end": 3.23
+      },
+      {
+        "text": "prefiro",
+        "start": 3.23,
+        "end": 3.57
+      },
+      {
+        "text": "ficar",
+        "start": 3.57,
+        "end": 3.77
+      },
+      {
+        "text": "em",
+        "start": 3.77,
+        "end": 3.91
+      },
+      {
+        "text": "casa,",
+        "start": 3.91,
+        "end": 4.17
+      },
+      {
+        "text": "I'd",
+        "start": 4.67,
+        "end": 5.17
+      },
+      {
+        "text": "rather",
+        "start": 5.17,
+        "end": 5.39
+      },
+      {
+        "text": "é",
+        "start": 5.39,
+        "end": 5.71
+      },
+      {
+        "text": "I",
+        "start": 5.71,
+        "end": 6.23
+      },
+      {
+        "text": "would",
+        "start": 6.23,
+        "end": 6.53
+      },
+      {
+        "text": "rather,",
+        "start": 6.53,
+        "end": 6.93
+      },
+      {
+        "text": "o",
+        "start": 7.43,
+        "end": 7.59
+      },
+      {
+        "text": "verbo",
+        "start": 7.59,
+        "end": 7.91
+      },
+      {
+        "text": "vem",
+        "start": 7.91,
+        "end": 8.13
+      },
+      {
+        "text": "sem",
+        "start": 8.13,
+        "end": 8.37
+      },
+      {
+        "text": "2,",
+        "start": 8.37,
+        "end": 8.71
+      }
+    ],
+    "ratio": 0.9524
+  },
+  {
+    "id": "sulafat-c8-c16-02094",
+    "text": "It's time we left significa Está na hora de irmos embora. It's time mais passado: já devíamos ter saído.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It's time we left significa Está na hora de irmos embora. It's time mais passado: já devíamos ter saído.\",\"pt-PT\"]]",
+      "[[\"It's time we left significa Está na hora de irmos embora. It's time mais passado: já devíamos ter saído.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 62.81,
+    "end": 71.23,
+    "words": [
+      {
+        "text": "it's",
+        "start": 0.35,
+        "end": 0.65
+      },
+      {
+        "text": "time",
+        "start": 0.65,
+        "end": 0.85
+      },
+      {
+        "text": "we",
+        "start": 0.85,
+        "end": 1.03
+      },
+      {
+        "text": "left,",
+        "start": 1.03,
+        "end": 1.41
+      },
+      {
+        "text": "significa",
+        "start": 1.83,
+        "end": 2.23
+      },
+      {
+        "text": "está",
+        "start": 2.23,
+        "end": 3.13
+      },
+      {
+        "text": "na",
+        "start": 3.13,
+        "end": 3.29
+      },
+      {
+        "text": "hora",
+        "start": 3.29,
+        "end": 3.45
+      },
+      {
+        "text": "de",
+        "start": 3.45,
+        "end": 3.59
+      },
+      {
+        "text": "irmos",
+        "start": 3.59,
+        "end": 3.79
+      },
+      {
+        "text": "embora,",
+        "start": 3.79,
+        "end": 4.09
+      },
+      {
+        "text": "it's",
+        "start": 4.73,
+        "end": 5.09
+      },
+      {
+        "text": "time,",
+        "start": 5.09,
+        "end": 5.39
+      },
+      {
+        "text": "mais",
+        "start": 5.55,
+        "end": 5.83
+      },
+      {
+        "text": "passado,",
+        "start": 5.83,
+        "end": 6.29
+      },
+      {
+        "text": "já",
+        "start": 6.77,
+        "end": 6.89
+      },
+      {
+        "text": "devíamos",
+        "start": 6.89,
+        "end": 7.31
+      },
+      {
+        "text": "ter",
+        "start": 7.31,
+        "end": 7.55
+      },
+      {
+        "text": "saído,",
+        "start": 7.55,
+        "end": 7.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02096",
+    "text": "Quem me dera falar bem inglês",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quem me dera falar bem inglês\",\"pt-PT\"]]",
+      "[[\"Quem me dera falar bem inglês\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 71.23,
+    "end": 73.84,
+    "words": [
+      {
+        "text": "quem",
+        "start": 0.49,
+        "end": 0.65
+      },
+      {
+        "text": "me",
+        "start": 0.65,
+        "end": 0.87
+      },
+      {
+        "text": "dera",
+        "start": 0.87,
+        "end": 1.11
+      },
+      {
+        "text": "falar",
+        "start": 1.11,
+        "end": 1.29
+      },
+      {
+        "text": "bem",
+        "start": 1.29,
+        "end": 1.73
+      },
+      {
+        "text": "em",
+        "start": 1.73,
+        "end": 1.91
+      },
+      {
+        "text": "inglês,",
+        "start": 1.91,
+        "end": 2.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02098",
+    "text": "Eu prefiro ir de autocarro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu prefiro ir de autocarro\",\"pt-PT\"]]",
+      "[[\"Eu prefiro ir de autocarro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 73.84,
+    "end": 75.6,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.28,
+        "end": 0.42
+      },
+      {
+        "text": "prefiro",
+        "start": 0.42,
+        "end": 0.76
+      },
+      {
+        "text": "ir",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "text": "de",
+        "start": 0.88,
+        "end": 0.98
+      },
+      {
+        "text": "autocarro,",
+        "start": 0.98,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02099",
+    "text": "Quem me dera ter um carro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quem me dera ter um carro\",\"pt-PT\"]]",
+      "[[\"Quem me dera ter um carro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 75.6,
+    "end": 77.6,
+    "words": [
+      {
+        "text": "quem",
+        "start": 0.28,
+        "end": 0.54
+      },
+      {
+        "text": "me",
+        "start": 0.54,
+        "end": 0.72
+      },
+      {
+        "text": "dera",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "ter",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "um",
+        "start": 1.2,
+        "end": 1.32
+      },
+      {
+        "text": "carro,",
+        "start": 1.32,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02100",
+    "text": "Se ao menos eu soubesse a resposta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se ao menos eu soubesse a resposta\",\"pt-PT\"]]",
+      "[[\"Se ao menos eu soubesse a resposta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 77.6,
+    "end": 80.06,
+    "words": [
+      {
+        "text": "se",
+        "start": 0.36,
+        "end": 0.58
+      },
+      {
+        "text": "ao",
+        "start": 0.58,
+        "end": 0.68
+      },
+      {
+        "text": "menos",
+        "start": 0.68,
+        "end": 0.98
+      },
+      {
+        "text": "eu",
+        "start": 0.98,
+        "end": 1.18
+      },
+      {
+        "text": "soubesse",
+        "start": 1.18,
+        "end": 1.56
+      },
+      {
+        "text": "a",
+        "start": 1.56,
+        "end": 1.64
+      },
+      {
+        "text": "resposta,",
+        "start": 1.64,
+        "end": 2.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02101",
+    "text": "Eu prefiro ficar em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu prefiro ficar em casa\",\"pt-PT\"]]",
+      "[[\"Eu prefiro ficar em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 80.06,
+    "end": 81.84,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.36,
+        "end": 0.56
+      },
+      {
+        "text": "prefiro",
+        "start": 0.56,
+        "end": 0.84
+      },
+      {
+        "text": "ficar",
+        "start": 0.84,
+        "end": 1.06
+      },
+      {
+        "text": "em",
+        "start": 1.06,
+        "end": 1.22
+      },
+      {
+        "text": "casa,",
+        "start": 1.22,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02102",
+    "text": "Está na hora de irmos embora",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Está na hora de irmos embora\",\"pt-PT\"]]",
+      "[[\"Está na hora de irmos embora\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "23",
+    "start": 81.84,
+    "end": 83.42,
+    "words": [
+      {
+        "text": "está",
+        "start": 0.3,
+        "end": 0.62
+      },
+      {
+        "text": "na",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "text": "hora",
+        "start": 0.76,
+        "end": 0.92
+      },
+      {
+        "text": "de",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "irmos",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "text": "embora.",
+        "start": 1.26,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02103",
+    "text": "Tema 3. Discurso indireto: o tempo recua. Quando contas o que alguém disse, o verbo recua um passo: is passa a was, will passa a would, can passa a could. Said usa-se sozinho. Told pede sempre a pessoa: told me.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 3. Discurso indireto: o tempo recua. Quando contas o que alguém disse, o verbo recua um passo: is passa a was, will passa a would, can passa a could. Said usa-se sozinho. Told pede sempre a pessoa: told me.\",\"pt-PT\"]]",
+      "[[\"Tema 3. Discurso indireto: o tempo recua. Quando contas o que alguém disse, o verbo recua um passo: is passa a was, will passa a would, can passa a could. Said usa-se sozinho. Told pede sempre a pessoa: told me.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 83.42,
+    "end": 103.27,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 0.96
+      },
+      {
+        "text": "3.",
+        "start": 0.96,
+        "end": 1.26
+      },
+      {
+        "text": "Discurso",
+        "start": 1.62,
+        "end": 2.26
+      },
+      {
+        "text": "indireto.",
+        "start": 2.26,
+        "end": 2.8
+      },
+      {
+        "text": "O",
+        "start": 3.16,
+        "end": 3.4
+      },
+      {
+        "text": "tempo",
+        "start": 3.4,
+        "end": 3.58
+      },
+      {
+        "text": "recua.",
+        "start": 3.58,
+        "end": 4.04
+      },
+      {
+        "text": "Quando",
+        "start": 4.72,
+        "end": 5.1
+      },
+      {
+        "text": "contas",
+        "start": 5.1,
+        "end": 5.52
+      },
+      {
+        "text": "o",
+        "start": 5.52,
+        "end": 5.62
+      },
+      {
+        "text": "que",
+        "start": 5.62,
+        "end": 5.66
+      },
+      {
+        "text": "alguém",
+        "start": 5.66,
+        "end": 5.86
+      },
+      {
+        "text": "disse,",
+        "start": 5.86,
+        "end": 6.26
+      },
+      {
+        "text": "o",
+        "start": 6.58,
+        "end": 6.76
+      },
+      {
+        "text": "verbo",
+        "start": 6.76,
+        "end": 7.0
+      },
+      {
+        "text": "recua",
+        "start": 7.0,
+        "end": 7.38
+      },
+      {
+        "text": "um",
+        "start": 7.38,
+        "end": 7.52
+      },
+      {
+        "text": "passo.",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "Is,",
+        "start": 8.86,
+        "end": 8.86
+      },
+      {
+        "text": "passa",
+        "start": 9.1,
+        "end": 9.46
+      },
+      {
+        "text": "a",
+        "start": 9.46,
+        "end": 9.7
+      },
+      {
+        "text": "was,",
+        "start": 9.7,
+        "end": 9.92
+      },
+      {
+        "text": "will,",
+        "start": 10.42,
+        "end": 10.84
+      },
+      {
+        "text": "passa",
+        "start": 11.2,
+        "end": 11.38
+      },
+      {
+        "text": "a",
+        "start": 11.38,
+        "end": 11.6
+      },
+      {
+        "text": "would,",
+        "start": 11.6,
+        "end": 11.86
+      },
+      {
+        "text": "can,",
+        "start": 12.46,
+        "end": 12.6
+      },
+      {
+        "text": "passa",
+        "start": 13.0,
+        "end": 13.22
+      },
+      {
+        "text": "a",
+        "start": 13.22,
+        "end": 13.38
+      },
+      {
+        "text": "could.",
+        "start": 13.38,
+        "end": 13.68
+      },
+      {
+        "text": "Said",
+        "start": 14.44,
+        "end": 14.84
+      },
+      {
+        "text": "usa",
+        "start": 14.84,
+        "end": 15.4
+      },
+      {
+        "text": "-se",
+        "start": 15.4,
+        "end": 15.58
+      },
+      {
+        "text": "sozinho.",
+        "start": 15.58,
+        "end": 16.04
+      },
+      {
+        "text": "Told",
+        "start": 16.58,
+        "end": 16.98
+      },
+      {
+        "text": "pede",
+        "start": 16.98,
+        "end": 17.62
+      },
+      {
+        "text": "sempre",
+        "start": 17.62,
+        "end": 17.86
+      },
+      {
+        "text": "a",
+        "start": 17.86,
+        "end": 18.06
+      },
+      {
+        "text": "pessoa.",
+        "start": 18.06,
+        "end": 18.34
+      },
+      {
+        "text": "Told",
+        "start": 18.96,
+        "end": 19.12
+      },
+      {
+        "text": "me.",
+        "start": 19.12,
+        "end": 19.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02105",
+    "text": "She said that she was tired significa Ela disse que estava cansada. Ela disse: I am tired. Is passa a was.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She said that she was tired significa Ela disse que estava cansada. Ela disse: I am tired. Is passa a was.\",\"pt-PT\"]]",
+      "[[\"She said that she was tired significa Ela disse que estava cansada. Ela disse: I am tired. Is passa a was.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 103.27,
+    "end": 110.0,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.45,
+        "end": 0.59
+      },
+      {
+        "text": "said",
+        "start": 0.59,
+        "end": 0.87
+      },
+      {
+        "text": "that",
+        "start": 0.87,
+        "end": 1.07
+      },
+      {
+        "text": "she",
+        "start": 1.07,
+        "end": 1.19
+      },
+      {
+        "text": "was",
+        "start": 1.19,
+        "end": 1.31
+      },
+      {
+        "text": "tired.",
+        "start": 1.31,
+        "end": 1.71
+      },
+      {
+        "text": "Significa,",
+        "start": 2.15,
+        "end": 2.73
+      },
+      {
+        "text": "ela",
+        "start": 3.17,
+        "end": 3.29
+      },
+      {
+        "text": "disse",
+        "start": 3.29,
+        "end": 3.51
+      },
+      {
+        "text": "que",
+        "start": 3.51,
+        "end": 3.69
+      },
+      {
+        "text": "estava",
+        "start": 3.69,
+        "end": 3.93
+      },
+      {
+        "text": "cansada.",
+        "start": 3.93,
+        "end": 4.51
+      }
+    ],
+    "ratio": 0.5714
+  },
+  {
+    "id": "sulafat-c8-c16-02107",
+    "text": "He said that he would call significa Ele disse que ia ligar. Ele disse: I will call. Will passa a would.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He said that he would call significa Ele disse que ia ligar. Ele disse: I will call. Will passa a would.\",\"pt-PT\"]]",
+      "[[\"He said that he would call significa Ele disse que ia ligar. Ele disse: I will call. Will passa a would.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 110.0,
+    "end": 120.59,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 2.22,
+        "end": 2.82
+      },
+      {
+        "text": "disse",
+        "start": 2.82,
+        "end": 3.12
+      },
+      {
+        "text": "que",
+        "start": 3.12,
+        "end": 5.98
+      },
+      {
+        "text": "ia",
+        "start": 5.98,
+        "end": 6.12
+      },
+      {
+        "text": "ligar.",
+        "start": 6.12,
+        "end": 6.42
+      },
+      {
+        "text": "Ele",
+        "start": 7.14,
+        "end": 7.18
+      },
+      {
+        "text": "disse,",
+        "start": 7.18,
+        "end": 7.44
+      },
+      {
+        "text": "I",
+        "start": 7.74,
+        "end": 7.84
+      },
+      {
+        "text": "will",
+        "start": 7.84,
+        "end": 8.02
+      },
+      {
+        "text": "call.",
+        "start": 8.02,
+        "end": 8.32
+      },
+      {
+        "text": "Will",
+        "start": 8.86,
+        "end": 9.24
+      },
+      {
+        "text": "passa",
+        "start": 9.24,
+        "end": 9.66
+      },
+      {
+        "text": "a",
+        "start": 9.66,
+        "end": 9.96
+      },
+      {
+        "text": "wood.",
+        "start": 9.96,
+        "end": 10.2
+      }
+    ],
+    "ratio": 0.6667
+  },
+  {
+    "id": "sulafat-c8-c16-02109",
+    "text": "She said that she could come significa Ela disse que podia vir. Ela disse: I can come. Can passa a could.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She said that she could come significa Ela disse que podia vir. Ela disse: I can come. Can passa a could.\",\"pt-PT\"]]",
+      "[[\"She said that she could come significa Ela disse que podia vir. Ela disse: I can come. Can passa a could.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 120.59,
+    "end": 129.33,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.39,
+        "end": 0.71
+      },
+      {
+        "text": "said",
+        "start": 0.71,
+        "end": 0.95
+      },
+      {
+        "text": "that",
+        "start": 0.95,
+        "end": 1.15
+      },
+      {
+        "text": "she",
+        "start": 1.15,
+        "end": 1.29
+      },
+      {
+        "text": "could",
+        "start": 1.29,
+        "end": 1.41
+      },
+      {
+        "text": "come.",
+        "start": 1.41,
+        "end": 1.83
+      },
+      {
+        "text": "Significa,",
+        "start": 2.41,
+        "end": 2.89
+      },
+      {
+        "text": "ela",
+        "start": 3.23,
+        "end": 3.47
+      },
+      {
+        "text": "disse",
+        "start": 3.47,
+        "end": 3.71
+      },
+      {
+        "text": "que",
+        "start": 3.71,
+        "end": 3.83
+      },
+      {
+        "text": "podia",
+        "start": 3.83,
+        "end": 4.09
+      },
+      {
+        "text": "vir.",
+        "start": 4.09,
+        "end": 4.39
+      },
+      {
+        "text": "Ela",
+        "start": 4.87,
+        "end": 5.27
+      },
+      {
+        "text": "disse,",
+        "start": 5.27,
+        "end": 5.47
+      },
+      {
+        "text": "I",
+        "start": 5.71,
+        "end": 5.85
+      },
+      {
+        "text": "can",
+        "start": 5.85,
+        "end": 6.05
+      },
+      {
+        "text": "come.",
+        "start": 6.05,
+        "end": 6.35
+      },
+      {
+        "text": "Can",
+        "start": 6.99,
+        "end": 7.29
+      },
+      {
+        "text": "passa",
+        "start": 7.29,
+        "end": 7.85
+      },
+      {
+        "text": "a",
+        "start": 7.85,
+        "end": 8.07
+      },
+      {
+        "text": "could.",
+        "start": 8.07,
+        "end": 8.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02111",
+    "text": "She told me that she was busy significa Ela disse-me que estava ocupada. Told pede a pessoa: told me. Nunca said me.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She told me that she was busy significa Ela disse-me que estava ocupada. Told pede a pessoa: told me. Nunca said me.\",\"pt-PT\"]]",
+      "[[\"She told me that she was busy significa Ela disse-me que estava ocupada. Told pede a pessoa: told me. Nunca said me.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 129.33,
+    "end": 139.56,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.41,
+        "end": 0.69
+      },
+      {
+        "text": "told",
+        "start": 0.69,
+        "end": 0.99
+      },
+      {
+        "text": "me",
+        "start": 0.99,
+        "end": 1.23
+      },
+      {
+        "text": "that",
+        "start": 1.23,
+        "end": 1.41
+      },
+      {
+        "text": "she",
+        "start": 1.41,
+        "end": 1.57
+      },
+      {
+        "text": "was",
+        "start": 1.57,
+        "end": 1.69
+      },
+      {
+        "text": "busy.",
+        "start": 1.69,
+        "end": 1.97
+      },
+      {
+        "text": "Significa,",
+        "start": 2.61,
+        "end": 3.19
+      },
+      {
+        "text": "ela",
+        "start": 3.37,
+        "end": 3.67
+      },
+      {
+        "text": "disse",
+        "start": 3.67,
+        "end": 3.97
+      },
+      {
+        "text": "-me",
+        "start": 3.97,
+        "end": 4.17
+      },
+      {
+        "text": "que",
+        "start": 4.17,
+        "end": 4.27
+      },
+      {
+        "text": "estava",
+        "start": 4.27,
+        "end": 4.49
+      },
+      {
+        "text": "ocupada.",
+        "start": 4.49,
+        "end": 4.99
+      },
+      {
+        "text": "told",
+        "start": 4.99,
+        "end": 5.91
+      },
+      {
+        "text": "pede",
+        "start": 5.91,
+        "end": 6.47
+      },
+      {
+        "text": "a",
+        "start": 6.47,
+        "end": 6.57
+      },
+      {
+        "text": "pessoa",
+        "start": 6.57,
+        "end": 6.89
+      },
+      {
+        "text": "told",
+        "start": 6.89,
+        "end": 7.61
+      },
+      {
+        "text": "me",
+        "start": 7.61,
+        "end": 7.95
+      },
+      {
+        "text": "nunca",
+        "start": 7.95,
+        "end": 9.03
+      },
+      {
+        "text": "said",
+        "start": 9.03,
+        "end": 9.63
+      },
+      {
+        "text": "me",
+        "start": 9.63,
+        "end": 10.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02113",
+    "text": "Ele disse que estava em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele disse que estava em casa\",\"pt-PT\"]]",
+      "[[\"Ele disse que estava em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 139.56,
+    "end": 142.36,
+    "words": [
+      {
+        "text": "ele",
+        "start": 0.0,
+        "end": 1.54
+      },
+      {
+        "text": "disse",
+        "start": 1.54,
+        "end": 1.86
+      },
+      {
+        "text": "que",
+        "start": 1.86,
+        "end": 2.06
+      },
+      {
+        "text": "estava",
+        "start": 2.06,
+        "end": 2.34
+      },
+      {
+        "text": "em",
+        "start": 2.34,
+        "end": 2.48
+      },
+      {
+        "text": "casa",
+        "start": 2.48,
+        "end": 2.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02115",
+    "text": "Ela disse-me que ia ajudar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse-me que ia ajudar\",\"pt-PT\"]]",
+      "[[\"Ela disse-me que ia ajudar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 142.36,
+    "end": 145.37,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.0,
+        "end": 1.52
+      },
+      {
+        "text": "disse",
+        "start": 1.52,
+        "end": 1.82
+      },
+      {
+        "text": "me",
+        "start": 1.82,
+        "end": 2.02
+      },
+      {
+        "text": "que",
+        "start": 2.02,
+        "end": 2.18
+      },
+      {
+        "text": "ia",
+        "start": 2.18,
+        "end": 2.34
+      },
+      {
+        "text": "ajudar",
+        "start": 2.34,
+        "end": 2.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02116",
+    "text": "Ela disse que estava cansada",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse que estava cansada\",\"pt-PT\"]]",
+      "[[\"Ela disse que estava cansada\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 145.37,
+    "end": 147.86,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.37,
+        "end": 1.05
+      },
+      {
+        "text": "disse",
+        "start": 1.05,
+        "end": 1.41
+      },
+      {
+        "text": "que",
+        "start": 1.41,
+        "end": 1.63
+      },
+      {
+        "text": "estava",
+        "start": 1.63,
+        "end": 1.89
+      },
+      {
+        "text": "cansada",
+        "start": 1.89,
+        "end": 2.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02117",
+    "text": "Ele disse que ia ligar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele disse que ia ligar\",\"pt-PT\"]]",
+      "[[\"Ele disse que ia ligar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 147.86,
+    "end": 150.36,
+    "words": [
+      {
+        "text": "ele",
+        "start": 0.0,
+        "end": 1.3
+      },
+      {
+        "text": "disse",
+        "start": 1.3,
+        "end": 1.64
+      },
+      {
+        "text": "que",
+        "start": 1.64,
+        "end": 1.88
+      },
+      {
+        "text": "ia",
+        "start": 1.88,
+        "end": 2.04
+      },
+      {
+        "text": "ligar",
+        "start": 2.04,
+        "end": 2.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02118",
+    "text": "Ela disse que podia vir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse que podia vir\",\"pt-PT\"]]",
+      "[[\"Ela disse que podia vir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 150.36,
+    "end": 152.82,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "text": "disse",
+        "start": 1.2,
+        "end": 1.54
+      },
+      {
+        "text": "que",
+        "start": 1.54,
+        "end": 1.76
+      },
+      {
+        "text": "podia",
+        "start": 1.76,
+        "end": 2.1
+      },
+      {
+        "text": "vir",
+        "start": 2.1,
+        "end": 2.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02119",
+    "text": "Ela disse-me que estava ocupada",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse-me que estava ocupada\",\"pt-PT\"]]",
+      "[[\"Ela disse-me que estava ocupada\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "23",
+    "start": 152.82,
+    "end": 155.58,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.0,
+        "end": 1.24
+      },
+      {
+        "text": "disse",
+        "start": 1.24,
+        "end": 1.54
+      },
+      {
+        "text": "me",
+        "start": 1.54,
+        "end": 1.72
+      },
+      {
+        "text": "que",
+        "start": 1.72,
+        "end": 1.86
+      },
+      {
+        "text": "estava",
+        "start": 1.86,
+        "end": 2.12
+      },
+      {
+        "text": "ocupada",
+        "start": 2.12,
+        "end": 2.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02120",
+    "text": "Tema 4. Discurso indireto: tempo e lugar. Quando contas mais tarde o que alguém disse, as palavras de tempo e lugar também mudam, porque já não estás no mesmo dia nem no mesmo sítio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 4. Discurso indireto: tempo e lugar. Quando contas mais tarde o que alguém disse, as palavras de tempo e lugar também mudam, porque já não estás no mesmo dia nem no mesmo sítio.\",\"pt-PT\"]]",
+      "[[\"Tema 4. Discurso indireto: tempo e lugar. Quando contas mais tarde o que alguém disse, as palavras de tempo e lugar também mudam, porque já não estás no mesmo dia nem no mesmo sítio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 155.58,
+    "end": 169.23,
+    "words": [
+      {
+        "text": "tema",
+        "start": 0.0,
+        "end": 1.16
+      },
+      {
+        "text": "4",
+        "start": 1.16,
+        "end": 1.62
+      },
+      {
+        "text": "discurso",
+        "start": 1.62,
+        "end": 2.44
+      },
+      {
+        "text": "indireto",
+        "start": 2.44,
+        "end": 3.08
+      },
+      {
+        "text": "tempo",
+        "start": 3.08,
+        "end": 3.64
+      },
+      {
+        "text": "e",
+        "start": 3.64,
+        "end": 3.96
+      },
+      {
+        "text": "lugar",
+        "start": 3.96,
+        "end": 4.22
+      },
+      {
+        "text": "quando",
+        "start": 4.22,
+        "end": 5.46
+      },
+      {
+        "text": "contas",
+        "start": 5.46,
+        "end": 5.82
+      },
+      {
+        "text": "mais",
+        "start": 5.82,
+        "end": 6.02
+      },
+      {
+        "text": "tarde",
+        "start": 6.02,
+        "end": 6.36
+      },
+      {
+        "text": "o",
+        "start": 6.36,
+        "end": 6.6
+      },
+      {
+        "text": "que",
+        "start": 6.6,
+        "end": 6.68
+      },
+      {
+        "text": "alguém",
+        "start": 6.68,
+        "end": 6.9
+      },
+      {
+        "text": "disse,",
+        "start": 6.9,
+        "end": 7.24
+      },
+      {
+        "text": "as",
+        "start": 7.46,
+        "end": 7.86
+      },
+      {
+        "text": "palavras",
+        "start": 7.86,
+        "end": 8.12
+      },
+      {
+        "text": "de",
+        "start": 8.12,
+        "end": 8.38
+      },
+      {
+        "text": "tempo",
+        "start": 8.38,
+        "end": 8.68
+      },
+      {
+        "text": "e",
+        "start": 8.68,
+        "end": 8.88
+      },
+      {
+        "text": "lugar",
+        "start": 8.88,
+        "end": 9.18
+      },
+      {
+        "text": "também",
+        "start": 9.18,
+        "end": 9.6
+      },
+      {
+        "text": "mudam,",
+        "start": 9.6,
+        "end": 10.0
+      },
+      {
+        "text": "porque",
+        "start": 10.24,
+        "end": 10.7
+      },
+      {
+        "text": "já",
+        "start": 10.7,
+        "end": 10.88
+      },
+      {
+        "text": "não",
+        "start": 10.88,
+        "end": 11.0
+      },
+      {
+        "text": "estás",
+        "start": 11.0,
+        "end": 11.28
+      },
+      {
+        "text": "no",
+        "start": 11.28,
+        "end": 11.52
+      },
+      {
+        "text": "mesmo",
+        "start": 11.52,
+        "end": 11.72
+      },
+      {
+        "text": "dia",
+        "start": 11.72,
+        "end": 12.06
+      },
+      {
+        "text": "nem",
+        "start": 12.06,
+        "end": 12.52
+      },
+      {
+        "text": "no",
+        "start": 12.52,
+        "end": 12.62
+      },
+      {
+        "text": "mesmo",
+        "start": 12.62,
+        "end": 12.82
+      },
+      {
+        "text": "sítio.",
+        "start": 12.82,
+        "end": 13.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02122",
+    "text": "She said she was there significa Ela disse que estava lá. Ela disse: I am here. Here passa a there.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She said she was there significa Ela disse que estava lá. Ela disse: I am here. Here passa a there.\",\"pt-PT\"]]",
+      "[[\"She said she was there significa Ela disse que estava lá. Ela disse: I am here. Here passa a there.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 169.23,
+    "end": 178.79,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.43,
+        "end": 0.71
+      },
+      {
+        "text": "said",
+        "start": 0.71,
+        "end": 0.95
+      },
+      {
+        "text": "she",
+        "start": 0.95,
+        "end": 1.15
+      },
+      {
+        "text": "was",
+        "start": 1.15,
+        "end": 1.31
+      },
+      {
+        "text": "there",
+        "start": 1.31,
+        "end": 1.61
+      },
+      {
+        "text": "significa,",
+        "start": 1.61,
+        "end": 2.17
+      },
+      {
+        "text": "ela",
+        "start": 2.85,
+        "end": 3.19
+      },
+      {
+        "text": "disse",
+        "start": 3.19,
+        "end": 3.55
+      },
+      {
+        "text": "que",
+        "start": 3.55,
+        "end": 3.83
+      },
+      {
+        "text": "estava",
+        "start": 3.83,
+        "end": 4.17
+      },
+      {
+        "text": "lá.",
+        "start": 4.17,
+        "end": 4.47
+      },
+      {
+        "text": "Ela",
+        "start": 5.15,
+        "end": 5.47
+      },
+      {
+        "text": "disse,",
+        "start": 5.47,
+        "end": 5.81
+      },
+      {
+        "text": "I",
+        "start": 6.39,
+        "end": 6.57
+      },
+      {
+        "text": "am",
+        "start": 6.57,
+        "end": 6.71
+      },
+      {
+        "text": "here,",
+        "start": 6.71,
+        "end": 7.09
+      },
+      {
+        "text": "here",
+        "start": 7.73,
+        "end": 8.05
+      },
+      {
+        "text": "passa",
+        "start": 8.05,
+        "end": 8.57
+      },
+      {
+        "text": "a",
+        "start": 8.57,
+        "end": 8.89
+      },
+      {
+        "text": "there.",
+        "start": 8.89,
+        "end": 9.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02124",
+    "text": "He said he was busy then significa Ele disse que estava ocupado naquele momento. Ele disse: I am busy now. Now passa a then.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He said he was busy then significa Ele disse que estava ocupado naquele momento. Ele disse: I am busy now. Now passa a then.\",\"pt-PT\"]]",
+      "[[\"He said he was busy then significa Ele disse que estava ocupado naquele momento. Ele disse: I am busy now. Now passa a then.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 178.79,
+    "end": 189.64,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.45,
+        "end": 0.61
+      },
+      {
+        "text": "said",
+        "start": 0.61,
+        "end": 0.83
+      },
+      {
+        "text": "he",
+        "start": 0.83,
+        "end": 1.01
+      },
+      {
+        "text": "was",
+        "start": 1.01,
+        "end": 1.17
+      },
+      {
+        "text": "busy",
+        "start": 1.17,
+        "end": 1.45
+      },
+      {
+        "text": "then,",
+        "start": 1.45,
+        "end": 1.79
+      },
+      {
+        "text": "significa,",
+        "start": 2.19,
+        "end": 2.59
+      },
+      {
+        "text": "ele",
+        "start": 3.25,
+        "end": 3.49
+      },
+      {
+        "text": "disse",
+        "start": 3.49,
+        "end": 3.83
+      },
+      {
+        "text": "que",
+        "start": 3.83,
+        "end": 4.05
+      },
+      {
+        "text": "estava",
+        "start": 4.05,
+        "end": 4.31
+      },
+      {
+        "text": "ocupado",
+        "start": 4.31,
+        "end": 4.81
+      },
+      {
+        "text": "naquele",
+        "start": 4.81,
+        "end": 5.29
+      },
+      {
+        "text": "momento.",
+        "start": 5.29,
+        "end": 5.71
+      },
+      {
+        "text": "Ele",
+        "start": 6.47,
+        "end": 6.79
+      },
+      {
+        "text": "disse,",
+        "start": 6.79,
+        "end": 7.17
+      },
+      {
+        "text": "I",
+        "start": 7.67,
+        "end": 7.87
+      },
+      {
+        "text": "am",
+        "start": 7.87,
+        "end": 7.97
+      },
+      {
+        "text": "busy",
+        "start": 7.97,
+        "end": 8.19
+      },
+      {
+        "text": "now,",
+        "start": 8.19,
+        "end": 8.53
+      },
+      {
+        "text": "now",
+        "start": 9.33,
+        "end": 9.73
+      },
+      {
+        "text": "passa",
+        "start": 9.73,
+        "end": 10.35
+      },
+      {
+        "text": "a",
+        "start": 10.35,
+        "end": 10.67
+      },
+      {
+        "text": "then.",
+        "start": 10.67,
+        "end": 10.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02126",
+    "text": "She said she was working that day significa Ela disse que estava a trabalhar naquele dia. Ela disse: I am working today. Today passa a that day.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She said she was working that day significa Ela disse que estava a trabalhar naquele dia. Ela disse: I am working today. Today passa a that day.\",\"pt-PT\"]]",
+      "[[\"She said she was working that day significa Ela disse que estava a trabalhar naquele dia. Ela disse: I am working today. Today passa a that day.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 189.64,
+    "end": 201.42,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.0,
+        "end": 1.08
+      },
+      {
+        "text": "said",
+        "start": 1.08,
+        "end": 1.3
+      },
+      {
+        "text": "she",
+        "start": 1.3,
+        "end": 1.5
+      },
+      {
+        "text": "was",
+        "start": 1.5,
+        "end": 1.64
+      },
+      {
+        "text": "working",
+        "start": 1.64,
+        "end": 1.94
+      },
+      {
+        "text": "that",
+        "start": 1.94,
+        "end": 2.16
+      },
+      {
+        "text": "day.",
+        "start": 2.16,
+        "end": 2.5
+      },
+      {
+        "text": "Significa",
+        "start": 3.02,
+        "end": 3.62
+      },
+      {
+        "text": "ela",
+        "start": 3.62,
+        "end": 4.22
+      },
+      {
+        "text": "disse",
+        "start": 4.22,
+        "end": 4.46
+      },
+      {
+        "text": "que",
+        "start": 4.46,
+        "end": 4.66
+      },
+      {
+        "text": "estava",
+        "start": 4.66,
+        "end": 4.88
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 4.98
+      },
+      {
+        "text": "trabalhar",
+        "start": 4.98,
+        "end": 5.28
+      },
+      {
+        "text": "naquele",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "dia.",
+        "start": 5.76,
+        "end": 6.1
+      },
+      {
+        "text": "Ela",
+        "start": 6.78,
+        "end": 7.1
+      },
+      {
+        "text": "disse",
+        "start": 7.1,
+        "end": 7.4
+      },
+      {
+        "text": "I",
+        "start": 7.4,
+        "end": 8.18
+      },
+      {
+        "text": "am",
+        "start": 8.18,
+        "end": 8.34
+      },
+      {
+        "text": "working",
+        "start": 8.34,
+        "end": 8.58
+      },
+      {
+        "text": "today.",
+        "start": 8.58,
+        "end": 8.94
+      },
+      {
+        "text": "Today",
+        "start": 9.66,
+        "end": 9.96
+      },
+      {
+        "text": "passa",
+        "start": 9.96,
+        "end": 10.42
+      },
+      {
+        "text": "a",
+        "start": 10.42,
+        "end": 10.82
+      },
+      {
+        "text": "that",
+        "start": 10.82,
+        "end": 11.02
+      },
+      {
+        "text": "day.",
+        "start": 11.02,
+        "end": 11.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02128",
+    "text": "He said he would come the next day significa Ele disse que vinha no dia seguinte. Ele disse: I will come tomorrow. Tomorrow passa a the next day.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He said he would come the next day significa Ele disse que vinha no dia seguinte. Ele disse: I will come tomorrow. Tomorrow passa a the next day.\",\"pt-PT\"]]",
+      "[[\"He said he would come the next day significa Ele disse que vinha no dia seguinte. Ele disse: I will come tomorrow. Tomorrow passa a the next day.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 201.42,
+    "end": 212.96,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "text": "said",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "text": "he",
+        "start": 0.82,
+        "end": 0.96
+      },
+      {
+        "text": "would",
+        "start": 0.96,
+        "end": 1.06
+      },
+      {
+        "text": "come",
+        "start": 1.06,
+        "end": 1.32
+      },
+      {
+        "text": "the",
+        "start": 1.32,
+        "end": 1.52
+      },
+      {
+        "text": "next",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "day.",
+        "start": 1.76,
+        "end": 2.1
+      },
+      {
+        "text": "Significa",
+        "start": 2.68,
+        "end": 3.28
+      },
+      {
+        "text": "ele",
+        "start": 3.28,
+        "end": 3.9
+      },
+      {
+        "text": "disse",
+        "start": 3.9,
+        "end": 4.2
+      },
+      {
+        "text": "que",
+        "start": 4.2,
+        "end": 4.38
+      },
+      {
+        "text": "vinha",
+        "start": 4.38,
+        "end": 4.6
+      },
+      {
+        "text": "no",
+        "start": 4.6,
+        "end": 4.78
+      },
+      {
+        "text": "dia",
+        "start": 4.78,
+        "end": 5.0
+      },
+      {
+        "text": "seguinte.",
+        "start": 5.0,
+        "end": 5.3
+      },
+      {
+        "text": "Ele",
+        "start": 6.0,
+        "end": 6.52
+      },
+      {
+        "text": "disse",
+        "start": 6.52,
+        "end": 6.88
+      },
+      {
+        "text": "I",
+        "start": 6.88,
+        "end": 7.6
+      },
+      {
+        "text": "will",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "come",
+        "start": 7.76,
+        "end": 7.96
+      },
+      {
+        "text": "tomorrow.",
+        "start": 7.96,
+        "end": 8.42
+      },
+      {
+        "text": "Tomorrow",
+        "start": 9.08,
+        "end": 9.56
+      },
+      {
+        "text": "passa",
+        "start": 9.56,
+        "end": 10.08
+      },
+      {
+        "text": "a",
+        "start": 10.08,
+        "end": 10.5
+      },
+      {
+        "text": "the",
+        "start": 10.5,
+        "end": 10.64
+      },
+      {
+        "text": "next",
+        "start": 10.64,
+        "end": 10.86
+      },
+      {
+        "text": "day.",
+        "start": 10.86,
+        "end": 11.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02130",
+    "text": "She said she had arrived the day before significa Ela disse que tinha chegado no dia anterior. Ela disse: I arrived yesterday. Yesterday passa a the day before, e o passado recua para had mais particípio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She said she had arrived the day before significa Ela disse que tinha chegado no dia anterior. Ela disse: I arrived yesterday. Yesterday passa a the day before, e o passado recua para had mais particípio.\",\"pt-PT\"]]",
+      "[[\"She said she had arrived the day before significa Ela disse que tinha chegado no dia anterior. Ela disse: I arrived yesterday. Yesterday passa a the day before, e o passado recua para had mais particípio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 212.96,
+    "end": 229.19,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.36,
+        "end": 0.68
+      },
+      {
+        "text": "said",
+        "start": 0.68,
+        "end": 0.92
+      },
+      {
+        "text": "she",
+        "start": 0.92,
+        "end": 1.12
+      },
+      {
+        "text": "had",
+        "start": 1.12,
+        "end": 1.26
+      },
+      {
+        "text": "arrived",
+        "start": 1.26,
+        "end": 1.5
+      },
+      {
+        "text": "the",
+        "start": 1.5,
+        "end": 1.72
+      },
+      {
+        "text": "day",
+        "start": 1.72,
+        "end": 1.86
+      },
+      {
+        "text": "before.",
+        "start": 1.86,
+        "end": 2.18
+      },
+      {
+        "text": "4.",
+        "start": 2.18,
+        "end": 2.34
+      },
+      {
+        "text": "Significa,",
+        "start": 2.98,
+        "end": 3.54
+      },
+      {
+        "text": "ela",
+        "start": 3.98,
+        "end": 4.28
+      },
+      {
+        "text": "disse",
+        "start": 4.28,
+        "end": 4.62
+      },
+      {
+        "text": "que",
+        "start": 4.62,
+        "end": 4.86
+      },
+      {
+        "text": "tinha",
+        "start": 4.86,
+        "end": 5.12
+      },
+      {
+        "text": "chegado",
+        "start": 5.12,
+        "end": 5.54
+      },
+      {
+        "text": "no",
+        "start": 5.54,
+        "end": 5.68
+      },
+      {
+        "text": "dia",
+        "start": 5.68,
+        "end": 5.9
+      },
+      {
+        "text": "anterior.",
+        "start": 5.9,
+        "end": 6.28
+      },
+      {
+        "text": "Ela",
+        "start": 7.1,
+        "end": 7.48
+      },
+      {
+        "text": "disse,",
+        "start": 7.48,
+        "end": 7.76
+      },
+      {
+        "text": "I",
+        "start": 8.38,
+        "end": 8.58
+      },
+      {
+        "text": "arrived",
+        "start": 8.58,
+        "end": 8.88
+      },
+      {
+        "text": "yesterday.",
+        "start": 8.88,
+        "end": 9.54
+      },
+      {
+        "text": "Yesterday,",
+        "start": 10.36,
+        "end": 10.82
+      },
+      {
+        "text": "passa,",
+        "start": 11.2,
+        "end": 11.46
+      },
+      {
+        "text": "a",
+        "start": 11.76,
+        "end": 11.78
+      },
+      {
+        "text": "the",
+        "start": 11.78,
+        "end": 11.88
+      },
+      {
+        "text": "day",
+        "start": 11.88,
+        "end": 12.08
+      },
+      {
+        "text": "before,",
+        "start": 12.08,
+        "end": 12.34
+      },
+      {
+        "text": "e",
+        "start": 12.9,
+        "end": 13.02
+      },
+      {
+        "text": "o",
+        "start": 13.02,
+        "end": 13.08
+      },
+      {
+        "text": "passado",
+        "start": 13.08,
+        "end": 13.36
+      },
+      {
+        "text": "recua",
+        "start": 13.36,
+        "end": 13.94
+      },
+      {
+        "text": "para",
+        "start": 13.94,
+        "end": 14.18
+      },
+      {
+        "text": "had",
+        "start": 14.18,
+        "end": 14.74
+      },
+      {
+        "text": "mais",
+        "start": 14.74,
+        "end": 15.1
+      },
+      {
+        "text": "participio.",
+        "start": 15.1,
+        "end": 15.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02132",
+    "text": "Ele disse que ia ligar no dia seguinte",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele disse que ia ligar no dia seguinte\",\"pt-PT\"]]",
+      "[[\"Ele disse que ia ligar no dia seguinte\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 229.19,
+    "end": 231.94,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.41,
+        "end": 0.65
+      },
+      {
+        "text": "disse",
+        "start": 0.65,
+        "end": 0.93
+      },
+      {
+        "text": "que",
+        "start": 0.93,
+        "end": 1.17
+      },
+      {
+        "text": "ia",
+        "start": 1.17,
+        "end": 1.29
+      },
+      {
+        "text": "ligar",
+        "start": 1.29,
+        "end": 1.55
+      },
+      {
+        "text": "no",
+        "start": 1.55,
+        "end": 1.71
+      },
+      {
+        "text": "dia",
+        "start": 1.71,
+        "end": 1.91
+      },
+      {
+        "text": "seguinte.",
+        "start": 1.91,
+        "end": 2.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02134",
+    "text": "Eles disseram que estavam ocupados naquele dia",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles disseram que estavam ocupados naquele dia\",\"pt-PT\"]]",
+      "[[\"Eles disseram que estavam ocupados naquele dia\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 231.94,
+    "end": 235.08,
+    "words": [
+      {
+        "text": "Eles",
+        "start": 0.5,
+        "end": 0.74
+      },
+      {
+        "text": "disseram",
+        "start": 0.74,
+        "end": 1.22
+      },
+      {
+        "text": "que",
+        "start": 1.22,
+        "end": 1.34
+      },
+      {
+        "text": "estavam",
+        "start": 1.34,
+        "end": 1.56
+      },
+      {
+        "text": "ocupados",
+        "start": 1.56,
+        "end": 2.1
+      },
+      {
+        "text": "naquele",
+        "start": 2.1,
+        "end": 2.48
+      },
+      {
+        "text": "dia.",
+        "start": 2.48,
+        "end": 2.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02135",
+    "text": "Ela disse que estava lá",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse que estava lá\",\"pt-PT\"]]",
+      "[[\"Ela disse que estava lá\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "23",
+    "start": 235.08,
+    "end": 237.16,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.36,
+        "end": 0.78
+      },
+      {
+        "text": "disse",
+        "start": 0.78,
+        "end": 1.06
+      },
+      {
+        "text": "que",
+        "start": 1.06,
+        "end": 1.28
+      },
+      {
+        "text": "estava",
+        "start": 1.28,
+        "end": 1.56
+      },
+      {
+        "text": "lá.",
+        "start": 1.56,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  }
+]

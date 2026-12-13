@@ -1,0 +1,5102 @@
+[
+  {
+    "id": "sulafat-c8-c16-00399",
+    "text": "We're leaving at seven",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We're leaving at seven\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "32",
+    "start": 0,
+    "end": 1.54,
+    "words": [
+      {
+        "text": "We're",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "text": "leaving",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "at",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "seven.",
+        "start": 0.88,
+        "end": 1.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00401",
+    "text": "What are you doing tonight?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What are you doing tonight?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "32",
+    "start": 1.54,
+    "end": 3.71,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.44,
+        "end": 1.0
+      },
+      {
+        "text": "are",
+        "start": 1.0,
+        "end": 1.08
+      },
+      {
+        "text": "you",
+        "start": 1.08,
+        "end": 1.18
+      },
+      {
+        "text": "doing",
+        "start": 1.18,
+        "end": 1.38
+      },
+      {
+        "text": "tonight?",
+        "start": 1.38,
+        "end": 1.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00403",
+    "text": "I'm not working tomorrow",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'm not working tomorrow\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "32",
+    "start": 3.71,
+    "end": 6.1,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.51,
+        "end": 1.07
+      },
+      {
+        "text": "not",
+        "start": 1.07,
+        "end": 1.21
+      },
+      {
+        "text": "working",
+        "start": 1.21,
+        "end": 1.45
+      },
+      {
+        "text": "tomorrow.",
+        "start": 1.45,
+        "end": 1.77
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00405",
+    "text": "I'm meeting my friend on Saturday",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'm meeting my friend on Saturday\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "32",
+    "start": 6.1,
+    "end": 9.11,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.62,
+        "end": 1.18
+      },
+      {
+        "text": "meeting",
+        "start": 1.18,
+        "end": 1.34
+      },
+      {
+        "text": "my",
+        "start": 1.34,
+        "end": 1.54
+      },
+      {
+        "text": "friend",
+        "start": 1.54,
+        "end": 1.8
+      },
+      {
+        "text": "on",
+        "start": 1.8,
+        "end": 1.96
+      },
+      {
+        "text": "Saturday.",
+        "start": 1.96,
+        "end": 2.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00412",
+    "text": "Bigger than",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Bigger than\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 9.11,
+    "end": 10.98,
+    "words": [
+      {
+        "text": "Bigger",
+        "start": 0.67,
+        "end": 1.11
+      },
+      {
+        "text": "than.",
+        "start": 1.11,
+        "end": 1.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00414",
+    "text": "My house is bigger than your house.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"My house is bigger than your house.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 10.98,
+    "end": 14.06,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.52,
+        "end": 1.06
+      },
+      {
+        "text": "house",
+        "start": 1.06,
+        "end": 1.36
+      },
+      {
+        "text": "is",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "bigger",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "than",
+        "start": 1.76,
+        "end": 2.02
+      },
+      {
+        "text": "your",
+        "start": 2.02,
+        "end": 2.14
+      },
+      {
+        "text": "house.",
+        "start": 2.14,
+        "end": 2.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00416",
+    "text": "Smaller than",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Smaller than\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 14.06,
+    "end": 15.99,
+    "words": [
+      {
+        "text": "Smaller",
+        "start": 0.58,
+        "end": 1.14
+      },
+      {
+        "text": "than.",
+        "start": 1.14,
+        "end": 1.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00418",
+    "text": "The cat is smaller than the dog.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The cat is smaller than the dog.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 15.99,
+    "end": 18.87,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.61,
+        "end": 0.83
+      },
+      {
+        "text": "cat",
+        "start": 0.83,
+        "end": 1.09
+      },
+      {
+        "text": "is",
+        "start": 1.09,
+        "end": 1.31
+      },
+      {
+        "text": "smaller",
+        "start": 1.31,
+        "end": 1.63
+      },
+      {
+        "text": "than",
+        "start": 1.63,
+        "end": 1.85
+      },
+      {
+        "text": "the",
+        "start": 1.85,
+        "end": 1.99
+      },
+      {
+        "text": "dog.",
+        "start": 1.99,
+        "end": 2.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00420",
+    "text": "Cheaper than",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Cheaper than\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 18.87,
+    "end": 20.83,
+    "words": [
+      {
+        "text": "Cheaper",
+        "start": 0.63,
+        "end": 1.03
+      },
+      {
+        "text": "than.",
+        "start": 1.03,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00422",
+    "text": "Rice is cheaper than meat.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Rice is cheaper than meat.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 20.83,
+    "end": 23.49,
+    "words": [
+      {
+        "text": "Rice",
+        "start": 0.67,
+        "end": 0.99
+      },
+      {
+        "text": "is",
+        "start": 0.99,
+        "end": 1.31
+      },
+      {
+        "text": "cheaper",
+        "start": 1.31,
+        "end": 1.59
+      },
+      {
+        "text": "than",
+        "start": 1.59,
+        "end": 1.79
+      },
+      {
+        "text": "meat.",
+        "start": 1.79,
+        "end": 2.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00424",
+    "text": "More beautiful than",
+    "lang": "en-US",
+    "keys": [
+      "[[\"More beautiful than\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 23.49,
+    "end": 25.76,
+    "words": [
+      {
+        "text": "More",
+        "start": 0.65,
+        "end": 0.93
+      },
+      {
+        "text": "beautiful",
+        "start": 0.93,
+        "end": 1.37
+      },
+      {
+        "text": "than.",
+        "start": 1.37,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00426",
+    "text": "Maputo is more beautiful than my city.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Maputo is more beautiful than my city.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 25.76,
+    "end": 28.91,
+    "words": [
+      {
+        "text": "Maputo",
+        "start": 0.54,
+        "end": 1.1
+      },
+      {
+        "text": "is",
+        "start": 1.1,
+        "end": 1.4
+      },
+      {
+        "text": "more",
+        "start": 1.4,
+        "end": 1.62
+      },
+      {
+        "text": "beautiful",
+        "start": 1.62,
+        "end": 2.02
+      },
+      {
+        "text": "than",
+        "start": 2.02,
+        "end": 2.3
+      },
+      {
+        "text": "my",
+        "start": 2.3,
+        "end": 2.48
+      },
+      {
+        "text": "city.",
+        "start": 2.48,
+        "end": 2.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00428",
+    "text": "More expensive than",
+    "lang": "en-US",
+    "keys": [
+      "[[\"More expensive than\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 28.91,
+    "end": 30.92,
+    "words": [
+      {
+        "text": "more",
+        "start": 0.45,
+        "end": 1.07
+      },
+      {
+        "text": "expensive",
+        "start": 1.07,
+        "end": 1.61
+      },
+      {
+        "text": "than",
+        "start": 1.61,
+        "end": 2.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00430",
+    "text": "The car is more expensive than the bicycle.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The car is more expensive than the bicycle.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 30.92,
+    "end": 34.53,
+    "words": [
+      {
+        "text": "the",
+        "start": 0.0,
+        "end": 0.84
+      },
+      {
+        "text": "car",
+        "start": 0.84,
+        "end": 1.58
+      },
+      {
+        "text": "is",
+        "start": 1.58,
+        "end": 1.86
+      },
+      {
+        "text": "more",
+        "start": 1.86,
+        "end": 2.04
+      },
+      {
+        "text": "expensive",
+        "start": 2.04,
+        "end": 2.5
+      },
+      {
+        "text": "than",
+        "start": 2.5,
+        "end": 2.78
+      },
+      {
+        "text": "the",
+        "start": 2.78,
+        "end": 2.84
+      },
+      {
+        "text": "bicycle.",
+        "start": 2.84,
+        "end": 3.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00432",
+    "text": "My brother is taller than me",
+    "lang": "en-US",
+    "keys": [
+      "[[\"My brother is taller than me\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 34.53,
+    "end": 37.12,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.37,
+        "end": 0.99
+      },
+      {
+        "text": "brother",
+        "start": 0.99,
+        "end": 1.21
+      },
+      {
+        "text": "is",
+        "start": 1.21,
+        "end": 1.43
+      },
+      {
+        "text": "taller",
+        "start": 1.43,
+        "end": 1.65
+      },
+      {
+        "text": "than",
+        "start": 1.65,
+        "end": 1.89
+      },
+      {
+        "text": "me,",
+        "start": 1.89,
+        "end": 2.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00434",
+    "text": "Meat is more expensive than rice",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Meat is more expensive than rice\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 37.12,
+    "end": 39.66,
+    "words": [
+      {
+        "text": "meat",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "more",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "text": "expensive",
+        "start": 1.22,
+        "end": 1.62
+      },
+      {
+        "text": "than",
+        "start": 1.62,
+        "end": 1.86
+      },
+      {
+        "text": "rice,",
+        "start": 1.86,
+        "end": 2.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00441",
+    "text": "meat",
+    "lang": "en-US",
+    "keys": [
+      "[[\"meat\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "32",
+    "start": 39.66,
+    "end": 41.18,
+    "words": [
+      {
+        "text": "meat,",
+        "start": 0.42,
+        "end": 1.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00442",
+    "text": "city",
+    "lang": "en-US",
+    "keys": [
+      "[[\"city\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.4",
+      "9.6",
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 41.18,
+    "end": 42.52,
+    "words": [
+      {
+        "text": "city,",
+        "start": 0.48,
+        "end": 0.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00444",
+    "text": "Better than",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Better than\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 42.52,
+    "end": 44.45,
+    "words": [
+      {
+        "text": "better",
+        "start": 0.48,
+        "end": 1.02
+      },
+      {
+        "text": "than,",
+        "start": 1.02,
+        "end": 1.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00446",
+    "text": "This phone is better than my phone.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"This phone is better than my phone.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 44.45,
+    "end": 47.25,
+    "words": [
+      {
+        "text": "this",
+        "start": 0.63,
+        "end": 0.97
+      },
+      {
+        "text": "phone",
+        "start": 0.97,
+        "end": 1.27
+      },
+      {
+        "text": "is",
+        "start": 1.27,
+        "end": 1.41
+      },
+      {
+        "text": "better",
+        "start": 1.41,
+        "end": 1.63
+      },
+      {
+        "text": "than",
+        "start": 1.63,
+        "end": 1.83
+      },
+      {
+        "text": "my",
+        "start": 1.83,
+        "end": 2.01
+      },
+      {
+        "text": "phone,",
+        "start": 2.01,
+        "end": 2.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00448",
+    "text": "Worse than",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Worse than\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 47.25,
+    "end": 49.1,
+    "words": [
+      {
+        "text": "worse",
+        "start": 0.49,
+        "end": 1.05
+      },
+      {
+        "text": "than,",
+        "start": 1.05,
+        "end": 1.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00450",
+    "text": "Today is worse than yesterday.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Today is worse than yesterday.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 49.1,
+    "end": 52.05,
+    "words": [
+      {
+        "text": "today",
+        "start": 0.5,
+        "end": 1.0
+      },
+      {
+        "text": "is",
+        "start": 1.0,
+        "end": 1.4
+      },
+      {
+        "text": "worse",
+        "start": 1.4,
+        "end": 1.68
+      },
+      {
+        "text": "than",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "yesterday,",
+        "start": 1.92,
+        "end": 2.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00452",
+    "text": "As tall as",
+    "lang": "en-US",
+    "keys": [
+      "[[\"As tall as\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 52.05,
+    "end": 53.95,
+    "words": [
+      {
+        "text": "as",
+        "start": 0.67,
+        "end": 0.87
+      },
+      {
+        "text": "tall",
+        "start": 0.87,
+        "end": 1.13
+      },
+      {
+        "text": "as,",
+        "start": 1.13,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00454",
+    "text": "She is as tall as her mother.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She is as tall as her mother.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 53.95,
+    "end": 56.38,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.47,
+        "end": 0.95
+      },
+      {
+        "text": "is",
+        "start": 0.95,
+        "end": 1.11
+      },
+      {
+        "text": "as",
+        "start": 1.11,
+        "end": 1.19
+      },
+      {
+        "text": "tall",
+        "start": 1.19,
+        "end": 1.39
+      },
+      {
+        "text": "as",
+        "start": 1.39,
+        "end": 1.57
+      },
+      {
+        "text": "her",
+        "start": 1.57,
+        "end": 1.67
+      },
+      {
+        "text": "mother,",
+        "start": 1.67,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00456",
+    "text": "Not as big as",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Not as big as\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 56.38,
+    "end": 58.55,
+    "words": [
+      {
+        "text": "not",
+        "start": 0.52,
+        "end": 0.94
+      },
+      {
+        "text": "as",
+        "start": 0.94,
+        "end": 1.18
+      },
+      {
+        "text": "big",
+        "start": 1.18,
+        "end": 1.4
+      },
+      {
+        "text": "as.",
+        "start": 1.4,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00458",
+    "text": "My house is not as big as your house.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"My house is not as big as your house.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 58.55,
+    "end": 61.56,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.53,
+        "end": 1.01
+      },
+      {
+        "text": "house",
+        "start": 1.01,
+        "end": 1.25
+      },
+      {
+        "text": "is",
+        "start": 1.25,
+        "end": 1.43
+      },
+      {
+        "text": "not",
+        "start": 1.43,
+        "end": 1.59
+      },
+      {
+        "text": "as",
+        "start": 1.59,
+        "end": 1.75
+      },
+      {
+        "text": "big",
+        "start": 1.75,
+        "end": 1.89
+      },
+      {
+        "text": "as",
+        "start": 1.89,
+        "end": 2.07
+      },
+      {
+        "text": "your",
+        "start": 2.07,
+        "end": 2.19
+      },
+      {
+        "text": "house.",
+        "start": 2.19,
+        "end": 2.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00460",
+    "text": "My car is not as fast as your car",
+    "lang": "en-US",
+    "keys": [
+      "[[\"My car is not as fast as your car\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 61.56,
+    "end": 64.64,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.5,
+        "end": 0.98
+      },
+      {
+        "text": "car",
+        "start": 0.98,
+        "end": 1.24
+      },
+      {
+        "text": "is",
+        "start": 1.24,
+        "end": 1.42
+      },
+      {
+        "text": "not",
+        "start": 1.42,
+        "end": 1.58
+      },
+      {
+        "text": "as",
+        "start": 1.58,
+        "end": 1.74
+      },
+      {
+        "text": "fast",
+        "start": 1.74,
+        "end": 1.96
+      },
+      {
+        "text": "as",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "text": "your",
+        "start": 2.16,
+        "end": 2.26
+      },
+      {
+        "text": "car.",
+        "start": 2.26,
+        "end": 2.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00462",
+    "text": "Tea is better than coffee",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Tea is better than coffee\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "32",
+    "start": 64.64,
+    "end": 67.14,
+    "words": [
+      {
+        "text": "Tea",
+        "start": 0.6,
+        "end": 0.98
+      },
+      {
+        "text": "is",
+        "start": 0.98,
+        "end": 1.16
+      },
+      {
+        "text": "better",
+        "start": 1.16,
+        "end": 1.38
+      },
+      {
+        "text": "than",
+        "start": 1.38,
+        "end": 1.56
+      },
+      {
+        "text": "coffee.",
+        "start": 1.56,
+        "end": 1.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00469",
+    "text": "The biggest",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The biggest\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 67.14,
+    "end": 68.96,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.66,
+        "end": 0.9
+      },
+      {
+        "text": "biggest,",
+        "start": 0.9,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00471",
+    "text": "This is the biggest city.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"This is the biggest city.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 68.96,
+    "end": 71.75,
+    "words": [
+      {
+        "text": "this",
+        "start": 0.64,
+        "end": 1.16
+      },
+      {
+        "text": "is",
+        "start": 1.16,
+        "end": 1.34
+      },
+      {
+        "text": "the",
+        "start": 1.34,
+        "end": 1.48
+      },
+      {
+        "text": "biggest",
+        "start": 1.48,
+        "end": 1.8
+      },
+      {
+        "text": "city,",
+        "start": 1.8,
+        "end": 2.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00473",
+    "text": "The most beautiful",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The most beautiful\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 71.75,
+    "end": 74.27,
+    "words": [
+      {
+        "text": "the",
+        "start": 0.51,
+        "end": 1.11
+      },
+      {
+        "text": "most",
+        "start": 1.11,
+        "end": 1.37
+      },
+      {
+        "text": "beautiful.",
+        "start": 1.37,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00475",
+    "text": "It is the most beautiful beach.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It is the most beautiful beach.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 74.27,
+    "end": 77.35,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.63,
+        "end": 1.11
+      },
+      {
+        "text": "is",
+        "start": 1.11,
+        "end": 1.23
+      },
+      {
+        "text": "the",
+        "start": 1.23,
+        "end": 1.33
+      },
+      {
+        "text": "most",
+        "start": 1.33,
+        "end": 1.51
+      },
+      {
+        "text": "beautiful",
+        "start": 1.51,
+        "end": 2.01
+      },
+      {
+        "text": "beach,",
+        "start": 2.01,
+        "end": 2.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00477",
+    "text": "The best",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The best\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 77.35,
+    "end": 79.11,
+    "words": [
+      {
+        "text": "the",
+        "start": 0.73,
+        "end": 0.93
+      },
+      {
+        "text": "best.",
+        "start": 0.93,
+        "end": 1.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00479",
+    "text": "She is the best teacher.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She is the best teacher.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 79.11,
+    "end": 81.73,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.49,
+        "end": 0.97
+      },
+      {
+        "text": "is",
+        "start": 0.97,
+        "end": 1.13
+      },
+      {
+        "text": "the",
+        "start": 1.13,
+        "end": 1.25
+      },
+      {
+        "text": "best",
+        "start": 1.25,
+        "end": 1.49
+      },
+      {
+        "text": "teacher,",
+        "start": 1.49,
+        "end": 1.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00481",
+    "text": "The worst",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The worst\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 81.73,
+    "end": 83.54,
+    "words": [
+      {
+        "text": "the",
+        "start": 0.75,
+        "end": 0.99
+      },
+      {
+        "text": "worst.",
+        "start": 0.99,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00483",
+    "text": "It was the worst day.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It was the worst day.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 84.5,
+    "end": 86.04,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.0,
+        "end": 0.02
+      },
+      {
+        "text": "was",
+        "start": 0.02,
+        "end": 0.2
+      },
+      {
+        "text": "the",
+        "start": 0.2,
+        "end": 0.34
+      },
+      {
+        "text": "worst",
+        "start": 0.34,
+        "end": 0.56
+      },
+      {
+        "text": "day.",
+        "start": 0.56,
+        "end": 0.88
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00485",
+    "text": "The cheapest",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The cheapest\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 86.04,
+    "end": 87.82,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.66,
+        "end": 0.94
+      },
+      {
+        "text": "cheapest.",
+        "start": 0.94,
+        "end": 1.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00487",
+    "text": "I want the cheapest phone.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I want the cheapest phone.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 87.82,
+    "end": 90.11,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.52,
+        "end": 1.08
+      },
+      {
+        "text": "want",
+        "start": 1.08,
+        "end": 1.22
+      },
+      {
+        "text": "the",
+        "start": 1.22,
+        "end": 1.36
+      },
+      {
+        "text": "cheapest",
+        "start": 1.36,
+        "end": 1.66
+      },
+      {
+        "text": "phone.",
+        "start": 1.66,
+        "end": 2.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00489",
+    "text": "This is the best food in the city",
+    "lang": "en-US",
+    "keys": [
+      "[[\"This is the best food in the city\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 90.11,
+    "end": 92.49,
+    "words": [
+      {
+        "text": "This",
+        "start": 0.27,
+        "end": 0.61
+      },
+      {
+        "text": "is",
+        "start": 0.61,
+        "end": 0.77
+      },
+      {
+        "text": "the",
+        "start": 0.77,
+        "end": 0.87
+      },
+      {
+        "text": "best",
+        "start": 0.87,
+        "end": 1.11
+      },
+      {
+        "text": "food",
+        "start": 1.11,
+        "end": 1.41
+      },
+      {
+        "text": "in",
+        "start": 1.41,
+        "end": 1.57
+      },
+      {
+        "text": "the",
+        "start": 1.57,
+        "end": 1.67
+      },
+      {
+        "text": "city.",
+        "start": 1.67,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00491",
+    "text": "He is the tallest in my family",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He is the tallest in my family\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "32",
+    "start": 92.49,
+    "end": 95.19,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.49,
+        "end": 0.83
+      },
+      {
+        "text": "is",
+        "start": 0.83,
+        "end": 0.99
+      },
+      {
+        "text": "the",
+        "start": 0.99,
+        "end": 1.09
+      },
+      {
+        "text": "tallest",
+        "start": 1.09,
+        "end": 1.41
+      },
+      {
+        "text": "in",
+        "start": 1.41,
+        "end": 1.67
+      },
+      {
+        "text": "my",
+        "start": 1.67,
+        "end": 1.81
+      },
+      {
+        "text": "family.",
+        "start": 1.81,
+        "end": 2.15
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00498",
+    "text": "teacher",
+    "lang": "en-US",
+    "keys": [
+      "[[\"teacher\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.6",
+      "10.7",
+      "10.15"
+    ],
+    "batch": "32",
+    "start": 95.19,
+    "end": 96.71,
+    "words": [
+      {
+        "text": "Teacher.",
+        "start": 0.55,
+        "end": 0.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00500",
+    "text": "Many books",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Many books\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 96.71,
+    "end": 98.81,
+    "words": [
+      {
+        "text": "Many",
+        "start": 0.55,
+        "end": 1.11
+      },
+      {
+        "text": "books.",
+        "start": 1.11,
+        "end": 1.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00502",
+    "text": "Much water",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Much water\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 98.81,
+    "end": 100.53,
+    "words": [
+      {
+        "text": "Much",
+        "start": 0.63,
+        "end": 0.89
+      },
+      {
+        "text": "water.",
+        "start": 0.89,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00504",
+    "text": "A lot of money",
+    "lang": "en-US",
+    "keys": [
+      "[[\"A lot of money\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 100.53,
+    "end": 102.65,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.49,
+        "end": 0.97
+      },
+      {
+        "text": "lot",
+        "start": 0.97,
+        "end": 1.17
+      },
+      {
+        "text": "of",
+        "start": 1.17,
+        "end": 1.27
+      },
+      {
+        "text": "money.",
+        "start": 1.27,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00506",
+    "text": "A little sugar",
+    "lang": "en-US",
+    "keys": [
+      "[[\"A little sugar\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 102.65,
+    "end": 104.39,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.59,
+        "end": 0.77
+      },
+      {
+        "text": "little",
+        "start": 0.77,
+        "end": 0.95
+      },
+      {
+        "text": "sugar.",
+        "start": 0.95,
+        "end": 1.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00508",
+    "text": "I don't have much time",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I don't have much time\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 104.39,
+    "end": 106.62,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.95
+      },
+      {
+        "text": "don't",
+        "start": 0.95,
+        "end": 1.11
+      },
+      {
+        "text": "have",
+        "start": 1.11,
+        "end": 1.27
+      },
+      {
+        "text": "much",
+        "start": 1.27,
+        "end": 1.51
+      },
+      {
+        "text": "time.",
+        "start": 1.51,
+        "end": 1.77
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00510",
+    "text": "I have a lot of friends",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have a lot of friends\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 106.62,
+    "end": 109.78,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.96
+      },
+      {
+        "text": "have",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.22
+      },
+      {
+        "text": "lot",
+        "start": 1.22,
+        "end": 1.38
+      },
+      {
+        "text": "of",
+        "start": 1.38,
+        "end": 1.52
+      },
+      {
+        "text": "friends.",
+        "start": 1.52,
+        "end": 1.78
+      },
+      {
+        "text": "friends.",
+        "start": 2.56,
+        "end": 3.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00512",
+    "text": "There are many houses here",
+    "lang": "en-US",
+    "keys": [
+      "[[\"There are many houses here\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 109.78,
+    "end": 111.51,
+    "words": [
+      {
+        "text": "There",
+        "start": 0.0,
+        "end": 0.04
+      },
+      {
+        "text": "are",
+        "start": 0.04,
+        "end": 0.22
+      },
+      {
+        "text": "many",
+        "start": 0.22,
+        "end": 0.48
+      },
+      {
+        "text": "houses",
+        "start": 0.48,
+        "end": 0.84
+      },
+      {
+        "text": "here.",
+        "start": 0.84,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00519",
+    "text": "friends",
+    "lang": "en-US",
+    "keys": [
+      "[[\"friends\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "32",
+    "start": 111.51,
+    "end": 113.06,
+    "words": [
+      {
+        "text": "Friends.",
+        "start": 0.61,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00523",
+    "text": "Each student",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Each student\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "32",
+    "start": 113.06,
+    "end": 114.94,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0.62,
+        "end": 0.98
+      },
+      {
+        "text": "student.",
+        "start": 0.98,
+        "end": 1.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00525",
+    "text": "All the students",
+    "lang": "en-US",
+    "keys": [
+      "[[\"All the students\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "32",
+    "start": 114.94,
+    "end": 116.73,
+    "words": [
+      {
+        "text": "All",
+        "start": 0.54,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "students.",
+        "start": 1.04,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00527",
+    "text": "None of them",
+    "lang": "en-US",
+    "keys": [
+      "[[\"None of them\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "32",
+    "start": 116.73,
+    "end": 118.49,
+    "words": [
+      {
+        "text": "None",
+        "start": 0.51,
+        "end": 0.99
+      },
+      {
+        "text": "of",
+        "start": 0.99,
+        "end": 1.13
+      },
+      {
+        "text": "them.",
+        "start": 1.13,
+        "end": 1.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00529",
+    "text": "All the students are here",
+    "lang": "en-US",
+    "keys": [
+      "[[\"All the students are here\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "32",
+    "start": 118.49,
+    "end": 120.7,
+    "words": [
+      {
+        "text": "All",
+        "start": 0.49,
+        "end": 0.91
+      },
+      {
+        "text": "the",
+        "start": 0.91,
+        "end": 1.05
+      },
+      {
+        "text": "students",
+        "start": 1.05,
+        "end": 1.33
+      },
+      {
+        "text": "are",
+        "start": 1.33,
+        "end": 1.53
+      },
+      {
+        "text": "here.",
+        "start": 1.53,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00531",
+    "text": "None of them came",
+    "lang": "en-US",
+    "keys": [
+      "[[\"None of them came\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "32",
+    "start": 120.7,
+    "end": 122.61,
+    "words": [
+      {
+        "text": "None",
+        "start": 0.48,
+        "end": 0.84
+      },
+      {
+        "text": "of",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "text": "them",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "came.",
+        "start": 1.1,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00537",
+    "text": "It's mine",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It's mine\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 122.61,
+    "end": 124.19,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.55,
+        "end": 0.77
+      },
+      {
+        "text": "mine.",
+        "start": 0.77,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00539",
+    "text": "It's yours",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It's yours\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 124.19,
+    "end": 125.78,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.53,
+        "end": 0.77
+      },
+      {
+        "text": "yours.",
+        "start": 0.77,
+        "end": 1.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00541",
+    "text": "It's his",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It's his\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 125.78,
+    "end": 127.38,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.58,
+        "end": 0.88
+      },
+      {
+        "text": "his.",
+        "start": 0.88,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00543",
+    "text": "It's hers",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It's hers\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 127.38,
+    "end": 128.82,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.54,
+        "end": 0.88
+      },
+      {
+        "text": "hers.",
+        "start": 0.88,
+        "end": 1.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00545",
+    "text": "It's ours",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It's ours\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 128.82,
+    "end": 130.44,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.34,
+        "end": 0.98
+      },
+      {
+        "text": "ours,",
+        "start": 0.98,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00547",
+    "text": "It's theirs",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It's theirs\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 130.44,
+    "end": 132.23,
+    "words": [
+      {
+        "text": "it's",
+        "start": 0.34,
+        "end": 1.18
+      },
+      {
+        "text": "theirs,",
+        "start": 1.18,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00549",
+    "text": "This book is mine",
+    "lang": "en-US",
+    "keys": [
+      "[[\"This book is mine\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 132.23,
+    "end": 134.39,
+    "words": [
+      {
+        "text": "this",
+        "start": 0.37,
+        "end": 0.99
+      },
+      {
+        "text": "book",
+        "start": 0.99,
+        "end": 1.25
+      },
+      {
+        "text": "is",
+        "start": 1.25,
+        "end": 1.39
+      },
+      {
+        "text": "mine,",
+        "start": 1.39,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00551",
+    "text": "Is this phone yours?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Is this phone yours?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "32",
+    "start": 134.39,
+    "end": 136.46,
+    "words": [
+      {
+        "text": "is",
+        "start": 0.43,
+        "end": 0.77
+      },
+      {
+        "text": "this",
+        "start": 0.77,
+        "end": 0.95
+      },
+      {
+        "text": "phone",
+        "start": 0.95,
+        "end": 1.23
+      },
+      {
+        "text": "yours?",
+        "start": 1.23,
+        "end": 1.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00560",
+    "text": "Myself",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Myself\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 136.46,
+    "end": 138.13,
+    "words": [
+      {
+        "text": "Myself,",
+        "start": 0.58,
+        "end": 1.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00562",
+    "text": "I cooked it myself.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I cooked it myself.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 138.13,
+    "end": 139.96,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.45,
+        "end": 0.61
+      },
+      {
+        "text": "cooked",
+        "start": 0.61,
+        "end": 0.79
+      },
+      {
+        "text": "it",
+        "start": 0.79,
+        "end": 0.93
+      },
+      {
+        "text": "myself,",
+        "start": 0.93,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00564",
+    "text": "Yourself",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Yourself\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 139.96,
+    "end": 141.48,
+    "words": [
+      {
+        "text": "yourself,",
+        "start": 0.6,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00566",
+    "text": "Help yourself.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Help yourself.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 141.48,
+    "end": 143.27,
+    "words": [
+      {
+        "text": "help",
+        "start": 0.6,
+        "end": 0.84
+      },
+      {
+        "text": "yourself,",
+        "start": 0.84,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00568",
+    "text": "Himself",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Himself\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 143.27,
+    "end": 144.71,
+    "words": [
+      {
+        "text": "himself,",
+        "start": 0.63,
+        "end": 0.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00570",
+    "text": "He hurt himself.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He hurt himself.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 144.71,
+    "end": 146.58,
+    "words": [
+      {
+        "text": "he",
+        "start": 0.61,
+        "end": 0.77
+      },
+      {
+        "text": "hurt",
+        "start": 0.77,
+        "end": 0.99
+      },
+      {
+        "text": "himself,",
+        "start": 0.99,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00572",
+    "text": "Herself",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Herself\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 146.58,
+    "end": 148.03,
+    "words": [
+      {
+        "text": "herself,",
+        "start": 0.62,
+        "end": 0.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00574",
+    "text": "She made it herself.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She made it herself.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 148.03,
+    "end": 150.13,
+    "words": [
+      {
+        "text": "she",
+        "start": 0.59,
+        "end": 0.95
+      },
+      {
+        "text": "made",
+        "start": 0.95,
+        "end": 1.13
+      },
+      {
+        "text": "it",
+        "start": 1.13,
+        "end": 1.23
+      },
+      {
+        "text": "herself,",
+        "start": 1.23,
+        "end": 1.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00576",
+    "text": "Itself",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Itself\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 150.13,
+    "end": 151.62,
+    "words": [
+      {
+        "text": "itself,",
+        "start": 0.63,
+        "end": 0.95
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00578",
+    "text": "The door opens by itself.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The door opens by itself.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 151.62,
+    "end": 154.07,
+    "words": [
+      {
+        "text": "the",
+        "start": 0.54,
+        "end": 0.7
+      },
+      {
+        "text": "door",
+        "start": 0.7,
+        "end": 0.92
+      },
+      {
+        "text": "opens",
+        "start": 0.92,
+        "end": 1.38
+      },
+      {
+        "text": "by",
+        "start": 1.38,
+        "end": 1.66
+      },
+      {
+        "text": "itself,",
+        "start": 1.66,
+        "end": 1.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00580",
+    "text": "I made dinner myself",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I made dinner myself\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 154.07,
+    "end": 155.74,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.89
+      },
+      {
+        "text": "made",
+        "start": 0.89,
+        "end": 1.05
+      },
+      {
+        "text": "dinner",
+        "start": 1.05,
+        "end": 1.29
+      },
+      {
+        "text": "myself,",
+        "start": 1.29,
+        "end": 1.67
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00582",
+    "text": "She hurt herself",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She hurt herself\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "32",
+    "start": 156.19,
+    "end": 158.21,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.27,
+        "end": 0.81
+      },
+      {
+        "text": "hurt",
+        "start": 0.81,
+        "end": 1.07
+      },
+      {
+        "text": "herself.",
+        "start": 1.07,
+        "end": 1.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00590",
+    "text": "Ourselves",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Ourselves\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 158.21,
+    "end": 159.79,
+    "words": [
+      {
+        "text": "Ourselves.",
+        "start": 0.63,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00592",
+    "text": "We did it ourselves.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We did it ourselves.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 159.79,
+    "end": 161.8,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.39,
+        "end": 0.75
+      },
+      {
+        "text": "did",
+        "start": 0.75,
+        "end": 0.91
+      },
+      {
+        "text": "it",
+        "start": 0.91,
+        "end": 1.03
+      },
+      {
+        "text": "ourselves.",
+        "start": 1.03,
+        "end": 1.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00594",
+    "text": "Yourselves",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Yourselves\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 161.8,
+    "end": 163.43,
+    "words": [
+      {
+        "text": "Yourselves.",
+        "start": 0.64,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00596",
+    "text": "Help yourselves.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Help yourselves.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 163.43,
+    "end": 165.0,
+    "words": [
+      {
+        "text": "Help",
+        "start": 0.47,
+        "end": 0.69
+      },
+      {
+        "text": "yourselves.",
+        "start": 0.69,
+        "end": 1.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00598",
+    "text": "Themselves",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Themselves\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 165.0,
+    "end": 166.66,
+    "words": [
+      {
+        "text": "Themselves.",
+        "start": 0.56,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00600",
+    "text": "They built the house themselves.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"They built the house themselves.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 166.66,
+    "end": 168.76,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.46,
+        "end": 0.62
+      },
+      {
+        "text": "built",
+        "start": 0.62,
+        "end": 0.84
+      },
+      {
+        "text": "the",
+        "start": 0.84,
+        "end": 1.0
+      },
+      {
+        "text": "house",
+        "start": 1.0,
+        "end": 1.18
+      },
+      {
+        "text": "themselves.",
+        "start": 1.18,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00602",
+    "text": "We cooked the food ourselves",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We cooked the food ourselves\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 168.76,
+    "end": 171.12,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.48,
+        "end": 0.86
+      },
+      {
+        "text": "cooked",
+        "start": 0.86,
+        "end": 1.08
+      },
+      {
+        "text": "the",
+        "start": 1.08,
+        "end": 1.22
+      },
+      {
+        "text": "food",
+        "start": 1.22,
+        "end": 1.4
+      },
+      {
+        "text": "ourselves.",
+        "start": 1.4,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00604",
+    "text": "They did it themselves",
+    "lang": "en-US",
+    "keys": [
+      "[[\"They did it themselves\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "32",
+    "start": 171.12,
+    "end": 173.01,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.58,
+        "end": 0.74
+      },
+      {
+        "text": "did",
+        "start": 0.74,
+        "end": 0.92
+      },
+      {
+        "text": "it",
+        "start": 0.92,
+        "end": 1.02
+      },
+      {
+        "text": "themselves.",
+        "start": 1.02,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00610",
+    "text": "I would like some water",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I would like some water\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 173.01,
+    "end": 175.03,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.79
+      },
+      {
+        "text": "would",
+        "start": 0.79,
+        "end": 0.93
+      },
+      {
+        "text": "like",
+        "start": 0.93,
+        "end": 1.07
+      },
+      {
+        "text": "some",
+        "start": 1.07,
+        "end": 1.27
+      },
+      {
+        "text": "water.",
+        "start": 1.27,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00612",
+    "text": "I'd like to go",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'd like to go\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 175.03,
+    "end": 176.72,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.49,
+        "end": 0.83
+      },
+      {
+        "text": "like",
+        "start": 0.83,
+        "end": 0.93
+      },
+      {
+        "text": "to",
+        "start": 0.93,
+        "end": 1.09
+      },
+      {
+        "text": "go.",
+        "start": 1.09,
+        "end": 1.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00614",
+    "text": "Would you like some tea?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Would you like some tea?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 176.72,
+    "end": 178.61,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.42,
+        "end": 0.78
+      },
+      {
+        "text": "you",
+        "start": 0.78,
+        "end": 0.92
+      },
+      {
+        "text": "like",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "some",
+        "start": 1.06,
+        "end": 1.24
+      },
+      {
+        "text": "tea?",
+        "start": 1.24,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00616",
+    "text": "Yes, please",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Yes, please\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 178.61,
+    "end": 180.06,
+    "words": [
+      {
+        "text": "Yes,",
+        "start": 0.43,
+        "end": 0.83
+      },
+      {
+        "text": "please.",
+        "start": 0.91,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00618",
+    "text": "No, thank you",
+    "lang": "en-US",
+    "keys": [
+      "[[\"No, thank you\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 180.06,
+    "end": 181.81,
+    "words": [
+      {
+        "text": "No,",
+        "start": 0.4,
+        "end": 0.94
+      },
+      {
+        "text": "thank",
+        "start": 0.94,
+        "end": 1.12
+      },
+      {
+        "text": "you.",
+        "start": 1.12,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00620",
+    "text": "Would you like some coffee? Yes, please",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Would you like some coffee? Yes, please\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 181.81,
+    "end": 185.14,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.37,
+        "end": 0.73
+      },
+      {
+        "text": "you",
+        "start": 0.73,
+        "end": 0.85
+      },
+      {
+        "text": "like",
+        "start": 0.85,
+        "end": 0.99
+      },
+      {
+        "text": "some",
+        "start": 0.99,
+        "end": 1.15
+      },
+      {
+        "text": "coffee?",
+        "start": 1.15,
+        "end": 1.45
+      },
+      {
+        "text": "Yes,",
+        "start": 2.25,
+        "end": 2.61
+      },
+      {
+        "text": "please.",
+        "start": 2.67,
+        "end": 2.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00622",
+    "text": "I'd like to visit your city",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'd like to visit your city\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.12"
+    ],
+    "batch": "32",
+    "start": 185.14,
+    "end": 187.37,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.44,
+        "end": 0.88
+      },
+      {
+        "text": "like",
+        "start": 0.88,
+        "end": 0.98
+      },
+      {
+        "text": "to",
+        "start": 0.98,
+        "end": 1.14
+      },
+      {
+        "text": "visit",
+        "start": 1.14,
+        "end": 1.34
+      },
+      {
+        "text": "your",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "text": "city.",
+        "start": 1.52,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00630",
+    "text": "Would you like to come?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Would you like to come?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "32",
+    "start": 187.37,
+    "end": 189.16,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.45,
+        "end": 0.75
+      },
+      {
+        "text": "you",
+        "start": 0.75,
+        "end": 0.85
+      },
+      {
+        "text": "like",
+        "start": 0.85,
+        "end": 1.01
+      },
+      {
+        "text": "to",
+        "start": 1.01,
+        "end": 1.13
+      },
+      {
+        "text": "come?",
+        "start": 1.13,
+        "end": 1.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00632",
+    "text": "Sounds great!",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Sounds great!\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "32",
+    "start": 189.16,
+    "end": 190.69,
+    "words": [
+      {
+        "text": "Sounds",
+        "start": 0.42,
+        "end": 0.84
+      },
+      {
+        "text": "great.",
+        "start": 0.84,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00634",
+    "text": "Maybe another time",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Maybe another time\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "32",
+    "start": 190.69,
+    "end": 192.64,
+    "words": [
+      {
+        "text": "Maybe",
+        "start": 0.41,
+        "end": 0.89
+      },
+      {
+        "text": "another",
+        "start": 0.89,
+        "end": 1.15
+      },
+      {
+        "text": "time.",
+        "start": 1.15,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00636",
+    "text": "Call me back",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Call me back\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "32",
+    "start": 192.64,
+    "end": 194.11,
+    "words": [
+      {
+        "text": "Call",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "me",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "text": "back.",
+        "start": 0.9,
+        "end": 1.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00638",
+    "text": "I'm sorry, I can't",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'm sorry, I can't\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "32",
+    "start": 194.11,
+    "end": 196.18,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.37,
+        "end": 0.85
+      },
+      {
+        "text": "sorry",
+        "start": 0.85,
+        "end": 1.13
+      },
+      {
+        "text": "I",
+        "start": 1.13,
+        "end": 1.39
+      },
+      {
+        "text": "can't.",
+        "start": 1.39,
+        "end": 1.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00640",
+    "text": "Would you like to come? Sounds great!",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Would you like to come? Sounds great!\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "32",
+    "start": 196.18,
+    "end": 199.69,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.26,
+        "end": 0.82
+      },
+      {
+        "text": "you",
+        "start": 0.82,
+        "end": 0.94
+      },
+      {
+        "text": "like",
+        "start": 0.94,
+        "end": 1.1
+      },
+      {
+        "text": "to",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "come?",
+        "start": 1.24,
+        "end": 1.48
+      },
+      {
+        "text": "Sounds",
+        "start": 2.3,
+        "end": 2.68
+      },
+      {
+        "text": "great.",
+        "start": 2.68,
+        "end": 3.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00642",
+    "text": "I'm sorry, I can't. Maybe another time",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'm sorry, I can't. Maybe another time\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.13"
+    ],
+    "batch": "32",
+    "start": 199.69,
+    "end": 203.34,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.51,
+        "end": 0.71
+      },
+      {
+        "text": "sorry",
+        "start": 0.71,
+        "end": 0.97
+      },
+      {
+        "text": "I",
+        "start": 0.97,
+        "end": 1.23
+      },
+      {
+        "text": "can't.",
+        "start": 1.23,
+        "end": 1.65
+      },
+      {
+        "text": "Maybe",
+        "start": 2.19,
+        "end": 2.57
+      },
+      {
+        "text": "another",
+        "start": 2.57,
+        "end": 2.87
+      },
+      {
+        "text": "time.",
+        "start": 2.87,
+        "end": 3.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00650",
+    "text": "I think it is good",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I think it is good\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "32",
+    "start": 203.34,
+    "end": 205.24,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.42,
+        "end": 0.8
+      },
+      {
+        "text": "think",
+        "start": 0.8,
+        "end": 0.98
+      },
+      {
+        "text": "it",
+        "start": 0.98,
+        "end": 1.12
+      },
+      {
+        "text": "It",
+        "start": 1.12,
+        "end": 1.12
+      },
+      {
+        "text": "is",
+        "start": 1.12,
+        "end": 1.24
+      },
+      {
+        "text": "good,",
+        "start": 1.24,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00652",
+    "text": "In my opinion",
+    "lang": "en-US",
+    "keys": [
+      "[[\"In my opinion\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "32",
+    "start": 205.24,
+    "end": 206.97,
+    "words": [
+      {
+        "text": "in",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "my",
+        "start": 0.64,
+        "end": 0.92
+      },
+      {
+        "text": "opinion.",
+        "start": 0.92,
+        "end": 1.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00654",
+    "text": "I agree",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I agree\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "32",
+    "start": 206.97,
+    "end": 208.64,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.83
+      },
+      {
+        "text": "agree.",
+        "start": 0.83,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00656",
+    "text": "I don't agree",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I don't agree\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "32",
+    "start": 208.64,
+    "end": 210.38,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.66
+      },
+      {
+        "text": "don't",
+        "start": 0.66,
+        "end": 1.0
+      },
+      {
+        "text": "agree.",
+        "start": 1.0,
+        "end": 1.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00658",
+    "text": "What do you think?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What do you think?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "32",
+    "start": 210.38,
+    "end": 211.84,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.44,
+        "end": 0.6
+      },
+      {
+        "text": "do",
+        "start": 0.6,
+        "end": 0.68
+      },
+      {
+        "text": "you",
+        "start": 0.68,
+        "end": 0.78
+      },
+      {
+        "text": "think?",
+        "start": 0.78,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00660",
+    "text": "In my opinion, this is the best",
+    "lang": "en-US",
+    "keys": [
+      "[[\"In my opinion, this is the best\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "32",
+    "start": 211.84,
+    "end": 214.53,
+    "words": [
+      {
+        "text": "In",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "my",
+        "start": 0.64,
+        "end": 0.84
+      },
+      {
+        "text": "opinion,",
+        "start": 0.84,
+        "end": 1.14
+      },
+      {
+        "text": "this",
+        "start": 1.46,
+        "end": 1.64
+      },
+      {
+        "text": "is",
+        "start": 1.64,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 1.96
+      },
+      {
+        "text": "best.",
+        "start": 1.96,
+        "end": 2.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00662",
+    "text": "I agree with you",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I agree with you\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.14"
+    ],
+    "batch": "32",
+    "start": 214.53,
+    "end": 216.07,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.57
+      },
+      {
+        "text": "agree",
+        "start": 0.57,
+        "end": 0.81
+      },
+      {
+        "text": "with",
+        "start": 0.81,
+        "end": 1.03
+      },
+      {
+        "text": "you.",
+        "start": 1.03,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00670",
+    "text": "What are you doing on Saturday?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What are you doing on Saturday?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "32",
+    "start": 216.07,
+    "end": 218.14,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.31,
+        "end": 0.67
+      },
+      {
+        "text": "are",
+        "start": 0.67,
+        "end": 0.75
+      },
+      {
+        "text": "you",
+        "start": 0.75,
+        "end": 0.83
+      },
+      {
+        "text": "doing",
+        "start": 0.83,
+        "end": 1.05
+      },
+      {
+        "text": "on",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "text": "Saturday?",
+        "start": 1.25,
+        "end": 1.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00672",
+    "text": "Would you like to have lunch?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Would you like to have lunch?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "32",
+    "start": 218.14,
+    "end": 219.96,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.48,
+        "end": 0.66
+      },
+      {
+        "text": "you",
+        "start": 0.66,
+        "end": 0.78
+      },
+      {
+        "text": "like",
+        "start": 0.78,
+        "end": 0.9
+      },
+      {
+        "text": "to",
+        "start": 0.9,
+        "end": 1.04
+      },
+      {
+        "text": "have",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "lunch?",
+        "start": 1.2,
+        "end": 1.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00674",
+    "text": "Where are we going to meet?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Where are we going to meet?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "32",
+    "start": 219.96,
+    "end": 221.93,
+    "words": [
+      {
+        "text": "Where",
+        "start": 0.42,
+        "end": 0.8
+      },
+      {
+        "text": "are",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "text": "we",
+        "start": 0.92,
+        "end": 1.04
+      },
+      {
+        "text": "going",
+        "start": 1.04,
+        "end": 1.22
+      },
+      {
+        "text": "to",
+        "start": 1.22,
+        "end": 1.38
+      },
+      {
+        "text": "meet?",
+        "start": 1.38,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00676",
+    "text": "This restaurant is cheaper",
+    "lang": "en-US",
+    "keys": [
+      "[[\"This restaurant is cheaper\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "32",
+    "start": 221.93,
+    "end": 223.99,
+    "words": [
+      {
+        "text": "This",
+        "start": 0.37,
+        "end": 0.77
+      },
+      {
+        "text": "restaurant",
+        "start": 0.77,
+        "end": 1.13
+      },
+      {
+        "text": "is",
+        "start": 1.13,
+        "end": 1.33
+      },
+      {
+        "text": "cheaper.",
+        "start": 1.33,
+        "end": 1.61
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00678",
+    "text": "I'll see you at noon",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'll see you at noon\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "32",
+    "start": 223.99,
+    "end": 225.65,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.45,
+        "end": 0.65
+      },
+      {
+        "text": "see",
+        "start": 0.65,
+        "end": 0.79
+      },
+      {
+        "text": "you",
+        "start": 0.79,
+        "end": 0.91
+      },
+      {
+        "text": "at",
+        "start": 0.91,
+        "end": 1.03
+      },
+      {
+        "text": "noon.",
+        "start": 1.03,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00680",
+    "text": "Would you like to have lunch on Saturday?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Would you like to have lunch on Saturday?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.15"
+    ],
+    "batch": "32",
+    "start": 225.65,
+    "end": 227.83,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.43,
+        "end": 0.63
+      },
+      {
+        "text": "you",
+        "start": 0.63,
+        "end": 0.75
+      },
+      {
+        "text": "like",
+        "start": 0.75,
+        "end": 0.89
+      },
+      {
+        "text": "to",
+        "start": 0.89,
+        "end": 1.01
+      },
+      {
+        "text": "have",
+        "start": 1.01,
+        "end": 1.15
+      },
+      {
+        "text": "lunch",
+        "start": 1.15,
+        "end": 1.37
+      },
+      {
+        "text": "on",
+        "start": 1.37,
+        "end": 1.53
+      },
+      {
+        "text": "Saturday?",
+        "start": 1.53,
+        "end": 1.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00688",
+    "text": "You should rest",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You should rest\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "32",
+    "start": 227.83,
+    "end": 229.6,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.35,
+        "end": 0.77
+      },
+      {
+        "text": "should",
+        "start": 0.77,
+        "end": 1.01
+      },
+      {
+        "text": "rest.",
+        "start": 1.01,
+        "end": 1.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00690",
+    "text": "You shouldn't worry",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You shouldn't worry\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "32",
+    "start": 229.6,
+    "end": 231.21,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.38,
+        "end": 0.58
+      },
+      {
+        "text": "shouldn't",
+        "start": 0.58,
+        "end": 0.92
+      },
+      {
+        "text": "worry.",
+        "start": 0.92,
+        "end": 1.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00692",
+    "text": "You'd better hurry",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You'd better hurry\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "32",
+    "start": 231.21,
+    "end": 232.42,
+    "words": [
+      {
+        "text": "You'd",
+        "start": 0.37,
+        "end": 0.73
+      },
+      {
+        "text": "better",
+        "start": 0.73,
+        "end": 0.91
+      },
+      {
+        "text": "hurry.",
+        "start": 0.91,
+        "end": 1.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00694",
+    "text": "If I were you, I would go",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I were you, I would go\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "32",
+    "start": 232.42,
+    "end": 235.05,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "text": "I",
+        "start": 0.3,
+        "end": 1.12
+      },
+      {
+        "text": "were",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "you,",
+        "start": 1.28,
+        "end": 1.56
+      },
+      {
+        "text": "I",
+        "start": 1.8,
+        "end": 1.9
+      },
+      {
+        "text": "would",
+        "start": 1.9,
+        "end": 2.08
+      },
+      {
+        "text": "go.",
+        "start": 2.08,
+        "end": 2.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00696",
+    "text": "What should I do?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What should I do?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "32",
+    "start": 235.05,
+    "end": 236.71,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.29,
+        "end": 0.71
+      },
+      {
+        "text": "should",
+        "start": 0.71,
+        "end": 0.87
+      },
+      {
+        "text": "I",
+        "start": 0.87,
+        "end": 1.03
+      },
+      {
+        "text": "do?",
+        "start": 1.03,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00698",
+    "text": "You should see a doctor",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You should see a doctor\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "32",
+    "start": 236.71,
+    "end": 238.47,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.41,
+        "end": 0.63
+      },
+      {
+        "text": "should",
+        "start": 0.63,
+        "end": 0.79
+      },
+      {
+        "text": "see",
+        "start": 0.79,
+        "end": 0.99
+      },
+      {
+        "text": "a",
+        "start": 0.99,
+        "end": 1.11
+      },
+      {
+        "text": "doctor.",
+        "start": 1.11,
+        "end": 1.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00700",
+    "text": "You shouldn't work today",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You shouldn't work today\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.1"
+    ],
+    "batch": "32",
+    "start": 238.47,
+    "end": 240.35,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.41,
+        "end": 0.65
+      },
+      {
+        "text": "shouldn't",
+        "start": 0.65,
+        "end": 1.03
+      },
+      {
+        "text": "work",
+        "start": 1.03,
+        "end": 1.21
+      },
+      {
+        "text": "today.",
+        "start": 1.21,
+        "end": 1.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00708",
+    "text": "I must go",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I must go\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.2"
+    ],
+    "batch": "32",
+    "start": 240.35,
+    "end": 241.92,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.39,
+        "end": 0.59
+      },
+      {
+        "text": "must",
+        "start": 0.59,
+        "end": 0.85
+      },
+      {
+        "text": "go.",
+        "start": 0.85,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00710",
+    "text": "I have to work",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have to work\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.2"
+    ],
+    "batch": "32",
+    "start": 241.92,
+    "end": 243.34,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.5
+      },
+      {
+        "text": "have",
+        "start": 0.5,
+        "end": 0.68
+      },
+      {
+        "text": "to",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "text": "work.",
+        "start": 0.8,
+        "end": 1.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00712",
+    "text": "You don't have to pay",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You don't have to pay\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.2"
+    ],
+    "batch": "32",
+    "start": 243.34,
+    "end": 244.98,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.38,
+        "end": 0.58
+      },
+      {
+        "text": "don't",
+        "start": 0.58,
+        "end": 0.78
+      },
+      {
+        "text": "have",
+        "start": 0.78,
+        "end": 0.92
+      },
+      {
+        "text": "to",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "pay.",
+        "start": 1.06,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00714",
+    "text": "You mustn't smoke here",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You mustn't smoke here\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.2"
+    ],
+    "batch": "32",
+    "start": 244.98,
+    "end": 246.8,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.36,
+        "end": 0.54
+      },
+      {
+        "text": "mustn't",
+        "start": 0.54,
+        "end": 0.98
+      },
+      {
+        "text": "smoke",
+        "start": 0.98,
+        "end": 1.2
+      },
+      {
+        "text": "here.",
+        "start": 1.2,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00716",
+    "text": "Do I have to wait?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Do I have to wait?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.2"
+    ],
+    "batch": "32",
+    "start": 246.8,
+    "end": 248.32,
+    "words": [
+      {
+        "text": "Do",
+        "start": 0.36,
+        "end": 0.52
+      },
+      {
+        "text": "I",
+        "start": 0.52,
+        "end": 0.66
+      },
+      {
+        "text": "have",
+        "start": 0.66,
+        "end": 0.8
+      },
+      {
+        "text": "to",
+        "start": 0.8,
+        "end": 0.94
+      },
+      {
+        "text": "wait?",
+        "start": 0.94,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00718",
+    "text": "You don't have to come tomorrow",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You don't have to come tomorrow\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.2"
+    ],
+    "batch": "32",
+    "start": 248.32,
+    "end": 250.33,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.4,
+        "end": 0.62
+      },
+      {
+        "text": "don't",
+        "start": 0.62,
+        "end": 0.86
+      },
+      {
+        "text": "have",
+        "start": 0.86,
+        "end": 1.0
+      },
+      {
+        "text": "to",
+        "start": 1.0,
+        "end": 1.12
+      },
+      {
+        "text": "come",
+        "start": 1.12,
+        "end": 1.3
+      },
+      {
+        "text": "tomorrow.",
+        "start": 1.3,
+        "end": 1.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00720",
+    "text": "I have to study tonight",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have to study tonight\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.2"
+    ],
+    "batch": "32",
+    "start": 250.33,
+    "end": 252.37,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.35,
+        "end": 0.63
+      },
+      {
+        "text": "have",
+        "start": 0.63,
+        "end": 0.87
+      },
+      {
+        "text": "to",
+        "start": 0.87,
+        "end": 1.01
+      },
+      {
+        "text": "study",
+        "start": 1.01,
+        "end": 1.31
+      },
+      {
+        "text": "tonight.",
+        "start": 1.31,
+        "end": 1.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00728",
+    "text": "Could you help me?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Could you help me?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.3"
+    ],
+    "batch": "32",
+    "start": 252.37,
+    "end": 253.79,
+    "words": [
+      {
+        "text": "Could",
+        "start": 0.41,
+        "end": 0.61
+      },
+      {
+        "text": "you",
+        "start": 0.61,
+        "end": 0.73
+      },
+      {
+        "text": "help",
+        "start": 0.73,
+        "end": 0.89
+      },
+      {
+        "text": "me?",
+        "start": 0.89,
+        "end": 1.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00730",
+    "text": "Would you open the door?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Would you open the door?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.3"
+    ],
+    "batch": "32",
+    "start": 253.79,
+    "end": 255.45,
+    "words": [
+      {
+        "text": "Would",
+        "start": 0.35,
+        "end": 0.61
+      },
+      {
+        "text": "you",
+        "start": 0.61,
+        "end": 0.73
+      },
+      {
+        "text": "open",
+        "start": 0.73,
+        "end": 0.95
+      },
+      {
+        "text": "the",
+        "start": 0.95,
+        "end": 1.09
+      },
+      {
+        "text": "door?",
+        "start": 1.09,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00732",
+    "text": "May I come in?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"May I come in?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.3"
+    ],
+    "batch": "32",
+    "start": 255.45,
+    "end": 256.84,
+    "words": [
+      {
+        "text": "May",
+        "start": 0.37,
+        "end": 0.65
+      },
+      {
+        "text": "I",
+        "start": 0.65,
+        "end": 0.79
+      },
+      {
+        "text": "come",
+        "start": 0.79,
+        "end": 0.93
+      },
+      {
+        "text": "in?",
+        "start": 0.93,
+        "end": 1.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00736",
+    "text": "I'm afraid not",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'm afraid not\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.3"
+    ],
+    "batch": "32",
+    "start": 256.84,
+    "end": 258.48,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.32,
+        "end": 0.68
+      },
+      {
+        "text": "afraid",
+        "start": 0.68,
+        "end": 0.92
+      },
+      {
+        "text": "not.",
+        "start": 0.92,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00738",
+    "text": "Could you repeat that, please?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Could you repeat that, please?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.3"
+    ],
+    "batch": "32",
+    "start": 258.48,
+    "end": 260.35,
+    "words": [
+      {
+        "text": "Could",
+        "start": 0.44,
+        "end": 0.62
+      },
+      {
+        "text": "you",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "text": "repeat",
+        "start": 0.76,
+        "end": 1.02
+      },
+      {
+        "text": "that,",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "text": "please?",
+        "start": 1.3,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00740",
+    "text": "May I sit here?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"May I sit here?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.3"
+    ],
+    "batch": "32",
+    "start": 260.35,
+    "end": 261.44,
+    "words": [
+      {
+        "text": "May",
+        "start": 0.41,
+        "end": 0.61
+      },
+      {
+        "text": "I",
+        "start": 0.61,
+        "end": 0.75
+      },
+      {
+        "text": "sit",
+        "start": 0.75,
+        "end": 0.89
+      },
+      {
+        "text": "here?",
+        "start": 0.89,
+        "end": 1.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00748",
+    "text": "I have gone",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have gone\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 261.44,
+    "end": 263.08,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.96
+      },
+      {
+        "text": "have",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "gone.",
+        "start": 1.1,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00750",
+    "text": "She has gone home.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She has gone home.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 263.08,
+    "end": 264.84,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.28,
+        "end": 0.74
+      },
+      {
+        "text": "has",
+        "start": 0.74,
+        "end": 0.9
+      },
+      {
+        "text": "gone",
+        "start": 0.9,
+        "end": 1.08
+      },
+      {
+        "text": "home.",
+        "start": 1.08,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00752",
+    "text": "I have had",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have had\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 264.84,
+    "end": 266.18,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.6
+      },
+      {
+        "text": "have",
+        "start": 0.6,
+        "end": 0.76
+      },
+      {
+        "text": "had.",
+        "start": 0.76,
+        "end": 1.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00754",
+    "text": "I have had a good day.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have had a good day.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 266.18,
+    "end": 267.92,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.32,
+        "end": 0.68
+      },
+      {
+        "text": "have",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "text": "had",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "text": "a",
+        "start": 0.92,
+        "end": 1.02
+      },
+      {
+        "text": "good",
+        "start": 1.02,
+        "end": 1.16
+      },
+      {
+        "text": "day.",
+        "start": 1.16,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00756",
+    "text": "I have done",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have done\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 267.92,
+    "end": 269.27,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.32,
+        "end": 0.62
+      },
+      {
+        "text": "have",
+        "start": 0.62,
+        "end": 0.74
+      },
+      {
+        "text": "done.",
+        "start": 0.74,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00758",
+    "text": "I have done my work.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have done my work.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 269.27,
+    "end": 271.01,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.35,
+        "end": 0.65
+      },
+      {
+        "text": "have",
+        "start": 0.65,
+        "end": 0.77
+      },
+      {
+        "text": "done",
+        "start": 0.77,
+        "end": 0.95
+      },
+      {
+        "text": "my",
+        "start": 0.95,
+        "end": 1.11
+      },
+      {
+        "text": "work.",
+        "start": 1.11,
+        "end": 1.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00760",
+    "text": "I have eaten",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have eaten\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 271.01,
+    "end": 272.49,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.37,
+        "end": 0.67
+      },
+      {
+        "text": "have",
+        "start": 0.67,
+        "end": 0.83
+      },
+      {
+        "text": "eaten.",
+        "start": 0.83,
+        "end": 1.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00762",
+    "text": "We have eaten.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We have eaten.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 272.49,
+    "end": 273.87,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.41,
+        "end": 0.59
+      },
+      {
+        "text": "have",
+        "start": 0.59,
+        "end": 0.75
+      },
+      {
+        "text": "eaten.",
+        "start": 0.75,
+        "end": 0.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00764",
+    "text": "I have drunk",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have drunk\",\"en-US\"]]"
+    ],
+    "topics": [
+      "10.4"
+    ],
+    "batch": "32",
+    "start": 273.87,
+    "end": 275.28,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.59
+      },
+      {
+        "text": "have",
+        "start": 0.59,
+        "end": 0.73
+      },
+      {
+        "text": "drunk.",
+        "start": 0.73,
+        "end": 0.99
+      }
+    ],
+    "ratio": 1.0
+  }
+]

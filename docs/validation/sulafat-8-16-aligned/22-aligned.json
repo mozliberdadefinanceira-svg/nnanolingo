@@ -1,0 +1,3712 @@
+[
+  {
+    "id": "sulafat-c8-c16-02002",
+    "text": "Cancel significa Cancelar. Terminar um serviço ou um pedido.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cancel significa Cancelar. Terminar um serviço ou um pedido.\",\"pt-PT\"]]",
+      "[[\"Cancel significa Cancelar. Terminar um serviço ou um pedido.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 0,
+    "end": 5.49,
+    "words": [
+      {
+        "text": "Cancel",
+        "start": 0.0,
+        "end": 0.76
+      },
+      {
+        "text": "significa",
+        "start": 0.76,
+        "end": 1.48
+      },
+      {
+        "text": "cancelar,",
+        "start": 1.48,
+        "end": 2.72
+      },
+      {
+        "text": "terminar",
+        "start": 2.9,
+        "end": 3.58
+      },
+      {
+        "text": "um",
+        "start": 3.58,
+        "end": 3.8
+      },
+      {
+        "text": "serviço",
+        "start": 3.8,
+        "end": 4.44
+      },
+      {
+        "text": "ou",
+        "start": 4.44,
+        "end": 4.58
+      },
+      {
+        "text": "um",
+        "start": 4.58,
+        "end": 4.7
+      },
+      {
+        "text": "pedido.",
+        "start": 4.7,
+        "end": 5.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02004",
+    "text": "Quero cancelar a minha assinatura.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quero cancelar a minha assinatura.\",\"pt-PT\"]]",
+      "[[\"Quero cancelar a minha assinatura.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 5.49,
+    "end": 8.3,
+    "words": [
+      {
+        "text": "Quero",
+        "start": 0.33,
+        "end": 0.99
+      },
+      {
+        "text": "cancelar",
+        "start": 0.99,
+        "end": 1.51
+      },
+      {
+        "text": "a",
+        "start": 1.51,
+        "end": 1.67
+      },
+      {
+        "text": "minha",
+        "start": 1.67,
+        "end": 1.73
+      },
+      {
+        "text": "assinatura.",
+        "start": 1.73,
+        "end": 2.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02006",
+    "text": "Não consigo iniciar sessão. Preciso de redefinir a minha palavra-passe",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não consigo iniciar sessão. Preciso de redefinir a minha palavra-passe\",\"pt-PT\"]]",
+      "[[\"Não consigo iniciar sessão. Preciso de redefinir a minha palavra-passe\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 8.3,
+    "end": 14.11,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.54,
+        "end": 1.1
+      },
+      {
+        "text": "consigo",
+        "start": 1.1,
+        "end": 1.56
+      },
+      {
+        "text": "iniciar",
+        "start": 1.56,
+        "end": 2.0
+      },
+      {
+        "text": "a",
+        "start": 2.0,
+        "end": 2.14
+      },
+      {
+        "text": "sessão.",
+        "start": 2.14,
+        "end": 2.44
+      },
+      {
+        "text": "Preciso",
+        "start": 3.0,
+        "end": 3.54
+      },
+      {
+        "text": "de",
+        "start": 3.54,
+        "end": 3.72
+      },
+      {
+        "text": "redefinir",
+        "start": 3.72,
+        "end": 4.32
+      },
+      {
+        "text": "a",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "minha",
+        "start": 4.48,
+        "end": 4.6
+      },
+      {
+        "text": "palavra",
+        "start": 4.6,
+        "end": 4.94
+      },
+      {
+        "text": "passe.",
+        "start": 4.94,
+        "end": 5.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02008",
+    "text": "Quero cancelar a minha assinatura",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quero cancelar a minha assinatura\",\"pt-PT\"]]",
+      "[[\"Quero cancelar a minha assinatura\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 14.11,
+    "end": 17.04,
+    "words": [
+      {
+        "text": "Quero",
+        "start": 0.43,
+        "end": 1.09
+      },
+      {
+        "text": "cancelar",
+        "start": 1.09,
+        "end": 1.59
+      },
+      {
+        "text": "a",
+        "start": 1.59,
+        "end": 1.71
+      },
+      {
+        "text": "minha",
+        "start": 1.71,
+        "end": 1.83
+      },
+      {
+        "text": "assinatura.",
+        "start": 1.83,
+        "end": 2.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02009",
+    "text": "Registar-se, criar conta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Registar-se, criar conta\",\"pt-PT\"]]",
+      "[[\"Registar-se, criar conta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 17.04,
+    "end": 19.91,
+    "words": [
+      {
+        "text": "Registrar",
+        "start": 0.54,
+        "end": 1.16
+      },
+      {
+        "text": "-se.",
+        "start": 1.16,
+        "end": 1.38
+      },
+      {
+        "text": "Criar",
+        "start": 1.82,
+        "end": 2.06
+      },
+      {
+        "text": "conta.",
+        "start": 2.06,
+        "end": 2.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02010",
+    "text": "Iniciar sessão, entrar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Iniciar sessão, entrar\",\"pt-PT\"]]",
+      "[[\"Iniciar sessão, entrar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 19.91,
+    "end": 23.02,
+    "words": [
+      {
+        "text": "Iniciar",
+        "start": 0.45,
+        "end": 1.29
+      },
+      {
+        "text": "sessão.",
+        "start": 1.29,
+        "end": 1.71
+      },
+      {
+        "text": "Entrar.",
+        "start": 2.33,
+        "end": 2.61
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02011",
+    "text": "Redefinir a palavra-passe, redefinir a senha",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Redefinir a palavra-passe, redefinir a senha\",\"pt-PT\"]]",
+      "[[\"Redefinir a palavra-passe, redefinir a senha\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 23.02,
+    "end": 26.44,
+    "words": [
+      {
+        "text": "Redefinir",
+        "start": 0.5,
+        "end": 1.16
+      },
+      {
+        "text": "a",
+        "start": 1.16,
+        "end": 1.26
+      },
+      {
+        "text": "palavra",
+        "start": 1.26,
+        "end": 1.54
+      },
+      {
+        "text": "passe.",
+        "start": 1.54,
+        "end": 1.98
+      },
+      {
+        "text": "Redefinir",
+        "start": 2.46,
+        "end": 2.88
+      },
+      {
+        "text": "a",
+        "start": 2.88,
+        "end": 3.0
+      },
+      {
+        "text": "senha.",
+        "start": 3.0,
+        "end": 3.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02012",
+    "text": "Atualizar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Atualizar\",\"pt-PT\"]]",
+      "[[\"Atualizar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 26.9,
+    "end": 28.1,
+    "words": [
+      {
+        "text": "Atualizar",
+        "start": 0.46,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02013",
+    "text": "Assinatura, subscrição",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Assinatura, subscrição\",\"pt-PT\"]]",
+      "[[\"Assinatura, subscrição\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "22",
+    "start": 29.06,
+    "end": 30.9,
+    "words": [
+      {
+        "text": "Assinatura",
+        "start": 0.18,
+        "end": 0.8
+      },
+      {
+        "text": "3.",
+        "start": 0.8,
+        "end": 1.32
+      },
+      {
+        "text": "Subscrição",
+        "start": 1.32,
+        "end": 1.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02014",
+    "text": "Cancelar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cancelar\",\"pt-PT\"]]",
+      "[[\"Cancelar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11",
+      "16.9"
+    ],
+    "batch": "22",
+    "start": 31.82,
+    "end": 32.64,
+    "words": [
+      {
+        "text": "Cancelar",
+        "start": 0.18,
+        "end": 0.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02015",
+    "text": "Tema 12. Complementar: phrasal verbs de tecnologia. Aula complementar: podes fazê-la ou saltá-la sem perder a sequência. São quatro phrasal verbs que aparecem em telefones e computadores.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 12. Complementar: phrasal verbs de tecnologia. Aula complementar: podes fazê-la ou saltá-la sem perder a sequência. São quatro phrasal verbs que aparecem em telefones e computadores.\",\"pt-PT\"]]",
+      "[[\"Tema 12. Complementar: phrasal verbs de tecnologia. Aula complementar: podes fazê-la ou saltá-la sem perder a sequência. São quatro phrasal verbs que aparecem em telefones e computadores.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 33.41,
+    "end": 46.34,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.21,
+        "end": 0.31
+      },
+      {
+        "text": "12.",
+        "start": 0.31,
+        "end": 0.59
+      },
+      {
+        "text": "Complementar",
+        "start": 1.09,
+        "end": 1.73
+      },
+      {
+        "text": "2.",
+        "start": 1.73,
+        "end": 2.31
+      },
+      {
+        "text": "Frasal",
+        "start": 2.31,
+        "end": 2.69
+      },
+      {
+        "text": "Verbs",
+        "start": 2.69,
+        "end": 3.09
+      },
+      {
+        "text": "de",
+        "start": 3.09,
+        "end": 3.23
+      },
+      {
+        "text": "tecnologia",
+        "start": 3.23,
+        "end": 3.69
+      },
+      {
+        "text": "3.",
+        "start": 3.69,
+        "end": 4.75
+      },
+      {
+        "text": "Aula",
+        "start": 4.75,
+        "end": 5.01
+      },
+      {
+        "text": "complementar",
+        "start": 5.01,
+        "end": 5.73
+      },
+      {
+        "text": "4.",
+        "start": 5.73,
+        "end": 5.99
+      },
+      {
+        "text": "Podes",
+        "start": 5.99,
+        "end": 6.23
+      },
+      {
+        "text": "fazê",
+        "start": 6.23,
+        "end": 6.61
+      },
+      {
+        "text": "-la",
+        "start": 6.61,
+        "end": 6.75
+      },
+      {
+        "text": "ou",
+        "start": 6.75,
+        "end": 6.95
+      },
+      {
+        "text": "saltá",
+        "start": 6.95,
+        "end": 7.35
+      },
+      {
+        "text": "-la",
+        "start": 7.35,
+        "end": 7.49
+      },
+      {
+        "text": "sem",
+        "start": 7.49,
+        "end": 7.69
+      },
+      {
+        "text": "perder",
+        "start": 7.69,
+        "end": 8.03
+      },
+      {
+        "text": "a",
+        "start": 8.03,
+        "end": 8.17
+      },
+      {
+        "text": "sequência",
+        "start": 8.17,
+        "end": 8.59
+      },
+      {
+        "text": "5.",
+        "start": 8.59,
+        "end": 8.79
+      },
+      {
+        "text": "São",
+        "start": 9.37,
+        "end": 9.51
+      },
+      {
+        "text": "4",
+        "start": 9.51,
+        "end": 9.87
+      },
+      {
+        "text": "Frasal",
+        "start": 9.87,
+        "end": 10.45
+      },
+      {
+        "text": "Verbs",
+        "start": 10.45,
+        "end": 10.75
+      },
+      {
+        "text": "que",
+        "start": 10.75,
+        "end": 10.87
+      },
+      {
+        "text": "aparecem",
+        "start": 10.87,
+        "end": 11.35
+      },
+      {
+        "text": "em",
+        "start": 11.35,
+        "end": 11.53
+      },
+      {
+        "text": "telefones",
+        "start": 11.53,
+        "end": 12.07
+      },
+      {
+        "text": "e",
+        "start": 12.07,
+        "end": 12.35
+      },
+      {
+        "text": "computadores",
+        "start": 12.35,
+        "end": 12.93
+      }
+    ],
+    "ratio": 0.963
+  },
+  {
+    "id": "sulafat-c8-c16-02017",
+    "text": "Set up significa Configurar, instalar. Preparar um aparelho ou uma conta para funcionar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Set up significa Configurar, instalar. Preparar um aparelho ou uma conta para funcionar.\",\"pt-PT\"]]",
+      "[[\"Set up significa Configurar, instalar. Preparar um aparelho ou uma conta para funcionar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 47.12,
+    "end": 53.52,
+    "words": [
+      {
+        "text": "Setup",
+        "start": 0.16,
+        "end": 0.7
+      },
+      {
+        "text": "7.",
+        "start": 0.7,
+        "end": 1.04
+      },
+      {
+        "text": "Significa",
+        "start": 1.24,
+        "end": 1.74
+      },
+      {
+        "text": "configurar,",
+        "start": 1.74,
+        "end": 2.62
+      },
+      {
+        "text": "instalar",
+        "start": 2.9,
+        "end": 3.3
+      },
+      {
+        "text": "8.",
+        "start": 3.3,
+        "end": 3.68
+      },
+      {
+        "text": "Preparar",
+        "start": 3.84,
+        "end": 4.3
+      },
+      {
+        "text": "um",
+        "start": 4.3,
+        "end": 4.4
+      },
+      {
+        "text": "aparelho",
+        "start": 4.4,
+        "end": 4.92
+      },
+      {
+        "text": "ou",
+        "start": 4.92,
+        "end": 5.18
+      },
+      {
+        "text": "uma",
+        "start": 5.18,
+        "end": 5.38
+      },
+      {
+        "text": "conta",
+        "start": 5.38,
+        "end": 5.7
+      },
+      {
+        "text": "para",
+        "start": 5.7,
+        "end": 5.88
+      },
+      {
+        "text": "funcionar",
+        "start": 5.88,
+        "end": 6.4
+      }
+    ],
+    "ratio": 0.9231
+  },
+  {
+    "id": "sulafat-c8-c16-02019",
+    "text": "Preciso de configurar o meu telefone novo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Preciso de configurar o meu telefone novo.\",\"pt-PT\"]]",
+      "[[\"Preciso de configurar o meu telefone novo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 53.52,
+    "end": 57.03,
+    "words": [
+      {
+        "text": "Preciso",
+        "start": 0.0,
+        "end": 1.26
+      },
+      {
+        "text": "de",
+        "start": 1.26,
+        "end": 1.4
+      },
+      {
+        "text": "configurar",
+        "start": 1.4,
+        "end": 1.98
+      },
+      {
+        "text": "o",
+        "start": 1.98,
+        "end": 2.1
+      },
+      {
+        "text": "meu",
+        "start": 2.1,
+        "end": 2.2
+      },
+      {
+        "text": "telefone",
+        "start": 2.2,
+        "end": 2.64
+      },
+      {
+        "text": "novo.",
+        "start": 2.64,
+        "end": 2.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02021",
+    "text": "Back up significa Fazer uma cópia de segurança, fazer backup. Guardar uma cópia dos teus ficheiros.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Back up significa Fazer uma cópia de segurança, fazer backup. Guardar uma cópia dos teus ficheiros.\",\"pt-PT\"]]",
+      "[[\"Back up significa Fazer uma cópia de segurança, fazer backup. Guardar uma cópia dos teus ficheiros.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 57.03,
+    "end": 64.89,
+    "words": [
+      {
+        "text": "Backup.",
+        "start": 0.55,
+        "end": 1.27
+      },
+      {
+        "text": "Significa",
+        "start": 1.49,
+        "end": 2.21
+      },
+      {
+        "text": "fazer",
+        "start": 2.21,
+        "end": 2.77
+      },
+      {
+        "text": "uma",
+        "start": 2.77,
+        "end": 2.99
+      },
+      {
+        "text": "cópia",
+        "start": 2.99,
+        "end": 3.39
+      },
+      {
+        "text": "de",
+        "start": 3.39,
+        "end": 3.53
+      },
+      {
+        "text": "segurança.",
+        "start": 3.53,
+        "end": 3.95
+      },
+      {
+        "text": "Fazer",
+        "start": 4.37,
+        "end": 4.67
+      },
+      {
+        "text": "backup.",
+        "start": 4.67,
+        "end": 4.93
+      },
+      {
+        "text": "Guardar",
+        "start": 5.61,
+        "end": 6.05
+      },
+      {
+        "text": "uma",
+        "start": 6.05,
+        "end": 6.21
+      },
+      {
+        "text": "cópia",
+        "start": 6.21,
+        "end": 6.61
+      },
+      {
+        "text": "dos",
+        "start": 6.61,
+        "end": 6.79
+      },
+      {
+        "text": "seus",
+        "start": 6.79,
+        "end": 6.91
+      },
+      {
+        "text": "ficheiros.",
+        "start": 6.91,
+        "end": 7.41
+      }
+    ],
+    "ratio": 0.9375
+  },
+  {
+    "id": "sulafat-c8-c16-02023",
+    "text": "Faz uma cópia de segurança das tuas fotos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Faz uma cópia de segurança das tuas fotos.\",\"pt-PT\"]]",
+      "[[\"Faz uma cópia de segurança das tuas fotos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 64.89,
+    "end": 67.97,
+    "words": [
+      {
+        "text": "Faz",
+        "start": 0.45,
+        "end": 0.75
+      },
+      {
+        "text": "uma",
+        "start": 0.75,
+        "end": 0.97
+      },
+      {
+        "text": "cópia",
+        "start": 0.97,
+        "end": 1.29
+      },
+      {
+        "text": "de",
+        "start": 1.29,
+        "end": 1.39
+      },
+      {
+        "text": "segurança",
+        "start": 1.39,
+        "end": 1.77
+      },
+      {
+        "text": "das",
+        "start": 1.77,
+        "end": 2.01
+      },
+      {
+        "text": "suas",
+        "start": 2.01,
+        "end": 2.15
+      },
+      {
+        "text": "fotos.",
+        "start": 2.15,
+        "end": 2.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02025",
+    "text": "Log out significa Terminar sessão, sair. O contrário de log in.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Log out significa Terminar sessão, sair. O contrário de log in.\",\"pt-PT\"]]",
+      "[[\"Log out significa Terminar sessão, sair. O contrário de log in.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 67.97,
+    "end": 74.13,
+    "words": [
+      {
+        "text": "Logout.",
+        "start": 0.53,
+        "end": 1.11
+      },
+      {
+        "text": "Significa",
+        "start": 1.59,
+        "end": 2.21
+      },
+      {
+        "text": "terminar",
+        "start": 2.21,
+        "end": 2.71
+      },
+      {
+        "text": "a",
+        "start": 2.71,
+        "end": 3.07
+      },
+      {
+        "text": "seção.",
+        "start": 3.07,
+        "end": 3.35
+      },
+      {
+        "text": "Sai.",
+        "start": 3.77,
+        "end": 3.99
+      },
+      {
+        "text": "O",
+        "start": 4.47,
+        "end": 4.61
+      },
+      {
+        "text": "contrário",
+        "start": 4.61,
+        "end": 5.09
+      },
+      {
+        "text": "de",
+        "start": 5.09,
+        "end": 5.31
+      },
+      {
+        "text": "login.",
+        "start": 5.31,
+        "end": 5.65
+      }
+    ],
+    "ratio": 0.8182
+  },
+  {
+    "id": "sulafat-c8-c16-02027",
+    "text": "Não te esqueças de terminar sessão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não te esqueças de terminar sessão.\",\"pt-PT\"]]",
+      "[[\"Não te esqueças de terminar sessão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 74.13,
+    "end": 76.08,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.51,
+        "end": 0.73
+      },
+      {
+        "text": "te",
+        "start": 0.73,
+        "end": 0.87
+      },
+      {
+        "text": "esqueças",
+        "start": 0.87,
+        "end": 1.23
+      },
+      {
+        "text": "de",
+        "start": 1.23,
+        "end": 1.43
+      },
+      {
+        "text": "terminar",
+        "start": 1.43,
+        "end": 1.77
+      },
+      {
+        "text": "a",
+        "start": 1.77,
+        "end": 1.95
+      }
+    ],
+    "ratio": 0.8333
+  },
+  {
+    "id": "sulafat-c8-c16-02029",
+    "text": "Plug in significa Ligar à tomada. Ligar um aparelho à eletricidade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Plug in significa Ligar à tomada. Ligar um aparelho à eletricidade.\",\"pt-PT\"]]",
+      "[[\"Plug in significa Ligar à tomada. Ligar um aparelho à eletricidade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 76.08,
+    "end": 81.84,
+    "words": [
+      {
+        "text": "seção.",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "text": "Plugin.",
+        "start": 1.18,
+        "end": 1.62
+      },
+      {
+        "text": "Significa",
+        "start": 1.96,
+        "end": 2.62
+      },
+      {
+        "text": "ligar",
+        "start": 2.62,
+        "end": 3.16
+      },
+      {
+        "text": "a",
+        "start": 3.16,
+        "end": 3.26
+      },
+      {
+        "text": "tomada.",
+        "start": 3.26,
+        "end": 3.66
+      },
+      {
+        "text": "Liga",
+        "start": 4.12,
+        "end": 4.36
+      },
+      {
+        "text": "um",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "text": "aparelho",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "à",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "eletricidade.",
+        "start": 5.12,
+        "end": 5.76
+      }
+    ],
+    "ratio": 0.9091
+  },
+  {
+    "id": "sulafat-c8-c16-02031",
+    "text": "Liga o carregador à tomada.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Liga o carregador à tomada.\",\"pt-PT\"]]",
+      "[[\"Liga o carregador à tomada.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 81.84,
+    "end": 84.46,
+    "words": [
+      {
+        "text": "liga",
+        "start": 0.0,
+        "end": 1.18
+      },
+      {
+        "text": "o",
+        "start": 1.18,
+        "end": 1.28
+      },
+      {
+        "text": "carregador",
+        "start": 1.28,
+        "end": 1.74
+      },
+      {
+        "text": "à",
+        "start": 1.74,
+        "end": 1.94
+      },
+      {
+        "text": "tomada.",
+        "start": 1.94,
+        "end": 2.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02033",
+    "text": "Preciso de configurar o meu telefone novo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Preciso de configurar o meu telefone novo\",\"pt-PT\"]]",
+      "[[\"Preciso de configurar o meu telefone novo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 84.46,
+    "end": 87.43,
+    "words": [
+      {
+        "text": "Preciso",
+        "start": 0.34,
+        "end": 0.98
+      },
+      {
+        "text": "de",
+        "start": 0.98,
+        "end": 1.12
+      },
+      {
+        "text": "configurar",
+        "start": 1.12,
+        "end": 1.66
+      },
+      {
+        "text": "o",
+        "start": 1.66,
+        "end": 1.76
+      },
+      {
+        "text": "meu",
+        "start": 1.76,
+        "end": 1.82
+      },
+      {
+        "text": "telefone",
+        "start": 1.82,
+        "end": 2.26
+      },
+      {
+        "text": "novo.",
+        "start": 2.26,
+        "end": 2.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02035",
+    "text": "Não te esqueças de terminar sessão",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não te esqueças de terminar sessão\",\"pt-PT\"]]",
+      "[[\"Não te esqueças de terminar sessão\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 87.43,
+    "end": 90.23,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.39,
+        "end": 0.87
+      },
+      {
+        "text": "te",
+        "start": 0.87,
+        "end": 1.01
+      },
+      {
+        "text": "esqueças",
+        "start": 1.01,
+        "end": 1.37
+      },
+      {
+        "text": "de",
+        "start": 1.37,
+        "end": 1.61
+      },
+      {
+        "text": "terminar",
+        "start": 1.61,
+        "end": 1.97
+      },
+      {
+        "text": "a",
+        "start": 1.97,
+        "end": 2.15
+      },
+      {
+        "text": "sessão.",
+        "start": 2.15,
+        "end": 2.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02036",
+    "text": "Configurar, instalar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Configurar, instalar\",\"pt-PT\"]]",
+      "[[\"Configurar, instalar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 90.23,
+    "end": 92.52,
+    "words": [
+      {
+        "text": "Configurar,",
+        "start": 0.41,
+        "end": 1.01
+      },
+      {
+        "text": "instalar,",
+        "start": 1.55,
+        "end": 1.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02037",
+    "text": "Fazer uma cópia de segurança, fazer backup",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fazer uma cópia de segurança, fazer backup\",\"pt-PT\"]]",
+      "[[\"Fazer uma cópia de segurança, fazer backup\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 92.52,
+    "end": 96.06,
+    "words": [
+      {
+        "text": "fazer",
+        "start": 0.42,
+        "end": 0.94
+      },
+      {
+        "text": "uma",
+        "start": 0.94,
+        "end": 1.12
+      },
+      {
+        "text": "cópia",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "de",
+        "start": 1.44,
+        "end": 1.58
+      },
+      {
+        "text": "segurança,",
+        "start": 1.58,
+        "end": 1.92
+      },
+      {
+        "text": "fazer",
+        "start": 2.5,
+        "end": 2.82
+      },
+      {
+        "text": "backup,",
+        "start": 2.82,
+        "end": 3.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02038",
+    "text": "Terminar sessão, sair",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Terminar sessão, sair\",\"pt-PT\"]]",
+      "[[\"Terminar sessão, sair\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 96.06,
+    "end": 99.14,
+    "words": [
+      {
+        "text": "terminar",
+        "start": 0.36,
+        "end": 1.02
+      },
+      {
+        "text": "a",
+        "start": 1.02,
+        "end": 1.32
+      },
+      {
+        "text": "sessão,",
+        "start": 1.32,
+        "end": 1.6
+      },
+      {
+        "text": "sair,",
+        "start": 2.26,
+        "end": 2.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02039",
+    "text": "Ligar à tomada",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ligar à tomada\",\"pt-PT\"]]",
+      "[[\"Ligar à tomada\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.12"
+    ],
+    "batch": "22",
+    "start": 99.14,
+    "end": 101.12,
+    "words": [
+      {
+        "text": "ligar",
+        "start": 0.46,
+        "end": 1.0
+      },
+      {
+        "text": "a",
+        "start": 1.0,
+        "end": 1.14
+      },
+      {
+        "text": "tomada.",
+        "start": 1.14,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02040",
+    "text": "Tema 13. Conversa final: explicar como algo funciona. Vais explicar ao NanoLingo como funciona uma encomenda online, com a passiva e as palavras desta classe.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 13. Conversa final: explicar como algo funciona. Vais explicar ao NanoLingo como funciona uma encomenda online, com a passiva e as palavras desta classe.\",\"pt-PT\"]]",
+      "[[\"Tema 13. Conversa final: explicar como algo funciona. Vais explicar ao NanoLingo como funciona uma encomenda online, com a passiva e as palavras desta classe.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 101.12,
+    "end": 112.89,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "13,",
+        "start": 0.72,
+        "end": 1.08
+      },
+      {
+        "text": "conversa",
+        "start": 1.48,
+        "end": 1.96
+      },
+      {
+        "text": "final,",
+        "start": 1.96,
+        "end": 2.22
+      },
+      {
+        "text": "explicar",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "como",
+        "start": 3.04,
+        "end": 3.48
+      },
+      {
+        "text": "algo",
+        "start": 3.48,
+        "end": 3.8
+      },
+      {
+        "text": "funciona.",
+        "start": 3.8,
+        "end": 4.34
+      },
+      {
+        "text": "Vais",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "explicar",
+        "start": 5.52,
+        "end": 5.86
+      },
+      {
+        "text": "ao",
+        "start": 5.86,
+        "end": 6.16
+      },
+      {
+        "text": "nanolingo",
+        "start": 6.16,
+        "end": 6.78
+      },
+      {
+        "text": "como",
+        "start": 6.78,
+        "end": 7.1
+      },
+      {
+        "text": "funciona",
+        "start": 7.1,
+        "end": 7.6
+      },
+      {
+        "text": "uma",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "em",
+        "start": 7.84,
+        "end": 7.94
+      },
+      {
+        "text": "comendo",
+        "start": 7.94,
+        "end": 8.36
+      },
+      {
+        "text": "online,",
+        "start": 8.36,
+        "end": 8.74
+      },
+      {
+        "text": "com",
+        "start": 9.1,
+        "end": 9.28
+      },
+      {
+        "text": "a",
+        "start": 9.28,
+        "end": 9.4
+      },
+      {
+        "text": "passiva",
+        "start": 9.4,
+        "end": 9.84
+      },
+      {
+        "text": "e",
+        "start": 9.84,
+        "end": 10.14
+      },
+      {
+        "text": "as",
+        "start": 10.14,
+        "end": 10.28
+      },
+      {
+        "text": "palavras",
+        "start": 10.28,
+        "end": 10.54
+      },
+      {
+        "text": "desta",
+        "start": 10.54,
+        "end": 10.86
+      },
+      {
+        "text": "classe.",
+        "start": 10.86,
+        "end": 11.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02042",
+    "text": "Let me explain how it works significa Deixa-me explicar como funciona. Let me mais verbo: uma boa maneira de começar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Let me explain how it works significa Deixa-me explicar como funciona. Let me mais verbo: uma boa maneira de começar.\",\"pt-PT\"]]",
+      "[[\"Let me explain how it works significa Deixa-me explicar como funciona. Let me mais verbo: uma boa maneira de começar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 112.89,
+    "end": 121.9,
+    "words": [
+      {
+        "text": "Let",
+        "start": 0.53,
+        "end": 0.75
+      },
+      {
+        "text": "me",
+        "start": 0.75,
+        "end": 0.91
+      },
+      {
+        "text": "explain",
+        "start": 0.91,
+        "end": 1.19
+      },
+      {
+        "text": "how",
+        "start": 1.19,
+        "end": 1.47
+      },
+      {
+        "text": "it",
+        "start": 1.47,
+        "end": 1.57
+      },
+      {
+        "text": "works.",
+        "start": 1.57,
+        "end": 1.85
+      },
+      {
+        "text": "Significa.",
+        "start": 2.27,
+        "end": 2.85
+      },
+      {
+        "text": "Deixa",
+        "start": 3.19,
+        "end": 3.49
+      },
+      {
+        "text": "-me",
+        "start": 3.49,
+        "end": 3.59
+      },
+      {
+        "text": "explicar",
+        "start": 3.59,
+        "end": 3.91
+      },
+      {
+        "text": "como",
+        "start": 3.91,
+        "end": 4.19
+      },
+      {
+        "text": "funciona.",
+        "start": 4.19,
+        "end": 4.57
+      },
+      {
+        "text": "Let",
+        "start": 5.51,
+        "end": 5.73
+      },
+      {
+        "text": "me",
+        "start": 5.73,
+        "end": 5.93
+      },
+      {
+        "text": "mais",
+        "start": 5.93,
+        "end": 6.49
+      },
+      {
+        "text": "verbo.",
+        "start": 6.49,
+        "end": 6.87
+      },
+      {
+        "text": "Uma",
+        "start": 7.35,
+        "end": 7.51
+      },
+      {
+        "text": "boa",
+        "start": 7.51,
+        "end": 7.71
+      },
+      {
+        "text": "maneira",
+        "start": 7.71,
+        "end": 8.05
+      },
+      {
+        "text": "de",
+        "start": 8.05,
+        "end": 8.21
+      },
+      {
+        "text": "começar.",
+        "start": 8.21,
+        "end": 8.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02044",
+    "text": "First you sign up and log in significa Primeiro registas-te e inicias sessão. Os dois verbos dos serviços online.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"First you sign up and log in significa Primeiro registas-te e inicias sessão. Os dois verbos dos serviços online.\",\"pt-PT\"]]",
+      "[[\"First you sign up and log in significa Primeiro registas-te e inicias sessão. Os dois verbos dos serviços online.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 121.9,
+    "end": 130.64,
+    "words": [
+      {
+        "text": "First",
+        "start": 0.48,
+        "end": 0.82
+      },
+      {
+        "text": "you",
+        "start": 0.82,
+        "end": 1.04
+      },
+      {
+        "text": "sign",
+        "start": 1.04,
+        "end": 1.24
+      },
+      {
+        "text": "up",
+        "start": 1.24,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "log",
+        "start": 1.68,
+        "end": 1.88
+      },
+      {
+        "text": "in.",
+        "start": 1.88,
+        "end": 2.12
+      },
+      {
+        "text": "Significa.",
+        "start": 2.6,
+        "end": 3.18
+      },
+      {
+        "text": "Primeiro",
+        "start": 3.52,
+        "end": 4.0
+      },
+      {
+        "text": "registraste",
+        "start": 4.0,
+        "end": 4.98
+      },
+      {
+        "text": "e",
+        "start": 4.98,
+        "end": 5.18
+      },
+      {
+        "text": "inicia",
+        "start": 5.18,
+        "end": 5.46
+      },
+      {
+        "text": "a",
+        "start": 5.46,
+        "end": 5.66
+      },
+      {
+        "text": "sessão.",
+        "start": 5.66,
+        "end": 5.9
+      },
+      {
+        "text": "Os",
+        "start": 6.64,
+        "end": 6.78
+      },
+      {
+        "text": "dois",
+        "start": 6.78,
+        "end": 6.98
+      },
+      {
+        "text": "verbos",
+        "start": 6.98,
+        "end": 7.48
+      },
+      {
+        "text": "dos",
+        "start": 7.48,
+        "end": 7.66
+      },
+      {
+        "text": "serviços",
+        "start": 7.66,
+        "end": 8.08
+      },
+      {
+        "text": "online.",
+        "start": 8.08,
+        "end": 8.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02046",
+    "text": "Then the order is sent to the store significa Depois o pedido é enviado para a loja. Passiva simples: is sent.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Then the order is sent to the store significa Depois o pedido é enviado para a loja. Passiva simples: is sent.\",\"pt-PT\"]]",
+      "[[\"Then the order is sent to the store significa Depois o pedido é enviado para a loja. Passiva simples: is sent.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 130.64,
+    "end": 140.32,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0.38,
+        "end": 0.74
+      },
+      {
+        "text": "the",
+        "start": 0.74,
+        "end": 1.02
+      },
+      {
+        "text": "order",
+        "start": 1.02,
+        "end": 1.38
+      },
+      {
+        "text": "is",
+        "start": 1.38,
+        "end": 1.68
+      },
+      {
+        "text": "sent",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "to",
+        "start": 1.92,
+        "end": 2.14
+      },
+      {
+        "text": "the",
+        "start": 2.14,
+        "end": 2.28
+      },
+      {
+        "text": "store.",
+        "start": 2.28,
+        "end": 2.6
+      },
+      {
+        "text": "Significa.",
+        "start": 3.12,
+        "end": 3.72
+      },
+      {
+        "text": "Depois",
+        "start": 4.16,
+        "end": 4.62
+      },
+      {
+        "text": "o",
+        "start": 4.62,
+        "end": 4.94
+      },
+      {
+        "text": "pedido",
+        "start": 4.94,
+        "end": 5.34
+      },
+      {
+        "text": "é",
+        "start": 5.34,
+        "end": 5.44
+      },
+      {
+        "text": "enviado",
+        "start": 5.44,
+        "end": 5.88
+      },
+      {
+        "text": "para",
+        "start": 5.88,
+        "end": 6.06
+      },
+      {
+        "text": "a",
+        "start": 6.06,
+        "end": 6.14
+      },
+      {
+        "text": "loja.",
+        "start": 6.14,
+        "end": 6.42
+      },
+      {
+        "text": "Passiva",
+        "start": 6.42,
+        "end": 7.26
+      },
+      {
+        "text": "simples",
+        "start": 7.26,
+        "end": 7.7
+      },
+      {
+        "text": "is",
+        "start": 7.7,
+        "end": 8.48
+      },
+      {
+        "text": "sent.",
+        "start": 8.48,
+        "end": 8.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02048",
+    "text": "The payment can be made by phone significa O pagamento pode ser feito pelo telefone. Can be mais particípio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The payment can be made by phone significa O pagamento pode ser feito pelo telefone. Can be mais particípio.\",\"pt-PT\"]]",
+      "[[\"The payment can be made by phone significa O pagamento pode ser feito pelo telefone. Can be mais particípio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 140.32,
+    "end": 149.64,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.72,
+        "end": 0.82
+      },
+      {
+        "text": "payment",
+        "start": 0.82,
+        "end": 1.18
+      },
+      {
+        "text": "can",
+        "start": 1.18,
+        "end": 1.5
+      },
+      {
+        "text": "be",
+        "start": 1.5,
+        "end": 1.66
+      },
+      {
+        "text": "made",
+        "start": 1.66,
+        "end": 1.96
+      },
+      {
+        "text": "by",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "text": "phone,",
+        "start": 2.16,
+        "end": 2.62
+      },
+      {
+        "text": "significa",
+        "start": 3.0,
+        "end": 3.4
+      },
+      {
+        "text": "o",
+        "start": 3.4,
+        "end": 4.08
+      },
+      {
+        "text": "pagamento",
+        "start": 4.08,
+        "end": 4.62
+      },
+      {
+        "text": "pode",
+        "start": 4.62,
+        "end": 4.9
+      },
+      {
+        "text": "ser",
+        "start": 4.9,
+        "end": 5.12
+      },
+      {
+        "text": "feito",
+        "start": 5.12,
+        "end": 5.4
+      },
+      {
+        "text": "pelo",
+        "start": 5.4,
+        "end": 5.64
+      },
+      {
+        "text": "telefone,",
+        "start": 5.64,
+        "end": 6.24
+      },
+      {
+        "text": "can",
+        "start": 6.58,
+        "end": 7.06
+      },
+      {
+        "text": "be",
+        "start": 7.06,
+        "end": 7.4
+      },
+      {
+        "text": "mais",
+        "start": 7.4,
+        "end": 7.96
+      },
+      {
+        "text": "participio.",
+        "start": 7.96,
+        "end": 8.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02050",
+    "text": "The order is being prepared significa O pedido está a ser preparado. Is being mais particípio: está a acontecer agora.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The order is being prepared significa O pedido está a ser preparado. Is being mais particípio: está a acontecer agora.\",\"pt-PT\"]]",
+      "[[\"The order is being prepared significa O pedido está a ser preparado. Is being mais particípio: está a acontecer agora.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 149.64,
+    "end": 159.61,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.58,
+        "end": 0.82
+      },
+      {
+        "text": "order",
+        "start": 0.82,
+        "end": 1.2
+      },
+      {
+        "text": "is",
+        "start": 1.2,
+        "end": 1.58
+      },
+      {
+        "text": "being",
+        "start": 1.58,
+        "end": 1.84
+      },
+      {
+        "text": "prepared,",
+        "start": 1.84,
+        "end": 2.44
+      },
+      {
+        "text": "significa",
+        "start": 2.9,
+        "end": 3.3
+      },
+      {
+        "text": "o",
+        "start": 3.3,
+        "end": 3.92
+      },
+      {
+        "text": "pedido",
+        "start": 3.92,
+        "end": 4.42
+      },
+      {
+        "text": "está",
+        "start": 4.42,
+        "end": 4.7
+      },
+      {
+        "text": "a",
+        "start": 4.7,
+        "end": 4.84
+      },
+      {
+        "text": "ser",
+        "start": 4.84,
+        "end": 4.9
+      },
+      {
+        "text": "preparado,",
+        "start": 4.9,
+        "end": 5.54
+      },
+      {
+        "text": "is",
+        "start": 6.0,
+        "end": 6.28
+      },
+      {
+        "text": "being",
+        "start": 6.28,
+        "end": 6.56
+      },
+      {
+        "text": "mais",
+        "start": 6.56,
+        "end": 6.98
+      },
+      {
+        "text": "participio,",
+        "start": 6.98,
+        "end": 7.74
+      },
+      {
+        "text": "está",
+        "start": 8.08,
+        "end": 8.28
+      },
+      {
+        "text": "a",
+        "start": 8.28,
+        "end": 8.38
+      },
+      {
+        "text": "acontecer",
+        "start": 8.38,
+        "end": 8.68
+      },
+      {
+        "text": "agora.",
+        "start": 8.68,
+        "end": 9.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02052",
+    "text": "It depends on the distance significa Depende da distância. Depend pede on.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It depends on the distance significa Depende da distância. Depend pede on.\",\"pt-PT\"]]",
+      "[[\"It depends on the distance significa Depende da distância. Depend pede on.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 159.61,
+    "end": 167.09,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.75,
+        "end": 0.93
+      },
+      {
+        "text": "depends",
+        "start": 0.93,
+        "end": 1.35
+      },
+      {
+        "text": "on",
+        "start": 1.35,
+        "end": 1.77
+      },
+      {
+        "text": "the",
+        "start": 1.77,
+        "end": 1.91
+      },
+      {
+        "text": "distance,",
+        "start": 1.91,
+        "end": 2.35
+      },
+      {
+        "text": "significa",
+        "start": 3.19,
+        "end": 3.27
+      },
+      {
+        "text": "depende",
+        "start": 3.27,
+        "end": 4.01
+      },
+      {
+        "text": "da",
+        "start": 4.01,
+        "end": 4.43
+      },
+      {
+        "text": "distância,",
+        "start": 4.43,
+        "end": 4.99
+      },
+      {
+        "text": "depend,",
+        "start": 5.53,
+        "end": 5.97
+      },
+      {
+        "text": "pede",
+        "start": 6.31,
+        "end": 6.57
+      },
+      {
+        "text": "on.",
+        "start": 6.57,
+        "end": 6.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02054",
+    "text": "O pedido foi entregue",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O pedido foi entregue\",\"pt-PT\"]]",
+      "[[\"O pedido foi entregue\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 168.28,
+    "end": 170.17,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.0,
+        "end": 0.0
+      },
+      {
+        "text": "pedido",
+        "start": 0.0,
+        "end": 0.52
+      },
+      {
+        "text": "foi",
+        "start": 0.52,
+        "end": 0.8
+      },
+      {
+        "text": "entregue.",
+        "start": 0.8,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02056",
+    "text": "Deixa-me explicar como o pagamento é feito",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deixa-me explicar como o pagamento é feito\",\"pt-PT\"]]",
+      "[[\"Deixa-me explicar como o pagamento é feito\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 170.98,
+    "end": 173.29,
+    "words": [
+      {
+        "text": "Deixa",
+        "start": 0.0,
+        "end": 0.0
+      },
+      {
+        "text": "-me",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "text": "explicar",
+        "start": 0.14,
+        "end": 0.5
+      },
+      {
+        "text": "como",
+        "start": 0.5,
+        "end": 0.88
+      },
+      {
+        "text": "o",
+        "start": 0.88,
+        "end": 1.02
+      },
+      {
+        "text": "pagamento",
+        "start": 1.02,
+        "end": 1.42
+      },
+      {
+        "text": "é",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "text": "feito.",
+        "start": 1.6,
+        "end": 1.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02057",
+    "text": "Deixa-me explicar como funciona",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deixa-me explicar como funciona\",\"pt-PT\"]]",
+      "[[\"Deixa-me explicar como funciona\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 174.08,
+    "end": 175.96,
+    "words": [
+      {
+        "text": "Deixa",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "text": "-me",
+        "start": 0.18,
+        "end": 0.32
+      },
+      {
+        "text": "explicar",
+        "start": 0.32,
+        "end": 0.62
+      },
+      {
+        "text": "como",
+        "start": 0.62,
+        "end": 0.94
+      },
+      {
+        "text": "funciona.",
+        "start": 0.94,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02058",
+    "text": "Primeiro registas-te e inicias sessão",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Primeiro registas-te e inicias sessão\",\"pt-PT\"]]",
+      "[[\"Primeiro registas-te e inicias sessão\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 175.96,
+    "end": 179.45,
+    "words": [
+      {
+        "text": "1.",
+        "start": 0.52,
+        "end": 0.78
+      },
+      {
+        "text": "Regista",
+        "start": 1.26,
+        "end": 1.78
+      },
+      {
+        "text": "-te",
+        "start": 1.78,
+        "end": 2.04
+      },
+      {
+        "text": "e",
+        "start": 2.04,
+        "end": 2.34
+      },
+      {
+        "text": "inicie",
+        "start": 2.34,
+        "end": 2.7
+      },
+      {
+        "text": "a",
+        "start": 2.7,
+        "end": 2.86
+      },
+      {
+        "text": "sessão.",
+        "start": 2.86,
+        "end": 3.18
+      }
+    ],
+    "ratio": 0.8
+  },
+  {
+    "id": "sulafat-c8-c16-02059",
+    "text": "Depois o pedido é enviado para a loja",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Depois o pedido é enviado para a loja\",\"pt-PT\"]]",
+      "[[\"Depois o pedido é enviado para a loja\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 179.96,
+    "end": 182.75,
+    "words": [
+      {
+        "text": "Depois,",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "text": "o",
+        "start": 0.68,
+        "end": 0.84
+      },
+      {
+        "text": "pedido",
+        "start": 0.84,
+        "end": 1.32
+      },
+      {
+        "text": "é",
+        "start": 1.32,
+        "end": 1.42
+      },
+      {
+        "text": "enviado",
+        "start": 1.42,
+        "end": 1.82
+      },
+      {
+        "text": "para",
+        "start": 1.82,
+        "end": 2.04
+      },
+      {
+        "text": "a",
+        "start": 2.04,
+        "end": 2.12
+      },
+      {
+        "text": "loja.",
+        "start": 2.12,
+        "end": 2.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02060",
+    "text": "O pagamento pode ser feito pelo telefone",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O pagamento pode ser feito pelo telefone\",\"pt-PT\"]]",
+      "[[\"O pagamento pode ser feito pelo telefone\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 183.1,
+    "end": 185.6,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.0,
+        "end": 0.1
+      },
+      {
+        "text": "pagamento",
+        "start": 0.1,
+        "end": 0.52
+      },
+      {
+        "text": "pode",
+        "start": 0.52,
+        "end": 0.78
+      },
+      {
+        "text": "ser",
+        "start": 0.78,
+        "end": 0.98
+      },
+      {
+        "text": "feito",
+        "start": 0.98,
+        "end": 1.26
+      },
+      {
+        "text": "pelo",
+        "start": 1.26,
+        "end": 1.52
+      },
+      {
+        "text": "telefone.",
+        "start": 1.52,
+        "end": 2.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02061",
+    "text": "O pedido está a ser preparado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O pedido está a ser preparado\",\"pt-PT\"]]",
+      "[[\"O pedido está a ser preparado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 186.14,
+    "end": 188.03,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.1,
+        "end": 0.28
+      },
+      {
+        "text": "pedido",
+        "start": 0.28,
+        "end": 0.62
+      },
+      {
+        "text": "está",
+        "start": 0.62,
+        "end": 0.86
+      },
+      {
+        "text": "a",
+        "start": 0.86,
+        "end": 0.98
+      },
+      {
+        "text": "ser",
+        "start": 0.98,
+        "end": 1.06
+      },
+      {
+        "text": "preparado.",
+        "start": 1.06,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02062",
+    "text": "Depende da distância",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Depende da distância\",\"pt-PT\"]]",
+      "[[\"Depende da distância\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "22",
+    "start": 188.6,
+    "end": 189.97,
+    "words": [
+      {
+        "text": "Depende",
+        "start": 0.0,
+        "end": 0.32
+      },
+      {
+        "text": "da",
+        "start": 0.32,
+        "end": 0.52
+      },
+      {
+        "text": "distância.",
+        "start": 0.52,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02063",
+    "text": "Tema 1. Segunda condicional. A segunda condicional fala de situações imaginárias ou pouco prováveis: if mais passado, e depois would mais verbo. Com todas as pessoas diz-se if I were, if he were. É essa a gramática de if I were you, que já usas desde a 10ª.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 1. Segunda condicional. A segunda condicional fala de situações imaginárias ou pouco prováveis: if mais passado, e depois would mais verbo. Com todas as pessoas diz-se if I were, if he were. É essa a gramática de if I were you, que já usas desde a 10ª.\",\"pt-PT\"]]",
+      "[[\"Tema 1. Segunda condicional. A segunda condicional fala de situações imaginárias ou pouco prováveis: if mais passado, e depois would mais verbo. Com todas as pessoas diz-se if I were, if he were. É essa a gramática de if I were you, que já usas desde a 10ª.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 189.97,
+    "end": 209.79,
+    "words": [
+      {
+        "text": "1.",
+        "start": 0.37,
+        "end": 0.67
+      },
+      {
+        "text": "Segunda",
+        "start": 1.33,
+        "end": 1.75
+      },
+      {
+        "text": "condicional.",
+        "start": 1.75,
+        "end": 2.25
+      },
+      {
+        "text": "A",
+        "start": 2.25,
+        "end": 2.91
+      },
+      {
+        "text": "segunda",
+        "start": 2.91,
+        "end": 3.77
+      },
+      {
+        "text": "condicional",
+        "start": 3.77,
+        "end": 4.39
+      },
+      {
+        "text": "fala",
+        "start": 4.39,
+        "end": 4.73
+      },
+      {
+        "text": "de",
+        "start": 4.73,
+        "end": 4.97
+      },
+      {
+        "text": "situações",
+        "start": 4.97,
+        "end": 5.41
+      },
+      {
+        "text": "imaginárias",
+        "start": 5.41,
+        "end": 6.11
+      },
+      {
+        "text": "ou",
+        "start": 6.11,
+        "end": 6.39
+      },
+      {
+        "text": "pouco",
+        "start": 6.39,
+        "end": 6.73
+      },
+      {
+        "text": "prováveis,",
+        "start": 6.73,
+        "end": 7.27
+      },
+      {
+        "text": "if",
+        "start": 7.91,
+        "end": 8.17
+      },
+      {
+        "text": "mais",
+        "start": 8.17,
+        "end": 8.49
+      },
+      {
+        "text": "passado",
+        "start": 8.49,
+        "end": 8.99
+      },
+      {
+        "text": "e",
+        "start": 8.99,
+        "end": 9.45
+      },
+      {
+        "text": "depois",
+        "start": 9.45,
+        "end": 9.71
+      },
+      {
+        "text": "would",
+        "start": 9.71,
+        "end": 10.29
+      },
+      {
+        "text": "mais",
+        "start": 10.29,
+        "end": 10.71
+      },
+      {
+        "text": "verbo.",
+        "start": 10.71,
+        "end": 11.09
+      },
+      {
+        "text": "Com",
+        "start": 11.49,
+        "end": 11.75
+      },
+      {
+        "text": "todas",
+        "start": 11.75,
+        "end": 12.01
+      },
+      {
+        "text": "as",
+        "start": 12.01,
+        "end": 12.25
+      },
+      {
+        "text": "pessoas,",
+        "start": 12.25,
+        "end": 12.63
+      },
+      {
+        "text": "disse,",
+        "start": 12.89,
+        "end": 13.05
+      },
+      {
+        "text": "if",
+        "start": 13.49,
+        "end": 13.63
+      },
+      {
+        "text": "I",
+        "start": 13.63,
+        "end": 13.85
+      },
+      {
+        "text": "were,",
+        "start": 13.85,
+        "end": 14.15
+      },
+      {
+        "text": "if",
+        "start": 14.49,
+        "end": 14.65
+      },
+      {
+        "text": "he",
+        "start": 14.65,
+        "end": 14.87
+      },
+      {
+        "text": "were,",
+        "start": 14.87,
+        "end": 15.19
+      },
+      {
+        "text": "é",
+        "start": 15.59,
+        "end": 15.83
+      },
+      {
+        "text": "essa",
+        "start": 15.83,
+        "end": 16.03
+      },
+      {
+        "text": "gramática",
+        "start": 16.03,
+        "end": 16.49
+      },
+      {
+        "text": "de",
+        "start": 16.49,
+        "end": 16.75
+      },
+      {
+        "text": "if",
+        "start": 16.75,
+        "end": 17.05
+      },
+      {
+        "text": "I",
+        "start": 17.05,
+        "end": 17.21
+      },
+      {
+        "text": "were",
+        "start": 17.21,
+        "end": 17.37
+      },
+      {
+        "text": "you,",
+        "start": 17.37,
+        "end": 17.67
+      },
+      {
+        "text": "que",
+        "start": 17.83,
+        "end": 18.03
+      },
+      {
+        "text": "já",
+        "start": 18.03,
+        "end": 18.21
+      },
+      {
+        "text": "usas",
+        "start": 18.21,
+        "end": 18.49
+      },
+      {
+        "text": "desde",
+        "start": 18.49,
+        "end": 18.69
+      },
+      {
+        "text": "a",
+        "start": 18.69,
+        "end": 18.87
+      },
+      {
+        "text": "décima.",
+        "start": 18.87,
+        "end": 19.27
+      }
+    ],
+    "ratio": 0.9375
+  },
+  {
+    "id": "sulafat-c8-c16-02065",
+    "text": "If I had money, I would travel significa Se eu tivesse dinheiro, viajaria. If mais passado, would mais verbo. Não tenho dinheiro: é imaginação.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If I had money, I would travel significa Se eu tivesse dinheiro, viajaria. If mais passado, would mais verbo. Não tenho dinheiro: é imaginação.\",\"pt-PT\"]]",
+      "[[\"If I had money, I would travel significa Se eu tivesse dinheiro, viajaria. If mais passado, would mais verbo. Não tenho dinheiro: é imaginação.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 209.79,
+    "end": 221.77,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.55,
+        "end": 0.77
+      },
+      {
+        "text": "I",
+        "start": 0.77,
+        "end": 0.95
+      },
+      {
+        "text": "had",
+        "start": 0.95,
+        "end": 1.19
+      },
+      {
+        "text": "money,",
+        "start": 1.19,
+        "end": 1.49
+      },
+      {
+        "text": "I",
+        "start": 1.91,
+        "end": 1.99
+      },
+      {
+        "text": "would",
+        "start": 1.99,
+        "end": 2.11
+      },
+      {
+        "text": "travel,",
+        "start": 2.11,
+        "end": 2.53
+      },
+      {
+        "text": "significa",
+        "start": 2.97,
+        "end": 3.35
+      },
+      {
+        "text": "se",
+        "start": 3.35,
+        "end": 4.07
+      },
+      {
+        "text": "eu",
+        "start": 4.07,
+        "end": 4.17
+      },
+      {
+        "text": "tivesse",
+        "start": 4.17,
+        "end": 4.45
+      },
+      {
+        "text": "dinheiro,",
+        "start": 4.45,
+        "end": 4.97
+      },
+      {
+        "text": "viajaria,",
+        "start": 5.35,
+        "end": 5.87
+      },
+      {
+        "text": "if",
+        "start": 6.35,
+        "end": 6.67
+      },
+      {
+        "text": "mais",
+        "start": 6.67,
+        "end": 6.91
+      },
+      {
+        "text": "passado,",
+        "start": 6.91,
+        "end": 7.49
+      },
+      {
+        "text": "would",
+        "start": 7.91,
+        "end": 8.15
+      },
+      {
+        "text": "mais",
+        "start": 8.15,
+        "end": 8.51
+      },
+      {
+        "text": "verbo.",
+        "start": 8.51,
+        "end": 8.89
+      },
+      {
+        "text": "Não",
+        "start": 9.41,
+        "end": 9.73
+      },
+      {
+        "text": "tenho",
+        "start": 9.73,
+        "end": 9.97
+      },
+      {
+        "text": "dinheiro,",
+        "start": 9.97,
+        "end": 10.35
+      },
+      {
+        "text": "é",
+        "start": 10.67,
+        "end": 10.79
+      },
+      {
+        "text": "imaginação.",
+        "start": 10.79,
+        "end": 11.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02067",
+    "text": "If I were you, I would rest significa Se eu fosse tu, descansaria. If I were, e não if I was: é a forma própria das hipóteses.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If I were you, I would rest significa Se eu fosse tu, descansaria. If I were, e não if I was: é a forma própria das hipóteses.\",\"pt-PT\"]]",
+      "[[\"If I were you, I would rest significa Se eu fosse tu, descansaria. If I were, e não if I was: é a forma própria das hipóteses.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 221.77,
+    "end": 232.81,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.63,
+        "end": 0.77
+      },
+      {
+        "text": "I",
+        "start": 0.77,
+        "end": 1.01
+      },
+      {
+        "text": "were",
+        "start": 1.01,
+        "end": 1.17
+      },
+      {
+        "text": "you,",
+        "start": 1.17,
+        "end": 1.49
+      },
+      {
+        "text": "I",
+        "start": 1.83,
+        "end": 1.95
+      },
+      {
+        "text": "would",
+        "start": 1.95,
+        "end": 2.09
+      },
+      {
+        "text": "rest.",
+        "start": 2.09,
+        "end": 2.55
+      },
+      {
+        "text": "Significa",
+        "start": 3.03,
+        "end": 3.55
+      },
+      {
+        "text": "se",
+        "start": 3.55,
+        "end": 4.09
+      },
+      {
+        "text": "eu",
+        "start": 4.09,
+        "end": 4.21
+      },
+      {
+        "text": "fosse",
+        "start": 4.21,
+        "end": 4.37
+      },
+      {
+        "text": "tu",
+        "start": 4.37,
+        "end": 4.69
+      },
+      {
+        "text": "descansaria.",
+        "start": 4.69,
+        "end": 5.57
+      },
+      {
+        "text": "If",
+        "start": 6.25,
+        "end": 6.49
+      },
+      {
+        "text": "I",
+        "start": 6.49,
+        "end": 6.69
+      },
+      {
+        "text": "were",
+        "start": 6.69,
+        "end": 6.99
+      },
+      {
+        "text": "e",
+        "start": 6.99,
+        "end": 7.37
+      },
+      {
+        "text": "não",
+        "start": 7.37,
+        "end": 7.49
+      },
+      {
+        "text": "if",
+        "start": 7.49,
+        "end": 7.81
+      },
+      {
+        "text": "I",
+        "start": 7.81,
+        "end": 7.97
+      },
+      {
+        "text": "was",
+        "start": 7.97,
+        "end": 8.31
+      },
+      {
+        "text": "é",
+        "start": 8.31,
+        "end": 9.01
+      },
+      {
+        "text": "a",
+        "start": 9.01,
+        "end": 9.09
+      },
+      {
+        "text": "forma",
+        "start": 9.09,
+        "end": 9.31
+      },
+      {
+        "text": "própria",
+        "start": 9.31,
+        "end": 9.69
+      },
+      {
+        "text": "das",
+        "start": 9.69,
+        "end": 9.93
+      },
+      {
+        "text": "hipóteses.",
+        "start": 9.93,
+        "end": 10.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02069",
+    "text": "If I had time, I could help significa Se eu tivesse tempo, podia ajudar. Could no lugar de would: seria capaz.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If I had time, I could help significa Se eu tivesse tempo, podia ajudar. Could no lugar de would: seria capaz.\",\"pt-PT\"]]",
+      "[[\"If I had time, I could help significa Se eu tivesse tempo, podia ajudar. Could no lugar de would: seria capaz.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 232.81,
+    "end": 242.14,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.45,
+        "end": 0.97
+      },
+      {
+        "text": "I",
+        "start": 0.97,
+        "end": 1.15
+      },
+      {
+        "text": "had",
+        "start": 1.15,
+        "end": 1.37
+      },
+      {
+        "text": "time,",
+        "start": 1.37,
+        "end": 1.77
+      },
+      {
+        "text": "I",
+        "start": 2.17,
+        "end": 2.23
+      },
+      {
+        "text": "could",
+        "start": 2.23,
+        "end": 2.41
+      },
+      {
+        "text": "help.",
+        "start": 2.41,
+        "end": 2.79
+      },
+      {
+        "text": "Significa",
+        "start": 3.15,
+        "end": 3.67
+      },
+      {
+        "text": "se",
+        "start": 3.67,
+        "end": 4.15
+      },
+      {
+        "text": "eu",
+        "start": 4.15,
+        "end": 4.25
+      },
+      {
+        "text": "tivesse",
+        "start": 4.25,
+        "end": 4.51
+      },
+      {
+        "text": "tempo,",
+        "start": 4.51,
+        "end": 5.01
+      },
+      {
+        "text": "podia",
+        "start": 5.27,
+        "end": 5.47
+      },
+      {
+        "text": "ajudar.",
+        "start": 5.47,
+        "end": 5.87
+      },
+      {
+        "text": "Could",
+        "start": 6.59,
+        "end": 6.83
+      },
+      {
+        "text": "no",
+        "start": 6.83,
+        "end": 7.11
+      },
+      {
+        "text": "lugar",
+        "start": 7.11,
+        "end": 7.39
+      },
+      {
+        "text": "de",
+        "start": 7.39,
+        "end": 7.57
+      },
+      {
+        "text": "would",
+        "start": 7.57,
+        "end": 7.95
+      },
+      {
+        "text": "seria",
+        "start": 7.95,
+        "end": 8.51
+      },
+      {
+        "text": "capaz.",
+        "start": 8.51,
+        "end": 8.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02071",
+    "text": "If it rained, we might stay home significa Se chovesse, talvez ficássemos em casa. Might no lugar de would: talvez.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If it rained, we might stay home significa Se chovesse, talvez ficássemos em casa. Might no lugar de would: talvez.\",\"pt-PT\"]]",
+      "[[\"If it rained, we might stay home significa Se chovesse, talvez ficássemos em casa. Might no lugar de would: talvez.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 242.14,
+    "end": 252.08,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.46,
+        "end": 1.02
+      },
+      {
+        "text": "it",
+        "start": 1.02,
+        "end": 1.18
+      },
+      {
+        "text": "rained,",
+        "start": 1.18,
+        "end": 1.54
+      },
+      {
+        "text": "we",
+        "start": 1.9,
+        "end": 1.98
+      },
+      {
+        "text": "might",
+        "start": 1.98,
+        "end": 2.24
+      },
+      {
+        "text": "stay",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "home.",
+        "start": 2.48,
+        "end": 2.84
+      },
+      {
+        "text": "Significa",
+        "start": 3.3,
+        "end": 3.86
+      },
+      {
+        "text": "Se",
+        "start": 3.86,
+        "end": 4.38
+      },
+      {
+        "text": "chovesse,",
+        "start": 4.38,
+        "end": 4.94
+      },
+      {
+        "text": "talvez",
+        "start": 5.14,
+        "end": 5.48
+      },
+      {
+        "text": "ficássemos",
+        "start": 5.48,
+        "end": 6.1
+      },
+      {
+        "text": "em",
+        "start": 6.1,
+        "end": 6.24
+      },
+      {
+        "text": "casa.",
+        "start": 6.24,
+        "end": 6.5
+      },
+      {
+        "text": "Might",
+        "start": 7.0,
+        "end": 7.52
+      },
+      {
+        "text": "no",
+        "start": 7.52,
+        "end": 7.86
+      },
+      {
+        "text": "lugar",
+        "start": 7.86,
+        "end": 8.08
+      },
+      {
+        "text": "de",
+        "start": 8.08,
+        "end": 8.26
+      },
+      {
+        "text": "would,",
+        "start": 8.26,
+        "end": 8.6
+      },
+      {
+        "text": "talvez.",
+        "start": 8.9,
+        "end": 9.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02073",
+    "text": "If I win, I will call you significa Se eu ganhar, ligo-te. Primeira condicional: é possível que aconteça.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If I win, I will call you significa Se eu ganhar, ligo-te. Primeira condicional: é possível que aconteça.\",\"pt-PT\"]]",
+      "[[\"If I win, I will call you significa Se eu ganhar, ligo-te. Primeira condicional: é possível que aconteça.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 252.08,
+    "end": 260.66,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.66,
+        "end": 0.84
+      },
+      {
+        "text": "I",
+        "start": 0.84,
+        "end": 1.0
+      },
+      {
+        "text": "win,",
+        "start": 1.0,
+        "end": 1.36
+      },
+      {
+        "text": "I",
+        "start": 1.64,
+        "end": 1.74
+      },
+      {
+        "text": "will",
+        "start": 1.74,
+        "end": 1.9
+      },
+      {
+        "text": "call",
+        "start": 1.9,
+        "end": 2.18
+      },
+      {
+        "text": "you.",
+        "start": 2.18,
+        "end": 2.48
+      },
+      {
+        "text": "Significa",
+        "start": 2.86,
+        "end": 3.38
+      },
+      {
+        "text": "se",
+        "start": 3.38,
+        "end": 3.92
+      },
+      {
+        "text": "eu",
+        "start": 3.92,
+        "end": 4.0
+      },
+      {
+        "text": "ganhar,",
+        "start": 4.0,
+        "end": 4.24
+      },
+      {
+        "text": "liga",
+        "start": 4.78,
+        "end": 4.92
+      },
+      {
+        "text": "-te.",
+        "start": 4.92,
+        "end": 5.1
+      },
+      {
+        "text": "Primeira",
+        "start": 5.56,
+        "end": 5.96
+      },
+      {
+        "text": "condicional,",
+        "start": 5.96,
+        "end": 6.48
+      },
+      {
+        "text": "é",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "possível",
+        "start": 7.04,
+        "end": 7.38
+      },
+      {
+        "text": "o",
+        "start": 7.38,
+        "end": 7.58
+      },
+      {
+        "text": "que",
+        "start": 7.58,
+        "end": 7.58
+      },
+      {
+        "text": "aconteça.",
+        "start": 7.58,
+        "end": 8.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02075",
+    "text": "If I won, I would buy a house significa Se eu ganhasse, comprava uma casa. Segunda condicional: é pouco provável. Compara win com won.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If I won, I would buy a house significa Se eu ganhasse, comprava uma casa. Segunda condicional: é pouco provável. Compara win com won.\",\"pt-PT\"]]",
+      "[[\"If I won, I would buy a house significa Se eu ganhasse, comprava uma casa. Segunda condicional: é pouco provável. Compara win com won.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 260.66,
+    "end": 271.44,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.5,
+        "end": 0.66
+      },
+      {
+        "text": "I",
+        "start": 0.66,
+        "end": 0.82
+      },
+      {
+        "text": "won,",
+        "start": 0.82,
+        "end": 1.16
+      },
+      {
+        "text": "I",
+        "start": 1.48,
+        "end": 1.56
+      },
+      {
+        "text": "would",
+        "start": 1.56,
+        "end": 1.7
+      },
+      {
+        "text": "buy",
+        "start": 1.7,
+        "end": 1.92
+      },
+      {
+        "text": "a",
+        "start": 1.92,
+        "end": 2.04
+      },
+      {
+        "text": "house.",
+        "start": 2.04,
+        "end": 2.38
+      },
+      {
+        "text": "Significa",
+        "start": 2.76,
+        "end": 3.32
+      },
+      {
+        "text": "se",
+        "start": 3.32,
+        "end": 3.84
+      },
+      {
+        "text": "eu",
+        "start": 3.84,
+        "end": 3.94
+      },
+      {
+        "text": "ganhasse,",
+        "start": 3.94,
+        "end": 4.42
+      },
+      {
+        "text": "comprava",
+        "start": 4.66,
+        "end": 5.08
+      },
+      {
+        "text": "uma",
+        "start": 5.08,
+        "end": 5.22
+      },
+      {
+        "text": "casa.",
+        "start": 5.22,
+        "end": 5.52
+      },
+      {
+        "text": "Segunda",
+        "start": 6.0,
+        "end": 6.46
+      },
+      {
+        "text": "condicional,",
+        "start": 6.46,
+        "end": 7.02
+      },
+      {
+        "text": "é",
+        "start": 7.44,
+        "end": 7.56
+      },
+      {
+        "text": "pouco",
+        "start": 7.56,
+        "end": 7.8
+      },
+      {
+        "text": "provável.",
+        "start": 7.8,
+        "end": 8.34
+      },
+      {
+        "text": "Compara",
+        "start": 8.74,
+        "end": 9.12
+      },
+      {
+        "text": "win",
+        "start": 9.12,
+        "end": 9.62
+      },
+      {
+        "text": "com",
+        "start": 9.62,
+        "end": 10.08
+      },
+      {
+        "text": "won.",
+        "start": 10.08,
+        "end": 10.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02077",
+    "text": "Se eu tivesse um carro, ia de carro para o trabalho",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu tivesse um carro, ia de carro para o trabalho\",\"pt-PT\"]]",
+      "[[\"Se eu tivesse um carro, ia de carro para o trabalho\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "22",
+    "start": 271.44,
+    "end": 274.7,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.32,
+        "end": 0.62
+      },
+      {
+        "text": "eu",
+        "start": 0.62,
+        "end": 0.72
+      },
+      {
+        "text": "tivesse",
+        "start": 0.72,
+        "end": 1.08
+      },
+      {
+        "text": "um",
+        "start": 1.08,
+        "end": 1.34
+      },
+      {
+        "text": "carro,",
+        "start": 1.34,
+        "end": 1.76
+      },
+      {
+        "text": "ia",
+        "start": 2.24,
+        "end": 2.36
+      },
+      {
+        "text": "de",
+        "start": 2.36,
+        "end": 2.56
+      },
+      {
+        "text": "carro",
+        "start": 2.56,
+        "end": 2.84
+      },
+      {
+        "text": "para",
+        "start": 2.84,
+        "end": 3.0
+      },
+      {
+        "text": "o",
+        "start": 3.0,
+        "end": 3.06
+      },
+      {
+        "text": "trabalho.",
+        "start": 3.06,
+        "end": 3.26
+      }
+    ],
+    "ratio": 1.0
+  }
+]

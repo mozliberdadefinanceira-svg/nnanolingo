@@ -1,0 +1,3896 @@
+[
+  {
+    "id": "sulafat-c8-c16-00893",
+    "text": "Tema 10. Condições reais. Para falar de algo que pode mesmo acontecer, usa if mais presente, e will na outra parte. Depois de if não se usa will.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 10. Condições reais. Para falar de algo que pode mesmo acontecer, usa if mais presente, e will na outra parte. Depois de if não se usa will.\",\"pt-PT\"]]",
+      "[[\"Tema 10. Condições reais. Para falar de algo que pode mesmo acontecer, usa if mais presente, e will na outra parte. Depois de if não se usa will.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 0,
+    "end": 13.3,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 0.52
+      },
+      {
+        "text": "10.",
+        "start": 0.52,
+        "end": 0.86
+      },
+      {
+        "text": "Condições",
+        "start": 1.46,
+        "end": 1.9
+      },
+      {
+        "text": "reais.",
+        "start": 1.9,
+        "end": 2.42
+      },
+      {
+        "text": "Para",
+        "start": 3.16,
+        "end": 3.46
+      },
+      {
+        "text": "falar",
+        "start": 3.46,
+        "end": 3.7
+      },
+      {
+        "text": "de",
+        "start": 3.7,
+        "end": 3.92
+      },
+      {
+        "text": "algo",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "que",
+        "start": 4.16,
+        "end": 4.36
+      },
+      {
+        "text": "pode",
+        "start": 4.36,
+        "end": 4.58
+      },
+      {
+        "text": "mesmo",
+        "start": 4.58,
+        "end": 4.96
+      },
+      {
+        "text": "acontecer,",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "usa",
+        "start": 5.8,
+        "end": 5.98
+      },
+      {
+        "text": "IF",
+        "start": 5.98,
+        "end": 6.5
+      },
+      {
+        "text": "mais",
+        "start": 6.5,
+        "end": 7.0
+      },
+      {
+        "text": "presente",
+        "start": 7.0,
+        "end": 7.46
+      },
+      {
+        "text": "e",
+        "start": 7.46,
+        "end": 8.24
+      },
+      {
+        "text": "WILL",
+        "start": 8.24,
+        "end": 8.6
+      },
+      {
+        "text": "na",
+        "start": 8.6,
+        "end": 8.96
+      },
+      {
+        "text": "outra",
+        "start": 8.96,
+        "end": 9.18
+      },
+      {
+        "text": "parte.",
+        "start": 9.18,
+        "end": 9.58
+      },
+      {
+        "text": "Depois",
+        "start": 10.18,
+        "end": 10.54
+      },
+      {
+        "text": "de",
+        "start": 10.54,
+        "end": 10.84
+      },
+      {
+        "text": "IF",
+        "start": 10.84,
+        "end": 11.38
+      },
+      {
+        "text": "não",
+        "start": 11.38,
+        "end": 11.92
+      },
+      {
+        "text": "se",
+        "start": 11.92,
+        "end": 12.16
+      },
+      {
+        "text": "usa",
+        "start": 12.16,
+        "end": 12.3
+      },
+      {
+        "text": "o",
+        "start": 12.3,
+        "end": 12.46
+      },
+      {
+        "text": "WILL.",
+        "start": 12.46,
+        "end": 12.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00895",
+    "text": "If it rains, I will stay at home significa Se chover, eu fico em casa. If mais presente, depois will.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If it rains, I will stay at home significa Se chover, eu fico em casa. If mais presente, depois will.\",\"pt-PT\"]]",
+      "[[\"If it rains, I will stay at home significa Se chover, eu fico em casa. If mais presente, depois will.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 13.3,
+    "end": 22.36,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.66,
+        "end": 0.82
+      },
+      {
+        "text": "it",
+        "start": 0.82,
+        "end": 0.96
+      },
+      {
+        "text": "rains,",
+        "start": 0.96,
+        "end": 1.34
+      },
+      {
+        "text": "I",
+        "start": 1.78,
+        "end": 1.98
+      },
+      {
+        "text": "will",
+        "start": 1.98,
+        "end": 2.12
+      },
+      {
+        "text": "stay",
+        "start": 2.12,
+        "end": 2.36
+      },
+      {
+        "text": "at",
+        "start": 2.36,
+        "end": 2.54
+      },
+      {
+        "text": "home.",
+        "start": 2.54,
+        "end": 2.8
+      },
+      {
+        "text": "Significa",
+        "start": 3.2,
+        "end": 3.78
+      },
+      {
+        "text": "se",
+        "start": 3.78,
+        "end": 4.26
+      },
+      {
+        "text": "chover,",
+        "start": 4.26,
+        "end": 4.68
+      },
+      {
+        "text": "eu",
+        "start": 5.0,
+        "end": 5.06
+      },
+      {
+        "text": "fico",
+        "start": 5.06,
+        "end": 5.26
+      },
+      {
+        "text": "em",
+        "start": 5.26,
+        "end": 5.4
+      },
+      {
+        "text": "casa.",
+        "start": 5.4,
+        "end": 5.64
+      },
+      {
+        "text": "IF",
+        "start": 6.3,
+        "end": 6.62
+      },
+      {
+        "text": "mais",
+        "start": 6.62,
+        "end": 6.92
+      },
+      {
+        "text": "presente,",
+        "start": 6.92,
+        "end": 7.34
+      },
+      {
+        "text": "depois",
+        "start": 7.74,
+        "end": 7.98
+      },
+      {
+        "text": "WILL.",
+        "start": 7.98,
+        "end": 8.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00897",
+    "text": "If you study, you will pass significa Se estudares, vais passar. A condição vem no presente: if you study.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If you study, you will pass significa Se estudares, vais passar. A condição vem no presente: if you study.\",\"pt-PT\"]]",
+      "[[\"If you study, you will pass significa Se estudares, vais passar. A condição vem no presente: if you study.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 22.36,
+    "end": 31.12,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.56,
+        "end": 0.74
+      },
+      {
+        "text": "you",
+        "start": 0.74,
+        "end": 0.88
+      },
+      {
+        "text": "study,",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "you",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "will",
+        "start": 1.76,
+        "end": 1.9
+      },
+      {
+        "text": "pass.",
+        "start": 1.9,
+        "end": 2.16
+      },
+      {
+        "text": "Significa",
+        "start": 2.76,
+        "end": 3.32
+      },
+      {
+        "text": "se",
+        "start": 3.32,
+        "end": 3.78
+      },
+      {
+        "text": "estudares",
+        "start": 3.78,
+        "end": 4.32
+      },
+      {
+        "text": "vai",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "passar.",
+        "start": 4.8,
+        "end": 5.08
+      },
+      {
+        "text": "A",
+        "start": 5.08,
+        "end": 6.0
+      },
+      {
+        "text": "condição",
+        "start": 6.0,
+        "end": 6.4
+      },
+      {
+        "text": "vem",
+        "start": 6.4,
+        "end": 6.6
+      },
+      {
+        "text": "no",
+        "start": 6.6,
+        "end": 6.7
+      },
+      {
+        "text": "presente,",
+        "start": 6.7,
+        "end": 7.0
+      },
+      {
+        "text": "if",
+        "start": 7.28,
+        "end": 7.62
+      },
+      {
+        "text": "you",
+        "start": 7.62,
+        "end": 7.76
+      },
+      {
+        "text": "study.",
+        "start": 7.76,
+        "end": 8.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00899",
+    "text": "I will call you if I can significa Eu ligo-te se puder. A ordem pode trocar. Sem vírgula quando if vem no meio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I will call you if I can significa Eu ligo-te se puder. A ordem pode trocar. Sem vírgula quando if vem no meio.\",\"pt-PT\"]]",
+      "[[\"I will call you if I can significa Eu ligo-te se puder. A ordem pode trocar. Sem vírgula quando if vem no meio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 31.12,
+    "end": 40.98,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "text": "will",
+        "start": 0.76,
+        "end": 0.92
+      },
+      {
+        "text": "call",
+        "start": 0.92,
+        "end": 1.22
+      },
+      {
+        "text": "you",
+        "start": 1.22,
+        "end": 1.46
+      },
+      {
+        "text": "if",
+        "start": 1.46,
+        "end": 1.68
+      },
+      {
+        "text": "I",
+        "start": 1.68,
+        "end": 1.8
+      },
+      {
+        "text": "can.",
+        "start": 1.8,
+        "end": 2.16
+      },
+      {
+        "text": "Significa,",
+        "start": 2.66,
+        "end": 3.22
+      },
+      {
+        "text": "eu",
+        "start": 3.4,
+        "end": 3.5
+      },
+      {
+        "text": "ligo",
+        "start": 3.5,
+        "end": 3.76
+      },
+      {
+        "text": "te",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "se",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "puder.",
+        "start": 4.08,
+        "end": 4.44
+      },
+      {
+        "text": "A",
+        "start": 5.0,
+        "end": 5.08
+      },
+      {
+        "text": "ordem",
+        "start": 5.08,
+        "end": 5.4
+      },
+      {
+        "text": "pode",
+        "start": 5.4,
+        "end": 5.6
+      },
+      {
+        "text": "trocar.",
+        "start": 5.6,
+        "end": 5.98
+      },
+      {
+        "text": "100,",
+        "start": 6.98,
+        "end": 7.24
+      },
+      {
+        "text": "quando",
+        "start": 7.66,
+        "end": 8.1
+      },
+      {
+        "text": "if",
+        "start": 8.1,
+        "end": 8.68
+      },
+      {
+        "text": "vem",
+        "start": 8.68,
+        "end": 8.94
+      },
+      {
+        "text": "no",
+        "start": 8.94,
+        "end": 9.06
+      },
+      {
+        "text": "meio.",
+        "start": 9.06,
+        "end": 9.28
+      }
+    ],
+    "ratio": 0.913
+  },
+  {
+    "id": "sulafat-c8-c16-00901",
+    "text": "If I don't work, I won't have money significa Se eu não trabalhar, não vou ter dinheiro. As duas partes podem ser negativas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If I don't work, I won't have money significa Se eu não trabalhar, não vou ter dinheiro. As duas partes podem ser negativas.\",\"pt-PT\"]]",
+      "[[\"If I don't work, I won't have money significa Se eu não trabalhar, não vou ter dinheiro. As duas partes podem ser negativas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 40.98,
+    "end": 49.68,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.58,
+        "end": 0.74
+      },
+      {
+        "text": "I",
+        "start": 0.74,
+        "end": 0.9
+      },
+      {
+        "text": "don't",
+        "start": 0.9,
+        "end": 1.1
+      },
+      {
+        "text": "work,",
+        "start": 1.1,
+        "end": 1.38
+      },
+      {
+        "text": "I",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "text": "won't",
+        "start": 1.92,
+        "end": 2.22
+      },
+      {
+        "text": "have",
+        "start": 2.22,
+        "end": 2.38
+      },
+      {
+        "text": "money.",
+        "start": 2.38,
+        "end": 2.68
+      },
+      {
+        "text": "Significa,",
+        "start": 3.22,
+        "end": 3.76
+      },
+      {
+        "text": "se",
+        "start": 3.98,
+        "end": 4.16
+      },
+      {
+        "text": "eu",
+        "start": 4.16,
+        "end": 4.24
+      },
+      {
+        "text": "não",
+        "start": 4.24,
+        "end": 4.42
+      },
+      {
+        "text": "trabalhar,",
+        "start": 4.42,
+        "end": 4.88
+      },
+      {
+        "text": "não",
+        "start": 5.34,
+        "end": 5.44
+      },
+      {
+        "text": "vou",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "ter",
+        "start": 5.6,
+        "end": 5.72
+      },
+      {
+        "text": "dinheiro.",
+        "start": 5.72,
+        "end": 6.0
+      },
+      {
+        "text": "As",
+        "start": 6.68,
+        "end": 6.86
+      },
+      {
+        "text": "duas",
+        "start": 6.86,
+        "end": 7.02
+      },
+      {
+        "text": "partes",
+        "start": 7.02,
+        "end": 7.36
+      },
+      {
+        "text": "podem",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "ser",
+        "start": 7.6,
+        "end": 7.78
+      },
+      {
+        "text": "negativas.",
+        "start": 7.78,
+        "end": 8.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00903",
+    "text": "Se chover, nós ficamos aqui",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se chover, nós ficamos aqui\",\"pt-PT\"]]",
+      "[[\"Se chover, nós ficamos aqui\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 49.68,
+    "end": 53.38,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.5,
+        "end": 0.84
+      },
+      {
+        "text": "chover,",
+        "start": 0.84,
+        "end": 1.32
+      },
+      {
+        "text": "nós",
+        "start": 2.28,
+        "end": 2.54
+      },
+      {
+        "text": "ficamos",
+        "start": 2.54,
+        "end": 2.92
+      },
+      {
+        "text": "aqui.",
+        "start": 2.92,
+        "end": 3.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00905",
+    "text": "Se vieres, eu cozinho",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se vieres, eu cozinho\",\"pt-PT\"]]",
+      "[[\"Se vieres, eu cozinho\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 53.38,
+    "end": 56.02,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.5,
+        "end": 0.76
+      },
+      {
+        "text": "vieres,",
+        "start": 0.76,
+        "end": 1.4
+      },
+      {
+        "text": "eu",
+        "start": 2.1,
+        "end": 2.22
+      },
+      {
+        "text": "cozinho.",
+        "start": 2.22,
+        "end": 2.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00906",
+    "text": "Se chover, eu fico em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se chover, eu fico em casa\",\"pt-PT\"]]",
+      "[[\"Se chover, eu fico em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 56.02,
+    "end": 59.13,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.0,
+        "end": 1.12
+      },
+      {
+        "text": "chover,",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "eu",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "fico",
+        "start": 2.32,
+        "end": 2.54
+      },
+      {
+        "text": "em",
+        "start": 2.54,
+        "end": 2.64
+      },
+      {
+        "text": "casa.",
+        "start": 2.64,
+        "end": 2.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00907",
+    "text": "Se estudares, vais passar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se estudares, vais passar\",\"pt-PT\"]]",
+      "[[\"Se estudares, vais passar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 59.13,
+    "end": 62.24,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.21,
+        "end": 0.83
+      },
+      {
+        "text": "estudares,",
+        "start": 0.83,
+        "end": 1.39
+      },
+      {
+        "text": "vai",
+        "start": 2.05,
+        "end": 2.29
+      },
+      {
+        "text": "passar.",
+        "start": 2.29,
+        "end": 2.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00908",
+    "text": "Eu ligo-te se puder",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu ligo-te se puder\",\"pt-PT\"]]",
+      "[[\"Eu ligo-te se puder\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 62.24,
+    "end": 64.29,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.46,
+        "end": 0.78
+      },
+      {
+        "text": "ligo",
+        "start": 0.78,
+        "end": 1.02
+      },
+      {
+        "text": "te",
+        "start": 1.02,
+        "end": 1.16
+      },
+      {
+        "text": "se",
+        "start": 1.16,
+        "end": 1.3
+      },
+      {
+        "text": "puder.",
+        "start": 1.3,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00909",
+    "text": "Se eu não trabalhar, não vou ter dinheiro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu não trabalhar, não vou ter dinheiro\",\"pt-PT\"]]",
+      "[[\"Se eu não trabalhar, não vou ter dinheiro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.10"
+    ],
+    "batch": "10",
+    "start": 64.29,
+    "end": 67.06,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.41,
+        "end": 0.65
+      },
+      {
+        "text": "eu",
+        "start": 0.65,
+        "end": 0.73
+      },
+      {
+        "text": "não",
+        "start": 0.73,
+        "end": 0.91
+      },
+      {
+        "text": "trabalhar,",
+        "start": 0.91,
+        "end": 1.31
+      },
+      {
+        "text": "não",
+        "start": 1.71,
+        "end": 1.77
+      },
+      {
+        "text": "vou",
+        "start": 1.77,
+        "end": 1.95
+      },
+      {
+        "text": "ter",
+        "start": 1.95,
+        "end": 2.05
+      },
+      {
+        "text": "dinheiro.",
+        "start": 2.05,
+        "end": 2.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00910",
+    "text": "Tema 11. Manter a conversa e pedir esclarecimento. Frases curtas para mostrar interesse e para pedir que repitam ou expliquem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 11. Manter a conversa e pedir esclarecimento. Frases curtas para mostrar interesse e para pedir que repitam ou expliquem.\",\"pt-PT\"]]",
+      "[[\"Tema 11. Manter a conversa e pedir esclarecimento. Frases curtas para mostrar interesse e para pedir que repitam ou expliquem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 67.06,
+    "end": 75.65,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 0.66
+      },
+      {
+        "text": "11.",
+        "start": 0.66,
+        "end": 0.98
+      },
+      {
+        "text": "Manteira",
+        "start": 1.5,
+        "end": 1.92
+      },
+      {
+        "text": "a",
+        "start": 1.92,
+        "end": 2.0
+      },
+      {
+        "text": "conversa",
+        "start": 2.0,
+        "end": 2.5
+      },
+      {
+        "text": "e",
+        "start": 2.5,
+        "end": 2.6
+      },
+      {
+        "text": "pedir",
+        "start": 2.6,
+        "end": 2.9
+      },
+      {
+        "text": "esclarecimento.",
+        "start": 2.9,
+        "end": 3.56
+      },
+      {
+        "text": "Frases",
+        "start": 4.26,
+        "end": 4.74
+      },
+      {
+        "text": "curtas",
+        "start": 4.74,
+        "end": 5.28
+      },
+      {
+        "text": "para",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "mostrar",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "interesse",
+        "start": 5.76,
+        "end": 6.34
+      },
+      {
+        "text": "e",
+        "start": 6.34,
+        "end": 6.54
+      },
+      {
+        "text": "para",
+        "start": 6.54,
+        "end": 6.68
+      },
+      {
+        "text": "pedir",
+        "start": 6.68,
+        "end": 6.92
+      },
+      {
+        "text": "que",
+        "start": 6.92,
+        "end": 7.1
+      },
+      {
+        "text": "repetam",
+        "start": 7.1,
+        "end": 7.56
+      },
+      {
+        "text": "ou",
+        "start": 7.56,
+        "end": 7.7
+      },
+      {
+        "text": "expliquem.",
+        "start": 7.7,
+        "end": 8.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00912",
+    "text": "Really? significa A sério?. Mostra interesse ou surpresa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Really? significa A sério?. Mostra interesse ou surpresa.\",\"pt-PT\"]]",
+      "[[\"Really? significa A sério?. Mostra interesse ou surpresa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 75.65,
+    "end": 81.11,
+    "words": [
+      {
+        "text": "Really?",
+        "start": 0.41,
+        "end": 1.09
+      },
+      {
+        "text": "Significa",
+        "start": 1.61,
+        "end": 2.29
+      },
+      {
+        "text": "a",
+        "start": 2.29,
+        "end": 2.77
+      },
+      {
+        "text": "sério?",
+        "start": 2.77,
+        "end": 3.15
+      },
+      {
+        "text": "Mostra",
+        "start": 3.65,
+        "end": 4.07
+      },
+      {
+        "text": "interesse",
+        "start": 4.07,
+        "end": 4.51
+      },
+      {
+        "text": "ou",
+        "start": 4.51,
+        "end": 4.67
+      },
+      {
+        "text": "surpresa.",
+        "start": 4.67,
+        "end": 5.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00914",
+    "text": "Tell me more significa Conta-me mais. Convida a outra pessoa a continuar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tell me more significa Conta-me mais. Convida a outra pessoa a continuar.\",\"pt-PT\"]]",
+      "[[\"Tell me more significa Conta-me mais. Convida a outra pessoa a continuar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 81.11,
+    "end": 87.37,
+    "words": [
+      {
+        "text": "Tell",
+        "start": 0.37,
+        "end": 0.85
+      },
+      {
+        "text": "me",
+        "start": 0.85,
+        "end": 1.01
+      },
+      {
+        "text": "more",
+        "start": 1.01,
+        "end": 1.37
+      },
+      {
+        "text": "significa",
+        "start": 1.37,
+        "end": 2.07
+      },
+      {
+        "text": "conta",
+        "start": 2.07,
+        "end": 2.97
+      },
+      {
+        "text": "-me",
+        "start": 2.97,
+        "end": 3.17
+      },
+      {
+        "text": "mais.",
+        "start": 3.17,
+        "end": 3.53
+      },
+      {
+        "text": "Convida",
+        "start": 4.13,
+        "end": 4.75
+      },
+      {
+        "text": "outra",
+        "start": 4.75,
+        "end": 4.99
+      },
+      {
+        "text": "pessoa",
+        "start": 4.99,
+        "end": 5.39
+      },
+      {
+        "text": "a",
+        "start": 5.39,
+        "end": 5.59
+      },
+      {
+        "text": "continuar.",
+        "start": 5.59,
+        "end": 5.77
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-00916",
+    "text": "Could you repeat that? significa Podia repetir isso?. Quando não ouviste bem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Could you repeat that? significa Podia repetir isso?. Quando não ouviste bem.\",\"pt-PT\"]]",
+      "[[\"Could you repeat that? significa Podia repetir isso?. Quando não ouviste bem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 87.37,
+    "end": 93.48,
+    "words": [
+      {
+        "text": "Could",
+        "start": 0.49,
+        "end": 0.85
+      },
+      {
+        "text": "you",
+        "start": 0.85,
+        "end": 1.01
+      },
+      {
+        "text": "repeat",
+        "start": 1.01,
+        "end": 1.35
+      },
+      {
+        "text": "that?",
+        "start": 1.35,
+        "end": 1.71
+      },
+      {
+        "text": "Significa",
+        "start": 2.19,
+        "end": 2.77
+      },
+      {
+        "text": "podia",
+        "start": 2.77,
+        "end": 3.35
+      },
+      {
+        "text": "repetir",
+        "start": 3.35,
+        "end": 3.91
+      },
+      {
+        "text": "isso",
+        "start": 3.91,
+        "end": 4.23
+      },
+      {
+        "text": "quando",
+        "start": 4.23,
+        "end": 4.89
+      },
+      {
+        "text": "não",
+        "start": 4.89,
+        "end": 5.11
+      },
+      {
+        "text": "ouviste",
+        "start": 5.11,
+        "end": 5.45
+      },
+      {
+        "text": "bem.",
+        "start": 5.45,
+        "end": 5.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00918",
+    "text": "What do you mean? significa O que queres dizer?. Quando ouviste, mas não entendeste a ideia.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What do you mean? significa O que queres dizer?. Quando ouviste, mas não entendeste a ideia.\",\"pt-PT\"]]",
+      "[[\"What do you mean? significa O que queres dizer?. Quando ouviste, mas não entendeste a ideia.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 93.48,
+    "end": 99.8,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.42,
+        "end": 0.76
+      },
+      {
+        "text": "do",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "text": "you",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "text": "mean?",
+        "start": 1.0,
+        "end": 1.28
+      },
+      {
+        "text": "Significa",
+        "start": 1.78,
+        "end": 2.34
+      },
+      {
+        "text": "o",
+        "start": 2.34,
+        "end": 2.64
+      },
+      {
+        "text": "que",
+        "start": 2.64,
+        "end": 2.76
+      },
+      {
+        "text": "quer",
+        "start": 2.76,
+        "end": 2.96
+      },
+      {
+        "text": "dizer",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "quando",
+        "start": 3.28,
+        "end": 4.14
+      },
+      {
+        "text": "ouviste",
+        "start": 4.14,
+        "end": 4.62
+      },
+      {
+        "text": "mas",
+        "start": 4.62,
+        "end": 4.82
+      },
+      {
+        "text": "não",
+        "start": 4.82,
+        "end": 5.0
+      },
+      {
+        "text": "entendeste",
+        "start": 5.0,
+        "end": 5.5
+      },
+      {
+        "text": "a",
+        "start": 5.5,
+        "end": 5.6
+      },
+      {
+        "text": "ideia.",
+        "start": 5.6,
+        "end": 5.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00920",
+    "text": "I see significa Estou a ver. Mostra que entendeste.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I see significa Estou a ver. Mostra que entendeste.\",\"pt-PT\"]]",
+      "[[\"I see significa Estou a ver. Mostra que entendeste.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 99.8,
+    "end": 104.04,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "text": "see.",
+        "start": 0.6,
+        "end": 0.92
+      },
+      {
+        "text": "Significa",
+        "start": 1.38,
+        "end": 1.92
+      },
+      {
+        "text": "estou",
+        "start": 1.92,
+        "end": 2.38
+      },
+      {
+        "text": "a",
+        "start": 2.38,
+        "end": 2.58
+      },
+      {
+        "text": "ver.",
+        "start": 2.58,
+        "end": 2.7
+      },
+      {
+        "text": "Mostra",
+        "start": 3.32,
+        "end": 3.6
+      },
+      {
+        "text": "quem",
+        "start": 3.6,
+        "end": 3.74
+      },
+      {
+        "text": "entendeste.",
+        "start": 3.74,
+        "end": 4.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00922",
+    "text": "A sério? Conta-me mais",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A sério? Conta-me mais\",\"pt-PT\"]]",
+      "[[\"A sério? Conta-me mais\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 104.04,
+    "end": 107.42,
+    "words": [
+      {
+        "text": "Às",
+        "start": 0.0,
+        "end": 1.14
+      },
+      {
+        "text": "sério,",
+        "start": 1.14,
+        "end": 1.48
+      },
+      {
+        "text": "conta",
+        "start": 2.02,
+        "end": 2.4
+      },
+      {
+        "text": "-me",
+        "start": 2.4,
+        "end": 2.6
+      },
+      {
+        "text": "mais.",
+        "start": 2.6,
+        "end": 2.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00924",
+    "text": "Desculpa, o que queres dizer?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Desculpa, o que queres dizer?\",\"pt-PT\"]]",
+      "[[\"Desculpa, o que queres dizer?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 107.42,
+    "end": 109.51,
+    "words": [
+      {
+        "text": "Desculpa,",
+        "start": 0.4,
+        "end": 0.94
+      },
+      {
+        "text": "o",
+        "start": 1.06,
+        "end": 1.16
+      },
+      {
+        "text": "que",
+        "start": 1.16,
+        "end": 1.22
+      },
+      {
+        "text": "quer",
+        "start": 1.22,
+        "end": 1.44
+      },
+      {
+        "text": "dizer?",
+        "start": 1.44,
+        "end": 1.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00925",
+    "text": "A sério?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A sério?\",\"pt-PT\"]]",
+      "[[\"A sério?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 109.51,
+    "end": 111.06,
+    "words": [
+      {
+        "text": "Às",
+        "start": 0.39,
+        "end": 0.83
+      },
+      {
+        "text": "sério,",
+        "start": 0.83,
+        "end": 1.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00926",
+    "text": "Conta-me mais",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Conta-me mais\",\"pt-PT\"]]",
+      "[[\"Conta-me mais\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 111.06,
+    "end": 112.71,
+    "words": [
+      {
+        "text": "conta",
+        "start": 0.42,
+        "end": 0.74
+      },
+      {
+        "text": "-me",
+        "start": 0.74,
+        "end": 0.94
+      },
+      {
+        "text": "mais.",
+        "start": 0.94,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00927",
+    "text": "Podia repetir isso?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Podia repetir isso?\",\"pt-PT\"]]",
+      "[[\"Podia repetir isso?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 112.71,
+    "end": 114.64,
+    "words": [
+      {
+        "text": "Podia",
+        "start": 0.37,
+        "end": 0.71
+      },
+      {
+        "text": "repetir",
+        "start": 0.71,
+        "end": 1.15
+      },
+      {
+        "text": "isso?",
+        "start": 1.15,
+        "end": 1.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00928",
+    "text": "O que queres dizer?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que queres dizer?\",\"pt-PT\"]]",
+      "[[\"O que queres dizer?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 114.64,
+    "end": 116.22,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.46,
+        "end": 0.54
+      },
+      {
+        "text": "que",
+        "start": 0.54,
+        "end": 0.66
+      },
+      {
+        "text": "quer",
+        "start": 0.66,
+        "end": 0.86
+      },
+      {
+        "text": "dizer?",
+        "start": 0.86,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00929",
+    "text": "Estou a ver",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Estou a ver\",\"pt-PT\"]]",
+      "[[\"Estou a ver\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.11"
+    ],
+    "batch": "10",
+    "start": 116.22,
+    "end": 117.64,
+    "words": [
+      {
+        "text": "Estou",
+        "start": 0.4,
+        "end": 0.7
+      },
+      {
+        "text": "a",
+        "start": 0.7,
+        "end": 0.82
+      },
+      {
+        "text": "ver.",
+        "start": 0.82,
+        "end": 0.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00930",
+    "text": "Tema 12. Resolver problemas. Vais explicar que algo não funciona e pedir ajuda.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 12. Resolver problemas. Vais explicar que algo não funciona e pedir ajuda.\",\"pt-PT\"]]",
+      "[[\"Tema 12. Resolver problemas. Vais explicar que algo não funciona e pedir ajuda.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 117.64,
+    "end": 123.87,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "12.",
+        "start": 0.7,
+        "end": 0.98
+      },
+      {
+        "text": "Resolver",
+        "start": 1.46,
+        "end": 1.86
+      },
+      {
+        "text": "problemas.",
+        "start": 1.86,
+        "end": 2.34
+      },
+      {
+        "text": "Vai",
+        "start": 2.94,
+        "end": 3.12
+      },
+      {
+        "text": "explicar",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "que",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "algo",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "não",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "funciona",
+        "start": 4.32,
+        "end": 4.78
+      },
+      {
+        "text": "e",
+        "start": 4.78,
+        "end": 5.12
+      },
+      {
+        "text": "pedir",
+        "start": 5.12,
+        "end": 5.32
+      },
+      {
+        "text": "ajuda.",
+        "start": 5.32,
+        "end": 5.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00932",
+    "text": "It is not working significa Não está a funcionar. Work também quer dizer funcionar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It is not working significa Não está a funcionar. Work também quer dizer funcionar.\",\"pt-PT\"]]",
+      "[[\"It is not working significa Não está a funcionar. Work também quer dizer funcionar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 123.87,
+    "end": 131.01,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.55,
+        "end": 0.69
+      },
+      {
+        "text": "is",
+        "start": 0.69,
+        "end": 0.85
+      },
+      {
+        "text": "not",
+        "start": 0.85,
+        "end": 1.03
+      },
+      {
+        "text": "working.",
+        "start": 1.03,
+        "end": 1.47
+      },
+      {
+        "text": "Significa",
+        "start": 1.89,
+        "end": 2.43
+      },
+      {
+        "text": "não",
+        "start": 2.43,
+        "end": 2.99
+      },
+      {
+        "text": "está",
+        "start": 2.99,
+        "end": 3.23
+      },
+      {
+        "text": "a",
+        "start": 3.23,
+        "end": 3.33
+      },
+      {
+        "text": "funcionar.",
+        "start": 3.33,
+        "end": 3.79
+      },
+      {
+        "text": "Work",
+        "start": 4.39,
+        "end": 4.87
+      },
+      {
+        "text": "também",
+        "start": 4.87,
+        "end": 5.47
+      },
+      {
+        "text": "quer",
+        "start": 5.47,
+        "end": 5.67
+      },
+      {
+        "text": "dizer",
+        "start": 5.67,
+        "end": 5.95
+      },
+      {
+        "text": "funcionar.",
+        "start": 5.95,
+        "end": 6.67
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00934",
+    "text": "Something is wrong significa Há algo errado. Quando não sabes exatamente o que é.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Something is wrong significa Há algo errado. Quando não sabes exatamente o que é.\",\"pt-PT\"]]",
+      "[[\"Something is wrong significa Há algo errado. Quando não sabes exatamente o que é.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 131.01,
+    "end": 136.91,
+    "words": [
+      {
+        "text": "Something",
+        "start": 0.47,
+        "end": 0.81
+      },
+      {
+        "text": "is",
+        "start": 0.81,
+        "end": 1.09
+      },
+      {
+        "text": "wrong.",
+        "start": 1.09,
+        "end": 1.39
+      },
+      {
+        "text": "Significa",
+        "start": 1.39,
+        "end": 2.47
+      },
+      {
+        "text": "algo",
+        "start": 2.47,
+        "end": 3.11
+      },
+      {
+        "text": "errado",
+        "start": 3.11,
+        "end": 3.51
+      },
+      {
+        "text": "quando",
+        "start": 3.51,
+        "end": 4.23
+      },
+      {
+        "text": "não",
+        "start": 4.23,
+        "end": 4.41
+      },
+      {
+        "text": "sabes",
+        "start": 4.41,
+        "end": 4.69
+      },
+      {
+        "text": "exatamente",
+        "start": 4.69,
+        "end": 5.05
+      },
+      {
+        "text": "o",
+        "start": 5.05,
+        "end": 5.37
+      },
+      {
+        "text": "que",
+        "start": 5.37,
+        "end": 5.47
+      },
+      {
+        "text": "é.",
+        "start": 5.47,
+        "end": 5.61
+      }
+    ],
+    "ratio": 0.9286
+  },
+  {
+    "id": "sulafat-c8-c16-00935",
+    "text": "Can you help me? significa Podes ajudar-me?. Pedido direto de ajuda.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Can you help me? significa Podes ajudar-me?. Pedido direto de ajuda.\",\"pt-PT\"]]",
+      "[[\"Can you help me? significa Podes ajudar-me?. Pedido direto de ajuda.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 136.91,
+    "end": 142.43,
+    "words": [
+      {
+        "text": "Can",
+        "start": 0.29,
+        "end": 0.47
+      },
+      {
+        "text": "you",
+        "start": 0.47,
+        "end": 0.61
+      },
+      {
+        "text": "help",
+        "start": 0.61,
+        "end": 0.85
+      },
+      {
+        "text": "me?",
+        "start": 0.85,
+        "end": 1.13
+      },
+      {
+        "text": "Significa,",
+        "start": 1.45,
+        "end": 2.13
+      },
+      {
+        "text": "podes",
+        "start": 2.43,
+        "end": 2.79
+      },
+      {
+        "text": "ajudar",
+        "start": 2.79,
+        "end": 3.11
+      },
+      {
+        "text": "-me,",
+        "start": 3.11,
+        "end": 3.39
+      },
+      {
+        "text": "pedido",
+        "start": 3.81,
+        "end": 4.19
+      },
+      {
+        "text": "direto",
+        "start": 4.19,
+        "end": 4.69
+      },
+      {
+        "text": "de",
+        "start": 4.69,
+        "end": 4.81
+      },
+      {
+        "text": "ajuda.",
+        "start": 4.81,
+        "end": 5.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00937",
+    "text": "My phone is broken significa O meu telefone está avariado. Broken é partido ou avariado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"My phone is broken significa O meu telefone está avariado. Broken é partido ou avariado.\",\"pt-PT\"]]",
+      "[[\"My phone is broken significa O meu telefone está avariado. Broken é partido ou avariado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 142.43,
+    "end": 150.24,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.43,
+        "end": 0.55
+      },
+      {
+        "text": "phone",
+        "start": 0.55,
+        "end": 0.87
+      },
+      {
+        "text": "is",
+        "start": 0.87,
+        "end": 1.07
+      },
+      {
+        "text": "broken.",
+        "start": 1.07,
+        "end": 1.39
+      },
+      {
+        "text": "Significa,",
+        "start": 1.87,
+        "end": 2.51
+      },
+      {
+        "text": "o",
+        "start": 2.71,
+        "end": 2.77
+      },
+      {
+        "text": "meu",
+        "start": 2.77,
+        "end": 2.87
+      },
+      {
+        "text": "telefone",
+        "start": 2.87,
+        "end": 3.43
+      },
+      {
+        "text": "está",
+        "start": 3.43,
+        "end": 3.69
+      },
+      {
+        "text": "avariado.",
+        "start": 3.69,
+        "end": 4.33
+      },
+      {
+        "text": "Broken",
+        "start": 4.93,
+        "end": 5.29
+      },
+      {
+        "text": "é",
+        "start": 5.29,
+        "end": 5.77
+      },
+      {
+        "text": "partido",
+        "start": 5.77,
+        "end": 6.35
+      },
+      {
+        "text": "ou",
+        "start": 6.35,
+        "end": 6.91
+      },
+      {
+        "text": "avariado.",
+        "start": 6.91,
+        "end": 7.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00939",
+    "text": "Can you fix it? significa Consegues arranjá-lo?. Fix é arranjar, consertar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Can you fix it? significa Consegues arranjá-lo?. Fix é arranjar, consertar.\",\"pt-PT\"]]",
+      "[[\"Can you fix it? significa Consegues arranjá-lo?. Fix é arranjar, consertar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 150.24,
+    "end": 157.33,
+    "words": [
+      {
+        "text": "Can",
+        "start": 0.3,
+        "end": 0.44
+      },
+      {
+        "text": "you",
+        "start": 0.44,
+        "end": 0.58
+      },
+      {
+        "text": "fix",
+        "start": 0.58,
+        "end": 0.86
+      },
+      {
+        "text": "it?",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "text": "Significa,",
+        "start": 1.62,
+        "end": 2.18
+      },
+      {
+        "text": "consegue",
+        "start": 2.6,
+        "end": 3.02
+      },
+      {
+        "text": "se",
+        "start": 3.02,
+        "end": 3.22
+      },
+      {
+        "text": "arranjá",
+        "start": 3.22,
+        "end": 3.64
+      },
+      {
+        "text": "-lo.",
+        "start": 3.64,
+        "end": 3.82
+      },
+      {
+        "text": "Fix",
+        "start": 4.42,
+        "end": 4.8
+      },
+      {
+        "text": "é",
+        "start": 4.8,
+        "end": 5.18
+      },
+      {
+        "text": "arranjar,",
+        "start": 5.18,
+        "end": 5.72
+      },
+      {
+        "text": "consertar.",
+        "start": 6.12,
+        "end": 6.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00941",
+    "text": "O meu telefone não está a funcionar. Podes ajudar-me?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu telefone não está a funcionar. Podes ajudar-me?\",\"pt-PT\"]]",
+      "[[\"O meu telefone não está a funcionar. Podes ajudar-me?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 157.33,
+    "end": 160.1,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.35,
+        "end": 0.45
+      },
+      {
+        "text": "meu",
+        "start": 0.45,
+        "end": 0.55
+      },
+      {
+        "text": "telefone",
+        "start": 0.55,
+        "end": 1.01
+      },
+      {
+        "text": "não",
+        "start": 1.01,
+        "end": 1.19
+      },
+      {
+        "text": "está",
+        "start": 1.19,
+        "end": 1.39
+      },
+      {
+        "text": "a",
+        "start": 1.39,
+        "end": 1.49
+      },
+      {
+        "text": "funcionar.",
+        "start": 1.49,
+        "end": 2.05
+      },
+      {
+        "text": "Podes",
+        "start": 2.33,
+        "end": 2.51
+      },
+      {
+        "text": "ajudar",
+        "start": 2.51,
+        "end": 2.77
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00943",
+    "text": "Há algo errado com o meu computador",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há algo errado com o meu computador\",\"pt-PT\"]]",
+      "[[\"Há algo errado com o meu computador\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 160.4,
+    "end": 163.1,
+    "words": [
+      {
+        "text": "Há",
+        "start": 0.0,
+        "end": 0.88
+      },
+      {
+        "text": "algo",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "errado",
+        "start": 1.12,
+        "end": 1.5
+      },
+      {
+        "text": "com",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "text": "meu",
+        "start": 1.68,
+        "end": 1.82
+      },
+      {
+        "text": "computador.",
+        "start": 1.82,
+        "end": 2.48
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-00944",
+    "text": "Não está a funcionar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não está a funcionar\",\"pt-PT\"]]",
+      "[[\"Não está a funcionar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 163.1,
+    "end": 165.06,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.22,
+        "end": 0.62
+      },
+      {
+        "text": "está",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "text": "a",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "funcionar.",
+        "start": 1.1,
+        "end": 1.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00945",
+    "text": "Há algo errado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há algo errado\",\"pt-PT\"]]",
+      "[[\"Há algo errado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 165.06,
+    "end": 166.6,
+    "words": [
+      {
+        "text": "Há",
+        "start": 0.3,
+        "end": 0.42
+      },
+      {
+        "text": "algo",
+        "start": 0.42,
+        "end": 0.7
+      },
+      {
+        "text": "errado.",
+        "start": 0.7,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00946",
+    "text": "O meu telefone está avariado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu telefone está avariado\",\"pt-PT\"]]",
+      "[[\"O meu telefone está avariado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 166.6,
+    "end": 168.77,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.34,
+        "end": 0.42
+      },
+      {
+        "text": "meu",
+        "start": 0.42,
+        "end": 0.52
+      },
+      {
+        "text": "telefone",
+        "start": 0.52,
+        "end": 1.04
+      },
+      {
+        "text": "está",
+        "start": 1.04,
+        "end": 1.3
+      },
+      {
+        "text": "avariado.",
+        "start": 1.3,
+        "end": 1.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00947",
+    "text": "Consegues arranjá-lo?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Consegues arranjá-lo?\",\"pt-PT\"]]",
+      "[[\"Consegues arranjá-lo?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.12"
+    ],
+    "batch": "10",
+    "start": 168.77,
+    "end": 170.0,
+    "words": [
+      {
+        "text": "Consegue",
+        "start": 0.31,
+        "end": 0.69
+      },
+      {
+        "text": "-se",
+        "start": 0.69,
+        "end": 0.77
+      },
+      {
+        "text": "arranjá",
+        "start": 0.77,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00949",
+    "text": "Tema 13. Situação de vida: viagem e aeroporto. Frases para o aeroporto, do balcão à porta de embarque.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 13. Situação de vida: viagem e aeroporto. Frases para o aeroporto, do balcão à porta de embarque.\",\"pt-PT\"]]",
+      "[[\"Tema 13. Situação de vida: viagem e aeroporto. Frases para o aeroporto, do balcão à porta de embarque.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 170.56,
+    "end": 179.18,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "13.",
+        "start": 0.64,
+        "end": 1.1
+      },
+      {
+        "text": "Situação",
+        "start": 1.74,
+        "end": 2.1
+      },
+      {
+        "text": "de",
+        "start": 2.1,
+        "end": 2.32
+      },
+      {
+        "text": "vida,",
+        "start": 2.32,
+        "end": 2.58
+      },
+      {
+        "text": "viagem",
+        "start": 3.06,
+        "end": 3.48
+      },
+      {
+        "text": "e",
+        "start": 3.48,
+        "end": 3.84
+      },
+      {
+        "text": "aeroporto.",
+        "start": 3.84,
+        "end": 4.74
+      },
+      {
+        "text": "Frases",
+        "start": 4.92,
+        "end": 5.42
+      },
+      {
+        "text": "para",
+        "start": 5.42,
+        "end": 5.74
+      },
+      {
+        "text": "o",
+        "start": 5.74,
+        "end": 5.84
+      },
+      {
+        "text": "aeroporto",
+        "start": 5.84,
+        "end": 6.58
+      },
+      {
+        "text": "do",
+        "start": 6.58,
+        "end": 6.88
+      },
+      {
+        "text": "balcão",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "à",
+        "start": 7.28,
+        "end": 7.46
+      },
+      {
+        "text": "porta",
+        "start": 7.46,
+        "end": 7.68
+      },
+      {
+        "text": "de",
+        "start": 7.68,
+        "end": 7.9
+      },
+      {
+        "text": "embarque.",
+        "start": 7.9,
+        "end": 8.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00951",
+    "text": "Passport significa Passaporte. O documento para viajar para outro país.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Passport significa Passaporte. O documento para viajar para outro país.\",\"pt-PT\"]]",
+      "[[\"Passport significa Passaporte. O documento para viajar para outro país.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 179.72,
+    "end": 184.96,
+    "words": [
+      {
+        "text": "port.",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "text": "Significa",
+        "start": 0.86,
+        "end": 1.44
+      },
+      {
+        "text": "passaporte.",
+        "start": 1.44,
+        "end": 2.38
+      },
+      {
+        "text": "O",
+        "start": 2.98,
+        "end": 3.08
+      },
+      {
+        "text": "documento",
+        "start": 3.08,
+        "end": 3.6
+      },
+      {
+        "text": "para",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "viajar",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "para",
+        "start": 4.16,
+        "end": 4.36
+      },
+      {
+        "text": "outro",
+        "start": 4.36,
+        "end": 4.56
+      },
+      {
+        "text": "país.",
+        "start": 4.56,
+        "end": 4.88
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00953",
+    "text": "Aqui está o meu passaporte.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Aqui está o meu passaporte.\",\"pt-PT\"]]",
+      "[[\"Aqui está o meu passaporte.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 184.96,
+    "end": 187.09,
+    "words": [
+      {
+        "text": "Aqui",
+        "start": 0.36,
+        "end": 0.64
+      },
+      {
+        "text": "está",
+        "start": 0.64,
+        "end": 0.9
+      },
+      {
+        "text": "o",
+        "start": 0.9,
+        "end": 1.02
+      },
+      {
+        "text": "meu",
+        "start": 1.02,
+        "end": 1.1
+      },
+      {
+        "text": "passaporte.",
+        "start": 1.1,
+        "end": 1.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00955",
+    "text": "Flight significa Voo. A viagem de avião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Flight significa Voo. A viagem de avião.\",\"pt-PT\"]]",
+      "[[\"Flight significa Voo. A viagem de avião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 187.09,
+    "end": 191.49,
+    "words": [
+      {
+        "text": "Flight.",
+        "start": 0.41,
+        "end": 0.67
+      },
+      {
+        "text": "Significa",
+        "start": 1.23,
+        "end": 1.99
+      },
+      {
+        "text": "voo.",
+        "start": 1.99,
+        "end": 2.77
+      },
+      {
+        "text": "A",
+        "start": 2.77,
+        "end": 3.39
+      },
+      {
+        "text": "viagem",
+        "start": 3.39,
+        "end": 3.75
+      },
+      {
+        "text": "de",
+        "start": 3.75,
+        "end": 3.93
+      },
+      {
+        "text": "avião.",
+        "start": 3.93,
+        "end": 4.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00957",
+    "text": "O meu voo é às nove.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu voo é às nove.\",\"pt-PT\"]]",
+      "[[\"O meu voo é às nove.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 191.49,
+    "end": 193.61,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.21,
+        "end": 0.49
+      },
+      {
+        "text": "meu",
+        "start": 0.49,
+        "end": 0.63
+      },
+      {
+        "text": "voo",
+        "start": 0.63,
+        "end": 1.01
+      },
+      {
+        "text": "é",
+        "start": 1.01,
+        "end": 1.21
+      },
+      {
+        "text": "as",
+        "start": 1.21,
+        "end": 1.35
+      },
+      {
+        "text": "9.",
+        "start": 1.35,
+        "end": 1.67
+      }
+    ],
+    "ratio": 0.8333
+  },
+  {
+    "id": "sulafat-c8-c16-00959",
+    "text": "Gate significa Porta de embarque. O lugar onde se entra para o avião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Gate significa Porta de embarque. O lugar onde se entra para o avião.\",\"pt-PT\"]]",
+      "[[\"Gate significa Porta de embarque. O lugar onde se entra para o avião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 193.61,
+    "end": 199.33,
+    "words": [
+      {
+        "text": "Gate.",
+        "start": 0.45,
+        "end": 0.63
+      },
+      {
+        "text": "Significa",
+        "start": 1.31,
+        "end": 1.91
+      },
+      {
+        "text": "porta",
+        "start": 1.91,
+        "end": 2.45
+      },
+      {
+        "text": "de",
+        "start": 2.45,
+        "end": 2.67
+      },
+      {
+        "text": "embarque.",
+        "start": 2.67,
+        "end": 3.13
+      },
+      {
+        "text": "O",
+        "start": 3.77,
+        "end": 3.87
+      },
+      {
+        "text": "lugar",
+        "start": 3.87,
+        "end": 4.15
+      },
+      {
+        "text": "onde",
+        "start": 4.15,
+        "end": 4.39
+      },
+      {
+        "text": "se",
+        "start": 4.39,
+        "end": 4.63
+      },
+      {
+        "text": "entra",
+        "start": 4.63,
+        "end": 4.85
+      },
+      {
+        "text": "para",
+        "start": 4.85,
+        "end": 5.03
+      },
+      {
+        "text": "o",
+        "start": 5.03,
+        "end": 5.09
+      },
+      {
+        "text": "avião.",
+        "start": 5.09,
+        "end": 5.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00961",
+    "text": "Onde fica a porta cinco?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Onde fica a porta cinco?\",\"pt-PT\"]]",
+      "[[\"Onde fica a porta cinco?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 199.33,
+    "end": 201.18,
+    "words": [
+      {
+        "text": "Onde",
+        "start": 0.33,
+        "end": 0.57
+      },
+      {
+        "text": "fica",
+        "start": 0.57,
+        "end": 0.79
+      },
+      {
+        "text": "a",
+        "start": 0.79,
+        "end": 1.09
+      },
+      {
+        "text": "porta",
+        "start": 1.09,
+        "end": 1.09
+      },
+      {
+        "text": "5?",
+        "start": 1.09,
+        "end": 1.47
+      }
+    ],
+    "ratio": 0.8
+  },
+  {
+    "id": "sulafat-c8-c16-00963",
+    "text": "Luggage significa Bagagem. As malas. Não tem plural: my luggage.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Luggage significa Bagagem. As malas. Não tem plural: my luggage.\",\"pt-PT\"]]",
+      "[[\"Luggage significa Bagagem. As malas. Não tem plural: my luggage.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 201.18,
+    "end": 208.31,
+    "words": [
+      {
+        "text": "Luggage.",
+        "start": 0.38,
+        "end": 0.98
+      },
+      {
+        "text": "Significa",
+        "start": 1.72,
+        "end": 2.32
+      },
+      {
+        "text": "bagagem.",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "As",
+        "start": 3.72,
+        "end": 3.88
+      },
+      {
+        "text": "malas.",
+        "start": 3.88,
+        "end": 4.3
+      },
+      {
+        "text": "Não",
+        "start": 4.8,
+        "end": 5.1
+      },
+      {
+        "text": "tem",
+        "start": 5.1,
+        "end": 5.28
+      },
+      {
+        "text": "plural.",
+        "start": 5.28,
+        "end": 5.56
+      },
+      {
+        "text": "My",
+        "start": 6.14,
+        "end": 6.42
+      },
+      {
+        "text": "luggage.",
+        "start": 6.42,
+        "end": 6.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00965",
+    "text": "Eu perdi a minha bagagem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu perdi a minha bagagem.\",\"pt-PT\"]]",
+      "[[\"Eu perdi a minha bagagem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 208.31,
+    "end": 210.35,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.43,
+        "end": 0.59
+      },
+      {
+        "text": "perdi",
+        "start": 0.59,
+        "end": 0.93
+      },
+      {
+        "text": "a",
+        "start": 0.93,
+        "end": 1.05
+      },
+      {
+        "text": "minha",
+        "start": 1.05,
+        "end": 1.13
+      },
+      {
+        "text": "bagagem.",
+        "start": 1.13,
+        "end": 1.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00967",
+    "text": "Boarding pass significa Cartão de embarque. O papel ou ecrã que te deixa entrar no avião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Boarding pass significa Cartão de embarque. O papel ou ecrã que te deixa entrar no avião.\",\"pt-PT\"]]",
+      "[[\"Boarding pass significa Cartão de embarque. O papel ou ecrã que te deixa entrar no avião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 210.35,
+    "end": 217.34,
+    "words": [
+      {
+        "text": "Boarding",
+        "start": 0.39,
+        "end": 0.75
+      },
+      {
+        "text": "pass.",
+        "start": 0.75,
+        "end": 0.99
+      },
+      {
+        "text": "Significa",
+        "start": 1.73,
+        "end": 2.33
+      },
+      {
+        "text": "cartão",
+        "start": 2.33,
+        "end": 3.01
+      },
+      {
+        "text": "de",
+        "start": 3.01,
+        "end": 3.17
+      },
+      {
+        "text": "embarque.",
+        "start": 3.17,
+        "end": 3.61
+      },
+      {
+        "text": "O",
+        "start": 4.23,
+        "end": 4.39
+      },
+      {
+        "text": "papel",
+        "start": 4.39,
+        "end": 4.57
+      },
+      {
+        "text": "ou",
+        "start": 4.57,
+        "end": 4.97
+      },
+      {
+        "text": "o",
+        "start": 4.97,
+        "end": 5.03
+      },
+      {
+        "text": "ecranque",
+        "start": 5.03,
+        "end": 5.51
+      },
+      {
+        "text": "te",
+        "start": 5.51,
+        "end": 5.73
+      },
+      {
+        "text": "deixa",
+        "start": 5.73,
+        "end": 5.97
+      },
+      {
+        "text": "entrar",
+        "start": 5.97,
+        "end": 6.25
+      },
+      {
+        "text": "no",
+        "start": 6.25,
+        "end": 6.43
+      },
+      {
+        "text": "avião.",
+        "start": 6.43,
+        "end": 6.69
+      }
+    ],
+    "ratio": 0.9375
+  },
+  {
+    "id": "sulafat-c8-c16-00969",
+    "text": "Posso ver o seu cartão de embarque?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Posso ver o seu cartão de embarque?\",\"pt-PT\"]]",
+      "[[\"Posso ver o seu cartão de embarque?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 217.34,
+    "end": 219.14,
+    "words": [
+      {
+        "text": "Posso",
+        "start": 0.3,
+        "end": 0.64
+      },
+      {
+        "text": "ver",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "o",
+        "start": 0.78,
+        "end": 0.86
+      },
+      {
+        "text": "seu",
+        "start": 0.86,
+        "end": 0.94
+      },
+      {
+        "text": "cartão",
+        "start": 0.94,
+        "end": 1.28
+      },
+      {
+        "text": "de",
+        "start": 1.28,
+        "end": 1.38
+      },
+      {
+        "text": "embarque?",
+        "start": 1.38,
+        "end": 1.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00971",
+    "text": "Delayed significa Atrasado. Quando o voo sai mais tarde.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Delayed significa Atrasado. Quando o voo sai mais tarde.\",\"pt-PT\"]]",
+      "[[\"Delayed significa Atrasado. Quando o voo sai mais tarde.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 219.14,
+    "end": 224.79,
+    "words": [
+      {
+        "text": "Delayed",
+        "start": 0.0,
+        "end": 1.24
+      },
+      {
+        "text": "significa",
+        "start": 1.24,
+        "end": 2.16
+      },
+      {
+        "text": "atrasado.",
+        "start": 2.16,
+        "end": 3.48
+      },
+      {
+        "text": "Quando",
+        "start": 4.2,
+        "end": 4.28
+      },
+      {
+        "text": "o",
+        "start": 4.28,
+        "end": 4.44
+      },
+      {
+        "text": "voo",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "text": "sai",
+        "start": 4.56,
+        "end": 4.76
+      },
+      {
+        "text": "mais",
+        "start": 4.76,
+        "end": 4.98
+      },
+      {
+        "text": "tarde,",
+        "start": 4.98,
+        "end": 5.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00973",
+    "text": "O voo está atrasado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O voo está atrasado.\",\"pt-PT\"]]",
+      "[[\"O voo está atrasado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 224.79,
+    "end": 226.62,
+    "words": [
+      {
+        "text": "o",
+        "start": 0.37,
+        "end": 0.45
+      },
+      {
+        "text": "voo",
+        "start": 0.45,
+        "end": 0.71
+      },
+      {
+        "text": "está",
+        "start": 0.71,
+        "end": 0.93
+      },
+      {
+        "text": "atrasado.",
+        "start": 0.93,
+        "end": 1.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00975",
+    "text": "Onde fica a porta de embarque do meu voo?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Onde fica a porta de embarque do meu voo?\",\"pt-PT\"]]",
+      "[[\"Onde fica a porta de embarque do meu voo?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 226.62,
+    "end": 229.24,
+    "words": [
+      {
+        "text": "Onde",
+        "start": 0.34,
+        "end": 0.5
+      },
+      {
+        "text": "fica",
+        "start": 0.5,
+        "end": 0.7
+      },
+      {
+        "text": "a",
+        "start": 0.7,
+        "end": 0.88
+      },
+      {
+        "text": "porta",
+        "start": 0.88,
+        "end": 0.98
+      },
+      {
+        "text": "de",
+        "start": 0.98,
+        "end": 1.2
+      },
+      {
+        "text": "embarque",
+        "start": 1.2,
+        "end": 1.62
+      },
+      {
+        "text": "do",
+        "start": 1.62,
+        "end": 1.74
+      },
+      {
+        "text": "meu",
+        "start": 1.74,
+        "end": 1.88
+      },
+      {
+        "text": "voo?",
+        "start": 1.88,
+        "end": 2.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00977",
+    "text": "O meu voo está atrasado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu voo está atrasado\",\"pt-PT\"]]",
+      "[[\"O meu voo está atrasado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 229.24,
+    "end": 230.85,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.28,
+        "end": 0.34
+      },
+      {
+        "text": "meu",
+        "start": 0.34,
+        "end": 0.48
+      },
+      {
+        "text": "voo",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "está",
+        "start": 0.7,
+        "end": 0.88
+      },
+      {
+        "text": "atrasado.",
+        "start": 0.88,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00978",
+    "text": "Passaporte",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Passaporte\",\"pt-PT\"]]",
+      "[[\"Passaporte\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 230.85,
+    "end": 232.46,
+    "words": [
+      {
+        "text": "Passaporte,",
+        "start": 0.33,
+        "end": 1.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00979",
+    "text": "Voo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Voo\",\"pt-PT\"]]",
+      "[[\"Voo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 232.46,
+    "end": 233.66,
+    "words": [
+      {
+        "text": "voo,",
+        "start": 0.48,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00980",
+    "text": "Porta de embarque",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Porta de embarque\",\"pt-PT\"]]",
+      "[[\"Porta de embarque\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 233.66,
+    "end": 235.28,
+    "words": [
+      {
+        "text": "porta",
+        "start": 0.2,
+        "end": 0.56
+      },
+      {
+        "text": "de",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "text": "embarque,",
+        "start": 0.78,
+        "end": 1.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00981",
+    "text": "Bagagem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Bagagem\",\"pt-PT\"]]",
+      "[[\"Bagagem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 235.28,
+    "end": 236.6,
+    "words": [
+      {
+        "text": "bagagem,",
+        "start": 0.38,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00982",
+    "text": "Cartão de embarque",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cartão de embarque\",\"pt-PT\"]]",
+      "[[\"Cartão de embarque\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 236.6,
+    "end": 238.38,
+    "words": [
+      {
+        "text": "cartão",
+        "start": 0.4,
+        "end": 0.84
+      },
+      {
+        "text": "de",
+        "start": 0.84,
+        "end": 0.98
+      },
+      {
+        "text": "embarque,",
+        "start": 0.98,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00983",
+    "text": "Atrasado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Atrasado\",\"pt-PT\"]]",
+      "[[\"Atrasado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.13"
+    ],
+    "batch": "10",
+    "start": 238.38,
+    "end": 239.79,
+    "words": [
+      {
+        "text": "atrasado.",
+        "start": 0.32,
+        "end": 1.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00984",
+    "text": "Tema 14. Situação de vida: banco e serviços. Palavras e pedidos para tratar de dinheiro no banco.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 14. Situação de vida: banco e serviços. Palavras e pedidos para tratar de dinheiro no banco.\",\"pt-PT\"]]",
+      "[[\"Tema 14. Situação de vida: banco e serviços. Palavras e pedidos para tratar de dinheiro no banco.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "10",
+    "start": 239.79,
+    "end": 247.79,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.37,
+        "end": 0.55
+      },
+      {
+        "text": "14.",
+        "start": 0.55,
+        "end": 0.95
+      },
+      {
+        "text": "Situação",
+        "start": 1.79,
+        "end": 2.15
+      },
+      {
+        "text": "de",
+        "start": 2.15,
+        "end": 2.37
+      },
+      {
+        "text": "vida,",
+        "start": 2.37,
+        "end": 2.63
+      },
+      {
+        "text": "banco",
+        "start": 3.29,
+        "end": 3.55
+      },
+      {
+        "text": "e",
+        "start": 3.55,
+        "end": 3.77
+      },
+      {
+        "text": "serviços.",
+        "start": 3.77,
+        "end": 4.31
+      },
+      {
+        "text": "Palavras",
+        "start": 4.31,
+        "end": 5.47
+      },
+      {
+        "text": "e",
+        "start": 5.47,
+        "end": 5.61
+      },
+      {
+        "text": "pedidos",
+        "start": 5.61,
+        "end": 6.03
+      },
+      {
+        "text": "para",
+        "start": 6.03,
+        "end": 6.27
+      },
+      {
+        "text": "tratar",
+        "start": 6.27,
+        "end": 6.59
+      },
+      {
+        "text": "de",
+        "start": 6.59,
+        "end": 6.85
+      },
+      {
+        "text": "dinheiro",
+        "start": 6.85,
+        "end": 7.23
+      },
+      {
+        "text": "no",
+        "start": 7.23,
+        "end": 7.37
+      },
+      {
+        "text": "banco",
+        "start": 7.37,
+        "end": 7.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00986",
+    "text": "Account significa Conta. A conta no banco.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Account significa Conta. A conta no banco.\",\"pt-PT\"]]",
+      "[[\"Account significa Conta. A conta no banco.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "10",
+    "start": 247.79,
+    "end": 252.02,
+    "words": [
+      {
+        "text": "Account",
+        "start": 0.31,
+        "end": 0.85
+      },
+      {
+        "text": "Significa",
+        "start": 0.85,
+        "end": 2.19
+      },
+      {
+        "text": "conta",
+        "start": 2.19,
+        "end": 2.79
+      },
+      {
+        "text": "A",
+        "start": 3.16,
+        "end": 3.55
+      },
+      {
+        "text": "conta",
+        "start": 3.55,
+        "end": 3.75
+      },
+      {
+        "text": "no",
+        "start": 3.75,
+        "end": 3.93
+      },
+      {
+        "text": "banco",
+        "start": 3.93,
+        "end": 4.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00988",
+    "text": "Eu queria abrir uma conta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu queria abrir uma conta.\",\"pt-PT\"]]",
+      "[[\"Eu queria abrir uma conta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "10",
+    "start": 252.02,
+    "end": 253.82,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.76
+      },
+      {
+        "text": "queria",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "text": "abrir",
+        "start": 0.96,
+        "end": 1.24
+      },
+      {
+        "text": "uma",
+        "start": 1.24,
+        "end": 1.42
+      },
+      {
+        "text": "conta",
+        "start": 1.42,
+        "end": 1.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00990",
+    "text": "Cash significa Dinheiro vivo. Notas e moedas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cash significa Dinheiro vivo. Notas e moedas.\",\"pt-PT\"]]",
+      "[[\"Cash significa Dinheiro vivo. Notas e moedas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "10",
+    "start": 253.82,
+    "end": 258.72,
+    "words": [
+      {
+        "text": "Cash",
+        "start": 0.0,
+        "end": 1.16
+      },
+      {
+        "text": "Significa",
+        "start": 1.16,
+        "end": 2.46
+      },
+      {
+        "text": "dinheiro",
+        "start": 2.46,
+        "end": 3.0
+      },
+      {
+        "text": "vivo",
+        "start": 3.0,
+        "end": 3.36
+      },
+      {
+        "text": "Notas",
+        "start": 3.36,
+        "end": 4.32
+      },
+      {
+        "text": "e",
+        "start": 4.32,
+        "end": 4.44
+      },
+      {
+        "text": "moedas",
+        "start": 4.44,
+        "end": 4.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00992",
+    "text": "Posso pagar em dinheiro?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Posso pagar em dinheiro?\",\"pt-PT\"]]",
+      "[[\"Posso pagar em dinheiro?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "10",
+    "start": 258.72,
+    "end": 260.73,
+    "words": [
+      {
+        "text": "Posso",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "text": "pagar",
+        "start": 0.9,
+        "end": 1.08
+      },
+      {
+        "text": "em",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "text": "dinheiro?",
+        "start": 1.28,
+        "end": 1.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00994",
+    "text": "ATM significa Caixa automático. A máquina onde se levanta dinheiro. Dizem-se as letras: êi, ti, ém.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"ATM significa Caixa automático. A máquina onde se levanta dinheiro. Dizem-se as letras: êi, ti, ém.\",\"pt-PT\"]]",
+      "[[\"ATM significa Caixa automático. A máquina onde se levanta dinheiro. Dizem-se as letras: êi, ti, ém.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "10",
+    "start": 260.73,
+    "end": 270.8,
+    "words": [
+      {
+        "text": "ATM",
+        "start": 0.35,
+        "end": 0.89
+      },
+      {
+        "text": "Significa",
+        "start": 0.89,
+        "end": 2.07
+      },
+      {
+        "text": "caixa",
+        "start": 2.07,
+        "end": 2.69
+      },
+      {
+        "text": "automático",
+        "start": 2.69,
+        "end": 3.39
+      },
+      {
+        "text": "A",
+        "start": 3.39,
+        "end": 3.93
+      },
+      {
+        "text": "máquina",
+        "start": 3.93,
+        "end": 4.35
+      },
+      {
+        "text": "onde",
+        "start": 4.35,
+        "end": 4.61
+      },
+      {
+        "text": "se",
+        "start": 4.61,
+        "end": 4.79
+      },
+      {
+        "text": "levanta",
+        "start": 4.79,
+        "end": 5.17
+      },
+      {
+        "text": "dinheiro",
+        "start": 5.17,
+        "end": 5.57
+      },
+      {
+        "text": "Dizem",
+        "start": 5.57,
+        "end": 6.41
+      },
+      {
+        "text": "-se",
+        "start": 6.41,
+        "end": 6.51
+      },
+      {
+        "text": "as",
+        "start": 6.51,
+        "end": 6.67
+      },
+      {
+        "text": "letras",
+        "start": 6.67,
+        "end": 7.07
+      },
+      {
+        "text": "ATM",
+        "start": 8.85,
+        "end": 9.63
+      }
+    ],
+    "ratio": 0.8125
+  }
+]

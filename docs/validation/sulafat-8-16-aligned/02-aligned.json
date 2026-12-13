@@ -1,0 +1,3922 @@
+[
+  {
+    "id": "sulafat-c8-c16-00114",
+    "text": "Eu escrevi",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu escrevi\",\"pt-PT\"]]",
+      "[[\"Eu escrevi\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.4",
+      "10.6"
+    ],
+    "batch": "02",
+    "start": 0,
+    "end": 1.36,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "text": "escrevi,",
+        "start": 0.42,
+        "end": 0.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00115",
+    "text": "Eu li",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu li\",\"pt-PT\"]]",
+      "[[\"Eu li\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.4",
+      "10.6"
+    ],
+    "batch": "02",
+    "start": 1.36,
+    "end": 2.58,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "text": "li,",
+        "start": 0.68,
+        "end": 0.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00116",
+    "text": "Tema 5. Verbos irregulares (4). Mais cinco verbos irregulares, muito usados para contar o dia.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 5. Verbos irregulares (4). Mais cinco verbos irregulares, muito usados para contar o dia.\",\"pt-PT\"]]",
+      "[[\"Tema 5. Verbos irregulares (4). Mais cinco verbos irregulares, muito usados para contar o dia.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 2.58,
+    "end": 10.81,
+    "words": [
+      {
+        "text": "tema",
+        "start": 0.26,
+        "end": 1.0
+      },
+      {
+        "text": "5,",
+        "start": 1.0,
+        "end": 1.46
+      },
+      {
+        "text": "verbos",
+        "start": 2.06,
+        "end": 2.5
+      },
+      {
+        "text": "irregulares,",
+        "start": 2.5,
+        "end": 3.02
+      },
+      {
+        "text": "4,",
+        "start": 3.48,
+        "end": 3.94
+      },
+      {
+        "text": "mais",
+        "start": 4.4,
+        "end": 4.74
+      },
+      {
+        "text": "5",
+        "start": 4.74,
+        "end": 5.02
+      },
+      {
+        "text": "verbos",
+        "start": 5.02,
+        "end": 5.4
+      },
+      {
+        "text": "irregulares",
+        "start": 5.4,
+        "end": 5.9
+      },
+      {
+        "text": "muito",
+        "start": 5.9,
+        "end": 6.36
+      },
+      {
+        "text": "usados",
+        "start": 6.36,
+        "end": 6.86
+      },
+      {
+        "text": "para",
+        "start": 6.86,
+        "end": 7.1
+      },
+      {
+        "text": "contar",
+        "start": 7.1,
+        "end": 7.38
+      },
+      {
+        "text": "o",
+        "start": 7.38,
+        "end": 7.58
+      },
+      {
+        "text": "dia.",
+        "start": 7.58,
+        "end": 7.84
+      }
+    ],
+    "ratio": 0.9333
+  },
+  {
+    "id": "sulafat-c8-c16-00118",
+    "text": "I slept significa Eu dormi. Slept é o passado de sleep.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I slept significa Eu dormi. Slept é o passado de sleep.\",\"pt-PT\"]]",
+      "[[\"I slept significa Eu dormi. Slept é o passado de sleep.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 10.81,
+    "end": 16.98,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.39,
+        "end": 0.55
+      },
+      {
+        "text": "slept",
+        "start": 0.55,
+        "end": 1.07
+      },
+      {
+        "text": "significa",
+        "start": 1.07,
+        "end": 2.01
+      },
+      {
+        "text": "eu",
+        "start": 2.01,
+        "end": 2.65
+      },
+      {
+        "text": "dormi.",
+        "start": 2.65,
+        "end": 3.27
+      },
+      {
+        "text": "Slept",
+        "start": 3.99,
+        "end": 4.37
+      },
+      {
+        "text": "é",
+        "start": 4.37,
+        "end": 4.67
+      },
+      {
+        "text": "o",
+        "start": 4.67,
+        "end": 4.71
+      },
+      {
+        "text": "passado",
+        "start": 4.71,
+        "end": 5.01
+      },
+      {
+        "text": "de",
+        "start": 5.01,
+        "end": 5.27
+      },
+      {
+        "text": "sleep.",
+        "start": 5.27,
+        "end": 5.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00120",
+    "text": "Eu dormi bem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu dormi bem.\",\"pt-PT\"]]",
+      "[[\"Eu dormi bem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5",
+      "10.7"
+    ],
+    "batch": "02",
+    "start": 16.98,
+    "end": 18.66,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "text": "dormi",
+        "start": 0.54,
+        "end": 0.92
+      },
+      {
+        "text": "bem.",
+        "start": 0.92,
+        "end": 1.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00122",
+    "text": "I spoke significa Eu falei. Spoke é o passado de speak.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I spoke significa Eu falei. Spoke é o passado de speak.\",\"pt-PT\"]]",
+      "[[\"I spoke significa Eu falei. Spoke é o passado de speak.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 18.66,
+    "end": 25.03,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "text": "spoke",
+        "start": 0.6,
+        "end": 1.04
+      },
+      {
+        "text": "significa",
+        "start": 1.04,
+        "end": 2.2
+      },
+      {
+        "text": "eu",
+        "start": 2.2,
+        "end": 2.76
+      },
+      {
+        "text": "falei.",
+        "start": 2.76,
+        "end": 3.16
+      },
+      {
+        "text": "Spoke",
+        "start": 3.96,
+        "end": 4.52
+      },
+      {
+        "text": "é",
+        "start": 4.52,
+        "end": 4.92
+      },
+      {
+        "text": "o",
+        "start": 4.92,
+        "end": 4.98
+      },
+      {
+        "text": "passado",
+        "start": 4.98,
+        "end": 5.24
+      },
+      {
+        "text": "de",
+        "start": 5.24,
+        "end": 5.48
+      },
+      {
+        "text": "speak.",
+        "start": 5.48,
+        "end": 5.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00124",
+    "text": "Eu falei inglês.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu falei inglês.\",\"pt-PT\"]]",
+      "[[\"Eu falei inglês.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 25.03,
+    "end": 26.64,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.45,
+        "end": 0.61
+      },
+      {
+        "text": "falei",
+        "start": 0.61,
+        "end": 0.91
+      },
+      {
+        "text": "inglês.",
+        "start": 0.91,
+        "end": 1.61
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00126",
+    "text": "I left significa Eu saí. Left é o passado de leave: sair ou deixar. Não confundas com left, esquerda.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I left significa Eu saí. Left é o passado de leave: sair ou deixar. Não confundas com left, esquerda.\",\"pt-PT\"]]",
+      "[[\"I left significa Eu saí. Left é o passado de leave: sair ou deixar. Não confundas com left, esquerda.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 26.64,
+    "end": 37.21,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "left",
+        "start": 0.94,
+        "end": 1.38
+      },
+      {
+        "text": "significa",
+        "start": 1.38,
+        "end": 2.18
+      },
+      {
+        "text": "eu",
+        "start": 2.18,
+        "end": 2.78
+      },
+      {
+        "text": "saí,",
+        "start": 2.78,
+        "end": 3.68
+      },
+      {
+        "text": "left",
+        "start": 4.1,
+        "end": 4.44
+      },
+      {
+        "text": "é",
+        "start": 4.44,
+        "end": 4.9
+      },
+      {
+        "text": "o",
+        "start": 4.9,
+        "end": 4.94
+      },
+      {
+        "text": "passado",
+        "start": 4.94,
+        "end": 5.24
+      },
+      {
+        "text": "de",
+        "start": 5.24,
+        "end": 5.46
+      },
+      {
+        "text": "leave,",
+        "start": 5.46,
+        "end": 6.0
+      },
+      {
+        "text": "sair",
+        "start": 6.2,
+        "end": 6.62
+      },
+      {
+        "text": "ou",
+        "start": 6.62,
+        "end": 7.0
+      },
+      {
+        "text": "deixar,",
+        "start": 7.0,
+        "end": 7.46
+      },
+      {
+        "text": "não",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "confundas",
+        "start": 8.32,
+        "end": 8.88
+      },
+      {
+        "text": "com",
+        "start": 8.88,
+        "end": 9.04
+      },
+      {
+        "text": "left,",
+        "start": 9.04,
+        "end": 9.54
+      },
+      {
+        "text": "esquerda,",
+        "start": 9.82,
+        "end": 10.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00128",
+    "text": "Eu saí de casa às sete.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu saí de casa às sete.\",\"pt-PT\"]]",
+      "[[\"Eu saí de casa às sete.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 37.21,
+    "end": 40.45,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.15,
+        "end": 0.83
+      },
+      {
+        "text": "saí",
+        "start": 0.83,
+        "end": 1.15
+      },
+      {
+        "text": "de",
+        "start": 1.15,
+        "end": 1.27
+      },
+      {
+        "text": "casa",
+        "start": 1.27,
+        "end": 1.57
+      },
+      {
+        "text": "a",
+        "start": 1.57,
+        "end": 1.93
+      },
+      {
+        "text": "sete,",
+        "start": 1.93,
+        "end": 3.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00130",
+    "text": "I found significa Eu encontrei. Found é o passado de find.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I found significa Eu encontrei. Found é o passado de find.\",\"pt-PT\"]]",
+      "[[\"I found significa Eu encontrei. Found é o passado de find.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 40.45,
+    "end": 46.12,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.01,
+        "end": 0.13
+      },
+      {
+        "text": "found",
+        "start": 0.13,
+        "end": 0.69
+      },
+      {
+        "text": "significa",
+        "start": 0.69,
+        "end": 1.39
+      },
+      {
+        "text": "eu",
+        "start": 1.39,
+        "end": 2.01
+      },
+      {
+        "text": "encontrei,",
+        "start": 2.01,
+        "end": 2.67
+      },
+      {
+        "text": "found",
+        "start": 3.41,
+        "end": 3.85
+      },
+      {
+        "text": "é",
+        "start": 3.85,
+        "end": 4.15
+      },
+      {
+        "text": "o",
+        "start": 4.15,
+        "end": 4.21
+      },
+      {
+        "text": "passado",
+        "start": 4.21,
+        "end": 4.41
+      },
+      {
+        "text": "de",
+        "start": 4.41,
+        "end": 4.69
+      },
+      {
+        "text": "find,",
+        "start": 4.69,
+        "end": 5.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00132",
+    "text": "Eu encontrei o meu telefone.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu encontrei o meu telefone.\",\"pt-PT\"]]",
+      "[[\"Eu encontrei o meu telefone.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 46.12,
+    "end": 48.67,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.5,
+        "end": 0.64
+      },
+      {
+        "text": "encontrei",
+        "start": 0.64,
+        "end": 1.1
+      },
+      {
+        "text": "o",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "meu",
+        "start": 1.24,
+        "end": 1.44
+      },
+      {
+        "text": "telefone,",
+        "start": 1.44,
+        "end": 2.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00134",
+    "text": "I knew significa Eu sabia. Knew é o passado de know. O k não se ouve: niú.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I knew significa Eu sabia. Knew é o passado de know. O k não se ouve: niú.\",\"pt-PT\"]]",
+      "[[\"I knew significa Eu sabia. Knew é o passado de know. O k não se ouve: niú.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 48.67,
+    "end": 57.21,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.45,
+        "end": 0.55
+      },
+      {
+        "text": "knew",
+        "start": 0.55,
+        "end": 0.99
+      },
+      {
+        "text": "significa",
+        "start": 0.99,
+        "end": 2.01
+      },
+      {
+        "text": "eu",
+        "start": 2.01,
+        "end": 2.57
+      },
+      {
+        "text": "sabia,",
+        "start": 2.57,
+        "end": 3.11
+      },
+      {
+        "text": "new",
+        "start": 3.99,
+        "end": 4.29
+      },
+      {
+        "text": "é",
+        "start": 4.29,
+        "end": 4.65
+      },
+      {
+        "text": "o",
+        "start": 4.65,
+        "end": 4.71
+      },
+      {
+        "text": "passado",
+        "start": 4.71,
+        "end": 4.97
+      },
+      {
+        "text": "de",
+        "start": 4.97,
+        "end": 5.17
+      },
+      {
+        "text": "know.",
+        "start": 5.17,
+        "end": 5.59
+      },
+      {
+        "text": "O",
+        "start": 6.23,
+        "end": 6.41
+      },
+      {
+        "text": "cá",
+        "start": 6.41,
+        "end": 6.67
+      },
+      {
+        "text": "não",
+        "start": 6.67,
+        "end": 7.03
+      },
+      {
+        "text": "se",
+        "start": 7.03,
+        "end": 7.21
+      },
+      {
+        "text": "ouve.",
+        "start": 7.21,
+        "end": 7.51
+      },
+      {
+        "text": "New.",
+        "start": 7.93,
+        "end": 8.19
+      }
+    ],
+    "ratio": 0.8824
+  },
+  {
+    "id": "sulafat-c8-c16-00136",
+    "text": "Eu sabia a resposta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu sabia a resposta.\",\"pt-PT\"]]",
+      "[[\"Eu sabia a resposta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 57.21,
+    "end": 59.21,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.35,
+        "end": 0.65
+      },
+      {
+        "text": "sabia",
+        "start": 0.65,
+        "end": 0.99
+      },
+      {
+        "text": "a",
+        "start": 0.99,
+        "end": 1.19
+      },
+      {
+        "text": "resposta.",
+        "start": 1.19,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00138",
+    "text": "Eu saí de casa e encontrei o meu amigo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu saí de casa e encontrei o meu amigo\",\"pt-PT\"]]",
+      "[[\"Eu saí de casa e encontrei o meu amigo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 59.21,
+    "end": 62.62,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.49,
+        "end": 0.75
+      },
+      {
+        "text": "saí",
+        "start": 0.75,
+        "end": 1.03
+      },
+      {
+        "text": "de",
+        "start": 1.03,
+        "end": 1.11
+      },
+      {
+        "text": "casa",
+        "start": 1.11,
+        "end": 1.43
+      },
+      {
+        "text": "e",
+        "start": 1.43,
+        "end": 1.85
+      },
+      {
+        "text": "encontrei",
+        "start": 1.85,
+        "end": 2.37
+      },
+      {
+        "text": "o",
+        "start": 2.37,
+        "end": 2.49
+      },
+      {
+        "text": "meu",
+        "start": 2.49,
+        "end": 2.59
+      },
+      {
+        "text": "amigo.",
+        "start": 2.59,
+        "end": 2.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00140",
+    "text": "Nós dormimos bem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós dormimos bem\",\"pt-PT\"]]",
+      "[[\"Nós dormimos bem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 62.62,
+    "end": 64.6,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "dormimos",
+        "start": 0.8,
+        "end": 1.3
+      },
+      {
+        "text": "bem.",
+        "start": 1.3,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00141",
+    "text": "Eu dormi",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu dormi\",\"pt-PT\"]]",
+      "[[\"Eu dormi\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5",
+      "10.7"
+    ],
+    "batch": "02",
+    "start": 64.6,
+    "end": 66.05,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "dormi.",
+        "start": 0.58,
+        "end": 1.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00142",
+    "text": "Eu falei",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu falei\",\"pt-PT\"]]",
+      "[[\"Eu falei\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5",
+      "10.7"
+    ],
+    "batch": "02",
+    "start": 66.05,
+    "end": 67.21,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.35,
+        "end": 0.49
+      },
+      {
+        "text": "falei.",
+        "start": 0.49,
+        "end": 0.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00143",
+    "text": "Eu saí",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu saí\",\"pt-PT\"]]",
+      "[[\"Eu saí\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5",
+      "10.7"
+    ],
+    "batch": "02",
+    "start": 67.21,
+    "end": 68.72,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.41,
+        "end": 0.73
+      },
+      {
+        "text": "saí.",
+        "start": 0.73,
+        "end": 1.15
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00144",
+    "text": "Eu encontrei",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu encontrei\",\"pt-PT\"]]",
+      "[[\"Eu encontrei\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5",
+      "10.7"
+    ],
+    "batch": "02",
+    "start": 68.72,
+    "end": 70.2,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.36,
+        "end": 0.58
+      },
+      {
+        "text": "encontrei.",
+        "start": 0.58,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00145",
+    "text": "Eu sabia",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu sabia\",\"pt-PT\"]]",
+      "[[\"Eu sabia\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "02",
+    "start": 70.2,
+    "end": 71.65,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.36,
+        "end": 0.62
+      },
+      {
+        "text": "sabia.",
+        "start": 0.62,
+        "end": 0.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00146",
+    "text": "Tema 6. Verbos irregulares (5). Os últimos cinco dos vinte e cinco verbos irregulares mais usados.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 6. Verbos irregulares (5). Os últimos cinco dos vinte e cinco verbos irregulares mais usados.\",\"pt-PT\"]]",
+      "[[\"Tema 6. Verbos irregulares (5). Os últimos cinco dos vinte e cinco verbos irregulares mais usados.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 71.65,
+    "end": 79.12,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.47,
+        "end": 0.65
+      },
+      {
+        "text": "6.",
+        "start": 0.65,
+        "end": 0.95
+      },
+      {
+        "text": "Verbos",
+        "start": 1.63,
+        "end": 2.01
+      },
+      {
+        "text": "irregulares",
+        "start": 2.01,
+        "end": 2.49
+      },
+      {
+        "text": "5.",
+        "start": 2.49,
+        "end": 3.25
+      },
+      {
+        "text": "Os",
+        "start": 4.15,
+        "end": 4.33
+      },
+      {
+        "text": "últimos",
+        "start": 4.33,
+        "end": 4.57
+      },
+      {
+        "text": "5",
+        "start": 4.57,
+        "end": 5.01
+      },
+      {
+        "text": "dos",
+        "start": 5.01,
+        "end": 5.21
+      },
+      {
+        "text": "25",
+        "start": 5.21,
+        "end": 5.71
+      },
+      {
+        "text": "verbos",
+        "start": 5.71,
+        "end": 6.19
+      },
+      {
+        "text": "irregulares",
+        "start": 6.19,
+        "end": 6.67
+      },
+      {
+        "text": "mais",
+        "start": 6.67,
+        "end": 7.03
+      },
+      {
+        "text": "usados.",
+        "start": 7.03,
+        "end": 7.47
+      }
+    ],
+    "ratio": 0.75
+  },
+  {
+    "id": "sulafat-c8-c16-00148",
+    "text": "I thought significa Eu pensei. Thought é o passado de think. Diz thót, com a língua entre os dentes.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I thought significa Eu pensei. Thought é o passado de think. Diz thót, com a língua entre os dentes.\",\"pt-PT\"]]",
+      "[[\"I thought significa Eu pensei. Thought é o passado de think. Diz thót, com a língua entre os dentes.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 79.12,
+    "end": 88.58,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 1.06
+      },
+      {
+        "text": "thought",
+        "start": 1.06,
+        "end": 1.42
+      },
+      {
+        "text": "significa",
+        "start": 1.42,
+        "end": 2.08
+      },
+      {
+        "text": "eu",
+        "start": 2.08,
+        "end": 2.86
+      },
+      {
+        "text": "pensei.",
+        "start": 2.86,
+        "end": 3.98
+      },
+      {
+        "text": "Thought",
+        "start": 4.1,
+        "end": 4.56
+      },
+      {
+        "text": "é",
+        "start": 4.56,
+        "end": 4.98
+      },
+      {
+        "text": "o",
+        "start": 4.98,
+        "end": 5.04
+      },
+      {
+        "text": "passado",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "de",
+        "start": 5.28,
+        "end": 5.54
+      },
+      {
+        "text": "think.",
+        "start": 5.54,
+        "end": 5.92
+      },
+      {
+        "text": "Diz",
+        "start": 6.6,
+        "end": 6.94
+      },
+      {
+        "text": "thought",
+        "start": 6.94,
+        "end": 7.48
+      },
+      {
+        "text": "com",
+        "start": 7.48,
+        "end": 7.94
+      },
+      {
+        "text": "a",
+        "start": 7.94,
+        "end": 8.06
+      },
+      {
+        "text": "língua",
+        "start": 8.06,
+        "end": 8.28
+      },
+      {
+        "text": "entre",
+        "start": 8.28,
+        "end": 8.52
+      },
+      {
+        "text": "os",
+        "start": 8.52,
+        "end": 8.66
+      },
+      {
+        "text": "dentes.",
+        "start": 8.66,
+        "end": 9.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00150",
+    "text": "Eu pensei em ti.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu pensei em ti.\",\"pt-PT\"]]",
+      "[[\"Eu pensei em ti.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 88.58,
+    "end": 90.35,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.58
+      },
+      {
+        "text": "pensei",
+        "start": 0.58,
+        "end": 1.04
+      },
+      {
+        "text": "em",
+        "start": 1.04,
+        "end": 1.14
+      },
+      {
+        "text": "ti.",
+        "start": 1.14,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00152",
+    "text": "I told significa Eu contei. Told é o passado de tell: contar ou dizer a alguém.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I told significa Eu contei. Told é o passado de tell: contar ou dizer a alguém.\",\"pt-PT\"]]",
+      "[[\"I told significa Eu contei. Told é o passado de tell: contar ou dizer a alguém.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 90.35,
+    "end": 98.1,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.51
+      },
+      {
+        "text": "told",
+        "start": 0.51,
+        "end": 0.87
+      },
+      {
+        "text": "significa",
+        "start": 0.87,
+        "end": 1.69
+      },
+      {
+        "text": "eu",
+        "start": 1.69,
+        "end": 2.25
+      },
+      {
+        "text": "contei.",
+        "start": 2.25,
+        "end": 2.75
+      },
+      {
+        "text": "Told",
+        "start": 3.53,
+        "end": 3.79
+      },
+      {
+        "text": "é",
+        "start": 3.79,
+        "end": 4.23
+      },
+      {
+        "text": "o",
+        "start": 4.23,
+        "end": 4.29
+      },
+      {
+        "text": "passado",
+        "start": 4.29,
+        "end": 4.53
+      },
+      {
+        "text": "de",
+        "start": 4.53,
+        "end": 4.83
+      },
+      {
+        "text": "tell,",
+        "start": 4.83,
+        "end": 5.23
+      },
+      {
+        "text": "contar",
+        "start": 5.75,
+        "end": 6.05
+      },
+      {
+        "text": "ou",
+        "start": 6.05,
+        "end": 6.51
+      },
+      {
+        "text": "dizer",
+        "start": 6.51,
+        "end": 6.83
+      },
+      {
+        "text": "a",
+        "start": 6.83,
+        "end": 7.07
+      },
+      {
+        "text": "alguém.",
+        "start": 7.07,
+        "end": 7.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00154",
+    "text": "Eu disse-lhe o meu nome.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu disse-lhe o meu nome.\",\"pt-PT\"]]",
+      "[[\"Eu disse-lhe o meu nome.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 98.1,
+    "end": 100.11,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "disse",
+        "start": 0.58,
+        "end": 0.88
+      },
+      {
+        "text": "-lhe",
+        "start": 0.88,
+        "end": 1.08
+      },
+      {
+        "text": "o",
+        "start": 1.08,
+        "end": 1.16
+      },
+      {
+        "text": "meu",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "text": "nome.",
+        "start": 1.28,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00156",
+    "text": "I met significa Eu conheci. Met é o passado de meet: conhecer ou encontrar alguém.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I met significa Eu conheci. Met é o passado de meet: conhecer ou encontrar alguém.\",\"pt-PT\"]]",
+      "[[\"I met significa Eu conheci. Met é o passado de meet: conhecer ou encontrar alguém.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 100.11,
+    "end": 108.12,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.55
+      },
+      {
+        "text": "met",
+        "start": 0.55,
+        "end": 0.85
+      },
+      {
+        "text": "significa",
+        "start": 0.85,
+        "end": 1.83
+      },
+      {
+        "text": "eu",
+        "start": 1.83,
+        "end": 2.35
+      },
+      {
+        "text": "conheci.",
+        "start": 2.35,
+        "end": 2.99
+      },
+      {
+        "text": "Met",
+        "start": 3.89,
+        "end": 4.05
+      },
+      {
+        "text": "é",
+        "start": 4.05,
+        "end": 4.49
+      },
+      {
+        "text": "o",
+        "start": 4.49,
+        "end": 4.53
+      },
+      {
+        "text": "passado",
+        "start": 4.53,
+        "end": 4.79
+      },
+      {
+        "text": "de",
+        "start": 4.79,
+        "end": 5.07
+      },
+      {
+        "text": "meet,",
+        "start": 5.07,
+        "end": 5.45
+      },
+      {
+        "text": "conhecer",
+        "start": 5.45,
+        "end": 6.41
+      },
+      {
+        "text": "ou",
+        "start": 6.41,
+        "end": 6.87
+      },
+      {
+        "text": "encontrar",
+        "start": 6.87,
+        "end": 7.39
+      },
+      {
+        "text": "alguém.",
+        "start": 7.39,
+        "end": 7.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00158",
+    "text": "Eu conheci o teu irmão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu conheci o teu irmão.\",\"pt-PT\"]]",
+      "[[\"Eu conheci o teu irmão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 108.12,
+    "end": 110.12,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.28,
+        "end": 0.66
+      },
+      {
+        "text": "conheci",
+        "start": 0.66,
+        "end": 1.1
+      },
+      {
+        "text": "o",
+        "start": 1.1,
+        "end": 1.2
+      },
+      {
+        "text": "teu",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "irmão.",
+        "start": 1.28,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00160",
+    "text": "I paid significa Eu paguei. Paid é o passado de pay.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I paid significa Eu paguei. Paid é o passado de pay.\",\"pt-PT\"]]",
+      "[[\"I paid significa Eu paguei. Paid é o passado de pay.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 110.12,
+    "end": 115.82,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.56
+      },
+      {
+        "text": "paid",
+        "start": 0.56,
+        "end": 0.98
+      },
+      {
+        "text": "significa",
+        "start": 0.98,
+        "end": 1.66
+      },
+      {
+        "text": "eu",
+        "start": 1.66,
+        "end": 2.3
+      },
+      {
+        "text": "paguei.",
+        "start": 2.3,
+        "end": 3.14
+      },
+      {
+        "text": "Paid",
+        "start": 3.52,
+        "end": 3.96
+      },
+      {
+        "text": "é",
+        "start": 3.96,
+        "end": 4.24
+      },
+      {
+        "text": "o",
+        "start": 4.24,
+        "end": 4.3
+      },
+      {
+        "text": "passado",
+        "start": 4.3,
+        "end": 4.56
+      },
+      {
+        "text": "de",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "pay.",
+        "start": 4.8,
+        "end": 5.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00162",
+    "text": "Eu paguei com cartão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu paguei com cartão.\",\"pt-PT\"]]",
+      "[[\"Eu paguei com cartão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 115.82,
+    "end": 117.84,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "text": "paguei",
+        "start": 0.6,
+        "end": 1.08
+      },
+      {
+        "text": "com",
+        "start": 1.08,
+        "end": 1.18
+      },
+      {
+        "text": "cartão.",
+        "start": 1.18,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00164",
+    "text": "I began significa Eu comecei. Began é o passado de begin.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I began significa Eu comecei. Began é o passado de begin.\",\"pt-PT\"]]",
+      "[[\"I began significa Eu comecei. Began é o passado de begin.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 117.84,
+    "end": 123.95,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.42,
+        "end": 0.5
+      },
+      {
+        "text": "began",
+        "start": 0.5,
+        "end": 0.82
+      },
+      {
+        "text": "significa",
+        "start": 0.82,
+        "end": 1.72
+      },
+      {
+        "text": "eu",
+        "start": 1.72,
+        "end": 2.3
+      },
+      {
+        "text": "comecei.",
+        "start": 2.3,
+        "end": 3.1
+      },
+      {
+        "text": "Began",
+        "start": 3.88,
+        "end": 4.24
+      },
+      {
+        "text": "é",
+        "start": 4.24,
+        "end": 4.7
+      },
+      {
+        "text": "o",
+        "start": 4.7,
+        "end": 4.76
+      },
+      {
+        "text": "passado",
+        "start": 4.76,
+        "end": 5.0
+      },
+      {
+        "text": "de",
+        "start": 5.0,
+        "end": 5.28
+      },
+      {
+        "text": "begin.",
+        "start": 5.28,
+        "end": 5.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00166",
+    "text": "Eu comecei a estudar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu comecei a estudar.\",\"pt-PT\"]]",
+      "[[\"Eu comecei a estudar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 123.95,
+    "end": 126.04,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.45,
+        "end": 0.67
+      },
+      {
+        "text": "comecei",
+        "start": 0.67,
+        "end": 1.19
+      },
+      {
+        "text": "a",
+        "start": 1.19,
+        "end": 1.27
+      },
+      {
+        "text": "estudar.",
+        "start": 1.27,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00168",
+    "text": "Eu conheci a tua irmã e disse-lhe o meu nome",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu conheci a tua irmã e disse-lhe o meu nome\",\"pt-PT\"]]",
+      "[[\"Eu conheci a tua irmã e disse-lhe o meu nome\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 126.04,
+    "end": 129.28,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.36,
+        "end": 0.46
+      },
+      {
+        "text": "conheci",
+        "start": 0.46,
+        "end": 0.94
+      },
+      {
+        "text": "a",
+        "start": 0.94,
+        "end": 1.08
+      },
+      {
+        "text": "tua",
+        "start": 1.08,
+        "end": 1.18
+      },
+      {
+        "text": "irmã",
+        "start": 1.18,
+        "end": 1.58
+      },
+      {
+        "text": "e",
+        "start": 1.58,
+        "end": 1.96
+      },
+      {
+        "text": "disse",
+        "start": 1.96,
+        "end": 2.2
+      },
+      {
+        "text": "-lhe",
+        "start": 2.2,
+        "end": 2.38
+      },
+      {
+        "text": "o",
+        "start": 2.38,
+        "end": 2.44
+      },
+      {
+        "text": "meu",
+        "start": 2.44,
+        "end": 2.54
+      },
+      {
+        "text": "nome.",
+        "start": 2.54,
+        "end": 2.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00170",
+    "text": "Ele pagou a comida",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele pagou a comida\",\"pt-PT\"]]",
+      "[[\"Ele pagou a comida\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "02",
+    "start": 129.28,
+    "end": 130.66,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "pagou",
+        "start": 0.58,
+        "end": 1.0
+      },
+      {
+        "text": "a",
+        "start": 1.0,
+        "end": 1.12
+      },
+      {
+        "text": "comida.",
+        "start": 1.12,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00171",
+    "text": "Eu pensei",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu pensei\",\"pt-PT\"]]",
+      "[[\"Eu pensei\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6",
+      "10.8"
+    ],
+    "batch": "02",
+    "start": 130.66,
+    "end": 132.53,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.96
+      },
+      {
+        "text": "pensei,",
+        "start": 0.96,
+        "end": 1.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00172",
+    "text": "Eu contei",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu contei\",\"pt-PT\"]]",
+      "[[\"Eu contei\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6",
+      "10.8"
+    ],
+    "batch": "02",
+    "start": 132.53,
+    "end": 133.85,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.07,
+        "end": 0.47
+      },
+      {
+        "text": "contei,",
+        "start": 0.47,
+        "end": 0.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00173",
+    "text": "Eu conheci",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu conheci\",\"pt-PT\"]]",
+      "[[\"Eu conheci\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6",
+      "10.8"
+    ],
+    "batch": "02",
+    "start": 133.85,
+    "end": 135.16,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.35,
+        "end": 0.47
+      },
+      {
+        "text": "conheci,",
+        "start": 0.47,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00174",
+    "text": "Eu paguei",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu paguei\",\"pt-PT\"]]",
+      "[[\"Eu paguei\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6",
+      "10.8"
+    ],
+    "batch": "02",
+    "start": 135.16,
+    "end": 136.73,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.26,
+        "end": 0.56
+      },
+      {
+        "text": "paguei,",
+        "start": 0.56,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00175",
+    "text": "Eu comecei",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu comecei\",\"pt-PT\"]]",
+      "[[\"Eu comecei\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.6",
+      "10.8"
+    ],
+    "batch": "02",
+    "start": 136.73,
+    "end": 138.12,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.11,
+        "end": 0.31
+      },
+      {
+        "text": "comecei.",
+        "start": 0.31,
+        "end": 1.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00178",
+    "text": "Tema 7. Did e didn't. Para perguntar e negar no passado usamos did e didn't. Depois de did, o verbo volta à forma normal: did you go, nunca did you went.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 7. Did e didn't. Para perguntar e negar no passado usamos did e didn't. Depois de did, o verbo volta à forma normal: did you go, nunca did you went.\",\"pt-PT\"]]",
+      "[[\"Tema 7. Did e didn't. Para perguntar e negar no passado usamos did e didn't. Depois de did, o verbo volta à forma normal: did you go, nunca did you went.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 138.12,
+    "end": 151.53,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "text": "7",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "–",
+        "start": 0.8,
+        "end": 1.48
+      },
+      {
+        "text": "did",
+        "start": 1.48,
+        "end": 1.78
+      },
+      {
+        "text": "e",
+        "start": 1.78,
+        "end": 2.34
+      },
+      {
+        "text": "didn't",
+        "start": 2.34,
+        "end": 2.9
+      },
+      {
+        "text": "Para",
+        "start": 2.9,
+        "end": 3.5
+      },
+      {
+        "text": "perguntar",
+        "start": 3.5,
+        "end": 4.1
+      },
+      {
+        "text": "e",
+        "start": 4.1,
+        "end": 4.32
+      },
+      {
+        "text": "negar",
+        "start": 4.32,
+        "end": 4.62
+      },
+      {
+        "text": "no",
+        "start": 4.62,
+        "end": 4.78
+      },
+      {
+        "text": "passado,",
+        "start": 4.78,
+        "end": 5.08
+      },
+      {
+        "text": "usamos",
+        "start": 5.4,
+        "end": 5.7
+      },
+      {
+        "text": "did",
+        "start": 5.7,
+        "end": 6.18
+      },
+      {
+        "text": "e",
+        "start": 6.18,
+        "end": 6.66
+      },
+      {
+        "text": "didn't.",
+        "start": 6.66,
+        "end": 7.18
+      },
+      {
+        "text": "Depois",
+        "start": 7.6,
+        "end": 7.96
+      },
+      {
+        "text": "de",
+        "start": 7.96,
+        "end": 8.16
+      },
+      {
+        "text": "did,",
+        "start": 8.16,
+        "end": 8.44
+      },
+      {
+        "text": "o",
+        "start": 8.72,
+        "end": 8.82
+      },
+      {
+        "text": "verbo",
+        "start": 8.82,
+        "end": 9.12
+      },
+      {
+        "text": "volta",
+        "start": 9.12,
+        "end": 9.42
+      },
+      {
+        "text": "a",
+        "start": 9.42,
+        "end": 9.64
+      },
+      {
+        "text": "forma",
+        "start": 9.64,
+        "end": 9.88
+      },
+      {
+        "text": "normal.",
+        "start": 9.88,
+        "end": 10.24
+      },
+      {
+        "text": "Did",
+        "start": 10.7,
+        "end": 10.96
+      },
+      {
+        "text": "you",
+        "start": 10.96,
+        "end": 11.18
+      },
+      {
+        "text": "go?",
+        "start": 11.18,
+        "end": 11.36
+      },
+      {
+        "text": "Nunca",
+        "start": 11.78,
+        "end": 12.12
+      },
+      {
+        "text": "did",
+        "start": 12.12,
+        "end": 12.44
+      },
+      {
+        "text": "you",
+        "start": 12.44,
+        "end": 12.64
+      },
+      {
+        "text": "went.",
+        "start": 12.64,
+        "end": 12.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00180",
+    "text": "Did you go? significa Tu foste?. Did marca a pergunta no passado. O verbo fica na forma normal: go.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Did you go? significa Tu foste?. Did marca a pergunta no passado. O verbo fica na forma normal: go.\",\"pt-PT\"]]",
+      "[[\"Did you go? significa Tu foste?. Did marca a pergunta no passado. O verbo fica na forma normal: go.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 151.53,
+    "end": 159.96,
+    "words": [
+      {
+        "text": "Did",
+        "start": 0.47,
+        "end": 0.75
+      },
+      {
+        "text": "you",
+        "start": 0.75,
+        "end": 0.95
+      },
+      {
+        "text": "go?",
+        "start": 0.95,
+        "end": 1.23
+      },
+      {
+        "text": "Significa",
+        "start": 1.81,
+        "end": 2.11
+      },
+      {
+        "text": "tu",
+        "start": 2.11,
+        "end": 2.63
+      },
+      {
+        "text": "foste?",
+        "start": 2.63,
+        "end": 3.25
+      },
+      {
+        "text": "Did",
+        "start": 3.71,
+        "end": 3.91
+      },
+      {
+        "text": "marca",
+        "start": 3.91,
+        "end": 4.33
+      },
+      {
+        "text": "a",
+        "start": 4.33,
+        "end": 4.53
+      },
+      {
+        "text": "pergunta",
+        "start": 4.53,
+        "end": 4.77
+      },
+      {
+        "text": "no",
+        "start": 4.77,
+        "end": 5.05
+      },
+      {
+        "text": "passado.",
+        "start": 5.05,
+        "end": 5.29
+      },
+      {
+        "text": "O",
+        "start": 5.95,
+        "end": 6.11
+      },
+      {
+        "text": "verbo",
+        "start": 6.11,
+        "end": 6.41
+      },
+      {
+        "text": "fica",
+        "start": 6.41,
+        "end": 6.59
+      },
+      {
+        "text": "na",
+        "start": 6.59,
+        "end": 6.73
+      },
+      {
+        "text": "forma",
+        "start": 6.73,
+        "end": 6.99
+      },
+      {
+        "text": "normal.",
+        "start": 6.99,
+        "end": 7.35
+      },
+      {
+        "text": "Go.",
+        "start": 7.35,
+        "end": 8.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00182",
+    "text": "I didn't go significa Eu não fui. Didn't é did not. Depois dele, o verbo fica na forma normal.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I didn't go significa Eu não fui. Didn't é did not. Depois dele, o verbo fica na forma normal.\",\"pt-PT\"]]",
+      "[[\"I didn't go significa Eu não fui. Didn't é did not. Depois dele, o verbo fica na forma normal.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 159.96,
+    "end": 169.04,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.4,
+        "end": 0.92
+      },
+      {
+        "text": "didn't",
+        "start": 0.92,
+        "end": 1.2
+      },
+      {
+        "text": "go.",
+        "start": 1.2,
+        "end": 1.48
+      },
+      {
+        "text": "Significa",
+        "start": 2.04,
+        "end": 2.66
+      },
+      {
+        "text": "eu",
+        "start": 2.66,
+        "end": 3.06
+      },
+      {
+        "text": "não",
+        "start": 3.06,
+        "end": 3.28
+      },
+      {
+        "text": "fui.",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "Didn't,",
+        "start": 4.28,
+        "end": 4.84
+      },
+      {
+        "text": "é",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "text": "did",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "not.",
+        "start": 5.28,
+        "end": 5.62
+      },
+      {
+        "text": "Depois",
+        "start": 6.24,
+        "end": 6.58
+      },
+      {
+        "text": "dele,",
+        "start": 6.58,
+        "end": 6.94
+      },
+      {
+        "text": "o",
+        "start": 7.26,
+        "end": 7.32
+      },
+      {
+        "text": "verbo",
+        "start": 7.32,
+        "end": 7.62
+      },
+      {
+        "text": "fica",
+        "start": 7.62,
+        "end": 7.82
+      },
+      {
+        "text": "na",
+        "start": 7.82,
+        "end": 7.98
+      },
+      {
+        "text": "forma",
+        "start": 7.98,
+        "end": 8.24
+      },
+      {
+        "text": "normal.",
+        "start": 8.24,
+        "end": 8.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00184",
+    "text": "Yes, I did significa Sim, fui. Resposta curta afirmativa: repete-se did.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Yes, I did significa Sim, fui. Resposta curta afirmativa: repete-se did.\",\"pt-PT\"]]",
+      "[[\"Yes, I did significa Sim, fui. Resposta curta afirmativa: repete-se did.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 169.04,
+    "end": 176.09,
+    "words": [
+      {
+        "text": "Yes,",
+        "start": 0.5,
+        "end": 0.78
+      },
+      {
+        "text": "I",
+        "start": 1.0,
+        "end": 1.1
+      },
+      {
+        "text": "did.",
+        "start": 1.1,
+        "end": 1.34
+      },
+      {
+        "text": "Significa",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "sim,",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "fui.",
+        "start": 3.18,
+        "end": 3.36
+      },
+      {
+        "text": "Resposta",
+        "start": 4.02,
+        "end": 4.44
+      },
+      {
+        "text": "curta",
+        "start": 4.44,
+        "end": 4.8
+      },
+      {
+        "text": "afirmativa,",
+        "start": 4.8,
+        "end": 5.4
+      },
+      {
+        "text": "repete",
+        "start": 5.76,
+        "end": 6.04
+      },
+      {
+        "text": "-se,",
+        "start": 6.04,
+        "end": 6.26
+      },
+      {
+        "text": "did.",
+        "start": 6.44,
+        "end": 6.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00186",
+    "text": "No, I didn't significa Não, não fui. Resposta curta negativa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"No, I didn't significa Não, não fui. Resposta curta negativa.\",\"pt-PT\"]]",
+      "[[\"No, I didn't significa Não, não fui. Resposta curta negativa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 176.09,
+    "end": 182.2,
+    "words": [
+      {
+        "text": "No,",
+        "start": 0.43,
+        "end": 0.79
+      },
+      {
+        "text": "I",
+        "start": 1.15,
+        "end": 1.23
+      },
+      {
+        "text": "didn't.",
+        "start": 1.23,
+        "end": 1.65
+      },
+      {
+        "text": "Significa",
+        "start": 1.97,
+        "end": 2.61
+      },
+      {
+        "text": "não.",
+        "start": 2.61,
+        "end": 3.11
+      },
+      {
+        "text": "Não",
+        "start": 3.53,
+        "end": 3.79
+      },
+      {
+        "text": "fui.",
+        "start": 3.79,
+        "end": 4.05
+      },
+      {
+        "text": "Resposta",
+        "start": 4.55,
+        "end": 4.95
+      },
+      {
+        "text": "curta",
+        "start": 4.95,
+        "end": 5.29
+      },
+      {
+        "text": "negativa.",
+        "start": 5.29,
+        "end": 5.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00188",
+    "text": "What did you eat? significa O que comeste?. A palavra de pergunta vem antes de did.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What did you eat? significa O que comeste?. A palavra de pergunta vem antes de did.\",\"pt-PT\"]]",
+      "[[\"What did you eat? significa O que comeste?. A palavra de pergunta vem antes de did.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 182.2,
+    "end": 188.58,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.36,
+        "end": 0.54
+      },
+      {
+        "text": "did",
+        "start": 0.54,
+        "end": 0.74
+      },
+      {
+        "text": "you",
+        "start": 0.74,
+        "end": 0.86
+      },
+      {
+        "text": "eat?",
+        "start": 0.86,
+        "end": 1.14
+      },
+      {
+        "text": "Significa",
+        "start": 1.62,
+        "end": 2.26
+      },
+      {
+        "text": "o",
+        "start": 2.26,
+        "end": 2.6
+      },
+      {
+        "text": "que",
+        "start": 2.6,
+        "end": 2.74
+      },
+      {
+        "text": "comeste.",
+        "start": 2.74,
+        "end": 3.26
+      },
+      {
+        "text": "A",
+        "start": 4.02,
+        "end": 4.24
+      },
+      {
+        "text": "palavra",
+        "start": 4.24,
+        "end": 4.5
+      },
+      {
+        "text": "de",
+        "start": 4.5,
+        "end": 4.7
+      },
+      {
+        "text": "pergunta",
+        "start": 4.7,
+        "end": 5.04
+      },
+      {
+        "text": "vem",
+        "start": 5.04,
+        "end": 5.4
+      },
+      {
+        "text": "antes",
+        "start": 5.4,
+        "end": 5.88
+      },
+      {
+        "text": "de",
+        "start": 5.88,
+        "end": 6.14
+      },
+      {
+        "text": "did.",
+        "start": 6.14,
+        "end": 6.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00190",
+    "text": "Viste o meu telefone? Não, não vi",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Viste o meu telefone? Não, não vi\",\"pt-PT\"]]",
+      "[[\"Viste o meu telefone? Não, não vi\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 188.58,
+    "end": 192.11,
+    "words": [
+      {
+        "text": "Viste",
+        "start": 0.0,
+        "end": 0.96
+      },
+      {
+        "text": "o",
+        "start": 0.96,
+        "end": 1.08
+      },
+      {
+        "text": "meu",
+        "start": 1.08,
+        "end": 1.16
+      },
+      {
+        "text": "telefone?",
+        "start": 1.16,
+        "end": 1.68
+      },
+      {
+        "text": "Não,",
+        "start": 2.3,
+        "end": 2.46
+      },
+      {
+        "text": "não",
+        "start": 2.7,
+        "end": 2.94
+      },
+      {
+        "text": "vi.",
+        "start": 2.94,
+        "end": 3.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00192",
+    "text": "Ela não trabalhou ontem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela não trabalhou ontem\",\"pt-PT\"]]",
+      "[[\"Ela não trabalhou ontem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 192.11,
+    "end": 194.36,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.35,
+        "end": 0.75
+      },
+      {
+        "text": "não",
+        "start": 0.75,
+        "end": 0.95
+      },
+      {
+        "text": "trabalhou",
+        "start": 0.95,
+        "end": 1.43
+      },
+      {
+        "text": "ontem.",
+        "start": 1.43,
+        "end": 1.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00193",
+    "text": "Tu foste?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tu foste?\",\"pt-PT\"]]",
+      "[[\"Tu foste?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 194.36,
+    "end": 195.75,
+    "words": [
+      {
+        "text": "Tu",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "foste?",
+        "start": 0.56,
+        "end": 1.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00194",
+    "text": "Eu não fui",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não fui\",\"pt-PT\"]]",
+      "[[\"Eu não fui\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 195.75,
+    "end": 197.08,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.37,
+        "end": 0.55
+      },
+      {
+        "text": "não",
+        "start": 0.55,
+        "end": 0.67
+      },
+      {
+        "text": "fui.",
+        "start": 0.67,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00195",
+    "text": "Sim, fui",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sim, fui\",\"pt-PT\"]]",
+      "[[\"Sim, fui\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 197.08,
+    "end": 198.71,
+    "words": [
+      {
+        "text": "Sim,",
+        "start": 0.4,
+        "end": 0.68
+      },
+      {
+        "text": "fui.",
+        "start": 0.98,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00196",
+    "text": "Não, não fui",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não, não fui\",\"pt-PT\"]]",
+      "[[\"Não, não fui\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 198.71,
+    "end": 200.65,
+    "words": [
+      {
+        "text": "Não,",
+        "start": 0.43,
+        "end": 0.77
+      },
+      {
+        "text": "não",
+        "start": 1.03,
+        "end": 1.17
+      },
+      {
+        "text": "fui.",
+        "start": 1.17,
+        "end": 1.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00197",
+    "text": "O que comeste?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que comeste?\",\"pt-PT\"]]",
+      "[[\"O que comeste?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "02",
+    "start": 200.65,
+    "end": 202.31,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.49,
+        "end": 0.57
+      },
+      {
+        "text": "que",
+        "start": 0.57,
+        "end": 0.69
+      },
+      {
+        "text": "comeste?",
+        "start": 0.69,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00198",
+    "text": "Tema 8. Expressões de tempo passado. Vais aprender expressões de tempo passado. Last vem antes do tempo: last week. Ago vem depois: two days ago.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 8. Expressões de tempo passado. Vais aprender expressões de tempo passado. Last vem antes do tempo: last week. Ago vem depois: two days ago.\",\"pt-PT\"]]",
+      "[[\"Tema 8. Expressões de tempo passado. Vais aprender expressões de tempo passado. Last vem antes do tempo: last week. Ago vem depois: two days ago.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 202.31,
+    "end": 214.64,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.47,
+        "end": 0.77
+      },
+      {
+        "text": "oito.",
+        "start": 0.77,
+        "end": 1.19
+      },
+      {
+        "text": "Expressões",
+        "start": 1.67,
+        "end": 2.19
+      },
+      {
+        "text": "de",
+        "start": 2.19,
+        "end": 2.39
+      },
+      {
+        "text": "tempo",
+        "start": 2.39,
+        "end": 2.71
+      },
+      {
+        "text": "passado.",
+        "start": 2.71,
+        "end": 3.09
+      },
+      {
+        "text": "Vai",
+        "start": 3.85,
+        "end": 4.11
+      },
+      {
+        "text": "aprender",
+        "start": 4.11,
+        "end": 4.51
+      },
+      {
+        "text": "expressões",
+        "start": 4.51,
+        "end": 5.07
+      },
+      {
+        "text": "de",
+        "start": 5.07,
+        "end": 5.25
+      },
+      {
+        "text": "tempo",
+        "start": 5.25,
+        "end": 5.49
+      },
+      {
+        "text": "passado.",
+        "start": 5.49,
+        "end": 5.87
+      },
+      {
+        "text": "Last",
+        "start": 6.63,
+        "end": 7.01
+      },
+      {
+        "text": "vem",
+        "start": 7.01,
+        "end": 7.47
+      },
+      {
+        "text": "antes",
+        "start": 7.47,
+        "end": 7.77
+      },
+      {
+        "text": "do",
+        "start": 7.77,
+        "end": 7.95
+      },
+      {
+        "text": "tempo.",
+        "start": 7.95,
+        "end": 8.25
+      },
+      {
+        "text": "Last",
+        "start": 8.75,
+        "end": 8.95
+      },
+      {
+        "text": "week.",
+        "start": 8.95,
+        "end": 9.23
+      },
+      {
+        "text": "A",
+        "start": 9.91,
+        "end": 10.01
+      },
+      {
+        "text": "go",
+        "start": 10.01,
+        "end": 10.27
+      },
+      {
+        "text": "vem",
+        "start": 10.27,
+        "end": 10.71
+      },
+      {
+        "text": "depois.",
+        "start": 10.71,
+        "end": 10.99
+      },
+      {
+        "text": "Two",
+        "start": 11.67,
+        "end": 11.83
+      },
+      {
+        "text": "days",
+        "start": 11.83,
+        "end": 12.05
+      },
+      {
+        "text": "ago.",
+        "start": 12.05,
+        "end": 12.33
+      }
+    ],
+    "ratio": 0.96
+  },
+  {
+    "id": "sulafat-c8-c16-00200",
+    "text": "Last night significa Ontem à noite. Last night quer dizer ontem à noite.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Last night significa Ontem à noite. Last night quer dizer ontem à noite.\",\"pt-PT\"]]",
+      "[[\"Last night significa Ontem à noite. Last night quer dizer ontem à noite.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 214.64,
+    "end": 221.4,
+    "words": [
+      {
+        "text": "Last",
+        "start": 0.0,
+        "end": 1.02
+      },
+      {
+        "text": "night",
+        "start": 1.02,
+        "end": 1.44
+      },
+      {
+        "text": "significa",
+        "start": 1.44,
+        "end": 1.9
+      },
+      {
+        "text": "ontem",
+        "start": 1.9,
+        "end": 2.96
+      },
+      {
+        "text": "à",
+        "start": 2.96,
+        "end": 3.06
+      },
+      {
+        "text": "noite.",
+        "start": 3.06,
+        "end": 3.32
+      },
+      {
+        "text": "Last",
+        "start": 4.02,
+        "end": 4.44
+      },
+      {
+        "text": "night",
+        "start": 4.44,
+        "end": 4.72
+      },
+      {
+        "text": "quer",
+        "start": 4.72,
+        "end": 5.06
+      },
+      {
+        "text": "dizer",
+        "start": 5.06,
+        "end": 5.36
+      },
+      {
+        "text": "ontem",
+        "start": 5.36,
+        "end": 5.94
+      },
+      {
+        "text": "à",
+        "start": 5.94,
+        "end": 6.04
+      },
+      {
+        "text": "noite.",
+        "start": 6.04,
+        "end": 6.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00202",
+    "text": "Last week significa Na semana passada. Last week quer dizer na semana passada.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Last week significa Na semana passada. Last week quer dizer na semana passada.\",\"pt-PT\"]]",
+      "[[\"Last week significa Na semana passada. Last week quer dizer na semana passada.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 221.4,
+    "end": 228.33,
+    "words": [
+      {
+        "text": "Last",
+        "start": 0.44,
+        "end": 0.68
+      },
+      {
+        "text": "week",
+        "start": 0.68,
+        "end": 1.0
+      },
+      {
+        "text": "significa",
+        "start": 1.0,
+        "end": 1.9
+      },
+      {
+        "text": "na",
+        "start": 1.9,
+        "end": 2.3
+      },
+      {
+        "text": "semana",
+        "start": 2.3,
+        "end": 2.64
+      },
+      {
+        "text": "passada.",
+        "start": 2.64,
+        "end": 3.24
+      },
+      {
+        "text": "Last",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "week",
+        "start": 4.16,
+        "end": 4.46
+      },
+      {
+        "text": "quer",
+        "start": 4.46,
+        "end": 4.84
+      },
+      {
+        "text": "dizer",
+        "start": 4.84,
+        "end": 5.16
+      },
+      {
+        "text": "na",
+        "start": 5.16,
+        "end": 5.54
+      },
+      {
+        "text": "semana",
+        "start": 5.54,
+        "end": 5.88
+      },
+      {
+        "text": "passada.",
+        "start": 5.88,
+        "end": 6.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00204",
+    "text": "Last year significa No ano passado. Last year quer dizer no ano passado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Last year significa No ano passado. Last year quer dizer no ano passado.\",\"pt-PT\"]]",
+      "[[\"Last year significa No ano passado. Last year quer dizer no ano passado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 228.33,
+    "end": 234.66,
+    "words": [
+      {
+        "text": "Last",
+        "start": 0.41,
+        "end": 0.65
+      },
+      {
+        "text": "year",
+        "start": 0.65,
+        "end": 1.01
+      },
+      {
+        "text": "significa",
+        "start": 1.01,
+        "end": 1.77
+      },
+      {
+        "text": "no",
+        "start": 1.77,
+        "end": 2.37
+      },
+      {
+        "text": "ano",
+        "start": 2.37,
+        "end": 2.55
+      },
+      {
+        "text": "passado.",
+        "start": 2.55,
+        "end": 2.85
+      },
+      {
+        "text": "Last",
+        "start": 3.73,
+        "end": 3.89
+      },
+      {
+        "text": "year",
+        "start": 3.89,
+        "end": 4.31
+      },
+      {
+        "text": "quer",
+        "start": 4.31,
+        "end": 4.69
+      },
+      {
+        "text": "dizer",
+        "start": 4.69,
+        "end": 5.03
+      },
+      {
+        "text": "no",
+        "start": 5.03,
+        "end": 5.45
+      },
+      {
+        "text": "ano",
+        "start": 5.45,
+        "end": 5.59
+      },
+      {
+        "text": "passado.",
+        "start": 5.59,
+        "end": 5.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00206",
+    "text": "Two days ago significa Há dois dias. Two days ago quer dizer há dois dias.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Two days ago significa Há dois dias. Two days ago quer dizer há dois dias.\",\"pt-PT\"]]",
+      "[[\"Two days ago significa Há dois dias. Two days ago quer dizer há dois dias.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 234.66,
+    "end": 240.8,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0.4,
+        "end": 0.6
+      },
+      {
+        "text": "days",
+        "start": 0.6,
+        "end": 0.84
+      },
+      {
+        "text": "ago",
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "text": "significa",
+        "start": 1.12,
+        "end": 1.84
+      },
+      {
+        "text": "há",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "dois",
+        "start": 2.4,
+        "end": 2.7
+      },
+      {
+        "text": "dias.",
+        "start": 2.7,
+        "end": 3.02
+      },
+      {
+        "text": "Two",
+        "start": 3.76,
+        "end": 3.94
+      },
+      {
+        "text": "days",
+        "start": 3.94,
+        "end": 4.18
+      },
+      {
+        "text": "ago",
+        "start": 4.18,
+        "end": 4.48
+      },
+      {
+        "text": "quer",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "dizer",
+        "start": 4.88,
+        "end": 5.22
+      },
+      {
+        "text": "há",
+        "start": 5.22,
+        "end": 5.6
+      },
+      {
+        "text": "dois",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "dias.",
+        "start": 5.84,
+        "end": 6.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00208",
+    "text": "In 2020 significa Em 2020. In 2020 quer dizer em 2020.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"In 2020 significa Em 2020. In 2020 quer dizer em 2020.\",\"pt-PT\"]]",
+      "[[\"In 2020 significa Em 2020. In 2020 quer dizer em 2020.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 240.8,
+    "end": 248.38,
+    "words": [
+      {
+        "text": "em",
+        "start": 0.0,
+        "end": 1.02
+      },
+      {
+        "text": "2020",
+        "start": 1.02,
+        "end": 1.62
+      },
+      {
+        "text": "significa",
+        "start": 1.62,
+        "end": 2.74
+      },
+      {
+        "text": "em",
+        "start": 2.74,
+        "end": 3.42
+      },
+      {
+        "text": "2020",
+        "start": 3.42,
+        "end": 4.06
+      },
+      {
+        "text": "em",
+        "start": 4.06,
+        "end": 5.12
+      },
+      {
+        "text": "2020",
+        "start": 5.12,
+        "end": 5.7
+      },
+      {
+        "text": "quer",
+        "start": 5.7,
+        "end": 6.2
+      },
+      {
+        "text": "dizer",
+        "start": 6.2,
+        "end": 6.5
+      },
+      {
+        "text": "em",
+        "start": 6.5,
+        "end": 7.02
+      },
+      {
+        "text": "2020",
+        "start": 7.02,
+        "end": 7.58
+      }
+    ],
+    "ratio": 0.8182
+  },
+  {
+    "id": "sulafat-c8-c16-00210",
+    "text": "Eu fui à Beira na semana passada",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu fui à Beira na semana passada\",\"pt-PT\"]]",
+      "[[\"Eu fui à Beira na semana passada\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 248.38,
+    "end": 251.14,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.0,
+        "end": 1.06
+      },
+      {
+        "text": "fui",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "text": "à",
+        "start": 1.26,
+        "end": 1.44
+      },
+      {
+        "text": "beira",
+        "start": 1.44,
+        "end": 1.66
+      },
+      {
+        "text": "na",
+        "start": 1.66,
+        "end": 1.84
+      },
+      {
+        "text": "semana",
+        "start": 1.84,
+        "end": 2.12
+      },
+      {
+        "text": "passada",
+        "start": 2.12,
+        "end": 2.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00212",
+    "text": "Eu conheci-a há dois dias",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu conheci-a há dois dias\",\"pt-PT\"]]",
+      "[[\"Eu conheci-a há dois dias\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 251.14,
+    "end": 253.4,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.0,
+        "end": 0.78
+      },
+      {
+        "text": "conhecia",
+        "start": 0.78,
+        "end": 1.32
+      },
+      {
+        "text": "há",
+        "start": 1.32,
+        "end": 1.68
+      },
+      {
+        "text": "dois",
+        "start": 1.68,
+        "end": 1.9
+      },
+      {
+        "text": "dias",
+        "start": 1.9,
+        "end": 2.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00213",
+    "text": "Ontem à noite",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ontem à noite\",\"pt-PT\"]]",
+      "[[\"Ontem à noite\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 253.4,
+    "end": 255.02,
+    "words": [
+      {
+        "text": "ontem",
+        "start": 0.0,
+        "end": 1.22
+      },
+      {
+        "text": "à",
+        "start": 1.22,
+        "end": 1.32
+      },
+      {
+        "text": "noite",
+        "start": 1.32,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00214",
+    "text": "Na semana passada",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Na semana passada\",\"pt-PT\"]]",
+      "[[\"Na semana passada\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 255.02,
+    "end": 256.98,
+    "words": [
+      {
+        "text": "na",
+        "start": 0.0,
+        "end": 0.86
+      },
+      {
+        "text": "semana",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "text": "passada",
+        "start": 1.12,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00215",
+    "text": "No ano passado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"No ano passado\",\"pt-PT\"]]",
+      "[[\"No ano passado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 256.98,
+    "end": 258.22,
+    "words": [
+      {
+        "text": "no",
+        "start": 0.0,
+        "end": 0.66
+      },
+      {
+        "text": "ano",
+        "start": 0.66,
+        "end": 0.84
+      },
+      {
+        "text": "passado",
+        "start": 0.84,
+        "end": 1.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00216",
+    "text": "Há dois dias",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há dois dias\",\"pt-PT\"]]",
+      "[[\"Há dois dias\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 258.22,
+    "end": 259.66,
+    "words": [
+      {
+        "text": "há",
+        "start": 0.0,
+        "end": 0.92
+      },
+      {
+        "text": "dois",
+        "start": 0.92,
+        "end": 1.12
+      },
+      {
+        "text": "dias",
+        "start": 1.12,
+        "end": 1.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00217",
+    "text": "Em 2020",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em 2020\",\"pt-PT\"]]",
+      "[[\"Em 2020\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "02",
+    "start": 259.66,
+    "end": 261.34,
+    "words": [
+      {
+        "text": "em",
+        "start": 0.0,
+        "end": 0.98
+      },
+      {
+        "text": "2020",
+        "start": 0.98,
+        "end": 1.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00218",
+    "text": "Tema 9. Contar uma história. Vais aprender contar uma história. Estas palavras põem os acontecimentos por ordem e vêm no início da frase.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 9. Contar uma história. Vais aprender contar uma história. Estas palavras põem os acontecimentos por ordem e vêm no início da frase.\",\"pt-PT\"]]",
+      "[[\"Tema 9. Contar uma história. Vais aprender contar uma história. Estas palavras põem os acontecimentos por ordem e vêm no início da frase.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "02",
+    "start": 261.34,
+    "end": 271.42,
+    "words": [
+      {
+        "text": "tema",
+        "start": 0.0,
+        "end": 1.06
+      },
+      {
+        "text": "9",
+        "start": 1.06,
+        "end": 1.46
+      },
+      {
+        "text": "contar",
+        "start": 1.46,
+        "end": 2.26
+      },
+      {
+        "text": "uma",
+        "start": 2.26,
+        "end": 2.58
+      },
+      {
+        "text": "história",
+        "start": 2.58,
+        "end": 2.94
+      },
+      {
+        "text": "vais",
+        "start": 2.94,
+        "end": 3.8
+      },
+      {
+        "text": "aprender",
+        "start": 3.8,
+        "end": 4.12
+      },
+      {
+        "text": "contar",
+        "start": 4.12,
+        "end": 4.58
+      },
+      {
+        "text": "uma",
+        "start": 4.58,
+        "end": 4.88
+      },
+      {
+        "text": "história",
+        "start": 4.88,
+        "end": 5.24
+      },
+      {
+        "text": "essas",
+        "start": 5.24,
+        "end": 6.2
+      },
+      {
+        "text": "palavras",
+        "start": 6.2,
+        "end": 6.64
+      },
+      {
+        "text": "põe",
+        "start": 6.64,
+        "end": 7.0
+      },
+      {
+        "text": "os",
+        "start": 7.0,
+        "end": 7.1
+      },
+      {
+        "text": "acontecimentos",
+        "start": 7.1,
+        "end": 7.72
+      },
+      {
+        "text": "por",
+        "start": 7.72,
+        "end": 8.04
+      },
+      {
+        "text": "ordem",
+        "start": 8.04,
+        "end": 8.48
+      },
+      {
+        "text": "e",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "vem",
+        "start": 8.64,
+        "end": 8.74
+      },
+      {
+        "text": "no",
+        "start": 8.74,
+        "end": 8.88
+      },
+      {
+        "text": "início",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "text": "da",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "frase.",
+        "start": 9.36,
+        "end": 9.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00220",
+    "text": "Then significa Depois. Then quer dizer depois.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Then significa Depois. Then quer dizer depois.\",\"pt-PT\"]]",
+      "[[\"Then significa Depois. Then quer dizer depois.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "02",
+    "start": 271.42,
+    "end": 276.4,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "significa",
+        "start": 0.64,
+        "end": 1.5
+      },
+      {
+        "text": "depois.",
+        "start": 1.5,
+        "end": 2.1
+      },
+      {
+        "text": "Then",
+        "start": 2.88,
+        "end": 3.22
+      },
+      {
+        "text": "quer",
+        "start": 3.22,
+        "end": 3.54
+      },
+      {
+        "text": "dizer",
+        "start": 3.54,
+        "end": 3.84
+      },
+      {
+        "text": "depois.",
+        "start": 3.84,
+        "end": 4.38
+      }
+    ],
+    "ratio": 1.0
+  }
+]

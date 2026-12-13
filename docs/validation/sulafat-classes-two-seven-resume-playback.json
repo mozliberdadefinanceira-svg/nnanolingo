@@ -1,0 +1,119 @@
+[
+  {
+    "batch": "20",
+    "online": {
+      "seconds": 317.48,
+      "playing": true,
+      "time": 0.15701
+    },
+    "offlineBlob": {
+      "seconds": 317.48,
+      "playing": true,
+      "time": 0.134006
+    }
+  },
+  {
+    "batch": "21",
+    "online": {
+      "seconds": 330.08,
+      "playing": true,
+      "time": 0.132471
+    },
+    "offlineBlob": {
+      "seconds": 330.08,
+      "playing": true,
+      "time": 0.12388
+    }
+  },
+  {
+    "batch": "22",
+    "online": {
+      "seconds": 295.6,
+      "playing": true,
+      "time": 0.134293
+    },
+    "offlineBlob": {
+      "seconds": 295.6,
+      "playing": true,
+      "time": 0.131267
+    }
+  },
+  {
+    "batch": "23",
+    "online": {
+      "seconds": 364.88,
+      "playing": true,
+      "time": 0.121042
+    },
+    "offlineBlob": {
+      "seconds": 364.88,
+      "playing": true,
+      "time": 0.130874
+    }
+  },
+  {
+    "batch": "24",
+    "online": {
+      "seconds": 318.36,
+      "playing": true,
+      "time": 0.123763
+    },
+    "offlineBlob": {
+      "seconds": 318.36,
+      "playing": true,
+      "time": 0.170022
+    }
+  },
+  {
+    "batch": "25",
+    "online": {
+      "seconds": 337.12,
+      "playing": true,
+      "time": 0.132204
+    },
+    "offlineBlob": {
+      "seconds": 337.12,
+      "playing": true,
+      "time": 0.170045
+    }
+  },
+  {
+    "batch": "26",
+    "online": {
+      "seconds": 402,
+      "playing": true,
+      "time": 0.126366
+    },
+    "offlineBlob": {
+      "seconds": 402,
+      "playing": true,
+      "time": 0.124955
+    }
+  },
+  {
+    "batch": "27",
+    "online": {
+      "seconds": 404.52,
+      "playing": true,
+      "time": 0.115733
+    },
+    "offlineBlob": {
+      "seconds": 404.52,
+      "playing": true,
+      "time": 0.103748
+    }
+  },
+  {
+    "batch": "28",
+    "online": {
+      "seconds": 366.24,
+      "playing": true,
+      "time": 0.158888
+    },
+    "offlineBlob": {
+      "seconds": 366.24,
+      "playing": true,
+      "time": 0.117806
+    }
+  }
+]

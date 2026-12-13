@@ -1,0 +1,3641 @@
+[
+  {
+    "id": "sulafat-c8-c16-02136",
+    "text": "Ele disse que estava ocupado naquele momento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele disse que estava ocupado naquele momento\",\"pt-PT\"]]",
+      "[[\"Ele disse que estava ocupado naquele momento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "24",
+    "start": 0,
+    "end": 3.05,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "text": "disse",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "text": "que",
+        "start": 0.72,
+        "end": 0.9
+      },
+      {
+        "text": "estava",
+        "start": 0.9,
+        "end": 1.14
+      },
+      {
+        "text": "ocupado",
+        "start": 1.14,
+        "end": 1.76
+      },
+      {
+        "text": "naquele",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "momento.",
+        "start": 2.16,
+        "end": 2.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02137",
+    "text": "Ela disse que estava a trabalhar naquele dia",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse que estava a trabalhar naquele dia\",\"pt-PT\"]]",
+      "[[\"Ela disse que estava a trabalhar naquele dia\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "24",
+    "start": 3.05,
+    "end": 6.24,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.47,
+        "end": 0.87
+      },
+      {
+        "text": "disse",
+        "start": 0.87,
+        "end": 1.13
+      },
+      {
+        "text": "que",
+        "start": 1.13,
+        "end": 1.29
+      },
+      {
+        "text": "estava",
+        "start": 1.29,
+        "end": 1.55
+      },
+      {
+        "text": "a",
+        "start": 1.55,
+        "end": 1.67
+      },
+      {
+        "text": "trabalhar",
+        "start": 1.67,
+        "end": 2.01
+      },
+      {
+        "text": "naquele",
+        "start": 2.01,
+        "end": 2.49
+      },
+      {
+        "text": "dia.",
+        "start": 2.49,
+        "end": 2.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02138",
+    "text": "Ele disse que vinha no dia seguinte",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele disse que vinha no dia seguinte\",\"pt-PT\"]]",
+      "[[\"Ele disse que vinha no dia seguinte\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "24",
+    "start": 6.24,
+    "end": 8.78,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.44,
+        "end": 0.7
+      },
+      {
+        "text": "disse",
+        "start": 0.7,
+        "end": 0.96
+      },
+      {
+        "text": "que",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "vinha",
+        "start": 1.12,
+        "end": 1.34
+      },
+      {
+        "text": "no",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "text": "dia",
+        "start": 1.52,
+        "end": 1.72
+      },
+      {
+        "text": "seguinte.",
+        "start": 1.72,
+        "end": 2.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02139",
+    "text": "Ela disse que tinha chegado no dia anterior",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse que tinha chegado no dia anterior\",\"pt-PT\"]]",
+      "[[\"Ela disse que tinha chegado no dia anterior\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "24",
+    "start": 8.78,
+    "end": 11.79,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.5,
+        "end": 0.7
+      },
+      {
+        "text": "disse",
+        "start": 0.7,
+        "end": 0.94
+      },
+      {
+        "text": "que",
+        "start": 0.94,
+        "end": 1.08
+      },
+      {
+        "text": "tinha",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "text": "chegado",
+        "start": 1.28,
+        "end": 1.72
+      },
+      {
+        "text": "no",
+        "start": 1.72,
+        "end": 1.92
+      },
+      {
+        "text": "dia",
+        "start": 1.92,
+        "end": 2.14
+      },
+      {
+        "text": "anterior.",
+        "start": 2.14,
+        "end": 2.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02140",
+    "text": "Tema 5. Discurso indireto: perguntas e ordens. Para contar uma pergunta, usa asked mais if ou whether, ou a palavra de pergunta. A ordem volta a ser a de uma frase normal, sem do nem did. Para ordens e pedidos, usa to mais verbo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 5. Discurso indireto: perguntas e ordens. Para contar uma pergunta, usa asked mais if ou whether, ou a palavra de pergunta. A ordem volta a ser a de uma frase normal, sem do nem did. Para ordens e pedidos, usa to mais verbo.\",\"pt-PT\"]]",
+      "[[\"Tema 5. Discurso indireto: perguntas e ordens. Para contar uma pergunta, usa asked mais if ou whether, ou a palavra de pergunta. A ordem volta a ser a de uma frase normal, sem do nem did. Para ordens e pedidos, usa to mais verbo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 11.79,
+    "end": 30.75,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.53,
+        "end": 0.85
+      },
+      {
+        "text": "5.",
+        "start": 0.85,
+        "end": 1.23
+      },
+      {
+        "text": "Discurso",
+        "start": 1.59,
+        "end": 2.17
+      },
+      {
+        "text": "indireto,",
+        "start": 2.17,
+        "end": 2.75
+      },
+      {
+        "text": "perguntas",
+        "start": 2.91,
+        "end": 3.45
+      },
+      {
+        "text": "e",
+        "start": 3.45,
+        "end": 3.61
+      },
+      {
+        "text": "ordens.",
+        "start": 3.61,
+        "end": 3.99
+      },
+      {
+        "text": "Para",
+        "start": 4.65,
+        "end": 4.83
+      },
+      {
+        "text": "contar",
+        "start": 4.83,
+        "end": 5.11
+      },
+      {
+        "text": "uma",
+        "start": 5.11,
+        "end": 5.33
+      },
+      {
+        "text": "pergunta,",
+        "start": 5.33,
+        "end": 5.79
+      },
+      {
+        "text": "usa",
+        "start": 6.25,
+        "end": 6.45
+      },
+      {
+        "text": "asked",
+        "start": 6.45,
+        "end": 7.11
+      },
+      {
+        "text": "mais",
+        "start": 7.11,
+        "end": 7.55
+      },
+      {
+        "text": "if",
+        "start": 7.55,
+        "end": 8.13
+      },
+      {
+        "text": "ou",
+        "start": 8.13,
+        "end": 8.51
+      },
+      {
+        "text": "whether,",
+        "start": 8.51,
+        "end": 8.91
+      },
+      {
+        "text": "ou",
+        "start": 9.27,
+        "end": 9.49
+      },
+      {
+        "text": "a",
+        "start": 9.49,
+        "end": 9.61
+      },
+      {
+        "text": "palavra",
+        "start": 9.61,
+        "end": 9.93
+      },
+      {
+        "text": "de",
+        "start": 9.93,
+        "end": 10.17
+      },
+      {
+        "text": "pergunta.",
+        "start": 10.17,
+        "end": 10.53
+      },
+      {
+        "text": "A",
+        "start": 11.21,
+        "end": 11.39
+      },
+      {
+        "text": "ordem",
+        "start": 11.39,
+        "end": 11.65
+      },
+      {
+        "text": "volta",
+        "start": 11.65,
+        "end": 11.89
+      },
+      {
+        "text": "a",
+        "start": 11.89,
+        "end": 12.09
+      },
+      {
+        "text": "ser",
+        "start": 12.09,
+        "end": 12.23
+      },
+      {
+        "text": "de",
+        "start": 12.23,
+        "end": 12.39
+      },
+      {
+        "text": "uma",
+        "start": 12.39,
+        "end": 12.53
+      },
+      {
+        "text": "frase",
+        "start": 12.53,
+        "end": 12.85
+      },
+      {
+        "text": "normal,",
+        "start": 12.85,
+        "end": 13.23
+      },
+      {
+        "text": "sem",
+        "start": 13.67,
+        "end": 13.89
+      },
+      {
+        "text": "do",
+        "start": 13.89,
+        "end": 14.19
+      },
+      {
+        "text": "nem",
+        "start": 14.19,
+        "end": 14.59
+      },
+      {
+        "text": "did.",
+        "start": 14.59,
+        "end": 14.83
+      },
+      {
+        "text": "Para",
+        "start": 14.83,
+        "end": 15.57
+      },
+      {
+        "text": "ordens",
+        "start": 15.57,
+        "end": 16.03
+      },
+      {
+        "text": "e",
+        "start": 16.03,
+        "end": 16.15
+      },
+      {
+        "text": "pedidos,",
+        "start": 16.15,
+        "end": 16.65
+      },
+      {
+        "text": "usa",
+        "start": 16.71,
+        "end": 17.13
+      },
+      {
+        "text": "2",
+        "start": 17.13,
+        "end": 17.51
+      },
+      {
+        "text": "mais",
+        "start": 17.51,
+        "end": 18.05
+      },
+      {
+        "text": "verbo.",
+        "start": 18.05,
+        "end": 18.55
+      }
+    ],
+    "ratio": 0.9545
+  },
+  {
+    "id": "sulafat-c8-c16-02142",
+    "text": "She asked if I was hungry significa Ela perguntou se eu tinha fome. Ela perguntou: are you hungry? Pergunta de sim ou não pede if.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She asked if I was hungry significa Ela perguntou se eu tinha fome. Ela perguntou: are you hungry? Pergunta de sim ou não pede if.\",\"pt-PT\"]]",
+      "[[\"She asked if I was hungry significa Ela perguntou se eu tinha fome. Ela perguntou: are you hungry? Pergunta de sim ou não pede if.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 30.75,
+    "end": 40.24,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.41,
+        "end": 0.41
+      },
+      {
+        "text": "asked",
+        "start": 0.41,
+        "end": 0.79
+      },
+      {
+        "text": "me",
+        "start": 0.79,
+        "end": 1.03
+      },
+      {
+        "text": "if",
+        "start": 1.03,
+        "end": 1.23
+      },
+      {
+        "text": "I",
+        "start": 1.23,
+        "end": 1.35
+      },
+      {
+        "text": "was",
+        "start": 1.35,
+        "end": 1.51
+      },
+      {
+        "text": "hungry.",
+        "start": 1.51,
+        "end": 1.87
+      },
+      {
+        "text": "Significa.",
+        "start": 2.15,
+        "end": 2.77
+      },
+      {
+        "text": "Ela",
+        "start": 3.11,
+        "end": 3.27
+      },
+      {
+        "text": "perguntou",
+        "start": 3.27,
+        "end": 3.73
+      },
+      {
+        "text": "se",
+        "start": 3.73,
+        "end": 3.85
+      },
+      {
+        "text": "eu",
+        "start": 3.85,
+        "end": 3.91
+      },
+      {
+        "text": "tinha",
+        "start": 3.91,
+        "end": 4.09
+      },
+      {
+        "text": "fome.",
+        "start": 4.09,
+        "end": 4.43
+      },
+      {
+        "text": "Ela",
+        "start": 4.97,
+        "end": 5.21
+      },
+      {
+        "text": "perguntou,",
+        "start": 5.21,
+        "end": 5.73
+      },
+      {
+        "text": "are",
+        "start": 6.11,
+        "end": 6.23
+      },
+      {
+        "text": "you",
+        "start": 6.23,
+        "end": 6.37
+      },
+      {
+        "text": "hungry?",
+        "start": 6.37,
+        "end": 6.73
+      },
+      {
+        "text": "Pergunta",
+        "start": 7.33,
+        "end": 7.69
+      },
+      {
+        "text": "de",
+        "start": 7.69,
+        "end": 7.91
+      },
+      {
+        "text": "sim",
+        "start": 7.91,
+        "end": 8.15
+      },
+      {
+        "text": "ou",
+        "start": 8.15,
+        "end": 8.29
+      },
+      {
+        "text": "não",
+        "start": 8.29,
+        "end": 8.43
+      },
+      {
+        "text": "pede",
+        "start": 8.43,
+        "end": 8.69
+      },
+      {
+        "text": "if.",
+        "start": 8.69,
+        "end": 9.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02144",
+    "text": "He asked whether I liked coffee significa Ele perguntou se eu gostava de café. Whether é o mesmo que if, um pouco mais formal.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He asked whether I liked coffee significa Ele perguntou se eu gostava de café. Whether é o mesmo que if, um pouco mais formal.\",\"pt-PT\"]]",
+      "[[\"He asked whether I liked coffee significa Ele perguntou se eu gostava de café. Whether é o mesmo que if, um pouco mais formal.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 40.24,
+    "end": 49.37,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.36,
+        "end": 0.58
+      },
+      {
+        "text": "asked",
+        "start": 0.58,
+        "end": 0.92
+      },
+      {
+        "text": "whether",
+        "start": 0.92,
+        "end": 1.32
+      },
+      {
+        "text": "I",
+        "start": 1.32,
+        "end": 1.62
+      },
+      {
+        "text": "liked",
+        "start": 1.62,
+        "end": 1.9
+      },
+      {
+        "text": "coffee.",
+        "start": 1.9,
+        "end": 2.28
+      },
+      {
+        "text": "Significa.",
+        "start": 2.78,
+        "end": 3.36
+      },
+      {
+        "text": "Ele",
+        "start": 3.86,
+        "end": 3.98
+      },
+      {
+        "text": "perguntou",
+        "start": 3.98,
+        "end": 4.6
+      },
+      {
+        "text": "se",
+        "start": 4.6,
+        "end": 4.82
+      },
+      {
+        "text": "eu",
+        "start": 4.82,
+        "end": 4.9
+      },
+      {
+        "text": "gostava",
+        "start": 4.9,
+        "end": 5.24
+      },
+      {
+        "text": "de",
+        "start": 5.24,
+        "end": 5.38
+      },
+      {
+        "text": "café.",
+        "start": 5.38,
+        "end": 5.58
+      },
+      {
+        "text": "Whether",
+        "start": 6.2,
+        "end": 6.56
+      },
+      {
+        "text": "é",
+        "start": 6.56,
+        "end": 6.82
+      },
+      {
+        "text": "o",
+        "start": 6.82,
+        "end": 6.88
+      },
+      {
+        "text": "mesmo",
+        "start": 6.88,
+        "end": 7.06
+      },
+      {
+        "text": "que",
+        "start": 7.06,
+        "end": 7.28
+      },
+      {
+        "text": "if",
+        "start": 7.28,
+        "end": 7.68
+      },
+      {
+        "text": "um",
+        "start": 7.68,
+        "end": 8.06
+      },
+      {
+        "text": "pouco",
+        "start": 8.06,
+        "end": 8.3
+      },
+      {
+        "text": "mais",
+        "start": 8.3,
+        "end": 8.5
+      },
+      {
+        "text": "formal.",
+        "start": 8.5,
+        "end": 8.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02146",
+    "text": "She asked where I lived significa Ela perguntou onde eu morava. Ela perguntou: where do you live? O do desaparece.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She asked where I lived significa Ela perguntou onde eu morava. Ela perguntou: where do you live? O do desaparece.\",\"pt-PT\"]]",
+      "[[\"She asked where I lived significa Ela perguntou onde eu morava. Ela perguntou: where do you live? O do desaparece.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 49.37,
+    "end": 56.6,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.33,
+        "end": 0.57
+      },
+      {
+        "text": "asked",
+        "start": 0.57,
+        "end": 0.89
+      },
+      {
+        "text": "where",
+        "start": 0.89,
+        "end": 1.15
+      },
+      {
+        "text": "I",
+        "start": 1.15,
+        "end": 1.33
+      },
+      {
+        "text": "lived.",
+        "start": 1.33,
+        "end": 1.69
+      },
+      {
+        "text": "Significa.",
+        "start": 2.01,
+        "end": 2.59
+      },
+      {
+        "text": "Ela",
+        "start": 3.05,
+        "end": 3.27
+      },
+      {
+        "text": "perguntou",
+        "start": 3.27,
+        "end": 3.77
+      },
+      {
+        "text": "onde",
+        "start": 3.77,
+        "end": 4.03
+      },
+      {
+        "text": "eu",
+        "start": 4.03,
+        "end": 4.15
+      },
+      {
+        "text": "morava.",
+        "start": 4.15,
+        "end": 4.53
+      },
+      {
+        "text": "Ela",
+        "start": 4.53,
+        "end": 5.23
+      },
+      {
+        "text": "perguntou,",
+        "start": 5.23,
+        "end": 6.03
+      }
+    ],
+    "ratio": 0.65
+  },
+  {
+    "id": "sulafat-c8-c16-02148",
+    "text": "He asked why I was late significa Ele perguntou porque eu estava atrasado. A ordem é a de uma frase normal: I was, e não was I.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He asked why I was late significa Ele perguntou porque eu estava atrasado. A ordem é a de uma frase normal: I was, e não was I.\",\"pt-PT\"]]",
+      "[[\"He asked why I was late significa Ele perguntou porque eu estava atrasado. A ordem é a de uma frase normal: I was, e não was I.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 56.6,
+    "end": 68.61,
+    "words": [
+      {
+        "text": "He",
+        "start": 1.2,
+        "end": 1.82
+      },
+      {
+        "text": "asked",
+        "start": 1.82,
+        "end": 2.44
+      },
+      {
+        "text": "why",
+        "start": 2.44,
+        "end": 2.8
+      },
+      {
+        "text": "I",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "was",
+        "start": 3.04,
+        "end": 3.18
+      },
+      {
+        "text": "late.",
+        "start": 3.18,
+        "end": 3.48
+      },
+      {
+        "text": "Significa,",
+        "start": 3.94,
+        "end": 4.56
+      },
+      {
+        "text": "Ele",
+        "start": 4.9,
+        "end": 5.02
+      },
+      {
+        "text": "perguntou",
+        "start": 5.02,
+        "end": 5.5
+      },
+      {
+        "text": "porque",
+        "start": 5.5,
+        "end": 5.78
+      },
+      {
+        "text": "eu",
+        "start": 5.78,
+        "end": 5.96
+      },
+      {
+        "text": "estava",
+        "start": 5.96,
+        "end": 6.2
+      },
+      {
+        "text": "atrasado.",
+        "start": 6.2,
+        "end": 6.78
+      },
+      {
+        "text": "A",
+        "start": 7.2,
+        "end": 7.48
+      },
+      {
+        "text": "ordem",
+        "start": 7.48,
+        "end": 7.84
+      },
+      {
+        "text": "é",
+        "start": 7.84,
+        "end": 7.96
+      },
+      {
+        "text": "de",
+        "start": 7.96,
+        "end": 8.06
+      },
+      {
+        "text": "uma",
+        "start": 8.06,
+        "end": 8.2
+      },
+      {
+        "text": "frase",
+        "start": 8.2,
+        "end": 8.46
+      },
+      {
+        "text": "normal.",
+        "start": 8.46,
+        "end": 8.84
+      },
+      {
+        "text": "I",
+        "start": 9.44,
+        "end": 9.64
+      },
+      {
+        "text": "was",
+        "start": 9.64,
+        "end": 9.98
+      },
+      {
+        "text": "e",
+        "start": 9.98,
+        "end": 10.54
+      },
+      {
+        "text": "não",
+        "start": 10.54,
+        "end": 10.7
+      },
+      {
+        "text": "was",
+        "start": 10.7,
+        "end": 11.32
+      },
+      {
+        "text": "I.",
+        "start": 11.32,
+        "end": 11.66
+      }
+    ],
+    "ratio": 0.963
+  },
+  {
+    "id": "sulafat-c8-c16-02150",
+    "text": "She told me to wait significa Ela disse-me para esperar. Uma ordem: told me to mais verbo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She told me to wait significa Ela disse-me para esperar. Uma ordem: told me to mais verbo.\",\"pt-PT\"]]",
+      "[[\"She told me to wait significa Ela disse-me para esperar. Uma ordem: told me to mais verbo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 68.61,
+    "end": 76.3,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.35,
+        "end": 0.51
+      },
+      {
+        "text": "told",
+        "start": 0.51,
+        "end": 0.75
+      },
+      {
+        "text": "me",
+        "start": 0.75,
+        "end": 0.97
+      },
+      {
+        "text": "to",
+        "start": 0.97,
+        "end": 1.11
+      },
+      {
+        "text": "wait.",
+        "start": 1.11,
+        "end": 1.41
+      },
+      {
+        "text": "Significa,",
+        "start": 1.85,
+        "end": 2.47
+      },
+      {
+        "text": "Ela",
+        "start": 2.99,
+        "end": 3.15
+      },
+      {
+        "text": "disse",
+        "start": 3.15,
+        "end": 3.39
+      },
+      {
+        "text": "-me",
+        "start": 3.39,
+        "end": 3.55
+      },
+      {
+        "text": "para",
+        "start": 3.55,
+        "end": 3.71
+      },
+      {
+        "text": "esperar.",
+        "start": 3.71,
+        "end": 4.07
+      },
+      {
+        "text": "Uma",
+        "start": 4.67,
+        "end": 4.89
+      },
+      {
+        "text": "ordem.",
+        "start": 4.89,
+        "end": 5.35
+      },
+      {
+        "text": "Told",
+        "start": 5.75,
+        "end": 5.93
+      },
+      {
+        "text": "me",
+        "start": 5.93,
+        "end": 6.19
+      },
+      {
+        "text": "to",
+        "start": 6.19,
+        "end": 6.51
+      },
+      {
+        "text": "mais",
+        "start": 6.51,
+        "end": 6.91
+      },
+      {
+        "text": "verbo.",
+        "start": 6.91,
+        "end": 7.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02152",
+    "text": "He asked me not to leave significa Ele pediu-me para não sair. Um pedido negativo: not vem antes de to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He asked me not to leave significa Ele pediu-me para não sair. Um pedido negativo: not vem antes de to.\",\"pt-PT\"]]",
+      "[[\"He asked me not to leave significa Ele pediu-me para não sair. Um pedido negativo: not vem antes de to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 76.3,
+    "end": 85.15,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.4,
+        "end": 0.46
+      },
+      {
+        "text": "asked",
+        "start": 0.46,
+        "end": 0.76
+      },
+      {
+        "text": "me",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "text": "not",
+        "start": 0.96,
+        "end": 1.18
+      },
+      {
+        "text": "to",
+        "start": 1.18,
+        "end": 1.44
+      },
+      {
+        "text": "leave.",
+        "start": 1.44,
+        "end": 1.74
+      },
+      {
+        "text": "Significa,",
+        "start": 2.24,
+        "end": 2.86
+      },
+      {
+        "text": "Ele",
+        "start": 3.36,
+        "end": 3.46
+      },
+      {
+        "text": "pediu",
+        "start": 3.46,
+        "end": 3.82
+      },
+      {
+        "text": "-me",
+        "start": 3.82,
+        "end": 3.94
+      },
+      {
+        "text": "para",
+        "start": 3.94,
+        "end": 4.12
+      },
+      {
+        "text": "não",
+        "start": 4.12,
+        "end": 4.32
+      },
+      {
+        "text": "sair.",
+        "start": 4.32,
+        "end": 4.62
+      },
+      {
+        "text": "Um",
+        "start": 5.36,
+        "end": 5.5
+      },
+      {
+        "text": "pedido",
+        "start": 5.5,
+        "end": 5.82
+      },
+      {
+        "text": "negativo.",
+        "start": 5.82,
+        "end": 6.38
+      },
+      {
+        "text": "Não",
+        "start": 6.38,
+        "end": 7.24
+      },
+      {
+        "text": "vem",
+        "start": 7.24,
+        "end": 7.68
+      },
+      {
+        "text": "antes",
+        "start": 7.68,
+        "end": 8.14
+      },
+      {
+        "text": "de",
+        "start": 8.14,
+        "end": 8.3
+      },
+      {
+        "text": "2.",
+        "start": 8.3,
+        "end": 8.58
+      }
+    ],
+    "ratio": 0.95
+  },
+  {
+    "id": "sulafat-c8-c16-02154",
+    "text": "Ela perguntou onde eu trabalhava",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela perguntou onde eu trabalhava\",\"pt-PT\"]]",
+      "[[\"Ela perguntou onde eu trabalhava\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 85.15,
+    "end": 87.4,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.27,
+        "end": 0.47
+      },
+      {
+        "text": "perguntou",
+        "start": 0.47,
+        "end": 1.01
+      },
+      {
+        "text": "onde",
+        "start": 1.01,
+        "end": 1.27
+      },
+      {
+        "text": "eu",
+        "start": 1.27,
+        "end": 1.37
+      },
+      {
+        "text": "trabalhava.",
+        "start": 1.37,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02156",
+    "text": "Ele disse-me para esperar aqui",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele disse-me para esperar aqui\",\"pt-PT\"]]",
+      "[[\"Ele disse-me para esperar aqui\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 87.4,
+    "end": 89.3,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.34,
+        "end": 0.56
+      },
+      {
+        "text": "disse",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "text": "me",
+        "start": 0.78,
+        "end": 0.92
+      },
+      {
+        "text": "para",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "esperar",
+        "start": 1.06,
+        "end": 1.34
+      },
+      {
+        "text": "aqui.",
+        "start": 1.34,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02157",
+    "text": "Ela perguntou se eu tinha fome",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela perguntou se eu tinha fome\",\"pt-PT\"]]",
+      "[[\"Ela perguntou se eu tinha fome\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 89.3,
+    "end": 91.17,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.3,
+        "end": 0.5
+      },
+      {
+        "text": "perguntou",
+        "start": 0.5,
+        "end": 0.92
+      },
+      {
+        "text": "se",
+        "start": 0.92,
+        "end": 1.02
+      },
+      {
+        "text": "eu",
+        "start": 1.02,
+        "end": 1.08
+      },
+      {
+        "text": "tinha",
+        "start": 1.08,
+        "end": 1.22
+      },
+      {
+        "text": "fome.",
+        "start": 1.22,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02158",
+    "text": "Ele perguntou se eu gostava de café",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele perguntou se eu gostava de café\",\"pt-PT\"]]",
+      "[[\"Ele perguntou se eu gostava de café\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 91.17,
+    "end": 93.16,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.31,
+        "end": 0.45
+      },
+      {
+        "text": "perguntou",
+        "start": 0.45,
+        "end": 0.85
+      },
+      {
+        "text": "se",
+        "start": 0.85,
+        "end": 0.95
+      },
+      {
+        "text": "eu",
+        "start": 0.95,
+        "end": 1.01
+      },
+      {
+        "text": "gostava",
+        "start": 1.01,
+        "end": 1.31
+      },
+      {
+        "text": "de",
+        "start": 1.31,
+        "end": 1.47
+      },
+      {
+        "text": "café.",
+        "start": 1.47,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02159",
+    "text": "Ela perguntou onde eu morava",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela perguntou onde eu morava\",\"pt-PT\"]]",
+      "[[\"Ela perguntou onde eu morava\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 93.16,
+    "end": 95.29,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.28,
+        "end": 0.48
+      },
+      {
+        "text": "perguntou",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "onde",
+        "start": 0.96,
+        "end": 1.26
+      },
+      {
+        "text": "eu",
+        "start": 1.26,
+        "end": 1.34
+      },
+      {
+        "text": "morava.",
+        "start": 1.34,
+        "end": 1.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02160",
+    "text": "Ele perguntou porque eu estava atrasado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele perguntou porque eu estava atrasado\",\"pt-PT\"]]",
+      "[[\"Ele perguntou porque eu estava atrasado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 95.29,
+    "end": 97.71,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.41,
+        "end": 0.55
+      },
+      {
+        "text": "perguntou",
+        "start": 0.55,
+        "end": 0.97
+      },
+      {
+        "text": "porque",
+        "start": 0.97,
+        "end": 1.23
+      },
+      {
+        "text": "eu",
+        "start": 1.23,
+        "end": 1.37
+      },
+      {
+        "text": "estava",
+        "start": 1.37,
+        "end": 1.59
+      },
+      {
+        "text": "atrasado.",
+        "start": 1.59,
+        "end": 2.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02161",
+    "text": "Ela disse-me para esperar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela disse-me para esperar\",\"pt-PT\"]]",
+      "[[\"Ela disse-me para esperar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 97.71,
+    "end": 99.42,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.31,
+        "end": 0.51
+      },
+      {
+        "text": "disse",
+        "start": 0.51,
+        "end": 0.71
+      },
+      {
+        "text": "me",
+        "start": 0.71,
+        "end": 0.87
+      },
+      {
+        "text": "para",
+        "start": 0.87,
+        "end": 1.03
+      },
+      {
+        "text": "esperar.",
+        "start": 1.03,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02162",
+    "text": "Ele pediu-me para não sair",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele pediu-me para não sair\",\"pt-PT\"]]",
+      "[[\"Ele pediu-me para não sair\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "24",
+    "start": 99.42,
+    "end": 101.51,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "text": "pediu",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "text": "me",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "para",
+        "start": 0.96,
+        "end": 1.16
+      },
+      {
+        "text": "não",
+        "start": 1.16,
+        "end": 1.32
+      },
+      {
+        "text": "sair.",
+        "start": 1.32,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02163",
+    "text": "Tema 6. Verbos para contar o que alguém disse. Said e told servem para tudo, mas estes seis verbos dizem também a intenção de quem falou.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 6. Verbos para contar o que alguém disse. Said e told servem para tudo, mas estes seis verbos dizem também a intenção de quem falou.\",\"pt-PT\"]]",
+      "[[\"Tema 6. Verbos para contar o que alguém disse. Said e told servem para tudo, mas estes seis verbos dizem também a intenção de quem falou.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 101.51,
+    "end": 111.62,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.49,
+        "end": 0.79
+      },
+      {
+        "text": "6.",
+        "start": 0.79,
+        "end": 1.09
+      },
+      {
+        "text": "Verbos",
+        "start": 1.55,
+        "end": 2.11
+      },
+      {
+        "text": "para",
+        "start": 2.11,
+        "end": 2.25
+      },
+      {
+        "text": "contar",
+        "start": 2.25,
+        "end": 2.53
+      },
+      {
+        "text": "o",
+        "start": 2.53,
+        "end": 2.71
+      },
+      {
+        "text": "que",
+        "start": 2.71,
+        "end": 2.79
+      },
+      {
+        "text": "alguém",
+        "start": 2.79,
+        "end": 3.01
+      },
+      {
+        "text": "disse.",
+        "start": 3.01,
+        "end": 3.35
+      },
+      {
+        "text": "Sad",
+        "start": 3.91,
+        "end": 4.31
+      },
+      {
+        "text": "e",
+        "start": 4.31,
+        "end": 4.57
+      },
+      {
+        "text": "told",
+        "start": 4.57,
+        "end": 4.95
+      },
+      {
+        "text": "servem",
+        "start": 4.95,
+        "end": 5.45
+      },
+      {
+        "text": "para",
+        "start": 5.45,
+        "end": 5.59
+      },
+      {
+        "text": "tudo.",
+        "start": 5.59,
+        "end": 5.95
+      },
+      {
+        "text": "Mas",
+        "start": 6.47,
+        "end": 6.73
+      },
+      {
+        "text": "estes",
+        "start": 6.73,
+        "end": 7.05
+      },
+      {
+        "text": "6",
+        "start": 7.05,
+        "end": 7.33
+      },
+      {
+        "text": "verbos",
+        "start": 7.33,
+        "end": 7.89
+      },
+      {
+        "text": "dizem",
+        "start": 7.89,
+        "end": 8.27
+      },
+      {
+        "text": "também",
+        "start": 8.27,
+        "end": 8.53
+      },
+      {
+        "text": "a",
+        "start": 8.53,
+        "end": 8.63
+      },
+      {
+        "text": "intenção",
+        "start": 8.63,
+        "end": 9.17
+      },
+      {
+        "text": "de",
+        "start": 9.17,
+        "end": 9.39
+      },
+      {
+        "text": "quem",
+        "start": 9.39,
+        "end": 9.51
+      },
+      {
+        "text": "falou.",
+        "start": 9.51,
+        "end": 9.83
+      }
+    ],
+    "ratio": 0.9615
+  },
+  {
+    "id": "sulafat-c8-c16-02165",
+    "text": "Explain significa Explicar. Dizer a razão ou como funciona.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Explain significa Explicar. Dizer a razão ou como funciona.\",\"pt-PT\"]]",
+      "[[\"Explain significa Explicar. Dizer a razão ou como funciona.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 111.62,
+    "end": 116.99,
+    "words": [
+      {
+        "text": "Explain",
+        "start": 0.28,
+        "end": 0.96
+      },
+      {
+        "text": "significa",
+        "start": 0.96,
+        "end": 1.92
+      },
+      {
+        "text": "explicar,",
+        "start": 1.92,
+        "end": 2.66
+      },
+      {
+        "text": "dizer",
+        "start": 3.08,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.7
+      },
+      {
+        "text": "razão",
+        "start": 3.7,
+        "end": 4.04
+      },
+      {
+        "text": "ou",
+        "start": 4.04,
+        "end": 4.28
+      },
+      {
+        "text": "como",
+        "start": 4.28,
+        "end": 4.58
+      },
+      {
+        "text": "funciona.",
+        "start": 4.58,
+        "end": 5.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02167",
+    "text": "Ela explicou que o autocarro estava atrasado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela explicou que o autocarro estava atrasado.\",\"pt-PT\"]]",
+      "[[\"Ela explicou que o autocarro estava atrasado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 116.99,
+    "end": 119.52,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.31,
+        "end": 0.45
+      },
+      {
+        "text": "explicou",
+        "start": 0.45,
+        "end": 0.87
+      },
+      {
+        "text": "que",
+        "start": 0.87,
+        "end": 1.01
+      },
+      {
+        "text": "o",
+        "start": 1.01,
+        "end": 1.09
+      },
+      {
+        "text": "autocarro",
+        "start": 1.09,
+        "end": 1.53
+      },
+      {
+        "text": "estava",
+        "start": 1.53,
+        "end": 1.75
+      },
+      {
+        "text": "atrasado.",
+        "start": 1.75,
+        "end": 2.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02169",
+    "text": "Suggest significa Sugerir. Dar uma ideia. Pede ing, como viste na 12ª.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Suggest significa Sugerir. Dar uma ideia. Pede ing, como viste na 12ª.\",\"pt-PT\"]]",
+      "[[\"Suggest significa Sugerir. Dar uma ideia. Pede ing, como viste na 12ª.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 119.52,
+    "end": 126.17,
+    "words": [
+      {
+        "text": "Suggest",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "significa",
+        "start": 0.72,
+        "end": 1.48
+      },
+      {
+        "text": "sugerir,",
+        "start": 1.48,
+        "end": 2.18
+      },
+      {
+        "text": "dá",
+        "start": 2.54,
+        "end": 2.7
+      },
+      {
+        "text": "uma",
+        "start": 2.7,
+        "end": 2.84
+      },
+      {
+        "text": "ideia.",
+        "start": 2.84,
+        "end": 3.12
+      },
+      {
+        "text": "Pede",
+        "start": 3.78,
+        "end": 4.0
+      },
+      {
+        "text": "ING,",
+        "start": 4.0,
+        "end": 4.7
+      },
+      {
+        "text": "como",
+        "start": 4.98,
+        "end": 5.18
+      },
+      {
+        "text": "viste",
+        "start": 5.18,
+        "end": 5.42
+      },
+      {
+        "text": "na",
+        "start": 5.42,
+        "end": 5.64
+      },
+      {
+        "text": "décima",
+        "start": 5.64,
+        "end": 5.98
+      },
+      {
+        "text": "segunda.",
+        "start": 5.98,
+        "end": 6.28
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-02171",
+    "text": "Ele sugeriu ir de táxi.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele sugeriu ir de táxi.\",\"pt-PT\"]]",
+      "[[\"Ele sugeriu ir de táxi.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 126.17,
+    "end": 128.66,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.37,
+        "end": 0.57
+      },
+      {
+        "text": "sugeriu",
+        "start": 0.57,
+        "end": 1.13
+      },
+      {
+        "text": "ir",
+        "start": 1.13,
+        "end": 1.33
+      },
+      {
+        "text": "de",
+        "start": 1.33,
+        "end": 1.47
+      },
+      {
+        "text": "táxi.",
+        "start": 1.47,
+        "end": 1.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02173",
+    "text": "Admit significa Admitir. Reconhecer que é verdade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Admit significa Admitir. Reconhecer que é verdade.\",\"pt-PT\"]]",
+      "[[\"Admit significa Admitir. Reconhecer que é verdade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 128.66,
+    "end": 133.69,
+    "words": [
+      {
+        "text": "Admit",
+        "start": 0.64,
+        "end": 1.02
+      },
+      {
+        "text": "significa",
+        "start": 1.02,
+        "end": 1.98
+      },
+      {
+        "text": "admitir,",
+        "start": 1.98,
+        "end": 3.04
+      },
+      {
+        "text": "reconhecer",
+        "start": 3.28,
+        "end": 3.72
+      },
+      {
+        "text": "que",
+        "start": 3.72,
+        "end": 3.98
+      },
+      {
+        "text": "é",
+        "start": 3.98,
+        "end": 4.12
+      },
+      {
+        "text": "verdade.",
+        "start": 4.12,
+        "end": 4.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02175",
+    "text": "Ela admitiu que estava errada.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela admitiu que estava errada.\",\"pt-PT\"]]",
+      "[[\"Ela admitiu que estava errada.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 135.84,
+    "end": 138.25,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.0,
+        "end": 0.74
+      },
+      {
+        "text": "admitiu",
+        "start": 0.74,
+        "end": 1.22
+      },
+      {
+        "text": "que",
+        "start": 1.22,
+        "end": 1.34
+      },
+      {
+        "text": "estava",
+        "start": 1.34,
+        "end": 1.58
+      },
+      {
+        "text": "errada.",
+        "start": 1.58,
+        "end": 2.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02177",
+    "text": "Deny significa Negar. Dizer que não é verdade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deny significa Negar. Dizer que não é verdade.\",\"pt-PT\"]]",
+      "[[\"Deny significa Negar. Dizer que não é verdade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 138.25,
+    "end": 142.9,
+    "words": [
+      {
+        "text": "Denai",
+        "start": 0.39,
+        "end": 1.15
+      },
+      {
+        "text": "significa",
+        "start": 1.15,
+        "end": 1.67
+      },
+      {
+        "text": "negar,",
+        "start": 1.67,
+        "end": 2.55
+      },
+      {
+        "text": "dizer",
+        "start": 2.81,
+        "end": 3.01
+      },
+      {
+        "text": "que",
+        "start": 3.01,
+        "end": 3.29
+      },
+      {
+        "text": "não",
+        "start": 3.29,
+        "end": 3.57
+      },
+      {
+        "text": "é",
+        "start": 3.57,
+        "end": 3.75
+      },
+      {
+        "text": "verdade.",
+        "start": 3.75,
+        "end": 4.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02179",
+    "text": "Ele negou que estivesse lá.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele negou que estivesse lá.\",\"pt-PT\"]]",
+      "[[\"Ele negou que estivesse lá.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 145.19,
+    "end": 147.58,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.43,
+        "end": 0.63
+      },
+      {
+        "text": "negou",
+        "start": 0.63,
+        "end": 1.13
+      },
+      {
+        "text": "que",
+        "start": 1.13,
+        "end": 1.27
+      },
+      {
+        "text": "estivesse",
+        "start": 1.27,
+        "end": 1.53
+      },
+      {
+        "text": "lá.",
+        "start": 1.53,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02181",
+    "text": "Promise significa Prometer. Garantir que vais fazer. Pede to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Promise significa Prometer. Garantir que vais fazer. Pede to.\",\"pt-PT\"]]",
+      "[[\"Promise significa Prometer. Garantir que vais fazer. Pede to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 147.58,
+    "end": 153.28,
+    "words": [
+      {
+        "text": "Promise",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "significa",
+        "start": 0.88,
+        "end": 1.72
+      },
+      {
+        "text": "prometer,",
+        "start": 1.72,
+        "end": 2.34
+      },
+      {
+        "text": "garantir",
+        "start": 2.84,
+        "end": 3.34
+      },
+      {
+        "text": "que",
+        "start": 3.34,
+        "end": 3.54
+      },
+      {
+        "text": "vais",
+        "start": 3.54,
+        "end": 3.76
+      },
+      {
+        "text": "fazer.",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "Pede",
+        "start": 4.62,
+        "end": 4.82
+      },
+      {
+        "text": "2.",
+        "start": 4.82,
+        "end": 5.28
+      }
+    ],
+    "ratio": 0.8889
+  },
+  {
+    "id": "sulafat-c8-c16-02183",
+    "text": "Ela prometeu ligar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela prometeu ligar.\",\"pt-PT\"]]",
+      "[[\"Ela prometeu ligar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 153.28,
+    "end": 155.25,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.42,
+        "end": 0.66
+      },
+      {
+        "text": "prometeu",
+        "start": 0.66,
+        "end": 1.14
+      },
+      {
+        "text": "ligar.",
+        "start": 1.14,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02185",
+    "text": "Warn significa Avisar. Dizer que há um perigo. Pede a pessoa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Warn significa Avisar. Dizer que há um perigo. Pede a pessoa.\",\"pt-PT\"]]",
+      "[[\"Warn significa Avisar. Dizer que há um perigo. Pede a pessoa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 155.25,
+    "end": 161.1,
+    "words": [
+      {
+        "text": "Warn",
+        "start": 0.47,
+        "end": 0.91
+      },
+      {
+        "text": "significa",
+        "start": 0.91,
+        "end": 1.61
+      },
+      {
+        "text": "avisar,",
+        "start": 1.61,
+        "end": 2.53
+      },
+      {
+        "text": "dizer",
+        "start": 2.87,
+        "end": 3.17
+      },
+      {
+        "text": "que",
+        "start": 3.17,
+        "end": 3.43
+      },
+      {
+        "text": "há",
+        "start": 3.43,
+        "end": 3.55
+      },
+      {
+        "text": "um",
+        "start": 3.55,
+        "end": 3.65
+      },
+      {
+        "text": "perigo.",
+        "start": 3.65,
+        "end": 4.03
+      },
+      {
+        "text": "Pede",
+        "start": 4.45,
+        "end": 4.77
+      },
+      {
+        "text": "a",
+        "start": 4.77,
+        "end": 5.03
+      },
+      {
+        "text": "pessoa.",
+        "start": 5.03,
+        "end": 5.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02187",
+    "text": "Ele avisou-me para não ir.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele avisou-me para não ir.\",\"pt-PT\"]]",
+      "[[\"Ele avisou-me para não ir.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 161.1,
+    "end": 163.2,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.44,
+        "end": 0.82
+      },
+      {
+        "text": "avisou",
+        "start": 0.82,
+        "end": 1.22
+      },
+      {
+        "text": "-me",
+        "start": 1.22,
+        "end": 1.38
+      },
+      {
+        "text": "para",
+        "start": 1.38,
+        "end": 1.6
+      },
+      {
+        "text": "não",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "ir.",
+        "start": 1.84,
+        "end": 2.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02189",
+    "text": "Ela prometeu ajudar-me",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela prometeu ajudar-me\",\"pt-PT\"]]",
+      "[[\"Ela prometeu ajudar-me\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 163.2,
+    "end": 165.16,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.0,
+        "end": 1.12
+      },
+      {
+        "text": "prometeu",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "ajudar",
+        "start": 1.6,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02191",
+    "text": "Ele admitiu que estava atrasado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele admitiu que estava atrasado\",\"pt-PT\"]]",
+      "[[\"Ele admitiu que estava atrasado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 165.79,
+    "end": 168.38,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.39,
+        "end": 0.69
+      },
+      {
+        "text": "admitiu",
+        "start": 0.69,
+        "end": 1.17
+      },
+      {
+        "text": "que",
+        "start": 1.17,
+        "end": 1.31
+      },
+      {
+        "text": "estava",
+        "start": 1.31,
+        "end": 1.55
+      },
+      {
+        "text": "atrasado.",
+        "start": 1.55,
+        "end": 2.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02192",
+    "text": "Explicar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Explicar\",\"pt-PT\"]]",
+      "[[\"Explicar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 168.38,
+    "end": 169.68,
+    "words": [
+      {
+        "text": "Explicar,",
+        "start": 0.46,
+        "end": 1.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02193",
+    "text": "Sugerir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sugerir\",\"pt-PT\"]]",
+      "[[\"Sugerir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 169.68,
+    "end": 171.29,
+    "words": [
+      {
+        "text": "sugerir,",
+        "start": 0.26,
+        "end": 1.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02194",
+    "text": "Admitir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Admitir\",\"pt-PT\"]]",
+      "[[\"Admitir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 171.29,
+    "end": 172.92,
+    "words": [
+      {
+        "text": "admitir,",
+        "start": 0.35,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02195",
+    "text": "Negar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Negar\",\"pt-PT\"]]",
+      "[[\"Negar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 172.92,
+    "end": 174.32,
+    "words": [
+      {
+        "text": "negar,",
+        "start": 0.4,
+        "end": 1.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02196",
+    "text": "Prometer",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Prometer\",\"pt-PT\"]]",
+      "[[\"Prometer\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 174.32,
+    "end": 175.82,
+    "words": [
+      {
+        "text": "prometer,",
+        "start": 0.38,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02197",
+    "text": "Avisar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Avisar\",\"pt-PT\"]]",
+      "[[\"Avisar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "24",
+    "start": 175.82,
+    "end": 177.3,
+    "words": [
+      {
+        "text": "avisar.",
+        "start": 0.34,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02198",
+    "text": "Tema 7. Deduzir sobre o presente. Estes verbos dizem quanta certeza tens sobre o que se passa agora. Must é quase certo que sim. Might, may e could são talvez. Can't é quase certo que não.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 7. Deduzir sobre o presente. Estes verbos dizem quanta certeza tens sobre o que se passa agora. Must é quase certo que sim. Might, may e could são talvez. Can't é quase certo que não.\",\"pt-PT\"]]",
+      "[[\"Tema 7. Deduzir sobre o presente. Estes verbos dizem quanta certeza tens sobre o que se passa agora. Must é quase certo que sim. Might, may e could são talvez. Can't é quase certo que não.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 177.3,
+    "end": 194.24,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.42,
+        "end": 0.64
+      },
+      {
+        "text": "7.",
+        "start": 0.64,
+        "end": 1.02
+      },
+      {
+        "text": "Deduzir",
+        "start": 1.49,
+        "end": 1.96
+      },
+      {
+        "text": "sobre",
+        "start": 1.96,
+        "end": 2.18
+      },
+      {
+        "text": "o",
+        "start": 2.18,
+        "end": 2.28
+      },
+      {
+        "text": "presente.",
+        "start": 2.28,
+        "end": 2.6
+      },
+      {
+        "text": "Estes",
+        "start": 3.4,
+        "end": 3.86
+      },
+      {
+        "text": "verbos",
+        "start": 3.86,
+        "end": 4.26
+      },
+      {
+        "text": "dizem",
+        "start": 4.26,
+        "end": 4.58
+      },
+      {
+        "text": "quanta",
+        "start": 4.58,
+        "end": 4.96
+      },
+      {
+        "text": "certeza",
+        "start": 4.96,
+        "end": 5.24
+      },
+      {
+        "text": "tens",
+        "start": 5.24,
+        "end": 5.72
+      },
+      {
+        "text": "sobre",
+        "start": 5.72,
+        "end": 6.12
+      },
+      {
+        "text": "o",
+        "start": 6.12,
+        "end": 6.18
+      },
+      {
+        "text": "que",
+        "start": 6.18,
+        "end": 6.3
+      },
+      {
+        "text": "se",
+        "start": 6.3,
+        "end": 6.44
+      },
+      {
+        "text": "passa",
+        "start": 6.44,
+        "end": 6.66
+      },
+      {
+        "text": "agora.",
+        "start": 6.66,
+        "end": 7.02
+      },
+      {
+        "text": "Must",
+        "start": 7.02,
+        "end": 8.34
+      },
+      {
+        "text": "é",
+        "start": 8.34,
+        "end": 8.78
+      },
+      {
+        "text": "quase",
+        "start": 8.78,
+        "end": 9.08
+      },
+      {
+        "text": "certo",
+        "start": 9.08,
+        "end": 9.48
+      },
+      {
+        "text": "que",
+        "start": 9.48,
+        "end": 9.66
+      },
+      {
+        "text": "sim.",
+        "start": 9.66,
+        "end": 9.9
+      },
+      {
+        "text": "Might,",
+        "start": 10.58,
+        "end": 11.12
+      },
+      {
+        "text": "may",
+        "start": 11.48,
+        "end": 11.82
+      },
+      {
+        "text": "e",
+        "start": 11.82,
+        "end": 12.34
+      },
+      {
+        "text": "could",
+        "start": 12.34,
+        "end": 12.72
+      },
+      {
+        "text": "são",
+        "start": 12.72,
+        "end": 13.22
+      },
+      {
+        "text": "talvez.",
+        "start": 13.22,
+        "end": 13.66
+      },
+      {
+        "text": "Can't",
+        "start": 14.6,
+        "end": 15.26
+      },
+      {
+        "text": "é",
+        "start": 15.26,
+        "end": 15.4
+      },
+      {
+        "text": "quase",
+        "start": 15.4,
+        "end": 15.82
+      },
+      {
+        "text": "certo",
+        "start": 15.82,
+        "end": 16.18
+      },
+      {
+        "text": "que",
+        "start": 16.18,
+        "end": 16.36
+      },
+      {
+        "text": "não.",
+        "start": 16.36,
+        "end": 16.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02200",
+    "text": "He must be tired significa Ele deve estar cansado. Must: tenho quase a certeza de que sim.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He must be tired significa Ele deve estar cansado. Must: tenho quase a certeza de que sim.\",\"pt-PT\"]]",
+      "[[\"He must be tired significa Ele deve estar cansado. Must: tenho quase a certeza de que sim.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 194.24,
+    "end": 201.31,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "text": "must",
+        "start": 0.6,
+        "end": 0.84
+      },
+      {
+        "text": "be",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "text": "tired",
+        "start": 1.04,
+        "end": 1.46
+      },
+      {
+        "text": "significa",
+        "start": 1.46,
+        "end": 2.0
+      },
+      {
+        "text": "ele",
+        "start": 2.0,
+        "end": 2.64
+      },
+      {
+        "text": "deve",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "estar",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "cansado.",
+        "start": 3.2,
+        "end": 3.72
+      },
+      {
+        "text": "Must",
+        "start": 4.5,
+        "end": 4.76
+      },
+      {
+        "text": "tenho",
+        "start": 4.76,
+        "end": 5.26
+      },
+      {
+        "text": "quase",
+        "start": 5.26,
+        "end": 5.66
+      },
+      {
+        "text": "a",
+        "start": 5.66,
+        "end": 5.82
+      },
+      {
+        "text": "certeza",
+        "start": 5.82,
+        "end": 6.08
+      },
+      {
+        "text": "de",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "que",
+        "start": 6.32,
+        "end": 6.44
+      },
+      {
+        "text": "sim.",
+        "start": 6.44,
+        "end": 6.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02202",
+    "text": "She might be at work significa Ela talvez esteja no trabalho. Might: é possível, mas não sei.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She might be at work significa Ela talvez esteja no trabalho. Might: é possível, mas não sei.\",\"pt-PT\"]]",
+      "[[\"She might be at work significa Ela talvez esteja no trabalho. Might: é possível, mas não sei.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 201.31,
+    "end": 208.64,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.45,
+        "end": 0.61
+      },
+      {
+        "text": "might",
+        "start": 0.61,
+        "end": 0.87
+      },
+      {
+        "text": "be",
+        "start": 0.87,
+        "end": 1.07
+      },
+      {
+        "text": "at",
+        "start": 1.07,
+        "end": 1.19
+      },
+      {
+        "text": "work",
+        "start": 1.19,
+        "end": 1.49
+      },
+      {
+        "text": "significa",
+        "start": 1.49,
+        "end": 2.19
+      },
+      {
+        "text": "ela",
+        "start": 2.19,
+        "end": 2.77
+      },
+      {
+        "text": "talvez",
+        "start": 2.77,
+        "end": 3.27
+      },
+      {
+        "text": "esteja",
+        "start": 3.27,
+        "end": 3.67
+      },
+      {
+        "text": "no",
+        "start": 3.67,
+        "end": 3.79
+      },
+      {
+        "text": "trabalho.",
+        "start": 3.79,
+        "end": 4.13
+      },
+      {
+        "text": "Might",
+        "start": 4.99,
+        "end": 5.39
+      },
+      {
+        "text": "é",
+        "start": 5.39,
+        "end": 5.97
+      },
+      {
+        "text": "possível",
+        "start": 5.97,
+        "end": 6.41
+      },
+      {
+        "text": "mas",
+        "start": 6.41,
+        "end": 6.91
+      },
+      {
+        "text": "não",
+        "start": 6.91,
+        "end": 7.09
+      },
+      {
+        "text": "sei.",
+        "start": 7.09,
+        "end": 7.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02204",
+    "text": "He may be sick significa Ele pode estar doente. May: é possível. Um pouco mais formal do que might.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He may be sick significa Ele pode estar doente. May: é possível. Um pouco mais formal do que might.\",\"pt-PT\"]]",
+      "[[\"He may be sick significa Ele pode estar doente. May: é possível. Um pouco mais formal do que might.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 208.88,
+    "end": 216.72,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "may",
+        "start": 0.72,
+        "end": 0.9
+      },
+      {
+        "text": "be",
+        "start": 0.9,
+        "end": 1.04
+      },
+      {
+        "text": "sick",
+        "start": 1.04,
+        "end": 1.4
+      },
+      {
+        "text": "significa",
+        "start": 1.4,
+        "end": 1.94
+      },
+      {
+        "text": "ele",
+        "start": 1.94,
+        "end": 2.44
+      },
+      {
+        "text": "pode",
+        "start": 2.44,
+        "end": 2.76
+      },
+      {
+        "text": "estar",
+        "start": 2.76,
+        "end": 3.04
+      },
+      {
+        "text": "doente.",
+        "start": 3.04,
+        "end": 3.46
+      },
+      {
+        "text": "May",
+        "start": 4.38,
+        "end": 4.46
+      },
+      {
+        "text": "é",
+        "start": 4.46,
+        "end": 5.0
+      },
+      {
+        "text": "possível,",
+        "start": 5.0,
+        "end": 5.48
+      },
+      {
+        "text": "um",
+        "start": 5.92,
+        "end": 6.06
+      },
+      {
+        "text": "pouco",
+        "start": 6.06,
+        "end": 6.3
+      },
+      {
+        "text": "mais",
+        "start": 6.3,
+        "end": 6.54
+      },
+      {
+        "text": "formal",
+        "start": 6.54,
+        "end": 6.88
+      },
+      {
+        "text": "do",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "que",
+        "start": 7.04,
+        "end": 7.14
+      },
+      {
+        "text": "might.",
+        "start": 7.14,
+        "end": 7.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02206",
+    "text": "They could be lost significa Eles podem estar perdidos. Could: é uma possibilidade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"They could be lost significa Eles podem estar perdidos. Could: é uma possibilidade.\",\"pt-PT\"]]",
+      "[[\"They could be lost significa Eles podem estar perdidos. Could: é uma possibilidade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 216.72,
+    "end": 223.68,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.5,
+        "end": 0.62
+      },
+      {
+        "text": "could",
+        "start": 0.62,
+        "end": 0.82
+      },
+      {
+        "text": "be",
+        "start": 0.82,
+        "end": 0.98
+      },
+      {
+        "text": "lost",
+        "start": 0.98,
+        "end": 1.4
+      },
+      {
+        "text": "significa",
+        "start": 1.4,
+        "end": 2.12
+      },
+      {
+        "text": "eles",
+        "start": 2.12,
+        "end": 2.62
+      },
+      {
+        "text": "podem",
+        "start": 2.62,
+        "end": 3.02
+      },
+      {
+        "text": "estar",
+        "start": 3.02,
+        "end": 3.28
+      },
+      {
+        "text": "perdidos.",
+        "start": 3.28,
+        "end": 3.82
+      },
+      {
+        "text": "Could",
+        "start": 4.74,
+        "end": 4.98
+      },
+      {
+        "text": "é",
+        "start": 4.98,
+        "end": 5.62
+      },
+      {
+        "text": "uma",
+        "start": 5.62,
+        "end": 5.76
+      },
+      {
+        "text": "possibilidade.",
+        "start": 5.76,
+        "end": 6.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02208",
+    "text": "She can't be at home significa Ela não pode estar em casa. Can't: tenho quase a certeza de que não. Para isto nunca se usa mustn't.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She can't be at home significa Ela não pode estar em casa. Can't: tenho quase a certeza de que não. Para isto nunca se usa mustn't.\",\"pt-PT\"]]",
+      "[[\"She can't be at home significa Ela não pode estar em casa. Can't: tenho quase a certeza de que não. Para isto nunca se usa mustn't.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 223.68,
+    "end": 233.42,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "text": "can't",
+        "start": 0.58,
+        "end": 0.96
+      },
+      {
+        "text": "be",
+        "start": 0.96,
+        "end": 1.06
+      },
+      {
+        "text": "at",
+        "start": 1.06,
+        "end": 1.2
+      },
+      {
+        "text": "home",
+        "start": 1.2,
+        "end": 1.48
+      },
+      {
+        "text": "significa",
+        "start": 1.48,
+        "end": 2.12
+      },
+      {
+        "text": "ela",
+        "start": 2.12,
+        "end": 2.6
+      },
+      {
+        "text": "não",
+        "start": 2.6,
+        "end": 2.88
+      },
+      {
+        "text": "pode",
+        "start": 2.88,
+        "end": 3.16
+      },
+      {
+        "text": "estar",
+        "start": 3.16,
+        "end": 3.4
+      },
+      {
+        "text": "em",
+        "start": 3.4,
+        "end": 3.54
+      },
+      {
+        "text": "casa.",
+        "start": 3.54,
+        "end": 3.78
+      },
+      {
+        "text": "Can't",
+        "start": 4.66,
+        "end": 5.22
+      },
+      {
+        "text": "tem",
+        "start": 5.22,
+        "end": 5.44
+      },
+      {
+        "text": "quase",
+        "start": 5.44,
+        "end": 5.86
+      },
+      {
+        "text": "a",
+        "start": 5.86,
+        "end": 6.02
+      },
+      {
+        "text": "certeza",
+        "start": 6.02,
+        "end": 6.28
+      },
+      {
+        "text": "de",
+        "start": 6.28,
+        "end": 6.5
+      },
+      {
+        "text": "que",
+        "start": 6.5,
+        "end": 6.62
+      },
+      {
+        "text": "não.",
+        "start": 6.62,
+        "end": 6.76
+      },
+      {
+        "text": "Para",
+        "start": 7.32,
+        "end": 7.68
+      },
+      {
+        "text": "isto",
+        "start": 7.68,
+        "end": 7.94
+      },
+      {
+        "text": "nunca",
+        "start": 7.94,
+        "end": 8.3
+      },
+      {
+        "text": "se",
+        "start": 8.3,
+        "end": 8.54
+      },
+      {
+        "text": "usa",
+        "start": 8.54,
+        "end": 8.74
+      },
+      {
+        "text": "mustn't.",
+        "start": 8.74,
+        "end": 9.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02210",
+    "text": "Deves estar com fome",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deves estar com fome\",\"pt-PT\"]]",
+      "[[\"Deves estar com fome\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 233.42,
+    "end": 235.38,
+    "words": [
+      {
+        "text": "Deve",
+        "start": 0.22,
+        "end": 0.78
+      },
+      {
+        "text": "estar",
+        "start": 0.78,
+        "end": 1.06
+      },
+      {
+        "text": "com",
+        "start": 1.06,
+        "end": 1.28
+      },
+      {
+        "text": "fome.",
+        "start": 1.28,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02212",
+    "text": "Ele não pode estar no trabalho hoje",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele não pode estar no trabalho hoje\",\"pt-PT\"]]",
+      "[[\"Ele não pode estar no trabalho hoje\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 235.38,
+    "end": 237.91,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.32,
+        "end": 0.66
+      },
+      {
+        "text": "não",
+        "start": 0.66,
+        "end": 0.86
+      },
+      {
+        "text": "pode",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "text": "estar",
+        "start": 1.12,
+        "end": 1.38
+      },
+      {
+        "text": "no",
+        "start": 1.38,
+        "end": 1.52
+      },
+      {
+        "text": "trabalho",
+        "start": 1.52,
+        "end": 1.86
+      },
+      {
+        "text": "hoje.",
+        "start": 1.86,
+        "end": 2.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02213",
+    "text": "Ele deve estar cansado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele deve estar cansado\",\"pt-PT\"]]",
+      "[[\"Ele deve estar cansado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 237.91,
+    "end": 240.03,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.35,
+        "end": 0.67
+      },
+      {
+        "text": "deve",
+        "start": 0.67,
+        "end": 0.93
+      },
+      {
+        "text": "estar",
+        "start": 0.93,
+        "end": 1.17
+      },
+      {
+        "text": "cansado.",
+        "start": 1.17,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02214",
+    "text": "Ela talvez esteja no trabalho",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela talvez esteja no trabalho\",\"pt-PT\"]]",
+      "[[\"Ela talvez esteja no trabalho\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 240.03,
+    "end": 242.46,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.39,
+        "end": 0.65
+      },
+      {
+        "text": "talvez",
+        "start": 0.65,
+        "end": 1.05
+      },
+      {
+        "text": "esteja",
+        "start": 1.05,
+        "end": 1.49
+      },
+      {
+        "text": "no",
+        "start": 1.49,
+        "end": 1.59
+      },
+      {
+        "text": "trabalho.",
+        "start": 1.59,
+        "end": 1.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02215",
+    "text": "Ele pode estar doente",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele pode estar doente\",\"pt-PT\"]]",
+      "[[\"Ele pode estar doente\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 242.46,
+    "end": 244.56,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.46,
+        "end": 0.66
+      },
+      {
+        "text": "pode",
+        "start": 0.66,
+        "end": 0.94
+      },
+      {
+        "text": "estar",
+        "start": 0.94,
+        "end": 1.22
+      },
+      {
+        "text": "doente.",
+        "start": 1.22,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02216",
+    "text": "Eles podem estar perdidos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles podem estar perdidos\",\"pt-PT\"]]",
+      "[[\"Eles podem estar perdidos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 244.56,
+    "end": 246.83,
+    "words": [
+      {
+        "text": "Eles",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "text": "podem",
+        "start": 0.64,
+        "end": 0.98
+      },
+      {
+        "text": "estar",
+        "start": 0.98,
+        "end": 1.22
+      },
+      {
+        "text": "perdidos.",
+        "start": 1.22,
+        "end": 1.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02217",
+    "text": "Ela não pode estar em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela não pode estar em casa\",\"pt-PT\"]]",
+      "[[\"Ela não pode estar em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "24",
+    "start": 246.83,
+    "end": 248.96,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.47,
+        "end": 0.69
+      },
+      {
+        "text": "não",
+        "start": 0.69,
+        "end": 0.85
+      },
+      {
+        "text": "pode",
+        "start": 0.85,
+        "end": 1.15
+      },
+      {
+        "text": "estar",
+        "start": 1.15,
+        "end": 1.37
+      },
+      {
+        "text": "em",
+        "start": 1.37,
+        "end": 1.51
+      },
+      {
+        "text": "casa.",
+        "start": 1.51,
+        "end": 1.69
+      }
+    ],
+    "ratio": 1.0
+  }
+]

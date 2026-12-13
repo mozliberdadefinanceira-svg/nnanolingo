@@ -1,0 +1,4181 @@
+[
+  {
+    "id": "sulafat-c8-c16-00474",
+    "text": "The most beautiful significa O mais bonito. Adjetivo comprido: the most.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The most beautiful significa O mais bonito. Adjetivo comprido: the most.\",\"pt-PT\"]]",
+      "[[\"The most beautiful significa O mais bonito. Adjetivo comprido: the most.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 0,
+    "end": 6.86,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.02,
+        "end": 0.52
+      },
+      {
+        "text": "most",
+        "start": 0.52,
+        "end": 0.88
+      },
+      {
+        "text": "beautiful",
+        "start": 0.88,
+        "end": 1.5
+      },
+      {
+        "text": "significa",
+        "start": 1.5,
+        "end": 2.26
+      },
+      {
+        "text": "o",
+        "start": 2.26,
+        "end": 2.86
+      },
+      {
+        "text": "mais",
+        "start": 2.86,
+        "end": 3.16
+      },
+      {
+        "text": "bonito,",
+        "start": 3.16,
+        "end": 3.76
+      },
+      {
+        "text": "adjetivo",
+        "start": 4.3,
+        "end": 4.84
+      },
+      {
+        "text": "cumprido,",
+        "start": 4.84,
+        "end": 5.4
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 5.98
+      },
+      {
+        "text": "most.",
+        "start": 5.98,
+        "end": 6.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00476",
+    "text": "É a praia mais bonita.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É a praia mais bonita.\",\"pt-PT\"]]",
+      "[[\"É a praia mais bonita.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 6.86,
+    "end": 9.57,
+    "words": [
+      {
+        "text": "É",
+        "start": 0.42,
+        "end": 0.78
+      },
+      {
+        "text": "a",
+        "start": 0.78,
+        "end": 0.9
+      },
+      {
+        "text": "praia",
+        "start": 0.9,
+        "end": 1.18
+      },
+      {
+        "text": "mais",
+        "start": 1.18,
+        "end": 1.56
+      },
+      {
+        "text": "bonita.",
+        "start": 1.56,
+        "end": 2.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00478",
+    "text": "The best significa O melhor. Superlativo de good.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The best significa O melhor. Superlativo de good.\",\"pt-PT\"]]",
+      "[[\"The best significa O melhor. Superlativo de good.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 9.57,
+    "end": 14.19,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.59,
+        "end": 0.71
+      },
+      {
+        "text": "best",
+        "start": 0.71,
+        "end": 1.11
+      },
+      {
+        "text": "significa",
+        "start": 1.11,
+        "end": 1.85
+      },
+      {
+        "text": "o",
+        "start": 1.85,
+        "end": 2.25
+      },
+      {
+        "text": "melhor,",
+        "start": 2.25,
+        "end": 2.57
+      },
+      {
+        "text": "superlativo",
+        "start": 3.03,
+        "end": 3.81
+      },
+      {
+        "text": "de",
+        "start": 3.81,
+        "end": 3.99
+      },
+      {
+        "text": "good.",
+        "start": 3.99,
+        "end": 4.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00480",
+    "text": "Ela é a melhor professora.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela é a melhor professora.\",\"pt-PT\"]]",
+      "[[\"Ela é a melhor professora.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 14.19,
+    "end": 16.55,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.33,
+        "end": 0.49
+      },
+      {
+        "text": "é",
+        "start": 0.49,
+        "end": 0.65
+      },
+      {
+        "text": "a",
+        "start": 0.65,
+        "end": 0.73
+      },
+      {
+        "text": "melhor",
+        "start": 0.73,
+        "end": 1.09
+      },
+      {
+        "text": "professora.",
+        "start": 1.09,
+        "end": 1.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00482",
+    "text": "The worst significa O pior. Superlativo de bad.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The worst significa O pior. Superlativo de bad.\",\"pt-PT\"]]",
+      "[[\"The worst significa O pior. Superlativo de bad.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 16.55,
+    "end": 21.27,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.55,
+        "end": 0.67
+      },
+      {
+        "text": "worst",
+        "start": 0.67,
+        "end": 1.09
+      },
+      {
+        "text": "significa",
+        "start": 1.09,
+        "end": 1.91
+      },
+      {
+        "text": "o",
+        "start": 1.91,
+        "end": 2.29
+      },
+      {
+        "text": "pior,",
+        "start": 2.29,
+        "end": 2.57
+      },
+      {
+        "text": "superlativo",
+        "start": 3.01,
+        "end": 3.81
+      },
+      {
+        "text": "de",
+        "start": 3.81,
+        "end": 3.99
+      },
+      {
+        "text": "bad.",
+        "start": 3.99,
+        "end": 4.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00484",
+    "text": "Foi o pior dia.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Foi o pior dia.\",\"pt-PT\"]]",
+      "[[\"Foi o pior dia.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 21.27,
+    "end": 23.19,
+    "words": [
+      {
+        "text": "Foi",
+        "start": 0.37,
+        "end": 0.61
+      },
+      {
+        "text": "o",
+        "start": 0.61,
+        "end": 0.77
+      },
+      {
+        "text": "pior",
+        "start": 0.77,
+        "end": 0.99
+      },
+      {
+        "text": "dia.",
+        "start": 0.99,
+        "end": 1.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00486",
+    "text": "The cheapest significa O mais barato. Cheap mais est.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The cheapest significa O mais barato. Cheap mais est.\",\"pt-PT\"]]",
+      "[[\"The cheapest significa O mais barato. Cheap mais est.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 23.19,
+    "end": 28.38,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.59,
+        "end": 0.75
+      },
+      {
+        "text": "cheapest",
+        "start": 0.75,
+        "end": 1.27
+      },
+      {
+        "text": "significa",
+        "start": 1.27,
+        "end": 2.03
+      },
+      {
+        "text": "o",
+        "start": 2.03,
+        "end": 2.53
+      },
+      {
+        "text": "mais",
+        "start": 2.53,
+        "end": 2.85
+      },
+      {
+        "text": "barato,",
+        "start": 2.85,
+        "end": 3.39
+      },
+      {
+        "text": "cheap",
+        "start": 3.95,
+        "end": 4.15
+      },
+      {
+        "text": "mais",
+        "start": 4.15,
+        "end": 4.67
+      },
+      {
+        "text": "est.",
+        "start": 4.67,
+        "end": 5.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00488",
+    "text": "Eu quero o telefone mais barato.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu quero o telefone mais barato.\",\"pt-PT\"]]",
+      "[[\"Eu quero o telefone mais barato.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 28.38,
+    "end": 31.48,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 1.06
+      },
+      {
+        "text": "quero",
+        "start": 1.06,
+        "end": 1.28
+      },
+      {
+        "text": "o",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "telefone",
+        "start": 1.44,
+        "end": 1.8
+      },
+      {
+        "text": "mais",
+        "start": 1.8,
+        "end": 2.14
+      },
+      {
+        "text": "barato.",
+        "start": 2.14,
+        "end": 2.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00490",
+    "text": "Esta é a melhor comida da cidade",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Esta é a melhor comida da cidade\",\"pt-PT\"]]",
+      "[[\"Esta é a melhor comida da cidade\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 31.48,
+    "end": 34.62,
+    "words": [
+      {
+        "text": "Esta",
+        "start": 0.46,
+        "end": 0.98
+      },
+      {
+        "text": "é",
+        "start": 0.98,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.18
+      },
+      {
+        "text": "melhor",
+        "start": 1.18,
+        "end": 1.52
+      },
+      {
+        "text": "comida",
+        "start": 1.52,
+        "end": 1.98
+      },
+      {
+        "text": "da",
+        "start": 1.98,
+        "end": 2.16
+      },
+      {
+        "text": "cidade.",
+        "start": 2.16,
+        "end": 2.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00492",
+    "text": "Ele é o mais alto da minha família",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele é o mais alto da minha família\",\"pt-PT\"]]",
+      "[[\"Ele é o mais alto da minha família\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 34.62,
+    "end": 37.61,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.52,
+        "end": 0.68
+      },
+      {
+        "text": "é",
+        "start": 0.68,
+        "end": 0.84
+      },
+      {
+        "text": "o",
+        "start": 0.84,
+        "end": 0.9
+      },
+      {
+        "text": "mais",
+        "start": 0.9,
+        "end": 1.2
+      },
+      {
+        "text": "alto",
+        "start": 1.2,
+        "end": 1.54
+      },
+      {
+        "text": "da",
+        "start": 1.54,
+        "end": 1.72
+      },
+      {
+        "text": "minha",
+        "start": 1.72,
+        "end": 1.9
+      },
+      {
+        "text": "família.",
+        "start": 1.9,
+        "end": 2.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00493",
+    "text": "O maior",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O maior\",\"pt-PT\"]]",
+      "[[\"O maior\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 37.61,
+    "end": 39.06,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.61,
+        "end": 0.65
+      },
+      {
+        "text": "maior,",
+        "start": 0.65,
+        "end": 0.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00494",
+    "text": "O mais bonito",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O mais bonito\",\"pt-PT\"]]",
+      "[[\"O mais bonito\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 39.06,
+    "end": 40.93,
+    "words": [
+      {
+        "text": "o",
+        "start": 0.46,
+        "end": 0.74
+      },
+      {
+        "text": "mais",
+        "start": 0.74,
+        "end": 0.96
+      },
+      {
+        "text": "bonito,",
+        "start": 0.96,
+        "end": 1.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00495",
+    "text": "O melhor",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O melhor\",\"pt-PT\"]]",
+      "[[\"O melhor\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 40.93,
+    "end": 42.49,
+    "words": [
+      {
+        "text": "o",
+        "start": 0.47,
+        "end": 0.69
+      },
+      {
+        "text": "melhor,",
+        "start": 0.69,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00496",
+    "text": "O pior",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O pior\",\"pt-PT\"]]",
+      "[[\"O pior\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 42.49,
+    "end": 44.04,
+    "words": [
+      {
+        "text": "o",
+        "start": 0.53,
+        "end": 0.79
+      },
+      {
+        "text": "pior,",
+        "start": 0.79,
+        "end": 1.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00497",
+    "text": "O mais barato",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O mais barato\",\"pt-PT\"]]",
+      "[[\"O mais barato\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "06",
+    "start": 44.04,
+    "end": 46.09,
+    "words": [
+      {
+        "text": "o",
+        "start": 0.46,
+        "end": 0.74
+      },
+      {
+        "text": "mais",
+        "start": 0.74,
+        "end": 1.0
+      },
+      {
+        "text": "barato.",
+        "start": 1.0,
+        "end": 1.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00499",
+    "text": "Tema 7. Much, many, a lot of e a little. Coisas que se contam uma a uma usam many. Coisas que não se contam, como água e dinheiro, usam much. A lot of serve para as duas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 7. Much, many, a lot of e a little. Coisas que se contam uma a uma usam many. Coisas que não se contam, como água e dinheiro, usam much. A lot of serve para as duas.\",\"pt-PT\"]]",
+      "[[\"Tema 7. Much, many, a lot of e a little. Coisas que se contam uma a uma usam many. Coisas que não se contam, como água e dinheiro, usam much. A lot of serve para as duas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 46.09,
+    "end": 62.55,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.51,
+        "end": 0.73
+      },
+      {
+        "text": "7.",
+        "start": 0.73,
+        "end": 1.09
+      },
+      {
+        "text": "Much,",
+        "start": 1.69,
+        "end": 1.93
+      },
+      {
+        "text": "many,",
+        "start": 2.31,
+        "end": 2.67
+      },
+      {
+        "text": "a",
+        "start": 3.15,
+        "end": 3.27
+      },
+      {
+        "text": "lot",
+        "start": 3.27,
+        "end": 3.47
+      },
+      {
+        "text": "of",
+        "start": 3.47,
+        "end": 3.81
+      },
+      {
+        "text": "e",
+        "start": 3.81,
+        "end": 4.15
+      },
+      {
+        "text": "a",
+        "start": 4.15,
+        "end": 4.43
+      },
+      {
+        "text": "little.",
+        "start": 4.43,
+        "end": 4.69
+      },
+      {
+        "text": "Coisas",
+        "start": 5.75,
+        "end": 6.19
+      },
+      {
+        "text": "que",
+        "start": 6.19,
+        "end": 6.39
+      },
+      {
+        "text": "se",
+        "start": 6.39,
+        "end": 6.55
+      },
+      {
+        "text": "contam",
+        "start": 6.55,
+        "end": 6.91
+      },
+      {
+        "text": "uma",
+        "start": 6.91,
+        "end": 7.39
+      },
+      {
+        "text": "a",
+        "start": 7.39,
+        "end": 7.57
+      },
+      {
+        "text": "uma",
+        "start": 7.57,
+        "end": 7.81
+      },
+      {
+        "text": "usam",
+        "start": 7.81,
+        "end": 8.41
+      },
+      {
+        "text": "many.",
+        "start": 8.41,
+        "end": 8.93
+      },
+      {
+        "text": "Coisas",
+        "start": 8.93,
+        "end": 9.81
+      },
+      {
+        "text": "que",
+        "start": 9.81,
+        "end": 10.01
+      },
+      {
+        "text": "não",
+        "start": 10.01,
+        "end": 10.29
+      },
+      {
+        "text": "se",
+        "start": 10.29,
+        "end": 10.45
+      },
+      {
+        "text": "contam",
+        "start": 10.45,
+        "end": 10.77
+      },
+      {
+        "text": "como",
+        "start": 10.77,
+        "end": 11.19
+      },
+      {
+        "text": "água",
+        "start": 11.19,
+        "end": 11.83
+      },
+      {
+        "text": "e",
+        "start": 11.83,
+        "end": 12.03
+      },
+      {
+        "text": "dinheiro",
+        "start": 12.03,
+        "end": 12.51
+      },
+      {
+        "text": "usam",
+        "start": 12.51,
+        "end": 13.19
+      },
+      {
+        "text": "much.",
+        "start": 13.19,
+        "end": 13.69
+      },
+      {
+        "text": "A",
+        "start": 14.37,
+        "end": 14.57
+      },
+      {
+        "text": "lot",
+        "start": 14.57,
+        "end": 14.79
+      },
+      {
+        "text": "of",
+        "start": 14.79,
+        "end": 15.01
+      },
+      {
+        "text": "serve",
+        "start": 15.01,
+        "end": 15.27
+      },
+      {
+        "text": "para",
+        "start": 15.27,
+        "end": 15.55
+      },
+      {
+        "text": "as",
+        "start": 15.55,
+        "end": 15.67
+      },
+      {
+        "text": "duas.",
+        "start": 15.67,
+        "end": 15.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00501",
+    "text": "Many books significa Muitos livros. Books contam-se: many.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Many books significa Muitos livros. Books contam-se: many.\",\"pt-PT\"]]",
+      "[[\"Many books significa Muitos livros. Books contam-se: many.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 62.55,
+    "end": 68.69,
+    "words": [
+      {
+        "text": "Many",
+        "start": 0.63,
+        "end": 0.83
+      },
+      {
+        "text": "books",
+        "start": 0.83,
+        "end": 1.23
+      },
+      {
+        "text": "significa",
+        "start": 1.23,
+        "end": 1.85
+      },
+      {
+        "text": "muitos",
+        "start": 1.85,
+        "end": 2.77
+      },
+      {
+        "text": "livros.",
+        "start": 2.77,
+        "end": 3.31
+      },
+      {
+        "text": "Books",
+        "start": 3.83,
+        "end": 4.17
+      },
+      {
+        "text": "contam",
+        "start": 4.17,
+        "end": 4.69
+      },
+      {
+        "text": "-se",
+        "start": 4.69,
+        "end": 4.95
+      },
+      {
+        "text": "many.",
+        "start": 4.95,
+        "end": 5.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00503",
+    "text": "Much water significa Muita água. Water não se conta: much. Usa-se sobretudo em perguntas e negativas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Much water significa Muita água. Water não se conta: much. Usa-se sobretudo em perguntas e negativas.\",\"pt-PT\"]]",
+      "[[\"Much water significa Muita água. Water não se conta: much. Usa-se sobretudo em perguntas e negativas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 68.69,
+    "end": 78.24,
+    "words": [
+      {
+        "text": "Much",
+        "start": 0.59,
+        "end": 0.83
+      },
+      {
+        "text": "water",
+        "start": 0.83,
+        "end": 1.23
+      },
+      {
+        "text": "significa",
+        "start": 1.23,
+        "end": 1.83
+      },
+      {
+        "text": "muita",
+        "start": 1.83,
+        "end": 2.69
+      },
+      {
+        "text": "água.",
+        "start": 2.69,
+        "end": 3.11
+      },
+      {
+        "text": "Water",
+        "start": 3.79,
+        "end": 4.05
+      },
+      {
+        "text": "não",
+        "start": 4.05,
+        "end": 4.43
+      },
+      {
+        "text": "se",
+        "start": 4.43,
+        "end": 4.63
+      },
+      {
+        "text": "conta",
+        "start": 4.63,
+        "end": 4.95
+      },
+      {
+        "text": "much.",
+        "start": 4.95,
+        "end": 5.71
+      },
+      {
+        "text": "Usa",
+        "start": 6.35,
+        "end": 6.63
+      },
+      {
+        "text": "-se",
+        "start": 6.63,
+        "end": 6.75
+      },
+      {
+        "text": "sobretudo",
+        "start": 6.75,
+        "end": 7.35
+      },
+      {
+        "text": "em",
+        "start": 7.35,
+        "end": 7.57
+      },
+      {
+        "text": "perguntas",
+        "start": 7.57,
+        "end": 8.27
+      },
+      {
+        "text": "e",
+        "start": 8.27,
+        "end": 8.41
+      },
+      {
+        "text": "negativas.",
+        "start": 8.41,
+        "end": 8.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00505",
+    "text": "A lot of money significa Muito dinheiro. A lot of serve para contáveis e incontáveis, em frases afirmativas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A lot of money significa Muito dinheiro. A lot of serve para contáveis e incontáveis, em frases afirmativas.\",\"pt-PT\"]]",
+      "[[\"A lot of money significa Muito dinheiro. A lot of serve para contáveis e incontáveis, em frases afirmativas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 78.24,
+    "end": 87.28,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.62,
+        "end": 0.72
+      },
+      {
+        "text": "lot",
+        "start": 0.72,
+        "end": 0.98
+      },
+      {
+        "text": "of",
+        "start": 0.98,
+        "end": 1.14
+      },
+      {
+        "text": "money",
+        "start": 1.14,
+        "end": 1.46
+      },
+      {
+        "text": "significa",
+        "start": 1.46,
+        "end": 2.22
+      },
+      {
+        "text": "muito",
+        "start": 2.22,
+        "end": 2.88
+      },
+      {
+        "text": "dinheiro.",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "A",
+        "start": 3.28,
+        "end": 4.14
+      },
+      {
+        "text": "lot",
+        "start": 4.14,
+        "end": 4.3
+      },
+      {
+        "text": "of",
+        "start": 4.3,
+        "end": 4.58
+      },
+      {
+        "text": "serve",
+        "start": 4.58,
+        "end": 4.82
+      },
+      {
+        "text": "para",
+        "start": 4.82,
+        "end": 5.14
+      },
+      {
+        "text": "contáveis",
+        "start": 5.14,
+        "end": 5.76
+      },
+      {
+        "text": "e",
+        "start": 5.76,
+        "end": 6.1
+      },
+      {
+        "text": "incontáveis",
+        "start": 6.1,
+        "end": 6.86
+      },
+      {
+        "text": "em",
+        "start": 6.86,
+        "end": 7.34
+      },
+      {
+        "text": "frases",
+        "start": 7.34,
+        "end": 7.64
+      },
+      {
+        "text": "afirmativas.",
+        "start": 7.64,
+        "end": 8.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00507",
+    "text": "A little sugar significa Um pouco de açúcar. A little usa-se com o que não se conta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A little sugar significa Um pouco de açúcar. A little usa-se com o que não se conta.\",\"pt-PT\"]]",
+      "[[\"A little sugar significa Um pouco de açúcar. A little usa-se com o que não se conta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 87.28,
+    "end": 94.19,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.66,
+        "end": 0.7
+      },
+      {
+        "text": "little",
+        "start": 0.7,
+        "end": 0.92
+      },
+      {
+        "text": "sugar",
+        "start": 0.92,
+        "end": 1.44
+      },
+      {
+        "text": "significa",
+        "start": 1.44,
+        "end": 2.0
+      },
+      {
+        "text": "um",
+        "start": 2.0,
+        "end": 2.66
+      },
+      {
+        "text": "pouco",
+        "start": 2.66,
+        "end": 2.96
+      },
+      {
+        "text": "de",
+        "start": 2.96,
+        "end": 3.18
+      },
+      {
+        "text": "açúcar.",
+        "start": 3.18,
+        "end": 3.58
+      },
+      {
+        "text": "A",
+        "start": 4.38,
+        "end": 4.38
+      },
+      {
+        "text": "little",
+        "start": 4.38,
+        "end": 4.62
+      },
+      {
+        "text": "usa",
+        "start": 4.62,
+        "end": 5.18
+      },
+      {
+        "text": "-se",
+        "start": 5.18,
+        "end": 5.36
+      },
+      {
+        "text": "com",
+        "start": 5.36,
+        "end": 5.56
+      },
+      {
+        "text": "o",
+        "start": 5.56,
+        "end": 5.68
+      },
+      {
+        "text": "que",
+        "start": 5.68,
+        "end": 5.78
+      },
+      {
+        "text": "não",
+        "start": 5.78,
+        "end": 6.0
+      },
+      {
+        "text": "se",
+        "start": 6.0,
+        "end": 6.18
+      },
+      {
+        "text": "conta.",
+        "start": 6.18,
+        "end": 6.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00509",
+    "text": "I don't have much time significa Eu não tenho muito tempo. Time não se conta: much.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I don't have much time significa Eu não tenho muito tempo. Time não se conta: much.\",\"pt-PT\"]]",
+      "[[\"I don't have much time significa Eu não tenho muito tempo. Time não se conta: much.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 94.19,
+    "end": 101.31,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.73
+      },
+      {
+        "text": "don't",
+        "start": 0.73,
+        "end": 0.91
+      },
+      {
+        "text": "have",
+        "start": 0.91,
+        "end": 1.07
+      },
+      {
+        "text": "much",
+        "start": 1.07,
+        "end": 1.31
+      },
+      {
+        "text": "time.",
+        "start": 1.31,
+        "end": 1.67
+      },
+      {
+        "text": "Significa",
+        "start": 2.15,
+        "end": 2.71
+      },
+      {
+        "text": "eu",
+        "start": 2.71,
+        "end": 3.05
+      },
+      {
+        "text": "não",
+        "start": 3.05,
+        "end": 3.21
+      },
+      {
+        "text": "tenho",
+        "start": 3.21,
+        "end": 3.51
+      },
+      {
+        "text": "muito",
+        "start": 3.51,
+        "end": 3.73
+      },
+      {
+        "text": "tempo.",
+        "start": 3.73,
+        "end": 4.09
+      },
+      {
+        "text": "Time",
+        "start": 4.71,
+        "end": 5.05
+      },
+      {
+        "text": "não",
+        "start": 5.05,
+        "end": 5.41
+      },
+      {
+        "text": "se",
+        "start": 5.41,
+        "end": 5.59
+      },
+      {
+        "text": "conta.",
+        "start": 5.59,
+        "end": 5.91
+      },
+      {
+        "text": "Much.",
+        "start": 6.39,
+        "end": 6.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00511",
+    "text": "Eu tenho muitos amigos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho muitos amigos\",\"pt-PT\"]]",
+      "[[\"Eu tenho muitos amigos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 101.31,
+    "end": 103.69,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.61,
+        "end": 0.79
+      },
+      {
+        "text": "tenho",
+        "start": 0.79,
+        "end": 1.03
+      },
+      {
+        "text": "muitos",
+        "start": 1.03,
+        "end": 1.45
+      },
+      {
+        "text": "amigos.",
+        "start": 1.45,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00513",
+    "text": "Há muitas casas aqui",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há muitas casas aqui\",\"pt-PT\"]]",
+      "[[\"Há muitas casas aqui\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 103.69,
+    "end": 105.91,
+    "words": [
+      {
+        "text": "Há",
+        "start": 0.49,
+        "end": 0.71
+      },
+      {
+        "text": "muitas",
+        "start": 0.71,
+        "end": 1.01
+      },
+      {
+        "text": "casas",
+        "start": 1.01,
+        "end": 1.45
+      },
+      {
+        "text": "aqui.",
+        "start": 1.45,
+        "end": 1.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00514",
+    "text": "Muitos livros",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Muitos livros\",\"pt-PT\"]]",
+      "[[\"Muitos livros\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 105.91,
+    "end": 107.54,
+    "words": [
+      {
+        "text": "Muitos",
+        "start": 0.47,
+        "end": 0.95
+      },
+      {
+        "text": "livros.",
+        "start": 0.95,
+        "end": 1.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00515",
+    "text": "Muita água",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Muita água\",\"pt-PT\"]]",
+      "[[\"Muita água\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 107.54,
+    "end": 109.01,
+    "words": [
+      {
+        "text": "Muita",
+        "start": 0.28,
+        "end": 0.78
+      },
+      {
+        "text": "água.",
+        "start": 0.78,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00516",
+    "text": "Muito dinheiro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Muito dinheiro\",\"pt-PT\"]]",
+      "[[\"Muito dinheiro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 109.01,
+    "end": 110.14,
+    "words": [
+      {
+        "text": "Muito",
+        "start": 0.35,
+        "end": 0.73
+      },
+      {
+        "text": "dinheiro.",
+        "start": 0.73,
+        "end": 1.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00517",
+    "text": "Um pouco de açúcar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Um pouco de açúcar\",\"pt-PT\"]]",
+      "[[\"Um pouco de açúcar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 110.14,
+    "end": 112.41,
+    "words": [
+      {
+        "text": "um",
+        "start": 0.0,
+        "end": 1.02
+      },
+      {
+        "text": "pouco",
+        "start": 1.02,
+        "end": 1.36
+      },
+      {
+        "text": "de",
+        "start": 1.36,
+        "end": 1.58
+      },
+      {
+        "text": "açúcar.",
+        "start": 1.58,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00518",
+    "text": "Eu não tenho muito tempo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não tenho muito tempo\",\"pt-PT\"]]",
+      "[[\"Eu não tenho muito tempo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 112.41,
+    "end": 114.6,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.27,
+        "end": 0.79
+      },
+      {
+        "text": "não",
+        "start": 0.79,
+        "end": 0.95
+      },
+      {
+        "text": "tenho",
+        "start": 0.95,
+        "end": 1.21
+      },
+      {
+        "text": "muito",
+        "start": 1.21,
+        "end": 1.43
+      },
+      {
+        "text": "tempo.",
+        "start": 1.43,
+        "end": 1.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00520",
+    "text": "Amigos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Amigos\",\"pt-PT\"]]",
+      "[[\"Amigos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.7"
+    ],
+    "batch": "06",
+    "start": 114.6,
+    "end": 115.85,
+    "words": [
+      {
+        "text": "Amigos,",
+        "start": 0.44,
+        "end": 0.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00521",
+    "text": "Tema 8. Every, each, all e none. Quatro palavras para falar do grupo inteiro ou de nenhum.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 8. Every, each, all e none. Quatro palavras para falar do grupo inteiro ou de nenhum.\",\"pt-PT\"]]",
+      "[[\"Tema 8. Every, each, all e none. Quatro palavras para falar do grupo inteiro ou de nenhum.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 115.85,
+    "end": 125.65,
+    "words": [
+      {
+        "text": "tema",
+        "start": 0.29,
+        "end": 0.89
+      },
+      {
+        "text": "oito.",
+        "start": 0.89,
+        "end": 1.29
+      },
+      {
+        "text": "Every,",
+        "start": 2.01,
+        "end": 2.25
+      },
+      {
+        "text": "each,",
+        "start": 2.63,
+        "end": 3.13
+      },
+      {
+        "text": "all",
+        "start": 3.61,
+        "end": 3.97
+      },
+      {
+        "text": "e",
+        "start": 3.97,
+        "end": 4.45
+      },
+      {
+        "text": "none.",
+        "start": 4.45,
+        "end": 4.71
+      },
+      {
+        "text": "Quatro",
+        "start": 5.59,
+        "end": 6.31
+      },
+      {
+        "text": "palavras",
+        "start": 6.31,
+        "end": 6.67
+      },
+      {
+        "text": "para",
+        "start": 6.67,
+        "end": 6.99
+      },
+      {
+        "text": "falar",
+        "start": 6.99,
+        "end": 7.25
+      },
+      {
+        "text": "do",
+        "start": 7.25,
+        "end": 7.45
+      },
+      {
+        "text": "grupo",
+        "start": 7.45,
+        "end": 7.73
+      },
+      {
+        "text": "inteiro",
+        "start": 7.73,
+        "end": 8.33
+      },
+      {
+        "text": "ou",
+        "start": 8.33,
+        "end": 8.75
+      },
+      {
+        "text": "de",
+        "start": 8.75,
+        "end": 8.93
+      },
+      {
+        "text": "nenhum.",
+        "start": 8.93,
+        "end": 9.23
+      }
+    ],
+    "ratio": 0.9412
+  },
+  {
+    "id": "sulafat-c8-c16-00522",
+    "text": "Every day significa Todos os dias. Every vê o grupo inteiro e usa-se com singular: every day, every student.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Every day significa Todos os dias. Every vê o grupo inteiro e usa-se com singular: every day, every student.\",\"pt-PT\"]]",
+      "[[\"Every day significa Todos os dias. Every vê o grupo inteiro e usa-se com singular: every day, every student.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 125.65,
+    "end": 134.66,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0.57,
+        "end": 0.85
+      },
+      {
+        "text": "day",
+        "start": 0.85,
+        "end": 1.15
+      },
+      {
+        "text": "significa",
+        "start": 1.15,
+        "end": 1.85
+      },
+      {
+        "text": "todos",
+        "start": 1.85,
+        "end": 2.57
+      },
+      {
+        "text": "os",
+        "start": 2.57,
+        "end": 2.87
+      },
+      {
+        "text": "dias.",
+        "start": 2.87,
+        "end": 3.11
+      },
+      {
+        "text": "Every",
+        "start": 3.87,
+        "end": 4.27
+      },
+      {
+        "text": "vê",
+        "start": 4.27,
+        "end": 4.63
+      },
+      {
+        "text": "o",
+        "start": 4.63,
+        "end": 4.75
+      },
+      {
+        "text": "grupo",
+        "start": 4.75,
+        "end": 4.99
+      },
+      {
+        "text": "inteiro",
+        "start": 4.99,
+        "end": 5.45
+      },
+      {
+        "text": "e",
+        "start": 5.45,
+        "end": 5.97
+      },
+      {
+        "text": "usa",
+        "start": 5.97,
+        "end": 6.17
+      },
+      {
+        "text": "-se",
+        "start": 6.17,
+        "end": 6.35
+      },
+      {
+        "text": "com",
+        "start": 6.35,
+        "end": 6.51
+      },
+      {
+        "text": "singular.",
+        "start": 6.51,
+        "end": 6.89
+      },
+      {
+        "text": "Every",
+        "start": 7.47,
+        "end": 7.75
+      },
+      {
+        "text": "day,",
+        "start": 7.75,
+        "end": 8.03
+      },
+      {
+        "text": "every",
+        "start": 8.43,
+        "end": 8.65
+      },
+      {
+        "text": "student.",
+        "start": 8.65,
+        "end": 9.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00524",
+    "text": "Each student significa Cada aluno. Each olha para um de cada vez.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Each student significa Cada aluno. Each olha para um de cada vez.\",\"pt-PT\"]]",
+      "[[\"Each student significa Cada aluno. Each olha para um de cada vez.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 134.66,
+    "end": 141.17,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0.0,
+        "end": 1.36
+      },
+      {
+        "text": "student",
+        "start": 1.36,
+        "end": 1.8
+      },
+      {
+        "text": "significa",
+        "start": 1.8,
+        "end": 2.6
+      },
+      {
+        "text": "cada",
+        "start": 2.6,
+        "end": 3.26
+      },
+      {
+        "text": "aluno.",
+        "start": 3.26,
+        "end": 3.68
+      },
+      {
+        "text": "Each",
+        "start": 4.04,
+        "end": 4.58
+      },
+      {
+        "text": "olha",
+        "start": 4.58,
+        "end": 4.94
+      },
+      {
+        "text": "para",
+        "start": 4.94,
+        "end": 5.14
+      },
+      {
+        "text": "um",
+        "start": 5.14,
+        "end": 5.38
+      },
+      {
+        "text": "de",
+        "start": 5.38,
+        "end": 5.46
+      },
+      {
+        "text": "cada",
+        "start": 5.46,
+        "end": 5.66
+      },
+      {
+        "text": "vez.",
+        "start": 5.66,
+        "end": 6.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00526",
+    "text": "All the students significa Todos os alunos. All usa-se com plural.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"All the students significa Todos os alunos. All usa-se com plural.\",\"pt-PT\"]]",
+      "[[\"All the students significa Todos os alunos. All usa-se com plural.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 141.17,
+    "end": 146.9,
+    "words": [
+      {
+        "text": "All",
+        "start": 0.51,
+        "end": 0.69
+      },
+      {
+        "text": "the",
+        "start": 0.69,
+        "end": 0.83
+      },
+      {
+        "text": "students",
+        "start": 0.83,
+        "end": 1.27
+      },
+      {
+        "text": "significa",
+        "start": 1.27,
+        "end": 2.19
+      },
+      {
+        "text": "todos",
+        "start": 2.19,
+        "end": 2.73
+      },
+      {
+        "text": "os",
+        "start": 2.73,
+        "end": 3.05
+      },
+      {
+        "text": "alunos.",
+        "start": 3.05,
+        "end": 3.55
+      },
+      {
+        "text": "All",
+        "start": 4.05,
+        "end": 4.39
+      },
+      {
+        "text": "usa",
+        "start": 4.39,
+        "end": 4.83
+      },
+      {
+        "text": "-se",
+        "start": 4.83,
+        "end": 4.99
+      },
+      {
+        "text": "com",
+        "start": 4.99,
+        "end": 5.13
+      },
+      {
+        "text": "plural.",
+        "start": 5.13,
+        "end": 5.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00528",
+    "text": "None of them significa Nenhum deles. None é zero no grupo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"None of them significa Nenhum deles. None é zero no grupo.\",\"pt-PT\"]]",
+      "[[\"None of them significa Nenhum deles. None é zero no grupo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 146.9,
+    "end": 152.3,
+    "words": [
+      {
+        "text": "None",
+        "start": 0.32,
+        "end": 0.62
+      },
+      {
+        "text": "of",
+        "start": 0.62,
+        "end": 0.82
+      },
+      {
+        "text": "them",
+        "start": 0.82,
+        "end": 1.08
+      },
+      {
+        "text": "significa",
+        "start": 1.08,
+        "end": 1.8
+      },
+      {
+        "text": "nenhum",
+        "start": 1.8,
+        "end": 2.42
+      },
+      {
+        "text": "deles.",
+        "start": 2.42,
+        "end": 2.84
+      },
+      {
+        "text": "None",
+        "start": 3.4,
+        "end": 3.74
+      },
+      {
+        "text": "é",
+        "start": 3.74,
+        "end": 4.1
+      },
+      {
+        "text": "zero",
+        "start": 4.1,
+        "end": 4.5
+      },
+      {
+        "text": "no",
+        "start": 4.5,
+        "end": 4.66
+      },
+      {
+        "text": "grupo.",
+        "start": 4.66,
+        "end": 4.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00530",
+    "text": "Todos os alunos estão aqui",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Todos os alunos estão aqui\",\"pt-PT\"]]",
+      "[[\"Todos os alunos estão aqui\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 152.3,
+    "end": 154.7,
+    "words": [
+      {
+        "text": "Todos",
+        "start": 0.42,
+        "end": 0.7
+      },
+      {
+        "text": "os",
+        "start": 0.7,
+        "end": 0.94
+      },
+      {
+        "text": "alunos",
+        "start": 0.94,
+        "end": 1.38
+      },
+      {
+        "text": "estão",
+        "start": 1.38,
+        "end": 1.62
+      },
+      {
+        "text": "aqui.",
+        "start": 1.62,
+        "end": 1.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00532",
+    "text": "Nenhum deles veio",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nenhum deles veio\",\"pt-PT\"]]",
+      "[[\"Nenhum deles veio\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 154.7,
+    "end": 156.6,
+    "words": [
+      {
+        "text": "Nenhum",
+        "start": 0.48,
+        "end": 0.86
+      },
+      {
+        "text": "deles",
+        "start": 0.86,
+        "end": 1.16
+      },
+      {
+        "text": "veio.",
+        "start": 1.16,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00533",
+    "text": "Cada aluno",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cada aluno\",\"pt-PT\"]]",
+      "[[\"Cada aluno\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 156.6,
+    "end": 158.32,
+    "words": [
+      {
+        "text": "Cada",
+        "start": 0.44,
+        "end": 0.86
+      },
+      {
+        "text": "aluno.",
+        "start": 0.86,
+        "end": 1.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00534",
+    "text": "Todos os alunos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Todos os alunos\",\"pt-PT\"]]",
+      "[[\"Todos os alunos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 158.32,
+    "end": 160.11,
+    "words": [
+      {
+        "text": "Todos",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "text": "os",
+        "start": 0.68,
+        "end": 0.96
+      },
+      {
+        "text": "alunos.",
+        "start": 0.96,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00535",
+    "text": "Nenhum deles",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nenhum deles\",\"pt-PT\"]]",
+      "[[\"Nenhum deles\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.8"
+    ],
+    "batch": "06",
+    "start": 160.11,
+    "end": 161.44,
+    "words": [
+      {
+        "text": "Nenhum",
+        "start": 0.29,
+        "end": 0.65
+      },
+      {
+        "text": "deles.",
+        "start": 0.65,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00536",
+    "text": "Tema 9. Mine, yours, his, hers, ours, theirs. Estes pronomes substituem o possessivo mais a coisa. Em vez de my book, dizes mine.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 9. Mine, yours, his, hers, ours, theirs. Estes pronomes substituem o possessivo mais a coisa. Em vez de my book, dizes mine.\",\"pt-PT\"]]",
+      "[[\"Tema 9. Mine, yours, his, hers, ours, theirs. Estes pronomes substituem o possessivo mais a coisa. Em vez de my book, dizes mine.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 161.44,
+    "end": 176.08,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.4,
+        "end": 0.76
+      },
+      {
+        "text": "9",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "text": "mine,",
+        "start": 1.04,
+        "end": 1.94
+      },
+      {
+        "text": "yours,",
+        "start": 2.44,
+        "end": 2.82
+      },
+      {
+        "text": "his,",
+        "start": 3.44,
+        "end": 3.72
+      },
+      {
+        "text": "hers,",
+        "start": 4.46,
+        "end": 4.7
+      },
+      {
+        "text": "ours,",
+        "start": 5.32,
+        "end": 5.68
+      },
+      {
+        "text": "theirs.",
+        "start": 6.32,
+        "end": 6.58
+      },
+      {
+        "text": "Estes",
+        "start": 7.76,
+        "end": 8.04
+      },
+      {
+        "text": "pronomes",
+        "start": 8.04,
+        "end": 8.54
+      },
+      {
+        "text": "substituem",
+        "start": 8.54,
+        "end": 9.32
+      },
+      {
+        "text": "o",
+        "start": 9.32,
+        "end": 9.4
+      },
+      {
+        "text": "possessivo",
+        "start": 9.4,
+        "end": 10.1
+      },
+      {
+        "text": "mais",
+        "start": 10.1,
+        "end": 10.4
+      },
+      {
+        "text": "a",
+        "start": 10.4,
+        "end": 10.64
+      },
+      {
+        "text": "coisa.",
+        "start": 10.64,
+        "end": 11.0
+      },
+      {
+        "text": "Em",
+        "start": 11.5,
+        "end": 11.76
+      },
+      {
+        "text": "vez",
+        "start": 11.76,
+        "end": 11.94
+      },
+      {
+        "text": "de",
+        "start": 11.94,
+        "end": 12.22
+      },
+      {
+        "text": "my",
+        "start": 12.22,
+        "end": 12.64
+      },
+      {
+        "text": "book,",
+        "start": 12.64,
+        "end": 13.02
+      },
+      {
+        "text": "Jesus",
+        "start": 13.4,
+        "end": 13.58
+      },
+      {
+        "text": "mine.",
+        "start": 13.58,
+        "end": 14.24
+      }
+    ],
+    "ratio": 0.9565
+  },
+  {
+    "id": "sulafat-c8-c16-00538",
+    "text": "It's mine significa É meu. Mine substitui my mais a coisa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It's mine significa É meu. Mine substitui my mais a coisa.\",\"pt-PT\"]]",
+      "[[\"It's mine significa É meu. Mine substitui my mais a coisa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 176.08,
+    "end": 181.93,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.4,
+        "end": 0.58
+      },
+      {
+        "text": "mine",
+        "start": 0.58,
+        "end": 0.94
+      },
+      {
+        "text": "significa",
+        "start": 0.94,
+        "end": 1.56
+      },
+      {
+        "text": "é",
+        "start": 1.56,
+        "end": 2.22
+      },
+      {
+        "text": "meu,",
+        "start": 2.22,
+        "end": 2.44
+      },
+      {
+        "text": "mine",
+        "start": 3.12,
+        "end": 3.4
+      },
+      {
+        "text": "substitui",
+        "start": 3.4,
+        "end": 4.14
+      },
+      {
+        "text": "mais",
+        "start": 4.14,
+        "end": 4.62
+      },
+      {
+        "text": "a",
+        "start": 4.62,
+        "end": 5.18
+      },
+      {
+        "text": "coisa.",
+        "start": 5.18,
+        "end": 5.48
+      }
+    ],
+    "ratio": 0.9091
+  },
+  {
+    "id": "sulafat-c8-c16-00540",
+    "text": "It's yours significa É teu. Yours substitui your mais a coisa. Sem apóstrofo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It's yours significa É teu. Yours substitui your mais a coisa. Sem apóstrofo.\",\"pt-PT\"]]",
+      "[[\"It's yours significa É teu. Yours substitui your mais a coisa. Sem apóstrofo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 181.93,
+    "end": 188.68,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.37,
+        "end": 0.61
+      },
+      {
+        "text": "yours",
+        "start": 0.61,
+        "end": 0.95
+      },
+      {
+        "text": "significa",
+        "start": 0.95,
+        "end": 1.69
+      },
+      {
+        "text": "é",
+        "start": 1.69,
+        "end": 2.29
+      },
+      {
+        "text": "teu,",
+        "start": 2.29,
+        "end": 2.55
+      },
+      {
+        "text": "yours",
+        "start": 3.29,
+        "end": 3.57
+      },
+      {
+        "text": "substitui",
+        "start": 3.57,
+        "end": 4.37
+      },
+      {
+        "text": "your",
+        "start": 4.37,
+        "end": 4.69
+      },
+      {
+        "text": "mais",
+        "start": 4.69,
+        "end": 5.13
+      },
+      {
+        "text": "a",
+        "start": 5.13,
+        "end": 5.27
+      },
+      {
+        "text": "coisa,",
+        "start": 5.27,
+        "end": 5.59
+      },
+      {
+        "text": "sem",
+        "start": 5.97,
+        "end": 6.19
+      },
+      {
+        "text": "apostrofo.",
+        "start": 6.19,
+        "end": 6.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00542",
+    "text": "It's his significa É dele. His é igual ao possessivo que já conheces.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It's his significa É dele. His é igual ao possessivo que já conheces.\",\"pt-PT\"]]",
+      "[[\"It's his significa É dele. His é igual ao possessivo que já conheces.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 188.68,
+    "end": 194.74,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.0,
+        "end": 0.98
+      },
+      {
+        "text": "his",
+        "start": 0.98,
+        "end": 1.22
+      },
+      {
+        "text": "significa",
+        "start": 1.22,
+        "end": 2.02
+      },
+      {
+        "text": "é",
+        "start": 2.02,
+        "end": 2.46
+      },
+      {
+        "text": "dele,",
+        "start": 2.46,
+        "end": 2.72
+      },
+      {
+        "text": "his",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "é",
+        "start": 3.68,
+        "end": 4.0
+      },
+      {
+        "text": "igual",
+        "start": 4.0,
+        "end": 4.22
+      },
+      {
+        "text": "ao",
+        "start": 4.22,
+        "end": 4.44
+      },
+      {
+        "text": "possessivo",
+        "start": 4.44,
+        "end": 4.92
+      },
+      {
+        "text": "que",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "text": "já",
+        "start": 5.04,
+        "end": 5.22
+      },
+      {
+        "text": "conheces,",
+        "start": 5.22,
+        "end": 5.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00544",
+    "text": "It's hers significa É dela. Hers substitui her mais a coisa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It's hers significa É dela. Hers substitui her mais a coisa.\",\"pt-PT\"]]",
+      "[[\"It's hers significa É dela. Hers substitui her mais a coisa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 194.74,
+    "end": 200.46,
+    "words": [
+      {
+        "text": "it's",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "hers",
+        "start": 0.64,
+        "end": 0.9
+      },
+      {
+        "text": "significa",
+        "start": 0.9,
+        "end": 1.64
+      },
+      {
+        "text": "é",
+        "start": 1.64,
+        "end": 2.04
+      },
+      {
+        "text": "dela,",
+        "start": 2.04,
+        "end": 2.34
+      },
+      {
+        "text": "hers",
+        "start": 3.08,
+        "end": 3.52
+      },
+      {
+        "text": "substitui",
+        "start": 3.52,
+        "end": 4.18
+      },
+      {
+        "text": "her",
+        "start": 4.18,
+        "end": 4.52
+      },
+      {
+        "text": "mais",
+        "start": 4.52,
+        "end": 4.92
+      },
+      {
+        "text": "a",
+        "start": 4.92,
+        "end": 5.06
+      },
+      {
+        "text": "coisa,",
+        "start": 5.06,
+        "end": 5.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00546",
+    "text": "It's ours significa É nosso. Ours substitui our mais a coisa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It's ours significa É nosso. Ours substitui our mais a coisa.\",\"pt-PT\"]]",
+      "[[\"It's ours significa É nosso. Ours substitui our mais a coisa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 200.46,
+    "end": 206.61,
+    "words": [
+      {
+        "text": "it's",
+        "start": 0.38,
+        "end": 0.66
+      },
+      {
+        "text": "ours",
+        "start": 0.66,
+        "end": 0.98
+      },
+      {
+        "text": "significa",
+        "start": 0.98,
+        "end": 1.78
+      },
+      {
+        "text": "é",
+        "start": 1.78,
+        "end": 2.32
+      },
+      {
+        "text": "nosso,",
+        "start": 2.32,
+        "end": 2.58
+      },
+      {
+        "text": "ours",
+        "start": 3.36,
+        "end": 3.74
+      },
+      {
+        "text": "substitui",
+        "start": 3.74,
+        "end": 4.58
+      },
+      {
+        "text": "our",
+        "start": 4.58,
+        "end": 4.94
+      },
+      {
+        "text": "mais",
+        "start": 4.94,
+        "end": 5.38
+      },
+      {
+        "text": "a",
+        "start": 5.38,
+        "end": 5.52
+      },
+      {
+        "text": "coisa,",
+        "start": 5.52,
+        "end": 5.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00548",
+    "text": "It's theirs significa É deles. Theirs substitui their mais a coisa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It's theirs significa É deles. Theirs substitui their mais a coisa.\",\"pt-PT\"]]",
+      "[[\"It's theirs significa É deles. Theirs substitui their mais a coisa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 206.61,
+    "end": 212.2,
+    "words": [
+      {
+        "text": "it's",
+        "start": 0.31,
+        "end": 0.65
+      },
+      {
+        "text": "theirs",
+        "start": 0.65,
+        "end": 0.91
+      },
+      {
+        "text": "significa",
+        "start": 0.91,
+        "end": 1.67
+      },
+      {
+        "text": "é",
+        "start": 1.67,
+        "end": 2.23
+      },
+      {
+        "text": "deles,",
+        "start": 2.23,
+        "end": 2.51
+      },
+      {
+        "text": "theirs",
+        "start": 3.27,
+        "end": 3.59
+      },
+      {
+        "text": "substitui",
+        "start": 3.59,
+        "end": 4.37
+      },
+      {
+        "text": "their",
+        "start": 4.37,
+        "end": 4.73
+      },
+      {
+        "text": "mais",
+        "start": 4.73,
+        "end": 5.13
+      },
+      {
+        "text": "a",
+        "start": 5.13,
+        "end": 5.27
+      },
+      {
+        "text": "coisa,",
+        "start": 5.27,
+        "end": 5.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00550",
+    "text": "Este livro é meu",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Este livro é meu\",\"pt-PT\"]]",
+      "[[\"Este livro é meu\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 212.2,
+    "end": 214.07,
+    "words": [
+      {
+        "text": "este",
+        "start": 0.0,
+        "end": 0.98
+      },
+      {
+        "text": "livro",
+        "start": 0.98,
+        "end": 1.32
+      },
+      {
+        "text": "é",
+        "start": 1.32,
+        "end": 1.54
+      },
+      {
+        "text": "meu,",
+        "start": 1.54,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00552",
+    "text": "Este telefone é teu?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Este telefone é teu?\",\"pt-PT\"]]",
+      "[[\"Este telefone é teu?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 214.07,
+    "end": 216.12,
+    "words": [
+      {
+        "text": "este",
+        "start": 0.09,
+        "end": 0.97
+      },
+      {
+        "text": "telefone",
+        "start": 0.97,
+        "end": 1.49
+      },
+      {
+        "text": "é",
+        "start": 1.49,
+        "end": 1.65
+      },
+      {
+        "text": "teu,",
+        "start": 1.65,
+        "end": 1.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00553",
+    "text": "É meu",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É meu\",\"pt-PT\"]]",
+      "[[\"É meu\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 216.12,
+    "end": 217.28,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.18,
+        "end": 0.74
+      },
+      {
+        "text": "meu,",
+        "start": 0.74,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00554",
+    "text": "É teu",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É teu\",\"pt-PT\"]]",
+      "[[\"É teu\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 217.28,
+    "end": 218.57,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "teu,",
+        "start": 0.72,
+        "end": 0.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00555",
+    "text": "É dele",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É dele\",\"pt-PT\"]]",
+      "[[\"É dele\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 218.57,
+    "end": 219.75,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.35,
+        "end": 0.59
+      },
+      {
+        "text": "dele,",
+        "start": 0.59,
+        "end": 0.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00556",
+    "text": "É dela",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É dela\",\"pt-PT\"]]",
+      "[[\"É dela\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 219.75,
+    "end": 220.89,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.35,
+        "end": 0.61
+      },
+      {
+        "text": "dela,",
+        "start": 0.61,
+        "end": 0.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00557",
+    "text": "É nosso",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É nosso\",\"pt-PT\"]]",
+      "[[\"É nosso\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 220.89,
+    "end": 222.23,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.27,
+        "end": 0.63
+      },
+      {
+        "text": "nosso,",
+        "start": 0.63,
+        "end": 0.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00558",
+    "text": "É deles",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É deles\",\"pt-PT\"]]",
+      "[[\"É deles\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.9"
+    ],
+    "batch": "06",
+    "start": 222.23,
+    "end": 223.46,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.37,
+        "end": 0.55
+      },
+      {
+        "text": "deles.",
+        "start": 0.55,
+        "end": 0.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00559",
+    "text": "Tema 10. Myself, yourself e os outros. Usam-se quando a ação volta para a própria pessoa, ou para dizer que alguém fez algo sozinho.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 10. Myself, yourself e os outros. Usam-se quando a ação volta para a própria pessoa, ou para dizer que alguém fez algo sozinho.\",\"pt-PT\"]]",
+      "[[\"Tema 10. Myself, yourself e os outros. Usam-se quando a ação volta para a própria pessoa, ou para dizer que alguém fez algo sozinho.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 223.46,
+    "end": 233.4,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.38,
+        "end": 0.7
+      },
+      {
+        "text": "10.",
+        "start": 0.7,
+        "end": 1.0
+      },
+      {
+        "text": "Myself,",
+        "start": 1.66,
+        "end": 2.2
+      },
+      {
+        "text": "Yourself",
+        "start": 2.7,
+        "end": 3.2
+      },
+      {
+        "text": "e",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "os",
+        "start": 3.6,
+        "end": 3.72
+      },
+      {
+        "text": "outros.",
+        "start": 3.72,
+        "end": 3.96
+      },
+      {
+        "text": "Usam",
+        "start": 4.72,
+        "end": 5.1
+      },
+      {
+        "text": "-se",
+        "start": 5.1,
+        "end": 5.2
+      },
+      {
+        "text": "quando",
+        "start": 5.2,
+        "end": 5.4
+      },
+      {
+        "text": "a",
+        "start": 5.4,
+        "end": 5.56
+      },
+      {
+        "text": "ação",
+        "start": 5.56,
+        "end": 5.8
+      },
+      {
+        "text": "volta",
+        "start": 5.8,
+        "end": 6.14
+      },
+      {
+        "text": "para",
+        "start": 6.14,
+        "end": 6.42
+      },
+      {
+        "text": "a",
+        "start": 6.42,
+        "end": 6.56
+      },
+      {
+        "text": "própria",
+        "start": 6.56,
+        "end": 6.76
+      },
+      {
+        "text": "pessoa",
+        "start": 6.76,
+        "end": 7.26
+      },
+      {
+        "text": "ou",
+        "start": 7.26,
+        "end": 7.6
+      },
+      {
+        "text": "para",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "dizer",
+        "start": 7.76,
+        "end": 8.06
+      },
+      {
+        "text": "que",
+        "start": 8.06,
+        "end": 8.26
+      },
+      {
+        "text": "alguém",
+        "start": 8.26,
+        "end": 8.5
+      },
+      {
+        "text": "fez",
+        "start": 8.5,
+        "end": 8.74
+      },
+      {
+        "text": "algo",
+        "start": 8.74,
+        "end": 9.02
+      },
+      {
+        "text": "sozinho.",
+        "start": 9.02,
+        "end": 9.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00561",
+    "text": "Myself significa Eu mesmo. Para I.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Myself significa Eu mesmo. Para I.\",\"pt-PT\"]]",
+      "[[\"Myself significa Eu mesmo. Para I.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 233.4,
+    "end": 237.24,
+    "words": [
+      {
+        "text": "Myself",
+        "start": 0.42,
+        "end": 1.02
+      },
+      {
+        "text": "significa",
+        "start": 1.02,
+        "end": 1.6
+      },
+      {
+        "text": "eu",
+        "start": 1.6,
+        "end": 2.06
+      },
+      {
+        "text": "mesmo,",
+        "start": 2.06,
+        "end": 2.32
+      },
+      {
+        "text": "para",
+        "start": 2.7,
+        "end": 2.94
+      },
+      {
+        "text": "I.",
+        "start": 2.94,
+        "end": 3.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00563",
+    "text": "Eu mesmo cozinhei.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu mesmo cozinhei.\",\"pt-PT\"]]",
+      "[[\"Eu mesmo cozinhei.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 237.24,
+    "end": 238.58,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "mesmo",
+        "start": 0.58,
+        "end": 0.82
+      },
+      {
+        "text": "cozinhei.",
+        "start": 0.82,
+        "end": 1.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00565",
+    "text": "Yourself significa Tu mesmo. Para you, uma pessoa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Yourself significa Tu mesmo. Para you, uma pessoa.\",\"pt-PT\"]]",
+      "[[\"Yourself significa Tu mesmo. Para you, uma pessoa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 238.58,
+    "end": 243.71,
+    "words": [
+      {
+        "text": "yourself",
+        "start": 0.0,
+        "end": 1.12
+      },
+      {
+        "text": "significa",
+        "start": 1.12,
+        "end": 2.02
+      },
+      {
+        "text": "tu",
+        "start": 2.02,
+        "end": 2.5
+      },
+      {
+        "text": "mesmo,",
+        "start": 2.5,
+        "end": 2.78
+      },
+      {
+        "text": "para",
+        "start": 3.06,
+        "end": 3.38
+      },
+      {
+        "text": "you,",
+        "start": 3.38,
+        "end": 3.78
+      },
+      {
+        "text": "uma",
+        "start": 4.06,
+        "end": 4.34
+      },
+      {
+        "text": "pessoa.",
+        "start": 4.34,
+        "end": 4.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00567",
+    "text": "Serve-te.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Serve-te.\",\"pt-PT\"]]",
+      "[[\"Serve-te.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 243.71,
+    "end": 245.02,
+    "words": [
+      {
+        "text": "Servite.",
+        "start": 0.43,
+        "end": 0.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00569",
+    "text": "Himself significa Ele mesmo. Para he. Nunca hisself.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Himself significa Ele mesmo. Para he. Nunca hisself.\",\"pt-PT\"]]",
+      "[[\"Himself significa Ele mesmo. Para he. Nunca hisself.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 245.02,
+    "end": 250.56,
+    "words": [
+      {
+        "text": "himself",
+        "start": 0.42,
+        "end": 0.68
+      },
+      {
+        "text": "significa",
+        "start": 0.68,
+        "end": 1.76
+      },
+      {
+        "text": "ele",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "mesmo,",
+        "start": 2.16,
+        "end": 2.46
+      },
+      {
+        "text": "para",
+        "start": 2.94,
+        "end": 3.04
+      },
+      {
+        "text": "he,",
+        "start": 3.04,
+        "end": 3.46
+      },
+      {
+        "text": "nunca",
+        "start": 3.9,
+        "end": 4.32
+      },
+      {
+        "text": "his",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "self.",
+        "start": 4.72,
+        "end": 5.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00571",
+    "text": "Ele magoou-se.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele magoou-se.\",\"pt-PT\"]]",
+      "[[\"Ele magoou-se.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 250.56,
+    "end": 251.58,
+    "words": [
+      {
+        "text": "ele",
+        "start": 0.38,
+        "end": 0.56
+      },
+      {
+        "text": "magoou",
+        "start": 0.56,
+        "end": 1.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00573",
+    "text": "Herself significa Ela mesma. Para she.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Herself significa Ela mesma. Para she.\",\"pt-PT\"]]",
+      "[[\"Herself significa Ela mesma. Para she.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 252.13,
+    "end": 255.88,
+    "words": [
+      {
+        "text": "herself",
+        "start": 0.39,
+        "end": 0.69
+      },
+      {
+        "text": "significa",
+        "start": 0.69,
+        "end": 1.71
+      },
+      {
+        "text": "ela",
+        "start": 1.71,
+        "end": 2.17
+      },
+      {
+        "text": "mesma,",
+        "start": 2.17,
+        "end": 2.53
+      },
+      {
+        "text": "para",
+        "start": 2.83,
+        "end": 3.09
+      },
+      {
+        "text": "she,",
+        "start": 3.09,
+        "end": 3.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00575",
+    "text": "Ela mesma o fez.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela mesma o fez.\",\"pt-PT\"]]",
+      "[[\"Ela mesma o fez.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 255.88,
+    "end": 257.78,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.22,
+        "end": 0.78
+      },
+      {
+        "text": "mesma",
+        "start": 0.78,
+        "end": 1.06
+      },
+      {
+        "text": "o",
+        "start": 1.06,
+        "end": 1.3
+      },
+      {
+        "text": "fez.",
+        "start": 1.3,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00577",
+    "text": "Itself significa Ele próprio. Para coisas e animais.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Itself significa Ele próprio. Para coisas e animais.\",\"pt-PT\"]]",
+      "[[\"Itself significa Ele próprio. Para coisas e animais.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 257.78,
+    "end": 262.04,
+    "words": [
+      {
+        "text": "itself",
+        "start": 0.44,
+        "end": 0.8
+      },
+      {
+        "text": "significa",
+        "start": 0.8,
+        "end": 1.7
+      },
+      {
+        "text": "ele",
+        "start": 1.7,
+        "end": 2.1
+      },
+      {
+        "text": "próprio,",
+        "start": 2.1,
+        "end": 2.48
+      },
+      {
+        "text": "para",
+        "start": 2.86,
+        "end": 2.94
+      },
+      {
+        "text": "coisas",
+        "start": 2.94,
+        "end": 3.3
+      },
+      {
+        "text": "e",
+        "start": 3.3,
+        "end": 3.5
+      },
+      {
+        "text": "animais.",
+        "start": 3.5,
+        "end": 3.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00579",
+    "text": "A porta abre-se sozinha.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A porta abre-se sozinha.\",\"pt-PT\"]]",
+      "[[\"A porta abre-se sozinha.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 262.04,
+    "end": 263.7,
+    "words": [
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.5
+      },
+      {
+        "text": "porta",
+        "start": 0.5,
+        "end": 0.76
+      },
+      {
+        "text": "abre",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "text": "-se",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "sozinha.",
+        "start": 1.2,
+        "end": 1.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00581",
+    "text": "Eu mesmo fiz o jantar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu mesmo fiz o jantar\",\"pt-PT\"]]",
+      "[[\"Eu mesmo fiz o jantar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 263.7,
+    "end": 265.95,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.92
+      },
+      {
+        "text": "mesmo",
+        "start": 0.92,
+        "end": 1.2
+      },
+      {
+        "text": "fiz",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "text": "o",
+        "start": 1.46,
+        "end": 1.56
+      },
+      {
+        "text": "jantar.",
+        "start": 1.56,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00583",
+    "text": "Ela magoou-se",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela magoou-se\",\"pt-PT\"]]",
+      "[[\"Ela magoou-se\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 265.95,
+    "end": 267.0,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.29,
+        "end": 0.63
+      },
+      {
+        "text": "magoou",
+        "start": 0.63,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00584",
+    "text": "Eu mesmo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu mesmo\",\"pt-PT\"]]",
+      "[[\"Eu mesmo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 267.54,
+    "end": 268.65,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.36,
+        "end": 0.5
+      },
+      {
+        "text": "mesmo.",
+        "start": 0.5,
+        "end": 0.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00585",
+    "text": "Tu mesmo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tu mesmo\",\"pt-PT\"]]",
+      "[[\"Tu mesmo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 268.65,
+    "end": 269.88,
+    "words": [
+      {
+        "text": "Tu",
+        "start": 0.35,
+        "end": 0.55
+      },
+      {
+        "text": "mesmo.",
+        "start": 0.55,
+        "end": 0.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00586",
+    "text": "Ele mesmo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele mesmo\",\"pt-PT\"]]",
+      "[[\"Ele mesmo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 269.88,
+    "end": 271.15,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.44,
+        "end": 0.6
+      },
+      {
+        "text": "mesmo.",
+        "start": 0.6,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00587",
+    "text": "Ela mesma",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela mesma\",\"pt-PT\"]]",
+      "[[\"Ela mesma\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 271.15,
+    "end": 272.39,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.35,
+        "end": 0.57
+      },
+      {
+        "text": "mesma.",
+        "start": 0.57,
+        "end": 0.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00588",
+    "text": "Ele próprio",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele próprio\",\"pt-PT\"]]",
+      "[[\"Ele próprio\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.10"
+    ],
+    "batch": "06",
+    "start": 272.39,
+    "end": 273.71,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.35,
+        "end": 0.59
+      },
+      {
+        "text": "próprio.",
+        "start": 0.59,
+        "end": 0.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00589",
+    "text": "Tema 11. Ourselves, yourselves, themselves. No plural, self passa a selves.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 11. Ourselves, yourselves, themselves. No plural, self passa a selves.\",\"pt-PT\"]]",
+      "[[\"Tema 11. Ourselves, yourselves, themselves. No plural, self passa a selves.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "06",
+    "start": 273.71,
+    "end": 281.33,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.43,
+        "end": 0.65
+      },
+      {
+        "text": "11.",
+        "start": 0.65,
+        "end": 0.93
+      },
+      {
+        "text": "Ourselves,",
+        "start": 1.55,
+        "end": 2.17
+      },
+      {
+        "text": "yourselves,",
+        "start": 2.61,
+        "end": 3.01
+      },
+      {
+        "text": "themselves.",
+        "start": 3.65,
+        "end": 3.83
+      },
+      {
+        "text": "No",
+        "start": 4.91,
+        "end": 5.09
+      },
+      {
+        "text": "plural,",
+        "start": 5.09,
+        "end": 5.41
+      },
+      {
+        "text": "self",
+        "start": 5.81,
+        "end": 6.11
+      },
+      {
+        "text": "passa",
+        "start": 6.11,
+        "end": 6.55
+      },
+      {
+        "text": "a",
+        "start": 6.55,
+        "end": 6.77
+      },
+      {
+        "text": "self.",
+        "start": 6.77,
+        "end": 7.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00591",
+    "text": "Ourselves significa Nós mesmos. Para we.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ourselves significa Nós mesmos. Para we.\",\"pt-PT\"]]",
+      "[[\"Ourselves significa Nós mesmos. Para we.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "06",
+    "start": 281.33,
+    "end": 285.69,
+    "words": [
+      {
+        "text": "Ourselves",
+        "start": 0.39,
+        "end": 1.13
+      },
+      {
+        "text": "significa",
+        "start": 1.13,
+        "end": 1.75
+      },
+      {
+        "text": "significa",
+        "start": 1.75,
+        "end": 1.89
+      },
+      {
+        "text": "nós",
+        "start": 1.89,
+        "end": 2.29
+      },
+      {
+        "text": "mesmos,",
+        "start": 2.29,
+        "end": 3.05
+      },
+      {
+        "text": "para",
+        "start": 3.05,
+        "end": 3.51
+      },
+      {
+        "text": "we.",
+        "start": 3.51,
+        "end": 3.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00593",
+    "text": "Nós mesmos o fizemos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós mesmos o fizemos.\",\"pt-PT\"]]",
+      "[[\"Nós mesmos o fizemos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "06",
+    "start": 285.69,
+    "end": 288.41,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.37,
+        "end": 1.03
+      },
+      {
+        "text": "mesmos",
+        "start": 1.03,
+        "end": 1.63
+      },
+      {
+        "text": "o",
+        "start": 1.63,
+        "end": 1.75
+      },
+      {
+        "text": "fizemos.",
+        "start": 1.75,
+        "end": 2.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00595",
+    "text": "Yourselves significa Vocês mesmos. Para you, várias pessoas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Yourselves significa Vocês mesmos. Para you, várias pessoas.\",\"pt-PT\"]]",
+      "[[\"Yourselves significa Vocês mesmos. Para you, várias pessoas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "06",
+    "start": 288.41,
+    "end": 294.93,
+    "words": [
+      {
+        "text": "Yourselves",
+        "start": 0.53,
+        "end": 1.29
+      },
+      {
+        "text": "significa",
+        "start": 1.29,
+        "end": 2.05
+      },
+      {
+        "text": "vocês",
+        "start": 2.05,
+        "end": 2.91
+      },
+      {
+        "text": "mesmos,",
+        "start": 2.91,
+        "end": 3.79
+      },
+      {
+        "text": "para",
+        "start": 3.89,
+        "end": 4.27
+      },
+      {
+        "text": "you,",
+        "start": 4.27,
+        "end": 4.83
+      },
+      {
+        "text": "várias",
+        "start": 5.17,
+        "end": 5.59
+      },
+      {
+        "text": "pessoas.",
+        "start": 5.59,
+        "end": 6.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00597",
+    "text": "Sirvam-se.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sirvam-se.\",\"pt-PT\"]]",
+      "[[\"Sirvam-se.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "06",
+    "start": 294.93,
+    "end": 295.82,
+    "words": [
+      {
+        "text": "Sirvam",
+        "start": 0.47,
+        "end": 0.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00599",
+    "text": "Themselves significa Eles mesmos. Para they. Nunca theirselves.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Themselves significa Eles mesmos. Para they. Nunca theirselves.\",\"pt-PT\"]]",
+      "[[\"Themselves significa Eles mesmos. Para they. Nunca theirselves.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.11"
+    ],
+    "batch": "06",
+    "start": 296.6,
+    "end": 304.04,
+    "words": [
+      {
+        "text": "Themselves",
+        "start": 0.6,
+        "end": 1.32
+      },
+      {
+        "text": "significa",
+        "start": 1.32,
+        "end": 2.14
+      },
+      {
+        "text": "eles",
+        "start": 2.14,
+        "end": 3.1
+      },
+      {
+        "text": "mesmos,",
+        "start": 3.1,
+        "end": 3.74
+      },
+      {
+        "text": "para",
+        "start": 3.96,
+        "end": 4.22
+      },
+      {
+        "text": "they,",
+        "start": 4.22,
+        "end": 4.74
+      },
+      {
+        "text": "nunca",
+        "start": 5.34,
+        "end": 5.92
+      },
+      {
+        "text": "their",
+        "start": 5.92,
+        "end": 6.58
+      },
+      {
+        "text": "selves.",
+        "start": 6.58,
+        "end": 7.02
+      }
+    ],
+    "ratio": 1.0
+  }
+]

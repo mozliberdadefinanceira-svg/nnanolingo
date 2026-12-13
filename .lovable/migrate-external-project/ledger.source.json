@@ -1,0 +1,100 @@
+[
+ {
+  "capability": "code",
+  "source": "code archive nanolingo-q123 (Lovable TanStack Start)",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "source copied verbatim; build OK; home and sign-in screens render"
+ },
+ {
+  "capability": "schema",
+  "source": "drizzle/migrations 0000-0009",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "10 migrations applied byte-identical to source"
+ },
+ {
+  "capability": "records",
+  "source": "none in archive",
+  "outcome": "migrate",
+  "status": "pending",
+  "next_action": "request table exports from the original project's Lovable Cloud"
+ },
+ {
+  "capability": "auth identities",
+  "source": "Cloud email/password (phone-derived addresses), auto-confirm",
+  "outcome": "migrate",
+  "status": "pending",
+  "next_action": "email/password + auto-confirm configured and sign-up verified; existing users need an export"
+ },
+ {
+  "capability": "authorization",
+  "source": "user_roles + has_role + security-definer RPCs",
+  "outcome": "migrate",
+  "status": "pending",
+  "next_action": "schema applied; owner account must sign up, then be granted admin (migration 0002 ran before the account existed)"
+ },
+ {
+  "capability": "uploaded file bytes",
+  "source": "422 CDN assets (306 MB) owned by original project",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "422 assets re-uploaded to this project, sizes matched, pointers and voice-pack URLs rewritten; payment-proofs/payment-images buckets created empty"
+ },
+ {
+  "capability": "external providers",
+  "source": "Lovable AI Gateway (responses + live voice)",
+  "outcome": "preserve",
+  "status": "pending",
+  "next_action": "gateway enabled; receipt AI and live voice not exercised"
+ },
+ {
+  "capability": "public endpoints",
+  "source": "/api/live websocket relay in src/server.ts",
+  "outcome": "preserve",
+  "status": "pending",
+  "next_action": "/api/live returns 503 over plain HTTP in dev by design; websocket call not exercised"
+ },
+ {
+  "capability": "callbacks",
+  "source": "none detected",
+  "outcome": "n/a",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "webhooks",
+  "source": "none detected",
+  "outcome": "n/a",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "schedules",
+  "source": "none detected (plan expiry computed in my_plan())",
+  "outcome": "n/a",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "secrets",
+  "source": "LOVABLE_API_KEY only (managed)",
+  "outcome": "preserve",
+  "status": "verified",
+  "next_action": "no user-owned secrets required"
+ },
+ {
+  "capability": "cutover",
+  "source": "original project stays live",
+  "outcome": "pending",
+  "status": "pending",
+  "next_action": "user decides when to publish"
+ },
+ {
+  "capability": "verification",
+  "source": "build, tests, sign-up flow",
+  "outcome": "pending",
+  "status": "verified",
+  "next_action": "build OK; 618 tests pass; sign-up, plan and launch-offer calls verified"
+ }
+]

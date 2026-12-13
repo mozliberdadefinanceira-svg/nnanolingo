@@ -1,0 +1,4501 @@
+[
+  {
+    "id": "sulafat-c8-c16-02047",
+    "text": "The payment can be made by phone",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The payment can be made by phone\",\"en-US\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "37",
+    "start": 0,
+    "end": 2.14,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "text": "payment",
+        "start": 0.3,
+        "end": 0.52
+      },
+      {
+        "text": "can",
+        "start": 0.52,
+        "end": 0.78
+      },
+      {
+        "text": "be",
+        "start": 0.78,
+        "end": 0.94
+      },
+      {
+        "text": "made",
+        "start": 0.94,
+        "end": 1.14
+      },
+      {
+        "text": "by",
+        "start": 1.14,
+        "end": 1.32
+      },
+      {
+        "text": "phone.",
+        "start": 1.32,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02049",
+    "text": "The order is being prepared",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The order is being prepared\",\"en-US\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "37",
+    "start": 2.14,
+    "end": 4.79,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.52,
+        "end": 0.96
+      },
+      {
+        "text": "order",
+        "start": 0.96,
+        "end": 1.24
+      },
+      {
+        "text": "is",
+        "start": 1.24,
+        "end": 1.52
+      },
+      {
+        "text": "being",
+        "start": 1.52,
+        "end": 1.7
+      },
+      {
+        "text": "prepared.",
+        "start": 1.7,
+        "end": 2.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02051",
+    "text": "It depends on the distance",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It depends on the distance\",\"en-US\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "37",
+    "start": 4.79,
+    "end": 7.03,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.55,
+        "end": 0.87
+      },
+      {
+        "text": "depends",
+        "start": 0.87,
+        "end": 1.09
+      },
+      {
+        "text": "on",
+        "start": 1.09,
+        "end": 1.33
+      },
+      {
+        "text": "the",
+        "start": 1.33,
+        "end": 1.43
+      },
+      {
+        "text": "distance.",
+        "start": 1.43,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02053",
+    "text": "The order has been delivered",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The order has been delivered\",\"en-US\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "37",
+    "start": 7.03,
+    "end": 9.46,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.51,
+        "end": 0.87
+      },
+      {
+        "text": "order",
+        "start": 0.87,
+        "end": 1.15
+      },
+      {
+        "text": "has",
+        "start": 1.15,
+        "end": 1.41
+      },
+      {
+        "text": "been",
+        "start": 1.41,
+        "end": 1.61
+      },
+      {
+        "text": "delivered.",
+        "start": 1.61,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02055",
+    "text": "Let me explain how the payment is made",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Let me explain how the payment is made\",\"en-US\"]]"
+    ],
+    "topics": [
+      "13.13"
+    ],
+    "batch": "37",
+    "start": 9.46,
+    "end": 12.28,
+    "words": [
+      {
+        "text": "Let",
+        "start": 0.54,
+        "end": 0.84
+      },
+      {
+        "text": "me",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "text": "explain",
+        "start": 0.96,
+        "end": 1.26
+      },
+      {
+        "text": "how",
+        "start": 1.26,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.62
+      },
+      {
+        "text": "payment",
+        "start": 1.62,
+        "end": 1.82
+      },
+      {
+        "text": "is",
+        "start": 1.82,
+        "end": 2.04
+      },
+      {
+        "text": "made.",
+        "start": 2.04,
+        "end": 2.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02064",
+    "text": "If I had money, I would travel",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I had money, I would travel\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 12.28,
+    "end": 14.83,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.56,
+        "end": 0.7
+      },
+      {
+        "text": "I",
+        "start": 0.7,
+        "end": 0.84
+      },
+      {
+        "text": "had",
+        "start": 0.84,
+        "end": 1.08
+      },
+      {
+        "text": "money,",
+        "start": 1.08,
+        "end": 1.32
+      },
+      {
+        "text": "I",
+        "start": 1.54,
+        "end": 1.64
+      },
+      {
+        "text": "would",
+        "start": 1.64,
+        "end": 1.74
+      },
+      {
+        "text": "travel.",
+        "start": 1.74,
+        "end": 2.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02066",
+    "text": "If I were you, I would rest",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I were you, I would rest\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 14.83,
+    "end": 17.13,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.53,
+        "end": 0.73
+      },
+      {
+        "text": "I",
+        "start": 0.73,
+        "end": 0.85
+      },
+      {
+        "text": "were",
+        "start": 0.85,
+        "end": 0.97
+      },
+      {
+        "text": "you,",
+        "start": 0.97,
+        "end": 1.19
+      },
+      {
+        "text": "I",
+        "start": 1.47,
+        "end": 1.55
+      },
+      {
+        "text": "would",
+        "start": 1.55,
+        "end": 1.67
+      },
+      {
+        "text": "rest.",
+        "start": 1.67,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02068",
+    "text": "If I had time, I could help",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I had time, I could help\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 17.13,
+    "end": 19.51,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.39,
+        "end": 0.79
+      },
+      {
+        "text": "I",
+        "start": 0.79,
+        "end": 0.91
+      },
+      {
+        "text": "had",
+        "start": 0.91,
+        "end": 1.05
+      },
+      {
+        "text": "time,",
+        "start": 1.05,
+        "end": 1.35
+      },
+      {
+        "text": "I",
+        "start": 1.51,
+        "end": 1.59
+      },
+      {
+        "text": "could",
+        "start": 1.59,
+        "end": 1.71
+      },
+      {
+        "text": "help.",
+        "start": 1.71,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02070",
+    "text": "If it rained, we might stay home",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If it rained, we might stay home\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 19.51,
+    "end": 22.11,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.47,
+        "end": 0.69
+      },
+      {
+        "text": "it",
+        "start": 0.69,
+        "end": 0.83
+      },
+      {
+        "text": "rained,",
+        "start": 0.83,
+        "end": 1.09
+      },
+      {
+        "text": "we",
+        "start": 1.39,
+        "end": 1.57
+      },
+      {
+        "text": "might",
+        "start": 1.57,
+        "end": 1.75
+      },
+      {
+        "text": "stay",
+        "start": 1.75,
+        "end": 1.95
+      },
+      {
+        "text": "home.",
+        "start": 1.95,
+        "end": 2.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02072",
+    "text": "If I win, I will call you",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I win, I will call you\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 22.11,
+    "end": 24.37,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.43,
+        "end": 0.75
+      },
+      {
+        "text": "I",
+        "start": 0.75,
+        "end": 0.87
+      },
+      {
+        "text": "win,",
+        "start": 0.87,
+        "end": 1.09
+      },
+      {
+        "text": "I",
+        "start": 1.31,
+        "end": 1.39
+      },
+      {
+        "text": "will",
+        "start": 1.39,
+        "end": 1.49
+      },
+      {
+        "text": "call",
+        "start": 1.49,
+        "end": 1.67
+      },
+      {
+        "text": "you.",
+        "start": 1.67,
+        "end": 1.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02074",
+    "text": "If I won, I would buy a house",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I won, I would buy a house\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 24.37,
+    "end": 26.92,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.43,
+        "end": 0.77
+      },
+      {
+        "text": "I",
+        "start": 0.77,
+        "end": 0.87
+      },
+      {
+        "text": "won,",
+        "start": 0.87,
+        "end": 1.17
+      },
+      {
+        "text": "I",
+        "start": 1.37,
+        "end": 1.51
+      },
+      {
+        "text": "would",
+        "start": 1.51,
+        "end": 1.63
+      },
+      {
+        "text": "buy",
+        "start": 1.63,
+        "end": 1.79
+      },
+      {
+        "text": "a",
+        "start": 1.79,
+        "end": 1.89
+      },
+      {
+        "text": "house.",
+        "start": 1.89,
+        "end": 2.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02076",
+    "text": "If I had a car, I would drive to work",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I had a car, I would drive to work\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 26.92,
+    "end": 29.64,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.44,
+        "end": 0.74
+      },
+      {
+        "text": "I",
+        "start": 0.74,
+        "end": 0.86
+      },
+      {
+        "text": "had",
+        "start": 0.86,
+        "end": 1.02
+      },
+      {
+        "text": "a",
+        "start": 1.02,
+        "end": 1.1
+      },
+      {
+        "text": "car,",
+        "start": 1.1,
+        "end": 1.34
+      },
+      {
+        "text": "I",
+        "start": 1.6,
+        "end": 1.72
+      },
+      {
+        "text": "would",
+        "start": 1.72,
+        "end": 1.82
+      },
+      {
+        "text": "drive",
+        "start": 1.82,
+        "end": 1.98
+      },
+      {
+        "text": "to",
+        "start": 1.98,
+        "end": 2.16
+      },
+      {
+        "text": "work.",
+        "start": 2.16,
+        "end": 2.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02078",
+    "text": "If I were you, I would study more",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I were you, I would study more\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.1"
+    ],
+    "batch": "37",
+    "start": 29.64,
+    "end": 32.29,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.4,
+        "end": 0.76
+      },
+      {
+        "text": "I",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "text": "were",
+        "start": 0.9,
+        "end": 1.02
+      },
+      {
+        "text": "you,",
+        "start": 1.02,
+        "end": 1.26
+      },
+      {
+        "text": "I",
+        "start": 1.5,
+        "end": 1.58
+      },
+      {
+        "text": "would",
+        "start": 1.58,
+        "end": 1.7
+      },
+      {
+        "text": "study",
+        "start": 1.7,
+        "end": 1.94
+      },
+      {
+        "text": "more.",
+        "start": 1.94,
+        "end": 2.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02087",
+    "text": "I wish I had a car",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I wish I had a car\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "37",
+    "start": 32.29,
+    "end": 34.19,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.65
+      },
+      {
+        "text": "wish",
+        "start": 0.65,
+        "end": 0.87
+      },
+      {
+        "text": "I",
+        "start": 0.87,
+        "end": 1.01
+      },
+      {
+        "text": "had",
+        "start": 1.01,
+        "end": 1.13
+      },
+      {
+        "text": "a",
+        "start": 1.13,
+        "end": 1.21
+      },
+      {
+        "text": "car.",
+        "start": 1.21,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02089",
+    "text": "If only I knew the answer",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If only I knew the answer\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "37",
+    "start": 34.19,
+    "end": 36.39,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.49,
+        "end": 0.73
+      },
+      {
+        "text": "only",
+        "start": 0.73,
+        "end": 0.95
+      },
+      {
+        "text": "I",
+        "start": 0.95,
+        "end": 1.13
+      },
+      {
+        "text": "knew",
+        "start": 1.13,
+        "end": 1.29
+      },
+      {
+        "text": "the",
+        "start": 1.29,
+        "end": 1.43
+      },
+      {
+        "text": "answer.",
+        "start": 1.43,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02091",
+    "text": "I'd rather stay home",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'd rather stay home\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "37",
+    "start": 36.39,
+    "end": 38.41,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.49,
+        "end": 0.85
+      },
+      {
+        "text": "rather",
+        "start": 0.85,
+        "end": 0.99
+      },
+      {
+        "text": "stay",
+        "start": 0.99,
+        "end": 1.27
+      },
+      {
+        "text": "home.",
+        "start": 1.27,
+        "end": 1.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02093",
+    "text": "It's time we left",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It's time we left\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "37",
+    "start": 38.41,
+    "end": 40.08,
+    "words": [
+      {
+        "text": "It's",
+        "start": 0.47,
+        "end": 0.71
+      },
+      {
+        "text": "time",
+        "start": 0.71,
+        "end": 0.85
+      },
+      {
+        "text": "we",
+        "start": 0.85,
+        "end": 1.01
+      },
+      {
+        "text": "left.",
+        "start": 1.01,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02095",
+    "text": "I wish I spoke English well",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I wish I spoke English well\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "37",
+    "start": 40.08,
+    "end": 42.27,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "wish",
+        "start": 0.7,
+        "end": 0.88
+      },
+      {
+        "text": "I",
+        "start": 0.88,
+        "end": 1.0
+      },
+      {
+        "text": "spoke",
+        "start": 1.0,
+        "end": 1.18
+      },
+      {
+        "text": "English",
+        "start": 1.18,
+        "end": 1.46
+      },
+      {
+        "text": "well.",
+        "start": 1.46,
+        "end": 1.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02097",
+    "text": "I'd rather go by bus",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'd rather go by bus\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.2"
+    ],
+    "batch": "37",
+    "start": 42.27,
+    "end": 44.24,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.45,
+        "end": 0.77
+      },
+      {
+        "text": "rather",
+        "start": 0.77,
+        "end": 0.97
+      },
+      {
+        "text": "go",
+        "start": 0.97,
+        "end": 1.11
+      },
+      {
+        "text": "by",
+        "start": 1.11,
+        "end": 1.29
+      },
+      {
+        "text": "bus.",
+        "start": 1.29,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02104",
+    "text": "She said that she was tired",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She said that she was tired\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "37",
+    "start": 44.24,
+    "end": 46.36,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "said",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "text": "that",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "she",
+        "start": 1.12,
+        "end": 1.24
+      },
+      {
+        "text": "was",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "text": "tired.",
+        "start": 1.36,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02106",
+    "text": "He said that he would call",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He said that he would call\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "37",
+    "start": 46.36,
+    "end": 48.41,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.5,
+        "end": 0.78
+      },
+      {
+        "text": "said",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "text": "that",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "he",
+        "start": 1.12,
+        "end": 1.22
+      },
+      {
+        "text": "would",
+        "start": 1.22,
+        "end": 1.36
+      },
+      {
+        "text": "call.",
+        "start": 1.36,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02108",
+    "text": "She said that she could come",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She said that she could come\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "37",
+    "start": 48.41,
+    "end": 50.42,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.45,
+        "end": 0.73
+      },
+      {
+        "text": "said",
+        "start": 0.73,
+        "end": 0.91
+      },
+      {
+        "text": "that",
+        "start": 0.91,
+        "end": 1.05
+      },
+      {
+        "text": "she",
+        "start": 1.05,
+        "end": 1.19
+      },
+      {
+        "text": "could",
+        "start": 1.19,
+        "end": 1.33
+      },
+      {
+        "text": "come.",
+        "start": 1.33,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02110",
+    "text": "She told me that she was busy",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She told me that she was busy\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "37",
+    "start": 50.42,
+    "end": 52.55,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.44,
+        "end": 0.7
+      },
+      {
+        "text": "told",
+        "start": 0.7,
+        "end": 0.88
+      },
+      {
+        "text": "me",
+        "start": 0.88,
+        "end": 1.02
+      },
+      {
+        "text": "that",
+        "start": 1.02,
+        "end": 1.14
+      },
+      {
+        "text": "she",
+        "start": 1.14,
+        "end": 1.28
+      },
+      {
+        "text": "was",
+        "start": 1.28,
+        "end": 1.4
+      },
+      {
+        "text": "busy.",
+        "start": 1.4,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02112",
+    "text": "He said that he was at home",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He said that he was at home\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "37",
+    "start": 52.55,
+    "end": 54.57,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.49,
+        "end": 0.69
+      },
+      {
+        "text": "said",
+        "start": 0.69,
+        "end": 0.87
+      },
+      {
+        "text": "that",
+        "start": 0.87,
+        "end": 1.03
+      },
+      {
+        "text": "he",
+        "start": 1.03,
+        "end": 1.11
+      },
+      {
+        "text": "was",
+        "start": 1.11,
+        "end": 1.25
+      },
+      {
+        "text": "at",
+        "start": 1.25,
+        "end": 1.39
+      },
+      {
+        "text": "home.",
+        "start": 1.39,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02114",
+    "text": "She told me that she would help",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She told me that she would help\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.3"
+    ],
+    "batch": "37",
+    "start": 54.57,
+    "end": 56.59,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.45,
+        "end": 0.69
+      },
+      {
+        "text": "told",
+        "start": 0.69,
+        "end": 0.89
+      },
+      {
+        "text": "me",
+        "start": 0.89,
+        "end": 1.03
+      },
+      {
+        "text": "that",
+        "start": 1.03,
+        "end": 1.17
+      },
+      {
+        "text": "she",
+        "start": 1.17,
+        "end": 1.31
+      },
+      {
+        "text": "would",
+        "start": 1.31,
+        "end": 1.43
+      },
+      {
+        "text": "help.",
+        "start": 1.43,
+        "end": 1.61
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02121",
+    "text": "She said she was there",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She said she was there\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "37",
+    "start": 56.59,
+    "end": 58.02,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.41,
+        "end": 0.75
+      },
+      {
+        "text": "said",
+        "start": 0.75,
+        "end": 0.95
+      },
+      {
+        "text": "she",
+        "start": 0.95,
+        "end": 1.09
+      },
+      {
+        "text": "was",
+        "start": 1.09,
+        "end": 1.25
+      },
+      {
+        "text": "there.",
+        "start": 1.25,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02123",
+    "text": "He said he was busy then",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He said he was busy then\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "37",
+    "start": 58.47,
+    "end": 60.42,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.35,
+        "end": 0.69
+      },
+      {
+        "text": "said",
+        "start": 0.69,
+        "end": 0.87
+      },
+      {
+        "text": "he",
+        "start": 0.87,
+        "end": 0.97
+      },
+      {
+        "text": "was",
+        "start": 0.97,
+        "end": 1.09
+      },
+      {
+        "text": "busy",
+        "start": 1.09,
+        "end": 1.35
+      },
+      {
+        "text": "then.",
+        "start": 1.35,
+        "end": 1.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02125",
+    "text": "She said she was working that day",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She said she was working that day\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "37",
+    "start": 60.42,
+    "end": 62.79,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.4,
+        "end": 0.78
+      },
+      {
+        "text": "said",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "text": "she",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "was",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "working",
+        "start": 1.24,
+        "end": 1.5
+      },
+      {
+        "text": "that",
+        "start": 1.5,
+        "end": 1.76
+      },
+      {
+        "text": "day.",
+        "start": 1.76,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02127",
+    "text": "He said he would come the next day",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He said he would come the next day\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "37",
+    "start": 62.79,
+    "end": 64.94,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.41,
+        "end": 0.69
+      },
+      {
+        "text": "said",
+        "start": 0.69,
+        "end": 0.85
+      },
+      {
+        "text": "he",
+        "start": 0.85,
+        "end": 0.97
+      },
+      {
+        "text": "would",
+        "start": 0.97,
+        "end": 1.07
+      },
+      {
+        "text": "come",
+        "start": 1.07,
+        "end": 1.25
+      },
+      {
+        "text": "the",
+        "start": 1.25,
+        "end": 1.39
+      },
+      {
+        "text": "next",
+        "start": 1.39,
+        "end": 1.55
+      },
+      {
+        "text": "day.",
+        "start": 1.55,
+        "end": 1.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02129",
+    "text": "She said she had arrived the day before",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She said she had arrived the day before\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "37",
+    "start": 64.94,
+    "end": 67.34,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.34,
+        "end": 0.72
+      },
+      {
+        "text": "said",
+        "start": 0.72,
+        "end": 0.92
+      },
+      {
+        "text": "she",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "had",
+        "start": 1.06,
+        "end": 1.16
+      },
+      {
+        "text": "arrived",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "the",
+        "start": 1.4,
+        "end": 1.58
+      },
+      {
+        "text": "day",
+        "start": 1.58,
+        "end": 1.72
+      },
+      {
+        "text": "before.",
+        "start": 1.72,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02131",
+    "text": "He said he would call the next day",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He said he would call the next day\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "37",
+    "start": 67.34,
+    "end": 69.7,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "said",
+        "start": 0.76,
+        "end": 0.94
+      },
+      {
+        "text": "he",
+        "start": 0.94,
+        "end": 1.06
+      },
+      {
+        "text": "would",
+        "start": 1.06,
+        "end": 1.18
+      },
+      {
+        "text": "call",
+        "start": 1.18,
+        "end": 1.4
+      },
+      {
+        "text": "the",
+        "start": 1.4,
+        "end": 1.56
+      },
+      {
+        "text": "next",
+        "start": 1.56,
+        "end": 1.7
+      },
+      {
+        "text": "day.",
+        "start": 1.7,
+        "end": 1.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02133",
+    "text": "They said they were busy that day",
+    "lang": "en-US",
+    "keys": [
+      "[[\"They said they were busy that day\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.4"
+    ],
+    "batch": "37",
+    "start": 69.7,
+    "end": 71.75,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "text": "said",
+        "start": 0.6,
+        "end": 0.76
+      },
+      {
+        "text": "they",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "text": "were",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "text": "busy",
+        "start": 1.0,
+        "end": 1.22
+      },
+      {
+        "text": "that",
+        "start": 1.22,
+        "end": 1.44
+      },
+      {
+        "text": "day.",
+        "start": 1.44,
+        "end": 1.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02141",
+    "text": "She asked if I was hungry",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She asked if I was hungry\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 71.75,
+    "end": 73.82,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.39,
+        "end": 0.73
+      },
+      {
+        "text": "asked",
+        "start": 0.73,
+        "end": 0.97
+      },
+      {
+        "text": "if",
+        "start": 0.97,
+        "end": 1.09
+      },
+      {
+        "text": "I",
+        "start": 1.09,
+        "end": 1.21
+      },
+      {
+        "text": "was",
+        "start": 1.21,
+        "end": 1.31
+      },
+      {
+        "text": "hungry.",
+        "start": 1.31,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02143",
+    "text": "He asked whether I liked coffee",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He asked whether I liked coffee\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 73.82,
+    "end": 76.11,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.5,
+        "end": 0.66
+      },
+      {
+        "text": "asked",
+        "start": 0.66,
+        "end": 0.94
+      },
+      {
+        "text": "whether",
+        "start": 0.94,
+        "end": 1.14
+      },
+      {
+        "text": "I",
+        "start": 1.14,
+        "end": 1.32
+      },
+      {
+        "text": "liked",
+        "start": 1.32,
+        "end": 1.52
+      },
+      {
+        "text": "coffee.",
+        "start": 1.52,
+        "end": 1.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02145",
+    "text": "She asked where I lived",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She asked where I lived\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 76.11,
+    "end": 78.08,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.45,
+        "end": 0.75
+      },
+      {
+        "text": "asked",
+        "start": 0.75,
+        "end": 0.99
+      },
+      {
+        "text": "where",
+        "start": 0.99,
+        "end": 1.19
+      },
+      {
+        "text": "I",
+        "start": 1.19,
+        "end": 1.31
+      },
+      {
+        "text": "lived.",
+        "start": 1.31,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02147",
+    "text": "He asked why I was late",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He asked why I was late\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 78.08,
+    "end": 80.08,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "text": "asked",
+        "start": 0.72,
+        "end": 0.98
+      },
+      {
+        "text": "why",
+        "start": 0.98,
+        "end": 1.2
+      },
+      {
+        "text": "I",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "was",
+        "start": 1.28,
+        "end": 1.4
+      },
+      {
+        "text": "late.",
+        "start": 1.4,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02149",
+    "text": "She told me to wait",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She told me to wait\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 80.08,
+    "end": 81.66,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.42,
+        "end": 0.68
+      },
+      {
+        "text": "told",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "me",
+        "start": 0.86,
+        "end": 1.0
+      },
+      {
+        "text": "to",
+        "start": 1.0,
+        "end": 1.1
+      },
+      {
+        "text": "wait.",
+        "start": 1.1,
+        "end": 1.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02151",
+    "text": "He asked me not to leave",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He asked me not to leave\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 81.66,
+    "end": 83.69,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.28,
+        "end": 0.8
+      },
+      {
+        "text": "asked",
+        "start": 0.8,
+        "end": 1.0
+      },
+      {
+        "text": "me",
+        "start": 1.0,
+        "end": 1.14
+      },
+      {
+        "text": "not",
+        "start": 1.14,
+        "end": 1.28
+      },
+      {
+        "text": "to",
+        "start": 1.28,
+        "end": 1.46
+      },
+      {
+        "text": "leave.",
+        "start": 1.46,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02153",
+    "text": "She asked where I worked",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She asked where I worked\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 83.69,
+    "end": 85.54,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.41,
+        "end": 0.73
+      },
+      {
+        "text": "asked",
+        "start": 0.73,
+        "end": 0.97
+      },
+      {
+        "text": "where",
+        "start": 0.97,
+        "end": 1.13
+      },
+      {
+        "text": "I",
+        "start": 1.13,
+        "end": 1.25
+      },
+      {
+        "text": "worked.",
+        "start": 1.25,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02155",
+    "text": "He told me to wait here",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He told me to wait here\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.5"
+    ],
+    "batch": "37",
+    "start": 85.54,
+    "end": 87.5,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.34,
+        "end": 0.74
+      },
+      {
+        "text": "told",
+        "start": 0.74,
+        "end": 0.9
+      },
+      {
+        "text": "me",
+        "start": 0.9,
+        "end": 1.04
+      },
+      {
+        "text": "to",
+        "start": 1.04,
+        "end": 1.18
+      },
+      {
+        "text": "wait",
+        "start": 1.18,
+        "end": 1.3
+      },
+      {
+        "text": "here,",
+        "start": 1.3,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02164",
+    "text": "Explain",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Explain\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 87.5,
+    "end": 88.87,
+    "words": [
+      {
+        "text": "explain.",
+        "start": 0.46,
+        "end": 0.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02166",
+    "text": "She explained that the bus was late.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She explained that the bus was late.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 88.87,
+    "end": 91.31,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.51,
+        "end": 0.77
+      },
+      {
+        "text": "explained",
+        "start": 0.77,
+        "end": 1.15
+      },
+      {
+        "text": "that",
+        "start": 1.15,
+        "end": 1.31
+      },
+      {
+        "text": "the",
+        "start": 1.31,
+        "end": 1.41
+      },
+      {
+        "text": "bus",
+        "start": 1.41,
+        "end": 1.59
+      },
+      {
+        "text": "was",
+        "start": 1.59,
+        "end": 1.75
+      },
+      {
+        "text": "late.",
+        "start": 1.75,
+        "end": 1.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02168",
+    "text": "Suggest",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Suggest\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 91.31,
+    "end": 92.54,
+    "words": [
+      {
+        "text": "Suggest.",
+        "start": 0.45,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02170",
+    "text": "He suggested going by taxi.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He suggested going by taxi.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 92.54,
+    "end": 95.04,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.3,
+        "end": 0.82
+      },
+      {
+        "text": "suggested",
+        "start": 0.82,
+        "end": 1.18
+      },
+      {
+        "text": "going",
+        "start": 1.18,
+        "end": 1.48
+      },
+      {
+        "text": "by",
+        "start": 1.48,
+        "end": 1.7
+      },
+      {
+        "text": "taxi.",
+        "start": 1.7,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02172",
+    "text": "Admit",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Admit\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 95.04,
+    "end": 96.33,
+    "words": [
+      {
+        "text": "Admit.",
+        "start": 0.5,
+        "end": 0.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02174",
+    "text": "She admitted that she was wrong.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She admitted that she was wrong.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 96.33,
+    "end": 98.46,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.45,
+        "end": 0.67
+      },
+      {
+        "text": "admitted",
+        "start": 0.67,
+        "end": 0.93
+      },
+      {
+        "text": "that",
+        "start": 0.93,
+        "end": 1.15
+      },
+      {
+        "text": "she",
+        "start": 1.15,
+        "end": 1.31
+      },
+      {
+        "text": "was",
+        "start": 1.31,
+        "end": 1.45
+      },
+      {
+        "text": "wrong.",
+        "start": 1.45,
+        "end": 1.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02176",
+    "text": "Deny",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Deny\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 98.46,
+    "end": 99.67,
+    "words": [
+      {
+        "text": "Deny.",
+        "start": 0.44,
+        "end": 0.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02178",
+    "text": "He denied that he was there.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He denied that he was there.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 99.67,
+    "end": 101.63,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.41,
+        "end": 0.73
+      },
+      {
+        "text": "denied",
+        "start": 0.73,
+        "end": 0.99
+      },
+      {
+        "text": "that",
+        "start": 0.99,
+        "end": 1.19
+      },
+      {
+        "text": "he",
+        "start": 1.19,
+        "end": 1.29
+      },
+      {
+        "text": "was",
+        "start": 1.29,
+        "end": 1.43
+      },
+      {
+        "text": "there.",
+        "start": 1.43,
+        "end": 1.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02180",
+    "text": "Promise",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Promise\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 101.63,
+    "end": 102.72,
+    "words": [
+      {
+        "text": "Promise.",
+        "start": 0.37,
+        "end": 0.61
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02182",
+    "text": "She promised to call.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She promised to call.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 102.72,
+    "end": 104.26,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.48,
+        "end": 0.78
+      },
+      {
+        "text": "promised",
+        "start": 0.78,
+        "end": 1.08
+      },
+      {
+        "text": "to",
+        "start": 1.08,
+        "end": 1.34
+      },
+      {
+        "text": "call.",
+        "start": 1.34,
+        "end": 1.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02184",
+    "text": "Warn",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Warn\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 104.82,
+    "end": 106.17,
+    "words": [
+      {
+        "text": "Warn.",
+        "start": 0.44,
+        "end": 0.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02186",
+    "text": "He warned me not to go.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He warned me not to go.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 106.17,
+    "end": 108.56,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.41,
+        "end": 0.81
+      },
+      {
+        "text": "warned",
+        "start": 0.81,
+        "end": 1.15
+      },
+      {
+        "text": "me",
+        "start": 1.15,
+        "end": 1.35
+      },
+      {
+        "text": "not",
+        "start": 1.35,
+        "end": 1.55
+      },
+      {
+        "text": "to",
+        "start": 1.55,
+        "end": 1.73
+      },
+      {
+        "text": "go.",
+        "start": 1.73,
+        "end": 1.95
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02188",
+    "text": "She promised to help me",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She promised to help me\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 108.56,
+    "end": 110.91,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.44,
+        "end": 0.94
+      },
+      {
+        "text": "promised",
+        "start": 0.94,
+        "end": 1.26
+      },
+      {
+        "text": "to",
+        "start": 1.26,
+        "end": 1.5
+      },
+      {
+        "text": "help",
+        "start": 1.5,
+        "end": 1.64
+      },
+      {
+        "text": "me.",
+        "start": 1.64,
+        "end": 1.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02190",
+    "text": "He admitted that he was late",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He admitted that he was late\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.6"
+    ],
+    "batch": "37",
+    "start": 110.91,
+    "end": 113.35,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.49,
+        "end": 0.81
+      },
+      {
+        "text": "admitted",
+        "start": 0.81,
+        "end": 1.13
+      },
+      {
+        "text": "that",
+        "start": 1.13,
+        "end": 1.35
+      },
+      {
+        "text": "he",
+        "start": 1.35,
+        "end": 1.47
+      },
+      {
+        "text": "was",
+        "start": 1.47,
+        "end": 1.61
+      },
+      {
+        "text": "late.",
+        "start": 1.61,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02199",
+    "text": "He must be tired",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He must be tired\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "37",
+    "start": 113.35,
+    "end": 115.42,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.55,
+        "end": 0.75
+      },
+      {
+        "text": "must",
+        "start": 0.75,
+        "end": 1.01
+      },
+      {
+        "text": "be",
+        "start": 1.01,
+        "end": 1.21
+      },
+      {
+        "text": "tired.",
+        "start": 1.21,
+        "end": 1.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02201",
+    "text": "She might be at work",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She might be at work\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "37",
+    "start": 115.42,
+    "end": 117.55,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.52,
+        "end": 0.78
+      },
+      {
+        "text": "might",
+        "start": 0.78,
+        "end": 1.02
+      },
+      {
+        "text": "be",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "text": "at",
+        "start": 1.22,
+        "end": 1.36
+      },
+      {
+        "text": "work.",
+        "start": 1.36,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02203",
+    "text": "He may be sick",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He may be sick\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "37",
+    "start": 117.55,
+    "end": 119.43,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.57,
+        "end": 0.75
+      },
+      {
+        "text": "may",
+        "start": 0.75,
+        "end": 0.93
+      },
+      {
+        "text": "be",
+        "start": 0.93,
+        "end": 1.05
+      },
+      {
+        "text": "sick.",
+        "start": 1.05,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02205",
+    "text": "They could be lost",
+    "lang": "en-US",
+    "keys": [
+      "[[\"They could be lost\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "37",
+    "start": 119.43,
+    "end": 121.36,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.57,
+        "end": 0.73
+      },
+      {
+        "text": "could",
+        "start": 0.73,
+        "end": 0.89
+      },
+      {
+        "text": "be",
+        "start": 0.89,
+        "end": 1.07
+      },
+      {
+        "text": "lost.",
+        "start": 1.07,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02207",
+    "text": "She can't be at home",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She can't be at home\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "37",
+    "start": 121.36,
+    "end": 123.38,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.5,
+        "end": 0.76
+      },
+      {
+        "text": "can't",
+        "start": 0.76,
+        "end": 1.12
+      },
+      {
+        "text": "be",
+        "start": 1.12,
+        "end": 1.22
+      },
+      {
+        "text": "at",
+        "start": 1.22,
+        "end": 1.36
+      },
+      {
+        "text": "home.",
+        "start": 1.36,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02209",
+    "text": "You must be hungry",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You must be hungry\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "37",
+    "start": 123.38,
+    "end": 125.4,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.44,
+        "end": 0.74
+      },
+      {
+        "text": "must",
+        "start": 0.74,
+        "end": 1.02
+      },
+      {
+        "text": "be",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "text": "hungry.",
+        "start": 1.22,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02211",
+    "text": "He can't be at work today",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He can't be at work today\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.7"
+    ],
+    "batch": "37",
+    "start": 125.4,
+    "end": 127.65,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.5,
+        "end": 0.74
+      },
+      {
+        "text": "can't",
+        "start": 0.74,
+        "end": 1.12
+      },
+      {
+        "text": "be",
+        "start": 1.12,
+        "end": 1.22
+      },
+      {
+        "text": "at",
+        "start": 1.22,
+        "end": 1.36
+      },
+      {
+        "text": "work",
+        "start": 1.36,
+        "end": 1.48
+      },
+      {
+        "text": "today.",
+        "start": 1.48,
+        "end": 1.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02219",
+    "text": "Get along with",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Get along with\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 127.65,
+    "end": 129.18,
+    "words": [
+      {
+        "text": "Get",
+        "start": 0.51,
+        "end": 0.63
+      },
+      {
+        "text": "along",
+        "start": 0.63,
+        "end": 0.87
+      },
+      {
+        "text": "with.",
+        "start": 0.87,
+        "end": 1.15
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02221",
+    "text": "I get along with my neighbors.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I get along with my neighbors.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 129.18,
+    "end": 131.43,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.8
+      },
+      {
+        "text": "get",
+        "start": 0.8,
+        "end": 0.94
+      },
+      {
+        "text": "along",
+        "start": 0.94,
+        "end": 1.14
+      },
+      {
+        "text": "with",
+        "start": 1.14,
+        "end": 1.32
+      },
+      {
+        "text": "my",
+        "start": 1.32,
+        "end": 1.5
+      },
+      {
+        "text": "neighbors.",
+        "start": 1.5,
+        "end": 1.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02223",
+    "text": "Look after",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Look after\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 131.43,
+    "end": 133.01,
+    "words": [
+      {
+        "text": "Look",
+        "start": 0.43,
+        "end": 0.85
+      },
+      {
+        "text": "after.",
+        "start": 0.85,
+        "end": 1.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02225",
+    "text": "She looks after her mother.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She looks after her mother.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 133.01,
+    "end": 135.19,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.41,
+        "end": 0.81
+      },
+      {
+        "text": "looks",
+        "start": 0.81,
+        "end": 0.99
+      },
+      {
+        "text": "after",
+        "start": 0.99,
+        "end": 1.29
+      },
+      {
+        "text": "her",
+        "start": 1.29,
+        "end": 1.45
+      },
+      {
+        "text": "mother.",
+        "start": 1.45,
+        "end": 1.67
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02227",
+    "text": "Bring up",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Bring up\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 135.19,
+    "end": 136.54,
+    "words": [
+      {
+        "text": "Bring",
+        "start": 0.51,
+        "end": 0.71
+      },
+      {
+        "text": "up.",
+        "start": 0.71,
+        "end": 0.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02229",
+    "text": "My grandmother brought me up.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"My grandmother brought me up.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 136.54,
+    "end": 138.77,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "text": "grandmother",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "brought",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "me",
+        "start": 1.36,
+        "end": 1.54
+      },
+      {
+        "text": "up.",
+        "start": 1.54,
+        "end": 1.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02231",
+    "text": "Grow up",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Grow up\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 138.77,
+    "end": 140.09,
+    "words": [
+      {
+        "text": "Grow",
+        "start": 0.47,
+        "end": 0.69
+      },
+      {
+        "text": "up.",
+        "start": 0.69,
+        "end": 0.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02233",
+    "text": "I grew up in Nampula.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I grew up in Nampula.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 140.09,
+    "end": 142.23,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.35,
+        "end": 0.73
+      },
+      {
+        "text": "grew",
+        "start": 0.73,
+        "end": 0.93
+      },
+      {
+        "text": "up",
+        "start": 0.93,
+        "end": 1.09
+      },
+      {
+        "text": "in",
+        "start": 1.09,
+        "end": 1.19
+      },
+      {
+        "text": "Nampoula.",
+        "start": 1.19,
+        "end": 1.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02235",
+    "text": "Fall out",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Fall out\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 142.23,
+    "end": 143.74,
+    "words": [
+      {
+        "text": "Fall",
+        "start": 0.51,
+        "end": 0.75
+      },
+      {
+        "text": "out.",
+        "start": 0.75,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02237",
+    "text": "They fell out last year.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"They fell out last year.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 143.74,
+    "end": 145.78,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.48,
+        "end": 0.62
+      },
+      {
+        "text": "fell",
+        "start": 0.62,
+        "end": 0.82
+      },
+      {
+        "text": "out",
+        "start": 0.82,
+        "end": 1.04
+      },
+      {
+        "text": "last",
+        "start": 1.04,
+        "end": 1.26
+      },
+      {
+        "text": "year.",
+        "start": 1.26,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02239",
+    "text": "Make up",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Make up\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 145.78,
+    "end": 147.13,
+    "words": [
+      {
+        "text": "Make",
+        "start": 0.48,
+        "end": 0.68
+      },
+      {
+        "text": "up.",
+        "start": 0.68,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02241",
+    "text": "They made up yesterday.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"They made up yesterday.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 147.13,
+    "end": 148.88,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.43,
+        "end": 0.65
+      },
+      {
+        "text": "made",
+        "start": 0.65,
+        "end": 0.87
+      },
+      {
+        "text": "up",
+        "start": 0.87,
+        "end": 1.01
+      },
+      {
+        "text": "yesterday.",
+        "start": 1.01,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02243",
+    "text": "I grew up with my grandmother",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I grew up with my grandmother\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 148.88,
+    "end": 151.22,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.9
+      },
+      {
+        "text": "grew",
+        "start": 0.9,
+        "end": 1.06
+      },
+      {
+        "text": "up",
+        "start": 1.06,
+        "end": 1.24
+      },
+      {
+        "text": "with",
+        "start": 1.24,
+        "end": 1.34
+      },
+      {
+        "text": "my",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "text": "grandmother.",
+        "start": 1.52,
+        "end": 1.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02245",
+    "text": "I get along with my brother",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I get along with my brother\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.8"
+    ],
+    "batch": "37",
+    "start": 151.22,
+    "end": 153.32,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.52,
+        "end": 0.72
+      },
+      {
+        "text": "get",
+        "start": 0.72,
+        "end": 0.86
+      },
+      {
+        "text": "along",
+        "start": 0.86,
+        "end": 1.1
+      },
+      {
+        "text": "with",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "text": "my",
+        "start": 1.3,
+        "end": 1.46
+      },
+      {
+        "text": "brother.",
+        "start": 1.46,
+        "end": 1.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02254",
+    "text": "What would you do if you found a wallet?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What would you do if you found a wallet?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 153.32,
+    "end": 155.78,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.42,
+        "end": 0.84
+      },
+      {
+        "text": "would",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "text": "you",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "do",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "if",
+        "start": 1.24,
+        "end": 1.4
+      },
+      {
+        "text": "you",
+        "start": 1.4,
+        "end": 1.48
+      },
+      {
+        "text": "found",
+        "start": 1.48,
+        "end": 1.7
+      },
+      {
+        "text": "a",
+        "start": 1.7,
+        "end": 1.8
+      },
+      {
+        "text": "wallet.",
+        "start": 1.8,
+        "end": 2.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02256",
+    "text": "If I found a wallet, I would look for the owner",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I found a wallet, I would look for the owner\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 155.78,
+    "end": 159.04,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "I",
+        "start": 0.8,
+        "end": 0.94
+      },
+      {
+        "text": "found",
+        "start": 0.94,
+        "end": 1.16
+      },
+      {
+        "text": "a",
+        "start": 1.16,
+        "end": 1.26
+      },
+      {
+        "text": "wallet,",
+        "start": 1.26,
+        "end": 1.54
+      },
+      {
+        "text": "I",
+        "start": 1.84,
+        "end": 1.98
+      },
+      {
+        "text": "would",
+        "start": 1.98,
+        "end": 2.12
+      },
+      {
+        "text": "look",
+        "start": 2.12,
+        "end": 2.28
+      },
+      {
+        "text": "for",
+        "start": 2.28,
+        "end": 2.44
+      },
+      {
+        "text": "the",
+        "start": 2.44,
+        "end": 2.58
+      },
+      {
+        "text": "owner.",
+        "start": 2.58,
+        "end": 2.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02258",
+    "text": "He must be worried",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He must be worried\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 159.04,
+    "end": 160.88,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.48,
+        "end": 0.68
+      },
+      {
+        "text": "must",
+        "start": 0.68,
+        "end": 0.88
+      },
+      {
+        "text": "be",
+        "start": 0.88,
+        "end": 1.06
+      },
+      {
+        "text": "worried.",
+        "start": 1.06,
+        "end": 1.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02260",
+    "text": "My friend said that I should keep it",
+    "lang": "en-US",
+    "keys": [
+      "[[\"My friend said that I should keep it\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 160.88,
+    "end": 163.18,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.44,
+        "end": 0.7
+      },
+      {
+        "text": "friend",
+        "start": 0.7,
+        "end": 0.94
+      },
+      {
+        "text": "said",
+        "start": 0.94,
+        "end": 1.12
+      },
+      {
+        "text": "that",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "I",
+        "start": 1.28,
+        "end": 1.38
+      },
+      {
+        "text": "should",
+        "start": 1.38,
+        "end": 1.52
+      },
+      {
+        "text": "keep",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "it.",
+        "start": 1.76,
+        "end": 1.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02262",
+    "text": "I'd rather give it back",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'd rather give it back\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 163.18,
+    "end": 165.08,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.36,
+        "end": 0.72
+      },
+      {
+        "text": "rather",
+        "start": 0.72,
+        "end": 0.86
+      },
+      {
+        "text": "give",
+        "start": 0.86,
+        "end": 1.06
+      },
+      {
+        "text": "it",
+        "start": 1.06,
+        "end": 1.2
+      },
+      {
+        "text": "back.",
+        "start": 1.2,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02264",
+    "text": "I wish I knew the owner",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I wish I knew the owner\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 165.08,
+    "end": 167.06,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.68
+      },
+      {
+        "text": "wish",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "I",
+        "start": 0.86,
+        "end": 1.0
+      },
+      {
+        "text": "knew",
+        "start": 1.0,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.26
+      },
+      {
+        "text": "owner.",
+        "start": 1.26,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02266",
+    "text": "If I found money, I would give it back",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I found money, I would give it back\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 167.06,
+    "end": 169.89,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.5,
+        "end": 0.68
+      },
+      {
+        "text": "I",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "text": "found",
+        "start": 0.8,
+        "end": 1.06
+      },
+      {
+        "text": "money,",
+        "start": 1.06,
+        "end": 1.3
+      },
+      {
+        "text": "I",
+        "start": 1.66,
+        "end": 1.78
+      },
+      {
+        "text": "would",
+        "start": 1.78,
+        "end": 1.9
+      },
+      {
+        "text": "give",
+        "start": 1.9,
+        "end": 2.04
+      },
+      {
+        "text": "it",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "text": "back.",
+        "start": 2.16,
+        "end": 2.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02268",
+    "text": "What would you do if you lost your phone?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What would you do if you lost your phone?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "14.9"
+    ],
+    "batch": "37",
+    "start": 169.89,
+    "end": 172.37,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.43,
+        "end": 0.71
+      },
+      {
+        "text": "would",
+        "start": 0.71,
+        "end": 0.83
+      },
+      {
+        "text": "you",
+        "start": 0.83,
+        "end": 0.99
+      },
+      {
+        "text": "do",
+        "start": 0.99,
+        "end": 1.15
+      },
+      {
+        "text": "if",
+        "start": 1.15,
+        "end": 1.29
+      },
+      {
+        "text": "you",
+        "start": 1.29,
+        "end": 1.37
+      },
+      {
+        "text": "lost",
+        "start": 1.37,
+        "end": 1.61
+      },
+      {
+        "text": "your",
+        "start": 1.61,
+        "end": 1.75
+      },
+      {
+        "text": "phone?",
+        "start": 1.75,
+        "end": 2.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02277",
+    "text": "If I had known, I would have called",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I had known, I would have called\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.1"
+    ],
+    "batch": "37",
+    "start": 172.37,
+    "end": 174.87,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.47,
+        "end": 0.67
+      },
+      {
+        "text": "I",
+        "start": 0.67,
+        "end": 0.81
+      },
+      {
+        "text": "had",
+        "start": 0.81,
+        "end": 0.91
+      },
+      {
+        "text": "known,",
+        "start": 0.91,
+        "end": 1.15
+      },
+      {
+        "text": "I",
+        "start": 1.49,
+        "end": 1.61
+      },
+      {
+        "text": "would",
+        "start": 1.61,
+        "end": 1.75
+      },
+      {
+        "text": "have",
+        "start": 1.75,
+        "end": 1.85
+      },
+      {
+        "text": "called.",
+        "start": 1.85,
+        "end": 2.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02279",
+    "text": "If you had studied, you would have passed",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If you had studied, you would have passed\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.1"
+    ],
+    "batch": "37",
+    "start": 174.87,
+    "end": 177.66,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.41,
+        "end": 0.77
+      },
+      {
+        "text": "you",
+        "start": 0.77,
+        "end": 0.93
+      },
+      {
+        "text": "had",
+        "start": 0.93,
+        "end": 1.03
+      },
+      {
+        "text": "studied,",
+        "start": 1.03,
+        "end": 1.29
+      },
+      {
+        "text": "you",
+        "start": 1.67,
+        "end": 1.83
+      },
+      {
+        "text": "would",
+        "start": 1.83,
+        "end": 1.95
+      },
+      {
+        "text": "have",
+        "start": 1.95,
+        "end": 2.05
+      },
+      {
+        "text": "passed.",
+        "start": 2.05,
+        "end": 2.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02281",
+    "text": "I would've come",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I would've come\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.1"
+    ],
+    "batch": "37",
+    "start": 177.66,
+    "end": 179.24,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "would",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "text": "have",
+        "start": 0.9,
+        "end": 1.02
+      },
+      {
+        "text": "come.",
+        "start": 1.02,
+        "end": 1.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02283",
+    "text": "I could've stayed",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I could've stayed\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.1"
+    ],
+    "batch": "37",
+    "start": 179.24,
+    "end": 180.98,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.32,
+        "end": 0.76
+      },
+      {
+        "text": "could",
+        "start": 0.76,
+        "end": 0.92
+      },
+      {
+        "text": "have",
+        "start": 0.92,
+        "end": 1.04
+      },
+      {
+        "text": "stayed.",
+        "start": 1.04,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02285",
+    "text": "It might've been worse",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It might've been worse\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.1"
+    ],
+    "batch": "37",
+    "start": 180.98,
+    "end": 182.95,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "might",
+        "start": 0.72,
+        "end": 0.94
+      },
+      {
+        "text": "have",
+        "start": 0.94,
+        "end": 1.08
+      },
+      {
+        "text": "been",
+        "start": 1.08,
+        "end": 1.24
+      },
+      {
+        "text": "worse.",
+        "start": 1.24,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02287",
+    "text": "If I had seen you, I would have said hello",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I had seen you, I would have said hello\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.1"
+    ],
+    "batch": "37",
+    "start": 182.95,
+    "end": 185.77,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.45,
+        "end": 0.73
+      },
+      {
+        "text": "I",
+        "start": 0.73,
+        "end": 0.87
+      },
+      {
+        "text": "had",
+        "start": 0.87,
+        "end": 0.97
+      },
+      {
+        "text": "seen",
+        "start": 0.97,
+        "end": 1.19
+      },
+      {
+        "text": "you,",
+        "start": 1.19,
+        "end": 1.41
+      },
+      {
+        "text": "I",
+        "start": 1.67,
+        "end": 1.79
+      },
+      {
+        "text": "would",
+        "start": 1.79,
+        "end": 1.91
+      },
+      {
+        "text": "have",
+        "start": 1.91,
+        "end": 2.03
+      },
+      {
+        "text": "said",
+        "start": 2.03,
+        "end": 2.19
+      },
+      {
+        "text": "hello.",
+        "start": 2.19,
+        "end": 2.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02289",
+    "text": "If I had known, I would have helped",
+    "lang": "en-US",
+    "keys": [
+      "[[\"If I had known, I would have helped\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.1"
+    ],
+    "batch": "37",
+    "start": 185.77,
+    "end": 188.52,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.39,
+        "end": 0.83
+      },
+      {
+        "text": "I",
+        "start": 0.83,
+        "end": 0.97
+      },
+      {
+        "text": "had",
+        "start": 0.97,
+        "end": 1.07
+      },
+      {
+        "text": "known,",
+        "start": 1.07,
+        "end": 1.29
+      },
+      {
+        "text": "I",
+        "start": 1.67,
+        "end": 1.79
+      },
+      {
+        "text": "would",
+        "start": 1.79,
+        "end": 1.91
+      },
+      {
+        "text": "have",
+        "start": 1.91,
+        "end": 2.03
+      },
+      {
+        "text": "helped.",
+        "start": 2.03,
+        "end": 2.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02297",
+    "text": "I should have called",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I should have called\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 188.52,
+    "end": 190.19,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "text": "should",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "have",
+        "start": 0.78,
+        "end": 0.92
+      },
+      {
+        "text": "called.",
+        "start": 0.92,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02299",
+    "text": "You could have told me",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You could have told me\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 190.19,
+    "end": 192.02,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.51,
+        "end": 0.69
+      },
+      {
+        "text": "could",
+        "start": 0.69,
+        "end": 0.83
+      },
+      {
+        "text": "have",
+        "start": 0.83,
+        "end": 0.97
+      },
+      {
+        "text": "told",
+        "start": 0.97,
+        "end": 1.15
+      },
+      {
+        "text": "me.",
+        "start": 1.15,
+        "end": 1.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02301",
+    "text": "She must have left",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She must have left\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 192.02,
+    "end": 193.78,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.46,
+        "end": 0.66
+      },
+      {
+        "text": "must",
+        "start": 0.66,
+        "end": 0.84
+      },
+      {
+        "text": "have",
+        "start": 0.84,
+        "end": 1.02
+      },
+      {
+        "text": "left.",
+        "start": 1.02,
+        "end": 1.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02303",
+    "text": "He might have forgotten",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He might have forgotten\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 193.78,
+    "end": 195.52,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.5,
+        "end": 0.64
+      },
+      {
+        "text": "might",
+        "start": 0.64,
+        "end": 0.82
+      },
+      {
+        "text": "have",
+        "start": 0.82,
+        "end": 0.94
+      },
+      {
+        "text": "forgotten.",
+        "start": 0.94,
+        "end": 1.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02305",
+    "text": "It can't have been easy",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It can't have been easy\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 195.52,
+    "end": 197.45,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.52,
+        "end": 0.7
+      },
+      {
+        "text": "can't",
+        "start": 0.7,
+        "end": 0.98
+      },
+      {
+        "text": "have",
+        "start": 0.98,
+        "end": 1.08
+      },
+      {
+        "text": "been",
+        "start": 1.08,
+        "end": 1.22
+      },
+      {
+        "text": "easy.",
+        "start": 1.22,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02307",
+    "text": "You needn't have come",
+    "lang": "en-US",
+    "keys": [
+      "[[\"You needn't have come\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 197.45,
+    "end": 199.21,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.47,
+        "end": 0.71
+      },
+      {
+        "text": "needn't",
+        "start": 0.71,
+        "end": 1.01
+      },
+      {
+        "text": "have",
+        "start": 1.01,
+        "end": 1.13
+      },
+      {
+        "text": "come.",
+        "start": 1.13,
+        "end": 1.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02309",
+    "text": "I should have studied more",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I should have studied more\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 199.21,
+    "end": 201.23,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.71
+      },
+      {
+        "text": "should",
+        "start": 0.71,
+        "end": 0.87
+      },
+      {
+        "text": "have",
+        "start": 0.87,
+        "end": 0.99
+      },
+      {
+        "text": "studied",
+        "start": 0.99,
+        "end": 1.23
+      },
+      {
+        "text": "more.",
+        "start": 1.23,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02311",
+    "text": "She must have forgotten",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She must have forgotten\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "37",
+    "start": 201.23,
+    "end": 203.04,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.51,
+        "end": 0.69
+      },
+      {
+        "text": "must",
+        "start": 0.69,
+        "end": 0.93
+      },
+      {
+        "text": "have",
+        "start": 0.93,
+        "end": 1.07
+      },
+      {
+        "text": "forgotten.",
+        "start": 1.07,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02320",
+    "text": "Even though",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Even though\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "37",
+    "start": 203.04,
+    "end": 204.5,
+    "words": [
+      {
+        "text": "Even",
+        "start": 0.4,
+        "end": 0.84
+      },
+      {
+        "text": "though,",
+        "start": 0.84,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02322",
+    "text": "Even though it rained, we went out.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Even though it rained, we went out.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "37",
+    "start": 204.5,
+    "end": 206.76,
+    "words": [
+      {
+        "text": "even",
+        "start": 0.34,
+        "end": 0.82
+      },
+      {
+        "text": "though",
+        "start": 0.82,
+        "end": 1.0
+      },
+      {
+        "text": "it",
+        "start": 1.0,
+        "end": 1.1
+      },
+      {
+        "text": "rained,",
+        "start": 1.1,
+        "end": 1.34
+      },
+      {
+        "text": "we",
+        "start": 1.7,
+        "end": 1.84
+      },
+      {
+        "text": "went",
+        "start": 1.84,
+        "end": 2.02
+      },
+      {
+        "text": "out.",
+        "start": 2.02,
+        "end": 2.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02324",
+    "text": "However",
+    "lang": "en-US",
+    "keys": [
+      "[[\"However\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "37",
+    "start": 206.76,
+    "end": 209.11,
+    "words": [
+      {
+        "text": "However,",
+        "start": 0.0,
+        "end": 1.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02326",
+    "text": "It is expensive. However, it is good.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It is expensive. However, it is good.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "37",
+    "start": 209.11,
+    "end": 213.96,
+    "words": [
+      {
+        "text": "it",
+        "start": 1.33,
+        "end": 1.57
+      },
+      {
+        "text": "is",
+        "start": 1.57,
+        "end": 1.91
+      },
+      {
+        "text": "expensive.",
+        "start": 1.91,
+        "end": 2.45
+      },
+      {
+        "text": "However,",
+        "start": 2.91,
+        "end": 3.31
+      },
+      {
+        "text": "it",
+        "start": 3.67,
+        "end": 3.75
+      },
+      {
+        "text": "is",
+        "start": 3.75,
+        "end": 4.09
+      },
+      {
+        "text": "good.",
+        "start": 4.09,
+        "end": 4.33
+      }
+    ],
+    "ratio": 1.0
+  }
+]

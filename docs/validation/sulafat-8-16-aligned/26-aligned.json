@@ -1,0 +1,3799 @@
+[
+  {
+    "id": "sulafat-c8-c16-02298",
+    "text": "I should have called significa Eu devia ter ligado. Should have: arrependimento. Não liguei e foi um erro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I should have called significa Eu devia ter ligado. Should have: arrependimento. Não liguei e foi um erro.\",\"pt-PT\"]]",
+      "[[\"I should have called significa Eu devia ter ligado. Should have: arrependimento. Não liguei e foi um erro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 0,
+    "end": 8.17,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "text": "should",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "text": "have",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "called,",
+        "start": 0.86,
+        "end": 1.36
+      },
+      {
+        "text": "significa",
+        "start": 1.5,
+        "end": 1.82
+      },
+      {
+        "text": "eu",
+        "start": 1.82,
+        "end": 2.66
+      },
+      {
+        "text": "devia",
+        "start": 2.66,
+        "end": 3.02
+      },
+      {
+        "text": "ter",
+        "start": 3.02,
+        "end": 3.2
+      },
+      {
+        "text": "ligado.",
+        "start": 3.2,
+        "end": 3.62
+      },
+      {
+        "text": "Should",
+        "start": 3.98,
+        "end": 4.36
+      },
+      {
+        "text": "have,",
+        "start": 4.36,
+        "end": 4.72
+      },
+      {
+        "text": "a",
+        "start": 4.9,
+        "end": 5.12
+      },
+      {
+        "text": "rependimento.",
+        "start": 5.12,
+        "end": 5.74
+      },
+      {
+        "text": "Não",
+        "start": 6.02,
+        "end": 6.28
+      },
+      {
+        "text": "liguei",
+        "start": 6.28,
+        "end": 6.8
+      },
+      {
+        "text": "e",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "foi",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "um",
+        "start": 7.2,
+        "end": 7.34
+      },
+      {
+        "text": "erro.",
+        "start": 7.34,
+        "end": 7.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02300",
+    "text": "You could have told me significa Podias ter-me dito. Could have: era possível, mas não fizeste.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"You could have told me significa Podias ter-me dito. Could have: era possível, mas não fizeste.\",\"pt-PT\"]]",
+      "[[\"You could have told me significa Podias ter-me dito. Could have: era possível, mas não fizeste.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 8.17,
+    "end": 15.58,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.61,
+        "end": 0.73
+      },
+      {
+        "text": "could",
+        "start": 0.73,
+        "end": 0.95
+      },
+      {
+        "text": "have",
+        "start": 0.95,
+        "end": 1.11
+      },
+      {
+        "text": "told",
+        "start": 1.11,
+        "end": 1.33
+      },
+      {
+        "text": "me,",
+        "start": 1.33,
+        "end": 1.65
+      },
+      {
+        "text": "significa",
+        "start": 1.83,
+        "end": 2.45
+      },
+      {
+        "text": "podia",
+        "start": 2.45,
+        "end": 3.01
+      },
+      {
+        "text": "ser",
+        "start": 3.01,
+        "end": 3.29
+      },
+      {
+        "text": "medito.",
+        "start": 3.29,
+        "end": 3.73
+      },
+      {
+        "text": "Could",
+        "start": 4.33,
+        "end": 4.55
+      },
+      {
+        "text": "have,",
+        "start": 4.55,
+        "end": 4.97
+      },
+      {
+        "text": "era",
+        "start": 5.07,
+        "end": 5.25
+      },
+      {
+        "text": "possível,",
+        "start": 5.25,
+        "end": 5.73
+      },
+      {
+        "text": "mas",
+        "start": 6.11,
+        "end": 6.21
+      },
+      {
+        "text": "não",
+        "start": 6.21,
+        "end": 6.37
+      },
+      {
+        "text": "fizeste.",
+        "start": 6.37,
+        "end": 6.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02302",
+    "text": "She must have left significa Ela deve ter saído. Must have: tenho quase a certeza de que aconteceu.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She must have left significa Ela deve ter saído. Must have: tenho quase a certeza de que aconteceu.\",\"pt-PT\"]]",
+      "[[\"She must have left significa Ela deve ter saído. Must have: tenho quase a certeza de que aconteceu.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 15.58,
+    "end": 23.62,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.56,
+        "end": 0.7
+      },
+      {
+        "text": "must",
+        "start": 0.7,
+        "end": 0.98
+      },
+      {
+        "text": "have",
+        "start": 0.98,
+        "end": 1.28
+      },
+      {
+        "text": "left,",
+        "start": 1.28,
+        "end": 1.64
+      },
+      {
+        "text": "significa",
+        "start": 2.04,
+        "end": 2.48
+      },
+      {
+        "text": "ela",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "deve",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "ter",
+        "start": 3.36,
+        "end": 3.62
+      },
+      {
+        "text": "saído.",
+        "start": 3.62,
+        "end": 4.02
+      },
+      {
+        "text": "Must",
+        "start": 4.54,
+        "end": 4.8
+      },
+      {
+        "text": "have,",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "tenho",
+        "start": 5.66,
+        "end": 5.88
+      },
+      {
+        "text": "quase",
+        "start": 5.88,
+        "end": 6.34
+      },
+      {
+        "text": "a",
+        "start": 6.34,
+        "end": 6.54
+      },
+      {
+        "text": "certeza",
+        "start": 6.54,
+        "end": 6.8
+      },
+      {
+        "text": "de",
+        "start": 6.8,
+        "end": 7.06
+      },
+      {
+        "text": "que",
+        "start": 7.06,
+        "end": 7.14
+      },
+      {
+        "text": "aconteceu.",
+        "start": 7.14,
+        "end": 7.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02304",
+    "text": "He might have forgotten significa Ele pode ter-se esquecido. Might have: talvez tenha acontecido.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He might have forgotten significa Ele pode ter-se esquecido. Might have: talvez tenha acontecido.\",\"pt-PT\"]]",
+      "[[\"He might have forgotten significa Ele pode ter-se esquecido. Might have: talvez tenha acontecido.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 23.62,
+    "end": 31.27,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.52,
+        "end": 0.7
+      },
+      {
+        "text": "might",
+        "start": 0.7,
+        "end": 0.96
+      },
+      {
+        "text": "have",
+        "start": 0.96,
+        "end": 1.16
+      },
+      {
+        "text": "forgotten,",
+        "start": 1.16,
+        "end": 1.54
+      },
+      {
+        "text": "significa",
+        "start": 2.02,
+        "end": 2.58
+      },
+      {
+        "text": "ele",
+        "start": 2.58,
+        "end": 3.1
+      },
+      {
+        "text": "pode",
+        "start": 3.1,
+        "end": 3.48
+      },
+      {
+        "text": "ter",
+        "start": 3.48,
+        "end": 3.8
+      },
+      {
+        "text": "se",
+        "start": 3.8,
+        "end": 3.9
+      },
+      {
+        "text": "esquecido.",
+        "start": 3.9,
+        "end": 4.34
+      },
+      {
+        "text": "might",
+        "start": 4.34,
+        "end": 5.26
+      },
+      {
+        "text": "have,",
+        "start": 5.26,
+        "end": 5.58
+      },
+      {
+        "text": "talvez",
+        "start": 5.84,
+        "end": 6.34
+      },
+      {
+        "text": "tenha",
+        "start": 6.34,
+        "end": 6.7
+      },
+      {
+        "text": "acontecido.",
+        "start": 6.7,
+        "end": 7.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02306",
+    "text": "It can't have been easy significa Não pode ter sido fácil. Can't have: tenho quase a certeza de que não.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It can't have been easy significa Não pode ter sido fácil. Can't have: tenho quase a certeza de que não.\",\"pt-PT\"]]",
+      "[[\"It can't have been easy significa Não pode ter sido fácil. Can't have: tenho quase a certeza de que não.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 31.27,
+    "end": 39.57,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.27,
+        "end": 0.87
+      },
+      {
+        "text": "can't",
+        "start": 0.87,
+        "end": 1.31
+      },
+      {
+        "text": "have",
+        "start": 1.31,
+        "end": 1.43
+      },
+      {
+        "text": "been",
+        "start": 1.43,
+        "end": 1.59
+      },
+      {
+        "text": "easy,",
+        "start": 1.59,
+        "end": 2.05
+      },
+      {
+        "text": "significa",
+        "start": 2.27,
+        "end": 2.69
+      },
+      {
+        "text": "não",
+        "start": 2.69,
+        "end": 3.45
+      },
+      {
+        "text": "pode",
+        "start": 3.45,
+        "end": 3.83
+      },
+      {
+        "text": "ter",
+        "start": 3.83,
+        "end": 4.09
+      },
+      {
+        "text": "sido",
+        "start": 4.09,
+        "end": 4.29
+      },
+      {
+        "text": "fácil.",
+        "start": 4.29,
+        "end": 4.65
+      },
+      {
+        "text": "Can't",
+        "start": 5.25,
+        "end": 5.83
+      },
+      {
+        "text": "have,",
+        "start": 5.83,
+        "end": 6.13
+      },
+      {
+        "text": "tenho",
+        "start": 6.35,
+        "end": 6.51
+      },
+      {
+        "text": "quase",
+        "start": 6.51,
+        "end": 6.93
+      },
+      {
+        "text": "a",
+        "start": 6.93,
+        "end": 7.09
+      },
+      {
+        "text": "certeza",
+        "start": 7.09,
+        "end": 7.33
+      },
+      {
+        "text": "de",
+        "start": 7.33,
+        "end": 7.57
+      },
+      {
+        "text": "que",
+        "start": 7.57,
+        "end": 7.69
+      },
+      {
+        "text": "não.",
+        "start": 7.69,
+        "end": 7.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02308",
+    "text": "You needn't have come significa Não precisavas de ter vindo. Needn't have: fizeste, mas não era preciso. É formal; no dia a dia americano ouve-se mais you didn't have to come.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"You needn't have come significa Não precisavas de ter vindo. Needn't have: fizeste, mas não era preciso. É formal; no dia a dia americano ouve-se mais you didn't have to come.\",\"pt-PT\"]]",
+      "[[\"You needn't have come significa Não precisavas de ter vindo. Needn't have: fizeste, mas não era preciso. É formal; no dia a dia americano ouve-se mais you didn't have to come.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 39.57,
+    "end": 52.57,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.47,
+        "end": 0.69
+      },
+      {
+        "text": "needn't",
+        "start": 0.69,
+        "end": 1.17
+      },
+      {
+        "text": "have",
+        "start": 1.17,
+        "end": 1.35
+      },
+      {
+        "text": "come,",
+        "start": 1.35,
+        "end": 1.73
+      },
+      {
+        "text": "significa",
+        "start": 2.09,
+        "end": 2.47
+      },
+      {
+        "text": "não",
+        "start": 2.47,
+        "end": 3.13
+      },
+      {
+        "text": "precisavas",
+        "start": 3.13,
+        "end": 3.69
+      },
+      {
+        "text": "de",
+        "start": 3.69,
+        "end": 3.89
+      },
+      {
+        "text": "ter",
+        "start": 3.89,
+        "end": 4.07
+      },
+      {
+        "text": "vindo.",
+        "start": 4.07,
+        "end": 4.33
+      },
+      {
+        "text": "Needn't",
+        "start": 4.93,
+        "end": 5.51
+      },
+      {
+        "text": "have,",
+        "start": 5.51,
+        "end": 5.85
+      },
+      {
+        "text": "fizeste,",
+        "start": 6.15,
+        "end": 6.81
+      },
+      {
+        "text": "mas",
+        "start": 7.07,
+        "end": 7.15
+      },
+      {
+        "text": "não",
+        "start": 7.15,
+        "end": 7.29
+      },
+      {
+        "text": "era",
+        "start": 7.29,
+        "end": 7.45
+      },
+      {
+        "text": "preciso.",
+        "start": 7.45,
+        "end": 7.79
+      },
+      {
+        "text": "É",
+        "start": 8.41,
+        "end": 8.55
+      },
+      {
+        "text": "formal,",
+        "start": 8.55,
+        "end": 8.87
+      },
+      {
+        "text": "no",
+        "start": 9.25,
+        "end": 9.37
+      },
+      {
+        "text": "dia",
+        "start": 9.37,
+        "end": 9.59
+      },
+      {
+        "text": "a",
+        "start": 9.59,
+        "end": 9.71
+      },
+      {
+        "text": "dia",
+        "start": 9.71,
+        "end": 9.75
+      },
+      {
+        "text": "americano",
+        "start": 9.75,
+        "end": 10.27
+      },
+      {
+        "text": "ouve",
+        "start": 10.27,
+        "end": 10.55
+      },
+      {
+        "text": "-se",
+        "start": 10.55,
+        "end": 10.69
+      },
+      {
+        "text": "mais,",
+        "start": 10.69,
+        "end": 10.93
+      },
+      {
+        "text": "you",
+        "start": 11.41,
+        "end": 11.49
+      },
+      {
+        "text": "didn't",
+        "start": 11.49,
+        "end": 11.93
+      },
+      {
+        "text": "have",
+        "start": 11.93,
+        "end": 12.09
+      },
+      {
+        "text": "to",
+        "start": 12.09,
+        "end": 12.23
+      },
+      {
+        "text": "come.",
+        "start": 12.23,
+        "end": 12.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02310",
+    "text": "Eu devia ter estudado mais",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu devia ter estudado mais\",\"pt-PT\"]]",
+      "[[\"Eu devia ter estudado mais\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 52.57,
+    "end": 55.12,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.47,
+        "end": 0.61
+      },
+      {
+        "text": "devia",
+        "start": 0.61,
+        "end": 1.07
+      },
+      {
+        "text": "ter",
+        "start": 1.07,
+        "end": 1.27
+      },
+      {
+        "text": "estudado",
+        "start": 1.27,
+        "end": 1.73
+      },
+      {
+        "text": "mais.",
+        "start": 1.73,
+        "end": 2.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02312",
+    "text": "Ela deve ter-se esquecido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela deve ter-se esquecido\",\"pt-PT\"]]",
+      "[[\"Ela deve ter-se esquecido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 56.48,
+    "end": 57.66,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.0,
+        "end": 0.0
+      },
+      {
+        "text": "deve",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "text": "ter",
+        "start": 0.34,
+        "end": 0.58
+      },
+      {
+        "text": "se",
+        "start": 0.58,
+        "end": 0.7
+      },
+      {
+        "text": "esquecido",
+        "start": 0.7,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02313",
+    "text": "Eu devia ter ligado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu devia ter ligado\",\"pt-PT\"]]",
+      "[[\"Eu devia ter ligado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 57.66,
+    "end": 60.9,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 1.54
+      },
+      {
+        "text": "devia",
+        "start": 1.54,
+        "end": 1.96
+      },
+      {
+        "text": "ter",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "text": "ligado",
+        "start": 2.16,
+        "end": 2.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02314",
+    "text": "Podias ter-me dito",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Podias ter-me dito\",\"pt-PT\"]]",
+      "[[\"Podias ter-me dito\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 60.9,
+    "end": 62.6,
+    "words": [
+      {
+        "text": "Podias",
+        "start": 0.62,
+        "end": 1.04
+      },
+      {
+        "text": "ter",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "medito",
+        "start": 1.28,
+        "end": 1.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02315",
+    "text": "Ela deve ter saído",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela deve ter saído\",\"pt-PT\"]]",
+      "[[\"Ela deve ter saído\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 62.6,
+    "end": 65.16,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.0,
+        "end": 1.56
+      },
+      {
+        "text": "deve",
+        "start": 1.56,
+        "end": 1.92
+      },
+      {
+        "text": "ter",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "saído",
+        "start": 2.16,
+        "end": 2.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02316",
+    "text": "Ele pode ter-se esquecido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele pode ter-se esquecido\",\"pt-PT\"]]",
+      "[[\"Ele pode ter-se esquecido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 65.16,
+    "end": 67.84,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.0,
+        "end": 1.44
+      },
+      {
+        "text": "pode",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "ter",
+        "start": 1.76,
+        "end": 2.06
+      },
+      {
+        "text": "se",
+        "start": 2.06,
+        "end": 2.18
+      },
+      {
+        "text": "esquecido",
+        "start": 2.18,
+        "end": 2.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02317",
+    "text": "Não pode ter sido fácil",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não pode ter sido fácil\",\"pt-PT\"]]",
+      "[[\"Não pode ter sido fácil\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 67.84,
+    "end": 70.95,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.0,
+        "end": 1.48
+      },
+      {
+        "text": "pode",
+        "start": 1.48,
+        "end": 1.82
+      },
+      {
+        "text": "ter",
+        "start": 1.82,
+        "end": 2.06
+      },
+      {
+        "text": "sido",
+        "start": 2.06,
+        "end": 2.26
+      },
+      {
+        "text": "fácil",
+        "start": 2.26,
+        "end": 2.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02318",
+    "text": "Não precisavas de ter vindo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não precisavas de ter vindo\",\"pt-PT\"]]",
+      "[[\"Não precisavas de ter vindo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.2"
+    ],
+    "batch": "26",
+    "start": 70.95,
+    "end": 73.47,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.53,
+        "end": 0.95
+      },
+      {
+        "text": "precisavas",
+        "start": 0.95,
+        "end": 1.57
+      },
+      {
+        "text": "de",
+        "start": 1.57,
+        "end": 1.75
+      },
+      {
+        "text": "ter",
+        "start": 1.75,
+        "end": 1.93
+      },
+      {
+        "text": "vindo",
+        "start": 1.93,
+        "end": 2.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02319",
+    "text": "Tema 3. Conectores avançados: contraste. Já conheces although, da 6ª. Estes seis conectores também mostram contraste, em frases mais cuidadas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 3. Conectores avançados: contraste. Já conheces although, da 6ª. Estes seis conectores também mostram contraste, em frases mais cuidadas.\",\"pt-PT\"]]",
+      "[[\"Tema 3. Conectores avançados: contraste. Já conheces although, da 6ª. Estes seis conectores também mostram contraste, em frases mais cuidadas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 73.47,
+    "end": 84.85,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.33,
+        "end": 0.75
+      },
+      {
+        "text": "3.",
+        "start": 0.75,
+        "end": 1.13
+      },
+      {
+        "text": "Conectores",
+        "start": 1.55,
+        "end": 2.03
+      },
+      {
+        "text": "avançados,",
+        "start": 2.03,
+        "end": 2.69
+      },
+      {
+        "text": "contraste",
+        "start": 2.89,
+        "end": 4.09
+      },
+      {
+        "text": "Já",
+        "start": 4.09,
+        "end": 4.41
+      },
+      {
+        "text": "conheces",
+        "start": 4.41,
+        "end": 4.91
+      },
+      {
+        "text": "although",
+        "start": 4.91,
+        "end": 5.45
+      },
+      {
+        "text": "da",
+        "start": 5.45,
+        "end": 6.07
+      },
+      {
+        "text": "sexta",
+        "start": 6.07,
+        "end": 6.53
+      },
+      {
+        "text": "Estes",
+        "start": 6.53,
+        "end": 7.25
+      },
+      {
+        "text": "seis",
+        "start": 7.25,
+        "end": 7.49
+      },
+      {
+        "text": "conectores",
+        "start": 7.49,
+        "end": 8.09
+      },
+      {
+        "text": "também",
+        "start": 8.09,
+        "end": 8.47
+      },
+      {
+        "text": "mostram",
+        "start": 8.47,
+        "end": 8.87
+      },
+      {
+        "text": "contraste",
+        "start": 8.87,
+        "end": 9.55
+      },
+      {
+        "text": "em",
+        "start": 9.55,
+        "end": 9.77
+      },
+      {
+        "text": "frases",
+        "start": 9.77,
+        "end": 10.03
+      },
+      {
+        "text": "mais",
+        "start": 10.03,
+        "end": 10.35
+      },
+      {
+        "text": "cuidadas.",
+        "start": 10.35,
+        "end": 10.81
+      }
+    ],
+    "ratio": 0.95
+  },
+  {
+    "id": "sulafat-c8-c16-02321",
+    "text": "Even though significa Embora, apesar de. Mais forte do que although. Pede uma frase completa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Even though significa Embora, apesar de. Mais forte do que although. Pede uma frase completa.\",\"pt-PT\"]]",
+      "[[\"Even though significa Embora, apesar de. Mais forte do que although. Pede uma frase completa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 84.85,
+    "end": 93.25,
+    "words": [
+      {
+        "text": "Even",
+        "start": 0.57,
+        "end": 0.79
+      },
+      {
+        "text": "though",
+        "start": 0.79,
+        "end": 1.15
+      },
+      {
+        "text": "significa",
+        "start": 1.15,
+        "end": 1.71
+      },
+      {
+        "text": "embora",
+        "start": 1.71,
+        "end": 2.85
+      },
+      {
+        "text": "apesar",
+        "start": 2.85,
+        "end": 3.57
+      },
+      {
+        "text": "de.",
+        "start": 3.57,
+        "end": 3.83
+      },
+      {
+        "text": "Mais",
+        "start": 4.35,
+        "end": 4.65
+      },
+      {
+        "text": "forte",
+        "start": 4.65,
+        "end": 5.05
+      },
+      {
+        "text": "do",
+        "start": 5.05,
+        "end": 5.27
+      },
+      {
+        "text": "que",
+        "start": 5.27,
+        "end": 5.39
+      },
+      {
+        "text": "although",
+        "start": 5.39,
+        "end": 5.95
+      },
+      {
+        "text": "pede",
+        "start": 5.95,
+        "end": 6.89
+      },
+      {
+        "text": "uma",
+        "start": 6.89,
+        "end": 7.05
+      },
+      {
+        "text": "frase",
+        "start": 7.05,
+        "end": 7.33
+      },
+      {
+        "text": "completa.",
+        "start": 7.33,
+        "end": 7.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02323",
+    "text": "Embora chovesse, nós saímos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Embora chovesse, nós saímos.\",\"pt-PT\"]]",
+      "[[\"Embora chovesse, nós saímos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 93.25,
+    "end": 96.14,
+    "words": [
+      {
+        "text": "Embora",
+        "start": 0.51,
+        "end": 0.93
+      },
+      {
+        "text": "chovesse,",
+        "start": 0.93,
+        "end": 1.55
+      },
+      {
+        "text": "nós",
+        "start": 1.91,
+        "end": 2.01
+      },
+      {
+        "text": "saímos.",
+        "start": 2.01,
+        "end": 2.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02325",
+    "text": "However significa No entanto, porém. Começa uma frase nova e leva vírgula depois.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"However significa No entanto, porém. Começa uma frase nova e leva vírgula depois.\",\"pt-PT\"]]",
+      "[[\"However significa No entanto, porém. Começa uma frase nova e leva vírgula depois.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 96.14,
+    "end": 103.27,
+    "words": [
+      {
+        "text": "However",
+        "start": 0.5,
+        "end": 1.02
+      },
+      {
+        "text": "significa",
+        "start": 1.02,
+        "end": 1.82
+      },
+      {
+        "text": "no",
+        "start": 1.82,
+        "end": 2.36
+      },
+      {
+        "text": "entanto,",
+        "start": 2.36,
+        "end": 2.8
+      },
+      {
+        "text": "porém.",
+        "start": 3.08,
+        "end": 3.52
+      },
+      {
+        "text": "Começa",
+        "start": 4.16,
+        "end": 4.5
+      },
+      {
+        "text": "uma",
+        "start": 4.5,
+        "end": 4.64
+      },
+      {
+        "text": "frase",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "nova",
+        "start": 4.88,
+        "end": 5.32
+      },
+      {
+        "text": "e",
+        "start": 5.32,
+        "end": 5.72
+      },
+      {
+        "text": "leva",
+        "start": 5.72,
+        "end": 5.92
+      },
+      {
+        "text": "vírgula",
+        "start": 5.92,
+        "end": 6.36
+      },
+      {
+        "text": "depois.",
+        "start": 6.36,
+        "end": 6.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02327",
+    "text": "É caro. No entanto, é bom.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É caro. No entanto, é bom.\",\"pt-PT\"]]",
+      "[[\"É caro. No entanto, é bom.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 103.27,
+    "end": 106.33,
+    "words": [
+      {
+        "text": "É",
+        "start": 0.45,
+        "end": 0.59
+      },
+      {
+        "text": "caro,",
+        "start": 0.59,
+        "end": 1.03
+      },
+      {
+        "text": "no",
+        "start": 1.39,
+        "end": 1.47
+      },
+      {
+        "text": "entanto",
+        "start": 1.47,
+        "end": 1.99
+      },
+      {
+        "text": "é",
+        "start": 1.99,
+        "end": 2.39
+      },
+      {
+        "text": "bom.",
+        "start": 2.39,
+        "end": 2.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02329",
+    "text": "Despite significa Apesar de. Pede um nome ou um verbo com ing, nunca uma frase completa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Despite significa Apesar de. Pede um nome ou um verbo com ing, nunca uma frase completa.\",\"pt-PT\"]]",
+      "[[\"Despite significa Apesar de. Pede um nome ou um verbo com ing, nunca uma frase completa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 106.33,
+    "end": 114.38,
+    "words": [
+      {
+        "text": "Despite",
+        "start": 0.47,
+        "end": 0.93
+      },
+      {
+        "text": "significa",
+        "start": 0.93,
+        "end": 1.91
+      },
+      {
+        "text": "apesar",
+        "start": 1.91,
+        "end": 2.67
+      },
+      {
+        "text": "de.",
+        "start": 2.67,
+        "end": 2.93
+      },
+      {
+        "text": "Pede",
+        "start": 2.93,
+        "end": 3.89
+      },
+      {
+        "text": "um",
+        "start": 3.89,
+        "end": 4.01
+      },
+      {
+        "text": "nome",
+        "start": 4.01,
+        "end": 4.37
+      },
+      {
+        "text": "ou",
+        "start": 4.37,
+        "end": 4.69
+      },
+      {
+        "text": "um",
+        "start": 4.69,
+        "end": 4.85
+      },
+      {
+        "text": "verbo",
+        "start": 4.85,
+        "end": 5.23
+      },
+      {
+        "text": "com",
+        "start": 5.23,
+        "end": 5.39
+      },
+      {
+        "text": "ING.",
+        "start": 5.39,
+        "end": 5.99
+      },
+      {
+        "text": "Nunca",
+        "start": 6.25,
+        "end": 6.75
+      },
+      {
+        "text": "uma",
+        "start": 6.75,
+        "end": 6.93
+      },
+      {
+        "text": "frase",
+        "start": 6.93,
+        "end": 7.21
+      },
+      {
+        "text": "completa.",
+        "start": 7.21,
+        "end": 7.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02331",
+    "text": "Apesar da chuva, nós saímos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Apesar da chuva, nós saímos.\",\"pt-PT\"]]",
+      "[[\"Apesar da chuva, nós saímos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 114.38,
+    "end": 117.23,
+    "words": [
+      {
+        "text": "Apesar",
+        "start": 0.46,
+        "end": 0.86
+      },
+      {
+        "text": "da",
+        "start": 0.86,
+        "end": 1.0
+      },
+      {
+        "text": "chuva,",
+        "start": 1.0,
+        "end": 1.42
+      },
+      {
+        "text": "nós",
+        "start": 1.78,
+        "end": 1.94
+      },
+      {
+        "text": "saímos.",
+        "start": 1.94,
+        "end": 2.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02333",
+    "text": "In spite of significa A despeito de, apesar de. O mesmo que despite, com três palavras.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"In spite of significa A despeito de, apesar de. O mesmo que despite, com três palavras.\",\"pt-PT\"]]",
+      "[[\"In spite of significa A despeito de, apesar de. O mesmo que despite, com três palavras.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 117.23,
+    "end": 125.23,
+    "words": [
+      {
+        "text": "In",
+        "start": 0.45,
+        "end": 0.61
+      },
+      {
+        "text": "spite",
+        "start": 0.61,
+        "end": 0.97
+      },
+      {
+        "text": "of",
+        "start": 0.97,
+        "end": 1.43
+      },
+      {
+        "text": "significa",
+        "start": 1.43,
+        "end": 1.99
+      },
+      {
+        "text": "a",
+        "start": 1.99,
+        "end": 2.69
+      },
+      {
+        "text": "despeito",
+        "start": 2.69,
+        "end": 3.31
+      },
+      {
+        "text": "de,",
+        "start": 3.31,
+        "end": 3.55
+      },
+      {
+        "text": "apesar",
+        "start": 3.91,
+        "end": 4.37
+      },
+      {
+        "text": "de,",
+        "start": 4.37,
+        "end": 4.67
+      },
+      {
+        "text": "o",
+        "start": 5.01,
+        "end": 5.23
+      },
+      {
+        "text": "mesmo",
+        "start": 5.23,
+        "end": 5.47
+      },
+      {
+        "text": "que",
+        "start": 5.47,
+        "end": 5.71
+      },
+      {
+        "text": "despite,",
+        "start": 5.71,
+        "end": 6.27
+      },
+      {
+        "text": "com",
+        "start": 6.73,
+        "end": 6.95
+      },
+      {
+        "text": "três",
+        "start": 6.95,
+        "end": 7.23
+      },
+      {
+        "text": "palavras.",
+        "start": 7.23,
+        "end": 7.61
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02335",
+    "text": "Apesar do preço, eu comprei-o.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Apesar do preço, eu comprei-o.\",\"pt-PT\"]]",
+      "[[\"Apesar do preço, eu comprei-o.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 125.23,
+    "end": 127.65,
+    "words": [
+      {
+        "text": "Apesar",
+        "start": 0.39,
+        "end": 0.89
+      },
+      {
+        "text": "do",
+        "start": 0.89,
+        "end": 1.01
+      },
+      {
+        "text": "preço,",
+        "start": 1.01,
+        "end": 1.33
+      },
+      {
+        "text": "eu",
+        "start": 1.79,
+        "end": 1.83
+      },
+      {
+        "text": "comprei.",
+        "start": 1.83,
+        "end": 2.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02337",
+    "text": "Whereas significa Enquanto, ao passo que. Compara duas coisas diferentes.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Whereas significa Enquanto, ao passo que. Compara duas coisas diferentes.\",\"pt-PT\"]]",
+      "[[\"Whereas significa Enquanto, ao passo que. Compara duas coisas diferentes.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 127.65,
+    "end": 133.42,
+    "words": [
+      {
+        "text": "Whereas",
+        "start": 0.25,
+        "end": 0.93
+      },
+      {
+        "text": "significa",
+        "start": 0.93,
+        "end": 1.93
+      },
+      {
+        "text": "enquanto",
+        "start": 1.93,
+        "end": 2.65
+      },
+      {
+        "text": "ao",
+        "start": 2.65,
+        "end": 3.31
+      },
+      {
+        "text": "passo",
+        "start": 3.31,
+        "end": 3.53
+      },
+      {
+        "text": "que,",
+        "start": 3.53,
+        "end": 3.81
+      },
+      {
+        "text": "compara",
+        "start": 4.17,
+        "end": 4.67
+      },
+      {
+        "text": "duas",
+        "start": 4.67,
+        "end": 5.01
+      },
+      {
+        "text": "coisas",
+        "start": 5.01,
+        "end": 5.41
+      },
+      {
+        "text": "diferentes.",
+        "start": 5.41,
+        "end": 5.77
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02339",
+    "text": "Eu gosto de chá, enquanto a minha mulher gosta de café.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu gosto de chá, enquanto a minha mulher gosta de café.\",\"pt-PT\"]]",
+      "[[\"Eu gosto de chá, enquanto a minha mulher gosta de café.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 133.42,
+    "end": 137.67,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "gosto",
+        "start": 1.1,
+        "end": 1.38
+      },
+      {
+        "text": "de",
+        "start": 1.38,
+        "end": 1.62
+      },
+      {
+        "text": "chá,",
+        "start": 1.62,
+        "end": 1.88
+      },
+      {
+        "text": "enquanto",
+        "start": 1.94,
+        "end": 2.42
+      },
+      {
+        "text": "a",
+        "start": 2.42,
+        "end": 2.64
+      },
+      {
+        "text": "minha",
+        "start": 2.64,
+        "end": 2.76
+      },
+      {
+        "text": "mulher",
+        "start": 2.76,
+        "end": 3.06
+      },
+      {
+        "text": "gosta",
+        "start": 3.06,
+        "end": 3.52
+      },
+      {
+        "text": "de",
+        "start": 3.52,
+        "end": 3.7
+      },
+      {
+        "text": "café.",
+        "start": 3.7,
+        "end": 3.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02341",
+    "text": "Nevertheless significa Mesmo assim, ainda assim. Formal: apesar do que foi dito.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nevertheless significa Mesmo assim, ainda assim. Formal: apesar do que foi dito.\",\"pt-PT\"]]",
+      "[[\"Nevertheless significa Mesmo assim, ainda assim. Formal: apesar do que foi dito.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 137.67,
+    "end": 144.19,
+    "words": [
+      {
+        "text": "Nevertheless",
+        "start": 0.27,
+        "end": 0.63
+      },
+      {
+        "text": "significa",
+        "start": 0.63,
+        "end": 1.71
+      },
+      {
+        "text": "mesmo",
+        "start": 1.71,
+        "end": 2.25
+      },
+      {
+        "text": "assim,",
+        "start": 2.25,
+        "end": 2.67
+      },
+      {
+        "text": "ainda",
+        "start": 2.99,
+        "end": 3.27
+      },
+      {
+        "text": "assim.",
+        "start": 3.27,
+        "end": 3.65
+      },
+      {
+        "text": "Formal.",
+        "start": 4.01,
+        "end": 4.43
+      },
+      {
+        "text": "Apesar",
+        "start": 4.83,
+        "end": 5.31
+      },
+      {
+        "text": "do",
+        "start": 5.31,
+        "end": 5.45
+      },
+      {
+        "text": "que",
+        "start": 5.45,
+        "end": 5.57
+      },
+      {
+        "text": "foi",
+        "start": 5.57,
+        "end": 5.73
+      },
+      {
+        "text": "dito.",
+        "start": 5.73,
+        "end": 6.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02343",
+    "text": "Era tarde. Mesmo assim, ele ligou.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Era tarde. Mesmo assim, ele ligou.\",\"pt-PT\"]]",
+      "[[\"Era tarde. Mesmo assim, ele ligou.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 144.19,
+    "end": 147.81,
+    "words": [
+      {
+        "text": "Era",
+        "start": 0.45,
+        "end": 0.89
+      },
+      {
+        "text": "tarde.",
+        "start": 0.89,
+        "end": 1.33
+      },
+      {
+        "text": "Mesmo",
+        "start": 1.77,
+        "end": 2.09
+      },
+      {
+        "text": "assim,",
+        "start": 2.09,
+        "end": 2.41
+      },
+      {
+        "text": "ele",
+        "start": 2.57,
+        "end": 2.71
+      },
+      {
+        "text": "ligou.",
+        "start": 2.71,
+        "end": 3.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02345",
+    "text": "Apesar da chuva, fomos trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Apesar da chuva, fomos trabalhar\",\"pt-PT\"]]",
+      "[[\"Apesar da chuva, fomos trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 147.81,
+    "end": 150.97,
+    "words": [
+      {
+        "text": "Apesar",
+        "start": 0.55,
+        "end": 1.17
+      },
+      {
+        "text": "da",
+        "start": 1.17,
+        "end": 1.35
+      },
+      {
+        "text": "chuva,",
+        "start": 1.35,
+        "end": 1.81
+      },
+      {
+        "text": "fomos",
+        "start": 1.97,
+        "end": 2.21
+      },
+      {
+        "text": "trabalhar.",
+        "start": 2.21,
+        "end": 2.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02347",
+    "text": "É pequeno. No entanto, é confortável",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É pequeno. No entanto, é confortável\",\"pt-PT\"]]",
+      "[[\"É pequeno. No entanto, é confortável\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 150.97,
+    "end": 154.7,
+    "words": [
+      {
+        "text": "É",
+        "start": 0.51,
+        "end": 0.99
+      },
+      {
+        "text": "pequeno.",
+        "start": 0.99,
+        "end": 1.47
+      },
+      {
+        "text": "No",
+        "start": 1.89,
+        "end": 2.01
+      },
+      {
+        "text": "entanto,",
+        "start": 2.01,
+        "end": 2.43
+      },
+      {
+        "text": "é",
+        "start": 2.63,
+        "end": 2.73
+      },
+      {
+        "text": "confortável.",
+        "start": 2.73,
+        "end": 3.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02348",
+    "text": "No entanto, porém",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"No entanto, porém\",\"pt-PT\"]]",
+      "[[\"No entanto, porém\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 154.7,
+    "end": 157.23,
+    "words": [
+      {
+        "text": "No",
+        "start": 0.36,
+        "end": 0.94
+      },
+      {
+        "text": "entanto,",
+        "start": 0.94,
+        "end": 1.44
+      },
+      {
+        "text": "porém.",
+        "start": 1.78,
+        "end": 2.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02349",
+    "text": "Apesar de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Apesar de\",\"pt-PT\"]]",
+      "[[\"Apesar de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 157.23,
+    "end": 158.87,
+    "words": [
+      {
+        "text": "Apesar",
+        "start": 0.47,
+        "end": 1.05
+      },
+      {
+        "text": "de.",
+        "start": 1.05,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02350",
+    "text": "A despeito de, apesar de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A despeito de, apesar de\",\"pt-PT\"]]",
+      "[[\"A despeito de, apesar de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 158.87,
+    "end": 162.52,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.35,
+        "end": 0.87
+      },
+      {
+        "text": "despeito",
+        "start": 0.87,
+        "end": 1.53
+      },
+      {
+        "text": "de.",
+        "start": 1.53,
+        "end": 1.81
+      },
+      {
+        "text": "Apesar",
+        "start": 2.73,
+        "end": 3.35
+      },
+      {
+        "text": "de.",
+        "start": 3.35,
+        "end": 3.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02351",
+    "text": "Enquanto, ao passo que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Enquanto, ao passo que\",\"pt-PT\"]]",
+      "[[\"Enquanto, ao passo que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 162.52,
+    "end": 165.8,
+    "words": [
+      {
+        "text": "quanto",
+        "start": 0.0,
+        "end": 1.52
+      },
+      {
+        "text": "ao",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "passo",
+        "start": 2.32,
+        "end": 2.7
+      },
+      {
+        "text": "que,",
+        "start": 2.7,
+        "end": 3.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02352",
+    "text": "Mesmo assim, ainda assim",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Mesmo assim, ainda assim\",\"pt-PT\"]]",
+      "[[\"Mesmo assim, ainda assim\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.3"
+    ],
+    "batch": "26",
+    "start": 165.8,
+    "end": 168.79,
+    "words": [
+      {
+        "text": "mesmo",
+        "start": 0.28,
+        "end": 1.0
+      },
+      {
+        "text": "assim,",
+        "start": 1.0,
+        "end": 1.4
+      },
+      {
+        "text": "ainda",
+        "start": 1.78,
+        "end": 2.18
+      },
+      {
+        "text": "assim.",
+        "start": 2.18,
+        "end": 2.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02353",
+    "text": "Tema 4. Conectores avançados: causa e efeito. Estes conectores explicam a razão e o resultado. Atenção a since: na 11ª era desde, como em since 2020. Aqui é visto que, como em since it is late.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 4. Conectores avançados: causa e efeito. Estes conectores explicam a razão e o resultado. Atenção a since: na 11ª era desde, como em since 2020. Aqui é visto que, como em since it is late.\",\"pt-PT\"]]",
+      "[[\"Tema 4. Conectores avançados: causa e efeito. Estes conectores explicam a razão e o resultado. Atenção a since: na 11ª era desde, como em since 2020. Aqui é visto que, como em since it is late.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 168.79,
+    "end": 185.55,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.39,
+        "end": 0.75
+      },
+      {
+        "text": "4.",
+        "start": 0.75,
+        "end": 1.11
+      },
+      {
+        "text": "Conectores",
+        "start": 1.39,
+        "end": 2.09
+      },
+      {
+        "text": "avançados.",
+        "start": 2.09,
+        "end": 2.79
+      },
+      {
+        "text": "Causa",
+        "start": 3.07,
+        "end": 3.55
+      },
+      {
+        "text": "e",
+        "start": 3.55,
+        "end": 3.79
+      },
+      {
+        "text": "efeito.",
+        "start": 3.79,
+        "end": 4.07
+      },
+      {
+        "text": "Esses",
+        "start": 4.81,
+        "end": 5.23
+      },
+      {
+        "text": "conectores",
+        "start": 5.23,
+        "end": 5.81
+      },
+      {
+        "text": "explicam",
+        "start": 5.81,
+        "end": 6.41
+      },
+      {
+        "text": "a",
+        "start": 6.41,
+        "end": 6.53
+      },
+      {
+        "text": "razão",
+        "start": 6.53,
+        "end": 6.95
+      },
+      {
+        "text": "e",
+        "start": 6.95,
+        "end": 7.11
+      },
+      {
+        "text": "o",
+        "start": 7.11,
+        "end": 7.17
+      },
+      {
+        "text": "resultado.",
+        "start": 7.17,
+        "end": 7.59
+      },
+      {
+        "text": "Atenção",
+        "start": 8.15,
+        "end": 8.71
+      },
+      {
+        "text": "a",
+        "start": 8.71,
+        "end": 8.93
+      },
+      {
+        "text": "SINs.",
+        "start": 8.93,
+        "end": 9.37
+      },
+      {
+        "text": "Na",
+        "start": 9.71,
+        "end": 9.91
+      },
+      {
+        "text": "11",
+        "start": 9.91,
+        "end": 10.23
+      },
+      {
+        "text": "era",
+        "start": 10.23,
+        "end": 10.55
+      },
+      {
+        "text": "desde,",
+        "start": 10.55,
+        "end": 11.09
+      },
+      {
+        "text": "como",
+        "start": 11.45,
+        "end": 11.69
+      },
+      {
+        "text": "em",
+        "start": 11.69,
+        "end": 11.87
+      },
+      {
+        "text": "SINs",
+        "start": 11.87,
+        "end": 12.39
+      },
+      {
+        "text": "2020.",
+        "start": 12.39,
+        "end": 12.75
+      },
+      {
+        "text": "Aqui",
+        "start": 13.43,
+        "end": 13.75
+      },
+      {
+        "text": "é",
+        "start": 13.75,
+        "end": 14.03
+      },
+      {
+        "text": "visto",
+        "start": 14.03,
+        "end": 14.35
+      },
+      {
+        "text": "que,",
+        "start": 14.35,
+        "end": 14.63
+      },
+      {
+        "text": "como",
+        "start": 14.95,
+        "end": 15.09
+      },
+      {
+        "text": "em",
+        "start": 15.09,
+        "end": 15.27
+      },
+      {
+        "text": "SINs",
+        "start": 15.27,
+        "end": 15.81
+      },
+      {
+        "text": "it",
+        "start": 15.81,
+        "end": 15.89
+      },
+      {
+        "text": "is",
+        "start": 15.89,
+        "end": 16.01
+      },
+      {
+        "text": "late.",
+        "start": 16.01,
+        "end": 16.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02355",
+    "text": "Due to significa Devido a. Pede um nome.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Due to significa Devido a. Pede um nome.\",\"pt-PT\"]]",
+      "[[\"Due to significa Devido a. Pede um nome.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 185.55,
+    "end": 189.42,
+    "words": [
+      {
+        "text": "Due",
+        "start": 0.49,
+        "end": 0.77
+      },
+      {
+        "text": "to",
+        "start": 0.77,
+        "end": 1.09
+      },
+      {
+        "text": "significa",
+        "start": 1.09,
+        "end": 1.89
+      },
+      {
+        "text": "devido",
+        "start": 1.89,
+        "end": 2.53
+      },
+      {
+        "text": "a.",
+        "start": 2.53,
+        "end": 2.73
+      },
+      {
+        "text": "Pede",
+        "start": 3.21,
+        "end": 3.47
+      },
+      {
+        "text": "um",
+        "start": 3.47,
+        "end": 3.63
+      },
+      {
+        "text": "nome.",
+        "start": 3.63,
+        "end": 3.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02357",
+    "text": "O voo está atrasado devido ao tempo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O voo está atrasado devido ao tempo.\",\"pt-PT\"]]",
+      "[[\"O voo está atrasado devido ao tempo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 189.42,
+    "end": 193.21,
+    "words": [
+      {
+        "text": "o",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "text": "voo",
+        "start": 1.2,
+        "end": 1.58
+      },
+      {
+        "text": "está",
+        "start": 1.58,
+        "end": 1.78
+      },
+      {
+        "text": "atrasado",
+        "start": 1.78,
+        "end": 2.38
+      },
+      {
+        "text": "devido",
+        "start": 2.38,
+        "end": 2.9
+      },
+      {
+        "text": "ao",
+        "start": 2.9,
+        "end": 3.02
+      },
+      {
+        "text": "tempo.",
+        "start": 3.02,
+        "end": 3.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02359",
+    "text": "As a result significa Como resultado, por isso. Mostra a consequência.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As a result significa Como resultado, por isso. Mostra a consequência.\",\"pt-PT\"]]",
+      "[[\"As a result significa Como resultado, por isso. Mostra a consequência.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 193.21,
+    "end": 199.34,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.47,
+        "end": 0.77
+      },
+      {
+        "text": "a",
+        "start": 0.77,
+        "end": 0.87
+      },
+      {
+        "text": "result",
+        "start": 0.87,
+        "end": 1.15
+      },
+      {
+        "text": "significa",
+        "start": 1.15,
+        "end": 1.85
+      },
+      {
+        "text": "como",
+        "start": 1.85,
+        "end": 2.51
+      },
+      {
+        "text": "resultado,",
+        "start": 2.51,
+        "end": 3.03
+      },
+      {
+        "text": "por",
+        "start": 3.53,
+        "end": 3.65
+      },
+      {
+        "text": "isso.",
+        "start": 3.65,
+        "end": 3.87
+      },
+      {
+        "text": "Mostra",
+        "start": 4.55,
+        "end": 4.99
+      },
+      {
+        "text": "a",
+        "start": 4.99,
+        "end": 5.09
+      },
+      {
+        "text": "consequência.",
+        "start": 5.09,
+        "end": 5.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02361",
+    "text": "Choveu. Como resultado, ficámos em casa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Choveu. Como resultado, ficámos em casa.\",\"pt-PT\"]]",
+      "[[\"Choveu. Como resultado, ficámos em casa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 199.34,
+    "end": 202.56,
+    "words": [
+      {
+        "text": "Choveu",
+        "start": 0.48,
+        "end": 0.86
+      },
+      {
+        "text": "como",
+        "start": 0.86,
+        "end": 1.28
+      },
+      {
+        "text": "resultado,",
+        "start": 1.28,
+        "end": 1.8
+      },
+      {
+        "text": "ficamos",
+        "start": 2.02,
+        "end": 2.28
+      },
+      {
+        "text": "em",
+        "start": 2.28,
+        "end": 2.44
+      },
+      {
+        "text": "casa.",
+        "start": 2.44,
+        "end": 2.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02363",
+    "text": "Therefore significa Portanto. Formal: a conclusão lógica.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Therefore significa Portanto. Formal: a conclusão lógica.\",\"pt-PT\"]]",
+      "[[\"Therefore significa Portanto. Formal: a conclusão lógica.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 202.56,
+    "end": 208.1,
+    "words": [
+      {
+        "text": "Therefore,",
+        "start": 0.52,
+        "end": 0.88
+      },
+      {
+        "text": "significa",
+        "start": 1.06,
+        "end": 1.8
+      },
+      {
+        "text": "portanto.",
+        "start": 1.8,
+        "end": 2.5
+      },
+      {
+        "text": "Formal,",
+        "start": 3.1,
+        "end": 3.62
+      },
+      {
+        "text": "a",
+        "start": 4.14,
+        "end": 4.18
+      },
+      {
+        "text": "conclusão",
+        "start": 4.18,
+        "end": 4.64
+      },
+      {
+        "text": "lógica.",
+        "start": 4.64,
+        "end": 5.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02365",
+    "text": "Eu estava doente. Portanto, fiquei em casa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estava doente. Portanto, fiquei em casa.\",\"pt-PT\"]]",
+      "[[\"Eu estava doente. Portanto, fiquei em casa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 208.1,
+    "end": 211.1,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "text": "estava",
+        "start": 0.56,
+        "end": 0.82
+      },
+      {
+        "text": "doente,",
+        "start": 0.82,
+        "end": 1.26
+      },
+      {
+        "text": "portanto,",
+        "start": 1.7,
+        "end": 2.24
+      },
+      {
+        "text": "fiquei",
+        "start": 2.48,
+        "end": 2.62
+      },
+      {
+        "text": "em",
+        "start": 2.62,
+        "end": 2.76
+      },
+      {
+        "text": "casa.",
+        "start": 2.76,
+        "end": 3.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02367",
+    "text": "Since significa Visto que, já que. Aqui dá a razão. Com tempo continua a ser desde: since Monday.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Since significa Visto que, já que. Aqui dá a razão. Com tempo continua a ser desde: since Monday.\",\"pt-PT\"]]",
+      "[[\"Since significa Visto que, já que. Aqui dá a razão. Com tempo continua a ser desde: since Monday.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 211.1,
+    "end": 220.57,
+    "words": [
+      {
+        "text": "Since",
+        "start": 0.0,
+        "end": 1.3
+      },
+      {
+        "text": "significa",
+        "start": 1.3,
+        "end": 2.16
+      },
+      {
+        "text": "visto",
+        "start": 2.16,
+        "end": 2.6
+      },
+      {
+        "text": "que,",
+        "start": 2.6,
+        "end": 2.88
+      },
+      {
+        "text": "já",
+        "start": 3.26,
+        "end": 3.56
+      },
+      {
+        "text": "que,",
+        "start": 3.56,
+        "end": 3.76
+      },
+      {
+        "text": "aqui",
+        "start": 4.44,
+        "end": 4.74
+      },
+      {
+        "text": "dá",
+        "start": 4.74,
+        "end": 5.04
+      },
+      {
+        "text": "razão,",
+        "start": 5.04,
+        "end": 5.48
+      },
+      {
+        "text": "com",
+        "start": 5.94,
+        "end": 6.22
+      },
+      {
+        "text": "tempo",
+        "start": 6.22,
+        "end": 6.58
+      },
+      {
+        "text": "continua",
+        "start": 6.58,
+        "end": 7.14
+      },
+      {
+        "text": "a",
+        "start": 7.14,
+        "end": 7.3
+      },
+      {
+        "text": "ser",
+        "start": 7.3,
+        "end": 7.48
+      },
+      {
+        "text": "desde,",
+        "start": 7.48,
+        "end": 7.98
+      },
+      {
+        "text": "since",
+        "start": 8.28,
+        "end": 8.6
+      },
+      {
+        "text": "mandei.",
+        "start": 8.6,
+        "end": 9.04
+      }
+    ],
+    "ratio": 0.9444
+  },
+  {
+    "id": "sulafat-c8-c16-02369",
+    "text": "Visto que é tarde, vamos embora.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Visto que é tarde, vamos embora.\",\"pt-PT\"]]",
+      "[[\"Visto que é tarde, vamos embora.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 220.57,
+    "end": 223.33,
+    "words": [
+      {
+        "text": "Visto",
+        "start": 0.43,
+        "end": 0.81
+      },
+      {
+        "text": "que",
+        "start": 0.81,
+        "end": 0.99
+      },
+      {
+        "text": "é",
+        "start": 0.99,
+        "end": 1.11
+      },
+      {
+        "text": "tarde,",
+        "start": 1.11,
+        "end": 1.39
+      },
+      {
+        "text": "vamos",
+        "start": 1.79,
+        "end": 1.93
+      },
+      {
+        "text": "embora.",
+        "start": 1.93,
+        "end": 2.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02371",
+    "text": "So that significa Para que. Mostra o objetivo, com uma frase completa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"So that significa Para que. Mostra o objetivo, com uma frase completa.\",\"pt-PT\"]]",
+      "[[\"So that significa Para que. Mostra o objetivo, com uma frase completa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 223.33,
+    "end": 229.47,
+    "words": [
+      {
+        "text": "So",
+        "start": 0.51,
+        "end": 0.75
+      },
+      {
+        "text": "that",
+        "start": 0.75,
+        "end": 1.07
+      },
+      {
+        "text": "significa",
+        "start": 1.07,
+        "end": 1.79
+      },
+      {
+        "text": "para",
+        "start": 1.79,
+        "end": 2.39
+      },
+      {
+        "text": "que,",
+        "start": 2.39,
+        "end": 2.63
+      },
+      {
+        "text": "mostra",
+        "start": 3.23,
+        "end": 3.59
+      },
+      {
+        "text": "o",
+        "start": 3.59,
+        "end": 3.79
+      },
+      {
+        "text": "objetivo,",
+        "start": 3.79,
+        "end": 4.25
+      },
+      {
+        "text": "com",
+        "start": 4.69,
+        "end": 4.87
+      },
+      {
+        "text": "uma",
+        "start": 4.87,
+        "end": 5.05
+      },
+      {
+        "text": "frase",
+        "start": 5.05,
+        "end": 5.29
+      },
+      {
+        "text": "completa.",
+        "start": 5.29,
+        "end": 5.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02373",
+    "text": "Fala devagar para que eu possa entender.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fala devagar para que eu possa entender.\",\"pt-PT\"]]",
+      "[[\"Fala devagar para que eu possa entender.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 229.47,
+    "end": 232.5,
+    "words": [
+      {
+        "text": "Fala",
+        "start": 0.49,
+        "end": 0.89
+      },
+      {
+        "text": "devagar",
+        "start": 0.89,
+        "end": 1.35
+      },
+      {
+        "text": "para",
+        "start": 1.35,
+        "end": 1.69
+      },
+      {
+        "text": "que",
+        "start": 1.69,
+        "end": 1.81
+      },
+      {
+        "text": "eu",
+        "start": 1.81,
+        "end": 1.91
+      },
+      {
+        "text": "possa",
+        "start": 1.91,
+        "end": 2.11
+      },
+      {
+        "text": "entender.",
+        "start": 2.11,
+        "end": 2.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02375",
+    "text": "In order to significa Para, a fim de. Mostra o objetivo, com um verbo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"In order to significa Para, a fim de. Mostra o objetivo, com um verbo.\",\"pt-PT\"]]",
+      "[[\"In order to significa Para, a fim de. Mostra o objetivo, com um verbo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 232.5,
+    "end": 239.42,
+    "words": [
+      {
+        "text": "In",
+        "start": 0.54,
+        "end": 0.72
+      },
+      {
+        "text": "order",
+        "start": 0.72,
+        "end": 1.14
+      },
+      {
+        "text": "to",
+        "start": 1.14,
+        "end": 1.52
+      },
+      {
+        "text": "significa",
+        "start": 1.52,
+        "end": 2.12
+      },
+      {
+        "text": "para,",
+        "start": 2.12,
+        "end": 2.96
+      },
+      {
+        "text": "a",
+        "start": 3.44,
+        "end": 3.62
+      },
+      {
+        "text": "fim",
+        "start": 3.62,
+        "end": 3.86
+      },
+      {
+        "text": "de,",
+        "start": 3.86,
+        "end": 4.06
+      },
+      {
+        "text": "mostra",
+        "start": 4.72,
+        "end": 5.16
+      },
+      {
+        "text": "o",
+        "start": 5.16,
+        "end": 5.36
+      },
+      {
+        "text": "objetivo,",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "com",
+        "start": 6.22,
+        "end": 6.44
+      },
+      {
+        "text": "um",
+        "start": 6.44,
+        "end": 6.58
+      },
+      {
+        "text": "verbo.",
+        "start": 6.58,
+        "end": 6.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02377",
+    "text": "Eu estudo para conseguir um emprego melhor.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estudo para conseguir um emprego melhor.\",\"pt-PT\"]]",
+      "[[\"Eu estudo para conseguir um emprego melhor.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 239.42,
+    "end": 242.63,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "estudo",
+        "start": 1.04,
+        "end": 1.5
+      },
+      {
+        "text": "para",
+        "start": 1.5,
+        "end": 1.7
+      },
+      {
+        "text": "conseguir",
+        "start": 1.7,
+        "end": 2.06
+      },
+      {
+        "text": "um",
+        "start": 2.06,
+        "end": 2.22
+      },
+      {
+        "text": "emprego",
+        "start": 2.22,
+        "end": 2.6
+      },
+      {
+        "text": "melhor.",
+        "start": 2.6,
+        "end": 2.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02379",
+    "text": "Visto que está a chover, vamos ficar em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Visto que está a chover, vamos ficar em casa\",\"pt-PT\"]]",
+      "[[\"Visto que está a chover, vamos ficar em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 242.63,
+    "end": 245.94,
+    "words": [
+      {
+        "text": "Visto",
+        "start": 0.35,
+        "end": 1.01
+      },
+      {
+        "text": "que",
+        "start": 1.01,
+        "end": 1.13
+      },
+      {
+        "text": "está",
+        "start": 1.13,
+        "end": 1.29
+      },
+      {
+        "text": "chovendo,",
+        "start": 1.29,
+        "end": 1.73
+      },
+      {
+        "text": "vamos",
+        "start": 2.09,
+        "end": 2.15
+      },
+      {
+        "text": "ficar",
+        "start": 2.15,
+        "end": 2.41
+      },
+      {
+        "text": "em",
+        "start": 2.41,
+        "end": 2.57
+      },
+      {
+        "text": "casa.",
+        "start": 2.57,
+        "end": 2.81
+      }
+    ],
+    "ratio": 0.8889
+  },
+  {
+    "id": "sulafat-c8-c16-02381",
+    "text": "A loja está fechada devido à chuva",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A loja está fechada devido à chuva\",\"pt-PT\"]]",
+      "[[\"A loja está fechada devido à chuva\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 245.94,
+    "end": 248.87,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.5,
+        "end": 0.6
+      },
+      {
+        "text": "loja",
+        "start": 0.6,
+        "end": 0.96
+      },
+      {
+        "text": "está",
+        "start": 0.96,
+        "end": 1.16
+      },
+      {
+        "text": "fechada",
+        "start": 1.16,
+        "end": 1.66
+      },
+      {
+        "text": "devido",
+        "start": 1.66,
+        "end": 2.06
+      },
+      {
+        "text": "à",
+        "start": 2.06,
+        "end": 2.18
+      },
+      {
+        "text": "chuva.",
+        "start": 2.18,
+        "end": 2.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02382",
+    "text": "Devido a",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Devido a\",\"pt-PT\"]]",
+      "[[\"Devido a\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 248.87,
+    "end": 250.26,
+    "words": [
+      {
+        "text": "Devido",
+        "start": 0.37,
+        "end": 0.83
+      },
+      {
+        "text": "a,",
+        "start": 0.83,
+        "end": 1.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02383",
+    "text": "Como resultado, por isso",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Como resultado, por isso\",\"pt-PT\"]]",
+      "[[\"Como resultado, por isso\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 250.26,
+    "end": 252.9,
+    "words": [
+      {
+        "text": "como",
+        "start": 0.38,
+        "end": 0.82
+      },
+      {
+        "text": "resultado,",
+        "start": 0.82,
+        "end": 1.3
+      },
+      {
+        "text": "por",
+        "start": 1.82,
+        "end": 1.96
+      },
+      {
+        "text": "isso,",
+        "start": 1.96,
+        "end": 2.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02384",
+    "text": "Portanto",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Portanto\",\"pt-PT\"]]",
+      "[[\"Portanto\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 252.9,
+    "end": 254.33,
+    "words": [
+      {
+        "text": "portanto,",
+        "start": 0.4,
+        "end": 1.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02385",
+    "text": "Visto que, já que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Visto que, já que\",\"pt-PT\"]]",
+      "[[\"Visto que, já que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 254.33,
+    "end": 257.17,
+    "words": [
+      {
+        "text": "visto",
+        "start": 0.41,
+        "end": 0.77
+      },
+      {
+        "text": "que,",
+        "start": 0.77,
+        "end": 1.07
+      },
+      {
+        "text": "já",
+        "start": 1.83,
+        "end": 2.21
+      },
+      {
+        "text": "que,",
+        "start": 2.21,
+        "end": 2.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02386",
+    "text": "Para que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para que\",\"pt-PT\"]]",
+      "[[\"Para que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 257.17,
+    "end": 258.55,
+    "words": [
+      {
+        "text": "para",
+        "start": 0.39,
+        "end": 0.71
+      },
+      {
+        "text": "que,",
+        "start": 0.71,
+        "end": 0.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02387",
+    "text": "Para, a fim de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para, a fim de\",\"pt-PT\"]]",
+      "[[\"Para, a fim de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.4"
+    ],
+    "batch": "26",
+    "start": 258.55,
+    "end": 261.18,
+    "words": [
+      {
+        "text": "para,",
+        "start": 0.39,
+        "end": 0.87
+      },
+      {
+        "text": "afim",
+        "start": 1.51,
+        "end": 2.07
+      },
+      {
+        "text": "de.",
+        "start": 2.07,
+        "end": 2.25
+      }
+    ],
+    "ratio": 0.75
+  },
+  {
+    "id": "sulafat-c8-c16-02388",
+    "text": "Tema 5. Organizar uma opinião. Uma opinião bem organizada tem começo, meio e fim. Estas expressões mostram a quem ouve em que parte estás.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 5. Organizar uma opinião. Uma opinião bem organizada tem começo, meio e fim. Estas expressões mostram a quem ouve em que parte estás.\",\"pt-PT\"]]",
+      "[[\"Tema 5. Organizar uma opinião. Uma opinião bem organizada tem começo, meio e fim. Estas expressões mostram a quem ouve em que parte estás.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "26",
+    "start": 261.18,
+    "end": 271.87,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.38,
+        "end": 0.74
+      },
+      {
+        "text": "5.",
+        "start": 0.74,
+        "end": 1.04
+      },
+      {
+        "text": "Organizar",
+        "start": 1.54,
+        "end": 2.08
+      },
+      {
+        "text": "uma",
+        "start": 2.08,
+        "end": 2.28
+      },
+      {
+        "text": "opinião.",
+        "start": 2.28,
+        "end": 2.78
+      },
+      {
+        "text": "Uma",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "opinião",
+        "start": 3.76,
+        "end": 4.22
+      },
+      {
+        "text": "bem",
+        "start": 4.22,
+        "end": 4.44
+      },
+      {
+        "text": "organizada",
+        "start": 4.44,
+        "end": 5.1
+      },
+      {
+        "text": "tem",
+        "start": 5.1,
+        "end": 5.28
+      },
+      {
+        "text": "começo,",
+        "start": 5.28,
+        "end": 5.82
+      },
+      {
+        "text": "meio",
+        "start": 6.02,
+        "end": 6.3
+      },
+      {
+        "text": "e",
+        "start": 6.3,
+        "end": 6.6
+      },
+      {
+        "text": "fim.",
+        "start": 6.6,
+        "end": 6.76
+      },
+      {
+        "text": "estas",
+        "start": 6.76,
+        "end": 7.56
+      },
+      {
+        "text": "expressões",
+        "start": 7.56,
+        "end": 8.18
+      },
+      {
+        "text": "mostram",
+        "start": 8.18,
+        "end": 8.7
+      },
+      {
+        "text": "a",
+        "start": 8.7,
+        "end": 8.84
+      },
+      {
+        "text": "quem",
+        "start": 8.84,
+        "end": 8.98
+      },
+      {
+        "text": "ouve",
+        "start": 8.98,
+        "end": 9.34
+      },
+      {
+        "text": "em",
+        "start": 9.34,
+        "end": 9.52
+      },
+      {
+        "text": "que",
+        "start": 9.52,
+        "end": 9.66
+      },
+      {
+        "text": "parte",
+        "start": 9.66,
+        "end": 10.0
+      },
+      {
+        "text": "estás.",
+        "start": 10.0,
+        "end": 10.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02390",
+    "text": "Firstly significa Em primeiro lugar, primeiro. Abre o primeiro argumento.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Firstly significa Em primeiro lugar, primeiro. Abre o primeiro argumento.\",\"pt-PT\"]]",
+      "[[\"Firstly significa Em primeiro lugar, primeiro. Abre o primeiro argumento.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "26",
+    "start": 271.87,
+    "end": 277.85,
+    "words": [
+      {
+        "text": "Firstly",
+        "start": 0.37,
+        "end": 0.89
+      },
+      {
+        "text": "significa",
+        "start": 0.89,
+        "end": 1.61
+      },
+      {
+        "text": "em",
+        "start": 1.61,
+        "end": 2.07
+      },
+      {
+        "text": "primeiro",
+        "start": 2.07,
+        "end": 2.45
+      },
+      {
+        "text": "lugar.",
+        "start": 2.45,
+        "end": 2.83
+      },
+      {
+        "text": "Primeiro.",
+        "start": 3.23,
+        "end": 3.65
+      },
+      {
+        "text": "Abre",
+        "start": 4.23,
+        "end": 4.59
+      },
+      {
+        "text": "primeiro",
+        "start": 4.59,
+        "end": 4.91
+      },
+      {
+        "text": "argumento.",
+        "start": 4.91,
+        "end": 5.75
+      }
+    ],
+    "ratio": 0.9
+  },
+  {
+    "id": "sulafat-c8-c16-02392",
+    "text": "Em primeiro lugar, é mais barato.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em primeiro lugar, é mais barato.\",\"pt-PT\"]]",
+      "[[\"Em primeiro lugar, é mais barato.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "26",
+    "start": 277.85,
+    "end": 280.59,
+    "words": [
+      {
+        "text": "Em",
+        "start": 0.23,
+        "end": 0.29
+      },
+      {
+        "text": "primeiro",
+        "start": 0.29,
+        "end": 0.71
+      },
+      {
+        "text": "lugar",
+        "start": 0.71,
+        "end": 1.09
+      },
+      {
+        "text": "é",
+        "start": 1.09,
+        "end": 1.49
+      },
+      {
+        "text": "mais",
+        "start": 1.49,
+        "end": 1.75
+      },
+      {
+        "text": "barato.",
+        "start": 1.75,
+        "end": 2.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02394",
+    "text": "Moreover significa Além disso. Acrescenta mais um argumento.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Moreover significa Além disso. Acrescenta mais um argumento.\",\"pt-PT\"]]",
+      "[[\"Moreover significa Além disso. Acrescenta mais um argumento.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "26",
+    "start": 280.59,
+    "end": 286.08,
+    "words": [
+      {
+        "text": "Moreover",
+        "start": 0.51,
+        "end": 0.95
+      },
+      {
+        "text": "significa",
+        "start": 0.95,
+        "end": 1.81
+      },
+      {
+        "text": "além",
+        "start": 1.81,
+        "end": 2.69
+      },
+      {
+        "text": "disso.",
+        "start": 2.69,
+        "end": 3.23
+      },
+      {
+        "text": "Acrescenta",
+        "start": 3.65,
+        "end": 4.23
+      },
+      {
+        "text": "mais",
+        "start": 4.23,
+        "end": 4.55
+      },
+      {
+        "text": "um",
+        "start": 4.55,
+        "end": 4.69
+      },
+      {
+        "text": "argumento.",
+        "start": 4.69,
+        "end": 5.27
+      }
+    ],
+    "ratio": 1.0
+  }
+]

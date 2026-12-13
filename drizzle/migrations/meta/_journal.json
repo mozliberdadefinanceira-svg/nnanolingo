@@ -1,0 +1,202 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797151591269,
+      "tag": "0000_nanolingo_core_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797151610413,
+      "tag": "0001_nanolingo_payments_partners",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797151637383,
+      "tag": "0002_admin_full_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797151651783,
+      "tag": "0003_launch_offer_on_first_view",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797151674502,
+      "tag": "0004_reset_launch_offers_100_200",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797151692071,
+      "tag": "0005_campaign_visit_attribution",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797151707869,
+      "tag": "0006_restrict_campaign_table_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797151720673,
+      "tag": "0007_verify_import",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797151735061,
+      "tag": "0008_oral_defense_attempts",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797151749221,
+      "tag": "0009_defense_retry_two_hours",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1797151760313,
+      "tag": "0010_level_exams_b1_b2_certificates",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1797151777921,
+      "tag": "0011_level_exam_result_safety",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1797151794606,
+      "tag": "0012_count_level_defense_paid_starts",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1797151807777,
+      "tag": "0013_admin_bypass_and_placement_interview",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1797151821616,
+      "tag": "0014_prevent_admin_test_certificates",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1797151834096,
+      "tag": "0015_class_teacher_and_voice_exam",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1797151851261,
+      "tag": "0016_teacher_nano_memory_and_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1797151865593,
+      "tag": "0017_teacher_nano_merge_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1797151877411,
+      "tag": "0018_lilas_wallet_purchases_and_teacher_charging",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1797151892363,
+      "tag": "0019_admin_update_lilas_prices",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1797151903758,
+      "tag": "0020_atomic_teacher_turn_charge",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1797151920016,
+      "tag": "0021_plan_entitlements_pending_commissions_and_free_trial",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1797151934822,
+      "tag": "0022_protect_provisional_receipts_and_commission_reports",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1797151950083,
+      "tag": "0023_fix_plan_credit_reversal_and_entitlement_cleanup",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1797151968944,
+      "tag": "0024_secure_teacher_billing_and_admin_plan_assignment",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1797151985548,
+      "tag": "0025_cap_standalone_lilas_purchases",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1797151998566,
+      "tag": "0026_mozambique_signup_promotion_24_hours",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1797152033600,
+      "tag": "0027_web_push_notifications",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,3850 @@
+[
+  {
+    "id": "sulafat-c8-c16-02396",
+    "text": "Além disso, é mais rápido.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Além disso, é mais rápido.\",\"pt-PT\"]]",
+      "[[\"Além disso, é mais rápido.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 0,
+    "end": 2.05,
+    "words": [
+      {
+        "text": "Além",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "text": "disso,",
+        "start": 0.34,
+        "end": 0.72
+      },
+      {
+        "text": "é",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "mais",
+        "start": 1.1,
+        "end": 1.28
+      },
+      {
+        "text": "rápido.",
+        "start": 1.28,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02398",
+    "text": "For instance significa Por exemplo. O mesmo que for example.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"For instance significa Por exemplo. O mesmo que for example.\",\"pt-PT\"]]",
+      "[[\"For instance significa Por exemplo. O mesmo que for example.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 2.05,
+    "end": 7.06,
+    "words": [
+      {
+        "text": "For",
+        "start": 0.41,
+        "end": 0.57
+      },
+      {
+        "text": "instance",
+        "start": 0.57,
+        "end": 0.91
+      },
+      {
+        "text": "significa,",
+        "start": 0.91,
+        "end": 1.93
+      },
+      {
+        "text": "por",
+        "start": 2.35,
+        "end": 2.45
+      },
+      {
+        "text": "exemplo,",
+        "start": 2.45,
+        "end": 2.85
+      },
+      {
+        "text": "o",
+        "start": 3.35,
+        "end": 3.47
+      },
+      {
+        "text": "mesmo",
+        "start": 3.47,
+        "end": 3.71
+      },
+      {
+        "text": "que,",
+        "start": 3.71,
+        "end": 3.99
+      },
+      {
+        "text": "for",
+        "start": 4.11,
+        "end": 4.27
+      },
+      {
+        "text": "exemplo,",
+        "start": 4.27,
+        "end": 4.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02400",
+    "text": "Por exemplo, o autocarro custa menos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por exemplo, o autocarro custa menos.\",\"pt-PT\"]]",
+      "[[\"Por exemplo, o autocarro custa menos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 7.06,
+    "end": 10.22,
+    "words": [
+      {
+        "text": "por",
+        "start": 0.36,
+        "end": 0.5
+      },
+      {
+        "text": "exemplo,",
+        "start": 0.5,
+        "end": 0.86
+      },
+      {
+        "text": "o",
+        "start": 1.26,
+        "end": 1.34
+      },
+      {
+        "text": "autocarro",
+        "start": 1.34,
+        "end": 1.96
+      },
+      {
+        "text": "custa",
+        "start": 1.96,
+        "end": 2.38
+      },
+      {
+        "text": "menos.",
+        "start": 2.38,
+        "end": 2.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02402",
+    "text": "On the other hand significa Por outro lado. Apresenta o outro lado da questão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"On the other hand significa Por outro lado. Apresenta o outro lado da questão.\",\"pt-PT\"]]",
+      "[[\"On the other hand significa Por outro lado. Apresenta o outro lado da questão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 10.22,
+    "end": 16.31,
+    "words": [
+      {
+        "text": "On",
+        "start": 0.48,
+        "end": 0.66
+      },
+      {
+        "text": "the",
+        "start": 0.66,
+        "end": 0.84
+      },
+      {
+        "text": "other",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "text": "hand,",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "significa",
+        "start": 1.7,
+        "end": 2.2
+      },
+      {
+        "text": "por",
+        "start": 2.2,
+        "end": 2.86
+      },
+      {
+        "text": "outro",
+        "start": 2.86,
+        "end": 3.14
+      },
+      {
+        "text": "lado.",
+        "start": 3.14,
+        "end": 3.54
+      },
+      {
+        "text": "Apresenta",
+        "start": 4.14,
+        "end": 4.64
+      },
+      {
+        "text": "o",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "outro",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "lado",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "da",
+        "start": 5.28,
+        "end": 5.46
+      },
+      {
+        "text": "questão.",
+        "start": 5.46,
+        "end": 5.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02404",
+    "text": "Por outro lado, é mais lento.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por outro lado, é mais lento.\",\"pt-PT\"]]",
+      "[[\"Por outro lado, é mais lento.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 16.31,
+    "end": 18.91,
+    "words": [
+      {
+        "text": "Por",
+        "start": 0.33,
+        "end": 0.63
+      },
+      {
+        "text": "outro",
+        "start": 0.63,
+        "end": 0.85
+      },
+      {
+        "text": "lado,",
+        "start": 0.85,
+        "end": 1.21
+      },
+      {
+        "text": "é",
+        "start": 1.49,
+        "end": 1.67
+      },
+      {
+        "text": "mais",
+        "start": 1.67,
+        "end": 1.89
+      },
+      {
+        "text": "lento.",
+        "start": 1.89,
+        "end": 2.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02406",
+    "text": "In conclusion significa Em conclusão, para concluir. Abre a parte final.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"In conclusion significa Em conclusão, para concluir. Abre a parte final.\",\"pt-PT\"]]",
+      "[[\"In conclusion significa Em conclusão, para concluir. Abre a parte final.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 18.91,
+    "end": 25.08,
+    "words": [
+      {
+        "text": "In",
+        "start": 0.43,
+        "end": 0.57
+      },
+      {
+        "text": "conclusion",
+        "start": 0.57,
+        "end": 1.03
+      },
+      {
+        "text": "significa,",
+        "start": 1.03,
+        "end": 1.99
+      },
+      {
+        "text": "em",
+        "start": 2.37,
+        "end": 2.55
+      },
+      {
+        "text": "conclusão.",
+        "start": 2.55,
+        "end": 3.19
+      },
+      {
+        "text": "Para",
+        "start": 3.63,
+        "end": 3.77
+      },
+      {
+        "text": "concluir,",
+        "start": 3.77,
+        "end": 4.33
+      },
+      {
+        "text": "abre",
+        "start": 4.81,
+        "end": 5.09
+      },
+      {
+        "text": "a",
+        "start": 5.09,
+        "end": 5.23
+      },
+      {
+        "text": "parte",
+        "start": 5.23,
+        "end": 5.45
+      },
+      {
+        "text": "final.",
+        "start": 5.45,
+        "end": 5.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02408",
+    "text": "Em conclusão, eu concordo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em conclusão, eu concordo.\",\"pt-PT\"]]",
+      "[[\"Em conclusão, eu concordo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 25.08,
+    "end": 27.12,
+    "words": [
+      {
+        "text": "Em",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "conclusão,",
+        "start": 0.58,
+        "end": 1.16
+      },
+      {
+        "text": "eu",
+        "start": 1.54,
+        "end": 1.66
+      },
+      {
+        "text": "concordo.",
+        "start": 1.66,
+        "end": 2.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02410",
+    "text": "To sum up significa Em resumo, resumindo. Resume tudo em poucas palavras.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"To sum up significa Em resumo, resumindo. Resume tudo em poucas palavras.\",\"pt-PT\"]]",
+      "[[\"To sum up significa Em resumo, resumindo. Resume tudo em poucas palavras.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 27.12,
+    "end": 34.4,
+    "words": [
+      {
+        "text": "To",
+        "start": 0.0,
+        "end": 1.08
+      },
+      {
+        "text": "sum",
+        "start": 1.08,
+        "end": 1.38
+      },
+      {
+        "text": "up",
+        "start": 1.38,
+        "end": 1.64
+      },
+      {
+        "text": "significa,",
+        "start": 1.64,
+        "end": 2.06
+      },
+      {
+        "text": "em",
+        "start": 2.74,
+        "end": 2.94
+      },
+      {
+        "text": "resumo,",
+        "start": 2.94,
+        "end": 3.42
+      },
+      {
+        "text": "resumindo.",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "Resume",
+        "start": 5.04,
+        "end": 5.48
+      },
+      {
+        "text": "tudo",
+        "start": 5.48,
+        "end": 5.72
+      },
+      {
+        "text": "em",
+        "start": 5.72,
+        "end": 6.08
+      },
+      {
+        "text": "poucas",
+        "start": 6.08,
+        "end": 6.44
+      },
+      {
+        "text": "palavras.",
+        "start": 6.44,
+        "end": 6.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02412",
+    "text": "Em resumo, os dois são bons.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em resumo, os dois são bons.\",\"pt-PT\"]]",
+      "[[\"Em resumo, os dois são bons.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 34.4,
+    "end": 37.18,
+    "words": [
+      {
+        "text": "Em",
+        "start": 0.42,
+        "end": 0.74
+      },
+      {
+        "text": "resumo,",
+        "start": 0.74,
+        "end": 1.16
+      },
+      {
+        "text": "os",
+        "start": 1.48,
+        "end": 1.62
+      },
+      {
+        "text": "dois",
+        "start": 1.62,
+        "end": 1.84
+      },
+      {
+        "text": "são",
+        "start": 1.84,
+        "end": 2.04
+      },
+      {
+        "text": "bons.",
+        "start": 2.04,
+        "end": 2.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02414",
+    "text": "Por outro lado, é mais caro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por outro lado, é mais caro\",\"pt-PT\"]]",
+      "[[\"Por outro lado, é mais caro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 37.18,
+    "end": 39.84,
+    "words": [
+      {
+        "text": "Por",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "text": "outro",
+        "start": 0.64,
+        "end": 0.84
+      },
+      {
+        "text": "lado,",
+        "start": 0.84,
+        "end": 1.2
+      },
+      {
+        "text": "é",
+        "start": 1.58,
+        "end": 1.64
+      },
+      {
+        "text": "mais",
+        "start": 1.64,
+        "end": 1.86
+      },
+      {
+        "text": "caro.",
+        "start": 1.86,
+        "end": 2.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02416",
+    "text": "Por exemplo, eu vou a pé para o trabalho",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por exemplo, eu vou a pé para o trabalho\",\"pt-PT\"]]",
+      "[[\"Por exemplo, eu vou a pé para o trabalho\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 39.84,
+    "end": 42.61,
+    "words": [
+      {
+        "text": "Por",
+        "start": 0.28,
+        "end": 0.44
+      },
+      {
+        "text": "exemplo,",
+        "start": 0.44,
+        "end": 0.78
+      },
+      {
+        "text": "eu",
+        "start": 1.28,
+        "end": 1.38
+      },
+      {
+        "text": "vou",
+        "start": 1.38,
+        "end": 1.54
+      },
+      {
+        "text": "à",
+        "start": 1.54,
+        "end": 1.7
+      },
+      {
+        "text": "pê",
+        "start": 1.7,
+        "end": 1.82
+      },
+      {
+        "text": "para",
+        "start": 1.82,
+        "end": 1.98
+      },
+      {
+        "text": "o",
+        "start": 1.98,
+        "end": 2.08
+      },
+      {
+        "text": "trabalho.",
+        "start": 2.08,
+        "end": 2.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02417",
+    "text": "Em primeiro lugar, primeiro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em primeiro lugar, primeiro\",\"pt-PT\"]]",
+      "[[\"Em primeiro lugar, primeiro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 42.61,
+    "end": 45.24,
+    "words": [
+      {
+        "text": "Em",
+        "start": 0.41,
+        "end": 0.55
+      },
+      {
+        "text": "primeiro",
+        "start": 0.55,
+        "end": 0.93
+      },
+      {
+        "text": "lugar,",
+        "start": 0.93,
+        "end": 1.29
+      },
+      {
+        "text": "primeiro.",
+        "start": 1.87,
+        "end": 2.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02418",
+    "text": "Além disso",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Além disso\",\"pt-PT\"]]",
+      "[[\"Além disso\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 45.24,
+    "end": 46.68,
+    "words": [
+      {
+        "text": "Além",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "disso,",
+        "start": 0.72,
+        "end": 1.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02419",
+    "text": "Por exemplo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por exemplo\",\"pt-PT\"]]",
+      "[[\"Por exemplo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 46.68,
+    "end": 47.97,
+    "words": [
+      {
+        "text": "por",
+        "start": 0.3,
+        "end": 0.58
+      },
+      {
+        "text": "exemplo.",
+        "start": 0.58,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02420",
+    "text": "Por outro lado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por outro lado\",\"pt-PT\"]]",
+      "[[\"Por outro lado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 47.97,
+    "end": 49.56,
+    "words": [
+      {
+        "text": "Por",
+        "start": 0.37,
+        "end": 0.61
+      },
+      {
+        "text": "outro",
+        "start": 0.61,
+        "end": 0.87
+      },
+      {
+        "text": "lado,",
+        "start": 0.87,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02421",
+    "text": "Em conclusão, para concluir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em conclusão, para concluir\",\"pt-PT\"]]",
+      "[[\"Em conclusão, para concluir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 49.56,
+    "end": 52.23,
+    "words": [
+      {
+        "text": "em",
+        "start": 0.34,
+        "end": 0.54
+      },
+      {
+        "text": "conclusão,",
+        "start": 0.54,
+        "end": 1.12
+      },
+      {
+        "text": "para",
+        "start": 1.62,
+        "end": 1.8
+      },
+      {
+        "text": "concluir.",
+        "start": 1.8,
+        "end": 2.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02422",
+    "text": "Em resumo, resumindo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Em resumo, resumindo\",\"pt-PT\"]]",
+      "[[\"Em resumo, resumindo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.5"
+    ],
+    "batch": "27",
+    "start": 52.23,
+    "end": 54.4,
+    "words": [
+      {
+        "text": "Em",
+        "start": 0.33,
+        "end": 0.59
+      },
+      {
+        "text": "resumo,",
+        "start": 0.59,
+        "end": 1.05
+      },
+      {
+        "text": "resumindo.",
+        "start": 1.53,
+        "end": 2.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02423",
+    "text": "Tema 6. Debater e discordar com educação. Num debate, discorda-se da ideia e não da pessoa. Estas frases mostram respeito e mantêm a conversa aberta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 6. Debater e discordar com educação. Num debate, discorda-se da ideia e não da pessoa. Estas frases mostram respeito e mantêm a conversa aberta.\",\"pt-PT\"]]",
+      "[[\"Tema 6. Debater e discordar com educação. Num debate, discorda-se da ideia e não da pessoa. Estas frases mostram respeito e mantêm a conversa aberta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 54.4,
+    "end": 66.61,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 1.0
+      },
+      {
+        "text": "6",
+        "start": 1.0,
+        "end": 1.34
+      },
+      {
+        "text": "–",
+        "start": 1.34,
+        "end": 1.78
+      },
+      {
+        "text": "Debater",
+        "start": 1.78,
+        "end": 2.34
+      },
+      {
+        "text": "e",
+        "start": 2.34,
+        "end": 2.72
+      },
+      {
+        "text": "discordar",
+        "start": 2.72,
+        "end": 3.3
+      },
+      {
+        "text": "com",
+        "start": 3.3,
+        "end": 3.46
+      },
+      {
+        "text": "a",
+        "start": 3.46,
+        "end": 3.56
+      },
+      {
+        "text": "educação",
+        "start": 3.56,
+        "end": 4.16
+      },
+      {
+        "text": "Num",
+        "start": 4.7,
+        "end": 5.04
+      },
+      {
+        "text": "debate,",
+        "start": 5.04,
+        "end": 5.4
+      },
+      {
+        "text": "discorda",
+        "start": 5.86,
+        "end": 6.36
+      },
+      {
+        "text": "-se",
+        "start": 6.36,
+        "end": 6.46
+      },
+      {
+        "text": "da",
+        "start": 6.46,
+        "end": 6.62
+      },
+      {
+        "text": "ideia",
+        "start": 6.62,
+        "end": 7.0
+      },
+      {
+        "text": "e",
+        "start": 7.0,
+        "end": 7.36
+      },
+      {
+        "text": "não",
+        "start": 7.36,
+        "end": 7.5
+      },
+      {
+        "text": "da",
+        "start": 7.5,
+        "end": 7.64
+      },
+      {
+        "text": "pessoa.",
+        "start": 7.64,
+        "end": 8.02
+      },
+      {
+        "text": "Estas",
+        "start": 8.7,
+        "end": 9.04
+      },
+      {
+        "text": "frases",
+        "start": 9.04,
+        "end": 9.4
+      },
+      {
+        "text": "mostram",
+        "start": 9.4,
+        "end": 9.84
+      },
+      {
+        "text": "respeito",
+        "start": 9.84,
+        "end": 10.46
+      },
+      {
+        "text": "e",
+        "start": 10.46,
+        "end": 10.74
+      },
+      {
+        "text": "mantém",
+        "start": 10.74,
+        "end": 11.02
+      },
+      {
+        "text": "a",
+        "start": 11.02,
+        "end": 11.1
+      },
+      {
+        "text": "conversa",
+        "start": 11.1,
+        "end": 11.52
+      },
+      {
+        "text": "aberta.",
+        "start": 11.52,
+        "end": 11.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02425",
+    "text": "I see your point, but I disagree significa Eu entendo o teu ponto de vista, mas discordo. Primeiro reconheces a ideia do outro; depois de but, dizes a tua.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I see your point, but I disagree significa Eu entendo o teu ponto de vista, mas discordo. Primeiro reconheces a ideia do outro; depois de but, dizes a tua.\",\"pt-PT\"]]",
+      "[[\"I see your point, but I disagree significa Eu entendo o teu ponto de vista, mas discordo. Primeiro reconheces a ideia do outro; depois de but, dizes a tua.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 66.61,
+    "end": 78.11,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.37,
+        "end": 0.47
+      },
+      {
+        "text": "see",
+        "start": 0.47,
+        "end": 0.67
+      },
+      {
+        "text": "your",
+        "start": 0.67,
+        "end": 0.83
+      },
+      {
+        "text": "point,",
+        "start": 0.83,
+        "end": 1.15
+      },
+      {
+        "text": "but",
+        "start": 1.49,
+        "end": 1.57
+      },
+      {
+        "text": "I",
+        "start": 1.57,
+        "end": 1.75
+      },
+      {
+        "text": "disagree.",
+        "start": 1.75,
+        "end": 2.09
+      },
+      {
+        "text": "Significa,",
+        "start": 2.59,
+        "end": 3.23
+      },
+      {
+        "text": "eu",
+        "start": 3.73,
+        "end": 3.85
+      },
+      {
+        "text": "entendo",
+        "start": 3.85,
+        "end": 4.25
+      },
+      {
+        "text": "o",
+        "start": 4.25,
+        "end": 4.43
+      },
+      {
+        "text": "teu",
+        "start": 4.43,
+        "end": 4.45
+      },
+      {
+        "text": "ponto",
+        "start": 4.45,
+        "end": 4.69
+      },
+      {
+        "text": "de",
+        "start": 4.69,
+        "end": 4.85
+      },
+      {
+        "text": "vista,",
+        "start": 4.85,
+        "end": 5.17
+      },
+      {
+        "text": "mas",
+        "start": 5.43,
+        "end": 5.67
+      },
+      {
+        "text": "discordo.",
+        "start": 5.67,
+        "end": 6.53
+      },
+      {
+        "text": "Primeiro",
+        "start": 6.79,
+        "end": 7.29
+      },
+      {
+        "text": "reconheces",
+        "start": 7.29,
+        "end": 7.89
+      },
+      {
+        "text": "a",
+        "start": 7.89,
+        "end": 8.07
+      },
+      {
+        "text": "ideia",
+        "start": 8.07,
+        "end": 8.29
+      },
+      {
+        "text": "do",
+        "start": 8.29,
+        "end": 8.51
+      },
+      {
+        "text": "outro",
+        "start": 8.51,
+        "end": 8.79
+      },
+      {
+        "text": "depois",
+        "start": 8.79,
+        "end": 9.51
+      },
+      {
+        "text": "de",
+        "start": 9.51,
+        "end": 9.77
+      },
+      {
+        "text": "but,",
+        "start": 9.77,
+        "end": 10.13
+      },
+      {
+        "text": "dizes",
+        "start": 10.43,
+        "end": 10.79
+      },
+      {
+        "text": "a",
+        "start": 10.79,
+        "end": 10.95
+      },
+      {
+        "text": "tua.",
+        "start": 10.95,
+        "end": 11.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02427",
+    "text": "That's true; however, it is expensive significa Isso é verdade; no entanto, é caro. Concordas com uma parte e acrescentas o contraste com however.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"That's true; however, it is expensive significa Isso é verdade; no entanto, é caro. Concordas com uma parte e acrescentas o contraste com however.\",\"pt-PT\"]]",
+      "[[\"That's true; however, it is expensive significa Isso é verdade; no entanto, é caro. Concordas com uma parte e acrescentas o contraste com however.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 78.11,
+    "end": 89.68,
+    "words": [
+      {
+        "text": "That's",
+        "start": 0.37,
+        "end": 0.75
+      },
+      {
+        "text": "true,",
+        "start": 0.75,
+        "end": 0.99
+      },
+      {
+        "text": "however",
+        "start": 1.35,
+        "end": 1.69
+      },
+      {
+        "text": "it",
+        "start": 1.69,
+        "end": 2.07
+      },
+      {
+        "text": "is",
+        "start": 2.07,
+        "end": 2.21
+      },
+      {
+        "text": "expensive.",
+        "start": 2.21,
+        "end": 2.77
+      },
+      {
+        "text": "Significa,",
+        "start": 3.29,
+        "end": 3.97
+      },
+      {
+        "text": "isso",
+        "start": 4.51,
+        "end": 4.67
+      },
+      {
+        "text": "é",
+        "start": 4.67,
+        "end": 4.83
+      },
+      {
+        "text": "verdade.",
+        "start": 4.83,
+        "end": 5.13
+      },
+      {
+        "text": "não",
+        "start": 5.13,
+        "end": 5.75
+      },
+      {
+        "text": "entanto",
+        "start": 5.75,
+        "end": 6.15
+      },
+      {
+        "text": "é",
+        "start": 6.15,
+        "end": 6.59
+      },
+      {
+        "text": "caro.",
+        "start": 6.59,
+        "end": 7.47
+      },
+      {
+        "text": "Concordas",
+        "start": 7.47,
+        "end": 8.11
+      },
+      {
+        "text": "com",
+        "start": 8.11,
+        "end": 8.25
+      },
+      {
+        "text": "uma",
+        "start": 8.25,
+        "end": 8.41
+      },
+      {
+        "text": "parte",
+        "start": 8.41,
+        "end": 8.79
+      },
+      {
+        "text": "e",
+        "start": 8.79,
+        "end": 9.11
+      },
+      {
+        "text": "acrescentas",
+        "start": 9.11,
+        "end": 9.71
+      },
+      {
+        "text": "o",
+        "start": 9.71,
+        "end": 9.83
+      },
+      {
+        "text": "contraste",
+        "start": 9.83,
+        "end": 10.47
+      },
+      {
+        "text": "com",
+        "start": 10.47,
+        "end": 10.63
+      },
+      {
+        "text": "however.",
+        "start": 10.63,
+        "end": 11.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02429",
+    "text": "I'm not convinced significa Não estou convencido. Uma maneira educada de dizer que não concordas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'm not convinced significa Não estou convencido. Uma maneira educada de dizer que não concordas.\",\"pt-PT\"]]",
+      "[[\"I'm not convinced significa Não estou convencido. Uma maneira educada de dizer que não concordas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 89.68,
+    "end": 96.95,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.38,
+        "end": 0.58
+      },
+      {
+        "text": "not",
+        "start": 0.58,
+        "end": 0.74
+      },
+      {
+        "text": "convinced.",
+        "start": 0.74,
+        "end": 1.2
+      },
+      {
+        "text": "Significa",
+        "start": 1.68,
+        "end": 2.26
+      },
+      {
+        "text": "não",
+        "start": 2.26,
+        "end": 2.84
+      },
+      {
+        "text": "estou",
+        "start": 2.84,
+        "end": 3.06
+      },
+      {
+        "text": "convencido.",
+        "start": 3.06,
+        "end": 3.7
+      },
+      {
+        "text": "Uma",
+        "start": 4.4,
+        "end": 4.52
+      },
+      {
+        "text": "maneira",
+        "start": 4.52,
+        "end": 4.88
+      },
+      {
+        "text": "educada",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "text": "de",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "dizer",
+        "start": 5.68,
+        "end": 5.94
+      },
+      {
+        "text": "que",
+        "start": 5.94,
+        "end": 6.12
+      },
+      {
+        "text": "não",
+        "start": 6.12,
+        "end": 6.28
+      },
+      {
+        "text": "concordas.",
+        "start": 6.28,
+        "end": 6.88
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02431",
+    "text": "Fair enough significa É justo, está bem. Aceitas o argumento do outro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fair enough significa É justo, está bem. Aceitas o argumento do outro.\",\"pt-PT\"]]",
+      "[[\"Fair enough significa É justo, está bem. Aceitas o argumento do outro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 96.95,
+    "end": 103.02,
+    "words": [
+      {
+        "text": "Fair",
+        "start": 0.39,
+        "end": 0.59
+      },
+      {
+        "text": "enough.",
+        "start": 0.59,
+        "end": 0.83
+      },
+      {
+        "text": "Significa",
+        "start": 1.37,
+        "end": 1.95
+      },
+      {
+        "text": "é",
+        "start": 1.95,
+        "end": 2.55
+      },
+      {
+        "text": "justo.",
+        "start": 2.55,
+        "end": 2.83
+      },
+      {
+        "text": "Está",
+        "start": 3.35,
+        "end": 3.49
+      },
+      {
+        "text": "bem.",
+        "start": 3.49,
+        "end": 3.71
+      },
+      {
+        "text": "Aceitas",
+        "start": 4.39,
+        "end": 4.83
+      },
+      {
+        "text": "o",
+        "start": 4.83,
+        "end": 4.95
+      },
+      {
+        "text": "argumento",
+        "start": 4.95,
+        "end": 5.37
+      },
+      {
+        "text": "do",
+        "start": 5.37,
+        "end": 5.49
+      },
+      {
+        "text": "outro.",
+        "start": 5.49,
+        "end": 5.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02433",
+    "text": "Let me put it another way significa Deixa-me dizer de outra maneira. Para explicar de novo, com outras palavras.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Let me put it another way significa Deixa-me dizer de outra maneira. Para explicar de novo, com outras palavras.\",\"pt-PT\"]]",
+      "[[\"Let me put it another way significa Deixa-me dizer de outra maneira. Para explicar de novo, com outras palavras.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 103.02,
+    "end": 110.69,
+    "words": [
+      {
+        "text": "Let",
+        "start": 0.36,
+        "end": 0.48
+      },
+      {
+        "text": "me",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "put",
+        "start": 0.64,
+        "end": 0.86
+      },
+      {
+        "text": "it",
+        "start": 0.86,
+        "end": 1.02
+      },
+      {
+        "text": "another",
+        "start": 1.02,
+        "end": 1.26
+      },
+      {
+        "text": "way.",
+        "start": 1.26,
+        "end": 1.7
+      },
+      {
+        "text": "Significa",
+        "start": 2.0,
+        "end": 2.68
+      },
+      {
+        "text": "deixa",
+        "start": 2.68,
+        "end": 3.36
+      },
+      {
+        "text": "-me",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "dizer",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "de",
+        "start": 3.76,
+        "end": 3.98
+      },
+      {
+        "text": "outra",
+        "start": 3.98,
+        "end": 4.16
+      },
+      {
+        "text": "maneira",
+        "start": 4.16,
+        "end": 4.58
+      },
+      {
+        "text": "para",
+        "start": 4.58,
+        "end": 5.32
+      },
+      {
+        "text": "explicar",
+        "start": 5.32,
+        "end": 5.68
+      },
+      {
+        "text": "de",
+        "start": 5.68,
+        "end": 5.96
+      },
+      {
+        "text": "novo",
+        "start": 5.96,
+        "end": 6.24
+      },
+      {
+        "text": "com",
+        "start": 6.24,
+        "end": 6.58
+      },
+      {
+        "text": "outras",
+        "start": 6.58,
+        "end": 6.86
+      },
+      {
+        "text": "palavras.",
+        "start": 6.86,
+        "end": 7.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02435",
+    "text": "What makes you say that? significa O que te faz dizer isso?. Pede a razão sem atacar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What makes you say that? significa O que te faz dizer isso?. Pede a razão sem atacar.\",\"pt-PT\"]]",
+      "[[\"What makes you say that? significa O que te faz dizer isso?. Pede a razão sem atacar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 110.69,
+    "end": 117.49,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.33,
+        "end": 0.65
+      },
+      {
+        "text": "makes",
+        "start": 0.65,
+        "end": 0.85
+      },
+      {
+        "text": "you",
+        "start": 0.85,
+        "end": 1.03
+      },
+      {
+        "text": "say",
+        "start": 1.03,
+        "end": 1.21
+      },
+      {
+        "text": "that?",
+        "start": 1.21,
+        "end": 1.49
+      },
+      {
+        "text": "Significa,",
+        "start": 2.11,
+        "end": 2.63
+      },
+      {
+        "text": "o",
+        "start": 3.15,
+        "end": 3.25
+      },
+      {
+        "text": "que",
+        "start": 3.25,
+        "end": 3.35
+      },
+      {
+        "text": "te",
+        "start": 3.35,
+        "end": 3.45
+      },
+      {
+        "text": "faz",
+        "start": 3.45,
+        "end": 3.63
+      },
+      {
+        "text": "dizer",
+        "start": 3.63,
+        "end": 3.87
+      },
+      {
+        "text": "isso?",
+        "start": 3.87,
+        "end": 4.21
+      },
+      {
+        "text": "Pede",
+        "start": 4.85,
+        "end": 5.07
+      },
+      {
+        "text": "a",
+        "start": 5.07,
+        "end": 5.17
+      },
+      {
+        "text": "razão",
+        "start": 5.17,
+        "end": 5.47
+      },
+      {
+        "text": "sem",
+        "start": 5.47,
+        "end": 5.97
+      },
+      {
+        "text": "atacar.",
+        "start": 5.97,
+        "end": 6.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02437",
+    "text": "Eu entendo o teu ponto de vista, mas não estou convencido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu entendo o teu ponto de vista, mas não estou convencido\",\"pt-PT\"]]",
+      "[[\"Eu entendo o teu ponto de vista, mas não estou convencido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6",
+      "15.9"
+    ],
+    "batch": "27",
+    "start": 117.49,
+    "end": 120.97,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.37,
+        "end": 0.49
+      },
+      {
+        "text": "entendo",
+        "start": 0.49,
+        "end": 0.85
+      },
+      {
+        "text": "o",
+        "start": 0.85,
+        "end": 0.99
+      },
+      {
+        "text": "teu",
+        "start": 0.99,
+        "end": 1.03
+      },
+      {
+        "text": "ponto",
+        "start": 1.03,
+        "end": 1.29
+      },
+      {
+        "text": "de",
+        "start": 1.29,
+        "end": 1.47
+      },
+      {
+        "text": "vista,",
+        "start": 1.47,
+        "end": 1.79
+      },
+      {
+        "text": "mas",
+        "start": 1.95,
+        "end": 2.15
+      },
+      {
+        "text": "não",
+        "start": 2.15,
+        "end": 2.33
+      },
+      {
+        "text": "estou",
+        "start": 2.33,
+        "end": 2.55
+      },
+      {
+        "text": "convencido.",
+        "start": 2.55,
+        "end": 3.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02438",
+    "text": "O que te faz dizer isso?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que te faz dizer isso?\",\"pt-PT\"]]",
+      "[[\"O que te faz dizer isso?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 120.97,
+    "end": 122.78,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.37,
+        "end": 0.49
+      },
+      {
+        "text": "que",
+        "start": 0.49,
+        "end": 0.59
+      },
+      {
+        "text": "te",
+        "start": 0.59,
+        "end": 0.71
+      },
+      {
+        "text": "faz",
+        "start": 0.71,
+        "end": 0.89
+      },
+      {
+        "text": "dizer",
+        "start": 0.89,
+        "end": 1.11
+      },
+      {
+        "text": "isso?",
+        "start": 1.11,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02439",
+    "text": "Eu entendo o teu ponto de vista, mas discordo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu entendo o teu ponto de vista, mas discordo\",\"pt-PT\"]]",
+      "[[\"Eu entendo o teu ponto de vista, mas discordo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 122.78,
+    "end": 125.52,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.38,
+        "end": 0.54
+      },
+      {
+        "text": "entendo",
+        "start": 0.54,
+        "end": 0.88
+      },
+      {
+        "text": "o",
+        "start": 0.88,
+        "end": 0.98
+      },
+      {
+        "text": "teu",
+        "start": 0.98,
+        "end": 1.02
+      },
+      {
+        "text": "ponto",
+        "start": 1.02,
+        "end": 1.24
+      },
+      {
+        "text": "de",
+        "start": 1.24,
+        "end": 1.42
+      },
+      {
+        "text": "vista,",
+        "start": 1.42,
+        "end": 1.7
+      },
+      {
+        "text": "mas",
+        "start": 1.8,
+        "end": 1.9
+      },
+      {
+        "text": "discordo.",
+        "start": 1.9,
+        "end": 2.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02440",
+    "text": "Isso é verdade; no entanto, é caro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Isso é verdade; no entanto, é caro\",\"pt-PT\"]]",
+      "[[\"Isso é verdade; no entanto, é caro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 125.52,
+    "end": 129.29,
+    "words": [
+      {
+        "text": "Isso",
+        "start": 0.36,
+        "end": 0.54
+      },
+      {
+        "text": "é",
+        "start": 0.54,
+        "end": 0.66
+      },
+      {
+        "text": "verdade.",
+        "start": 0.66,
+        "end": 0.92
+      },
+      {
+        "text": "Não",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "text": "entanto,",
+        "start": 1.84,
+        "end": 2.52
+      },
+      {
+        "text": "é",
+        "start": 2.74,
+        "end": 2.9
+      },
+      {
+        "text": "caro.",
+        "start": 2.9,
+        "end": 3.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02441",
+    "text": "Não estou convencido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não estou convencido\",\"pt-PT\"]]",
+      "[[\"Não estou convencido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 129.29,
+    "end": 131.53,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.43,
+        "end": 0.79
+      },
+      {
+        "text": "estou",
+        "start": 0.79,
+        "end": 1.03
+      },
+      {
+        "text": "convencido.",
+        "start": 1.03,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02442",
+    "text": "É justo, está bem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É justo, está bem\",\"pt-PT\"]]",
+      "[[\"É justo, está bem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 131.53,
+    "end": 134.35,
+    "words": [
+      {
+        "text": "É",
+        "start": 0.53,
+        "end": 0.87
+      },
+      {
+        "text": "justo?",
+        "start": 0.87,
+        "end": 1.13
+      },
+      {
+        "text": "Está",
+        "start": 1.83,
+        "end": 2.05
+      },
+      {
+        "text": "bem.",
+        "start": 2.05,
+        "end": 2.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02443",
+    "text": "Deixa-me dizer de outra maneira",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deixa-me dizer de outra maneira\",\"pt-PT\"]]",
+      "[[\"Deixa-me dizer de outra maneira\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.6"
+    ],
+    "batch": "27",
+    "start": 134.35,
+    "end": 136.88,
+    "words": [
+      {
+        "text": "Deixa",
+        "start": 0.55,
+        "end": 1.03
+      },
+      {
+        "text": "-me",
+        "start": 1.03,
+        "end": 1.17
+      },
+      {
+        "text": "dizer",
+        "start": 1.17,
+        "end": 1.43
+      },
+      {
+        "text": "de",
+        "start": 1.43,
+        "end": 1.57
+      },
+      {
+        "text": "outra",
+        "start": 1.57,
+        "end": 1.71
+      },
+      {
+        "text": "maneira.",
+        "start": 1.71,
+        "end": 2.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02444",
+    "text": "Tema 7. Negociar. Palavras para discutir preços e condições até chegar a um acordo. Atenção a compromise: não é compromisso.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 7. Negociar. Palavras para discutir preços e condições até chegar a um acordo. Atenção a compromise: não é compromisso.\",\"pt-PT\"]]",
+      "[[\"Tema 7. Negociar. Palavras para discutir preços e condições até chegar a um acordo. Atenção a compromise: não é compromisso.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 136.88,
+    "end": 148.31,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 1.26
+      },
+      {
+        "text": "7",
+        "start": 1.26,
+        "end": 1.66
+      },
+      {
+        "text": "–",
+        "start": 1.66,
+        "end": 2.22
+      },
+      {
+        "text": "Negociar",
+        "start": 2.22,
+        "end": 2.98
+      },
+      {
+        "text": "Palavras",
+        "start": 2.98,
+        "end": 3.88
+      },
+      {
+        "text": "para",
+        "start": 3.88,
+        "end": 4.1
+      },
+      {
+        "text": "discutir",
+        "start": 4.1,
+        "end": 4.62
+      },
+      {
+        "text": "preços",
+        "start": 4.62,
+        "end": 5.08
+      },
+      {
+        "text": "e",
+        "start": 5.08,
+        "end": 5.24
+      },
+      {
+        "text": "condições",
+        "start": 5.24,
+        "end": 5.68
+      },
+      {
+        "text": "até",
+        "start": 5.68,
+        "end": 5.96
+      },
+      {
+        "text": "chegar",
+        "start": 5.96,
+        "end": 6.26
+      },
+      {
+        "text": "a",
+        "start": 6.26,
+        "end": 6.4
+      },
+      {
+        "text": "um",
+        "start": 6.4,
+        "end": 6.5
+      },
+      {
+        "text": "acordo.",
+        "start": 6.5,
+        "end": 6.9
+      },
+      {
+        "text": "Atenção",
+        "start": 7.48,
+        "end": 8.1
+      },
+      {
+        "text": "a",
+        "start": 8.1,
+        "end": 8.28
+      },
+      {
+        "text": "compromise.",
+        "start": 8.28,
+        "end": 9.0
+      },
+      {
+        "text": "Não",
+        "start": 9.62,
+        "end": 9.94
+      },
+      {
+        "text": "é",
+        "start": 9.94,
+        "end": 10.14
+      },
+      {
+        "text": "compromisso.",
+        "start": 10.14,
+        "end": 10.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02446",
+    "text": "Make an offer significa Fazer uma oferta, fazer uma proposta. Dizer quanto estás disposto a pagar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Make an offer significa Fazer uma oferta, fazer uma proposta. Dizer quanto estás disposto a pagar.\",\"pt-PT\"]]",
+      "[[\"Make an offer significa Fazer uma oferta, fazer uma proposta. Dizer quanto estás disposto a pagar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 148.31,
+    "end": 156.11,
+    "words": [
+      {
+        "text": "Make",
+        "start": 0.65,
+        "end": 0.87
+      },
+      {
+        "text": "an",
+        "start": 0.87,
+        "end": 1.03
+      },
+      {
+        "text": "offer",
+        "start": 1.03,
+        "end": 1.35
+      },
+      {
+        "text": "significa",
+        "start": 1.35,
+        "end": 1.91
+      },
+      {
+        "text": "fazer",
+        "start": 1.91,
+        "end": 2.67
+      },
+      {
+        "text": "uma",
+        "start": 2.67,
+        "end": 2.93
+      },
+      {
+        "text": "oferta,",
+        "start": 2.93,
+        "end": 3.45
+      },
+      {
+        "text": "fazer",
+        "start": 3.83,
+        "end": 4.01
+      },
+      {
+        "text": "uma",
+        "start": 4.01,
+        "end": 4.21
+      },
+      {
+        "text": "proposta.",
+        "start": 4.21,
+        "end": 4.81
+      },
+      {
+        "text": "Dizer",
+        "start": 5.55,
+        "end": 5.85
+      },
+      {
+        "text": "quanto",
+        "start": 5.85,
+        "end": 6.19
+      },
+      {
+        "text": "está",
+        "start": 6.19,
+        "end": 6.57
+      },
+      {
+        "text": "disposto",
+        "start": 6.57,
+        "end": 7.01
+      },
+      {
+        "text": "a",
+        "start": 7.01,
+        "end": 7.15
+      },
+      {
+        "text": "pagar.",
+        "start": 7.15,
+        "end": 7.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02448",
+    "text": "Quero fazer uma oferta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quero fazer uma oferta.\",\"pt-PT\"]]",
+      "[[\"Quero fazer uma oferta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 156.11,
+    "end": 158.14,
+    "words": [
+      {
+        "text": "Quero",
+        "start": 0.45,
+        "end": 0.69
+      },
+      {
+        "text": "fazer",
+        "start": 0.69,
+        "end": 0.95
+      },
+      {
+        "text": "uma",
+        "start": 0.95,
+        "end": 1.15
+      },
+      {
+        "text": "oferta.",
+        "start": 1.15,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02450",
+    "text": "Compromise significa Meio-termo, cedência. Falso amigo: cada lado cede um pouco. Compromisso é commitment ou appointment.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Compromise significa Meio-termo, cedência. Falso amigo: cada lado cede um pouco. Compromisso é commitment ou appointment.\",\"pt-PT\"]]",
+      "[[\"Compromise significa Meio-termo, cedência. Falso amigo: cada lado cede um pouco. Compromisso é commitment ou appointment.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 158.14,
+    "end": 168.75,
+    "words": [
+      {
+        "text": "Compromise",
+        "start": 0.5,
+        "end": 1.18
+      },
+      {
+        "text": "significa",
+        "start": 1.18,
+        "end": 1.86
+      },
+      {
+        "text": "meio",
+        "start": 1.86,
+        "end": 2.36
+      },
+      {
+        "text": "termo,",
+        "start": 2.36,
+        "end": 2.96
+      },
+      {
+        "text": "sedência.",
+        "start": 3.24,
+        "end": 3.82
+      },
+      {
+        "text": "Falso",
+        "start": 4.34,
+        "end": 4.76
+      },
+      {
+        "text": "amigo.",
+        "start": 4.76,
+        "end": 5.02
+      },
+      {
+        "text": "Cada",
+        "start": 5.02,
+        "end": 5.7
+      },
+      {
+        "text": "lado",
+        "start": 5.7,
+        "end": 6.04
+      },
+      {
+        "text": "cede",
+        "start": 6.04,
+        "end": 6.4
+      },
+      {
+        "text": "um",
+        "start": 6.4,
+        "end": 6.54
+      },
+      {
+        "text": "pouco.",
+        "start": 6.54,
+        "end": 6.84
+      },
+      {
+        "text": "Compromisso",
+        "start": 7.2,
+        "end": 7.88
+      },
+      {
+        "text": "é",
+        "start": 7.88,
+        "end": 8.04
+      },
+      {
+        "text": "commitment",
+        "start": 8.04,
+        "end": 8.66
+      },
+      {
+        "text": "ou",
+        "start": 8.66,
+        "end": 9.38
+      },
+      {
+        "text": "appointment.",
+        "start": 9.38,
+        "end": 10.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02452",
+    "text": "Chegámos a um meio-termo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Chegámos a um meio-termo.\",\"pt-PT\"]]",
+      "[[\"Chegámos a um meio-termo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 168.75,
+    "end": 171.11,
+    "words": [
+      {
+        "text": "Chegamos",
+        "start": 0.55,
+        "end": 0.87
+      },
+      {
+        "text": "a",
+        "start": 0.87,
+        "end": 1.05
+      },
+      {
+        "text": "um",
+        "start": 1.05,
+        "end": 1.15
+      },
+      {
+        "text": "meio",
+        "start": 1.15,
+        "end": 1.35
+      },
+      {
+        "text": "termo.",
+        "start": 1.35,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02454",
+    "text": "Deal significa Acordo, negócio. O acordo final. It's a deal: negócio fechado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deal significa Acordo, negócio. O acordo final. It's a deal: negócio fechado.\",\"pt-PT\"]]",
+      "[[\"Deal significa Acordo, negócio. O acordo final. It's a deal: negócio fechado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 171.11,
+    "end": 179.19,
+    "words": [
+      {
+        "text": "Deal",
+        "start": 0.45,
+        "end": 0.63
+      },
+      {
+        "text": "significa",
+        "start": 0.63,
+        "end": 1.41
+      },
+      {
+        "text": "acordo,",
+        "start": 1.41,
+        "end": 2.25
+      },
+      {
+        "text": "negócio.",
+        "start": 2.65,
+        "end": 3.09
+      },
+      {
+        "text": "O",
+        "start": 4.05,
+        "end": 4.09
+      },
+      {
+        "text": "acordo",
+        "start": 4.09,
+        "end": 4.41
+      },
+      {
+        "text": "final.",
+        "start": 4.41,
+        "end": 4.81
+      },
+      {
+        "text": "It's",
+        "start": 5.73,
+        "end": 5.93
+      },
+      {
+        "text": "a",
+        "start": 5.93,
+        "end": 6.03
+      },
+      {
+        "text": "deal.",
+        "start": 6.03,
+        "end": 6.21
+      },
+      {
+        "text": "Negócio",
+        "start": 6.91,
+        "end": 7.29
+      },
+      {
+        "text": "fechado.",
+        "start": 7.29,
+        "end": 7.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02456",
+    "text": "Negócio fechado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Negócio fechado.\",\"pt-PT\"]]",
+      "[[\"Negócio fechado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 179.19,
+    "end": 180.93,
+    "words": [
+      {
+        "text": "Negócio",
+        "start": 0.35,
+        "end": 0.85
+      },
+      {
+        "text": "fechado.",
+        "start": 0.85,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02458",
+    "text": "Meet halfway significa Encontrar-se a meio caminho, ceder dos dois lados. Cada um cede metade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Meet halfway significa Encontrar-se a meio caminho, ceder dos dois lados. Cada um cede metade.\",\"pt-PT\"]]",
+      "[[\"Meet halfway significa Encontrar-se a meio caminho, ceder dos dois lados. Cada um cede metade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 180.93,
+    "end": 188.73,
+    "words": [
+      {
+        "text": "Meet",
+        "start": 0.45,
+        "end": 0.75
+      },
+      {
+        "text": "halfway",
+        "start": 0.75,
+        "end": 1.25
+      },
+      {
+        "text": "significa",
+        "start": 1.25,
+        "end": 2.09
+      },
+      {
+        "text": "encontrar",
+        "start": 2.09,
+        "end": 2.99
+      },
+      {
+        "text": "-se",
+        "start": 2.99,
+        "end": 3.27
+      },
+      {
+        "text": "a",
+        "start": 3.27,
+        "end": 3.35
+      },
+      {
+        "text": "meio",
+        "start": 3.35,
+        "end": 3.57
+      },
+      {
+        "text": "caminho,",
+        "start": 3.57,
+        "end": 3.93
+      },
+      {
+        "text": "ceder",
+        "start": 4.37,
+        "end": 4.71
+      },
+      {
+        "text": "dos",
+        "start": 4.71,
+        "end": 4.93
+      },
+      {
+        "text": "dois",
+        "start": 4.93,
+        "end": 5.15
+      },
+      {
+        "text": "lados.",
+        "start": 5.15,
+        "end": 5.51
+      },
+      {
+        "text": "Cada",
+        "start": 6.15,
+        "end": 6.47
+      },
+      {
+        "text": "um",
+        "start": 6.47,
+        "end": 6.75
+      },
+      {
+        "text": "cede",
+        "start": 6.75,
+        "end": 7.01
+      },
+      {
+        "text": "metade.",
+        "start": 7.01,
+        "end": 7.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02460",
+    "text": "Podemos encontrar-nos a meio caminho?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Podemos encontrar-nos a meio caminho?\",\"pt-PT\"]]",
+      "[[\"Podemos encontrar-nos a meio caminho?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 188.73,
+    "end": 190.92,
+    "words": [
+      {
+        "text": "Podemos",
+        "start": 0.33,
+        "end": 0.69
+      },
+      {
+        "text": "encontrar",
+        "start": 0.69,
+        "end": 1.17
+      },
+      {
+        "text": "-nos",
+        "start": 1.17,
+        "end": 1.53
+      },
+      {
+        "text": "a",
+        "start": 1.53,
+        "end": 1.67
+      },
+      {
+        "text": "meio",
+        "start": 1.67,
+        "end": 1.87
+      },
+      {
+        "text": "caminho.",
+        "start": 1.87,
+        "end": 2.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02462",
+    "text": "Terms significa Condições, termos. As regras de um acordo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Terms significa Condições, termos. As regras de um acordo.\",\"pt-PT\"]]",
+      "[[\"Terms significa Condições, termos. As regras de um acordo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 190.92,
+    "end": 197.15,
+    "words": [
+      {
+        "text": "Terms",
+        "start": 0.0,
+        "end": 1.42
+      },
+      {
+        "text": "significa",
+        "start": 1.42,
+        "end": 1.84
+      },
+      {
+        "text": "condições,",
+        "start": 1.84,
+        "end": 2.88
+      },
+      {
+        "text": "termos.",
+        "start": 3.56,
+        "end": 4.0
+      },
+      {
+        "text": "As",
+        "start": 4.82,
+        "end": 4.88
+      },
+      {
+        "text": "regras",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "de",
+        "start": 5.28,
+        "end": 5.38
+      },
+      {
+        "text": "um",
+        "start": 5.38,
+        "end": 5.46
+      },
+      {
+        "text": "acordo.",
+        "start": 5.46,
+        "end": 5.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02464",
+    "text": "Eu aceito as condições.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu aceito as condições.\",\"pt-PT\"]]",
+      "[[\"Eu aceito as condições.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 197.15,
+    "end": 199.1,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.41,
+        "end": 0.57
+      },
+      {
+        "text": "aceito",
+        "start": 0.57,
+        "end": 0.93
+      },
+      {
+        "text": "as",
+        "start": 0.93,
+        "end": 1.03
+      },
+      {
+        "text": "condições.",
+        "start": 1.03,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02466",
+    "text": "Final offer significa Oferta final, última proposta. O último preço: não desces mais.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Final offer significa Oferta final, última proposta. O último preço: não desces mais.\",\"pt-PT\"]]",
+      "[[\"Final offer significa Oferta final, última proposta. O último preço: não desces mais.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 199.1,
+    "end": 206.94,
+    "words": [
+      {
+        "text": "Final",
+        "start": 0.54,
+        "end": 0.8
+      },
+      {
+        "text": "offer",
+        "start": 0.8,
+        "end": 1.24
+      },
+      {
+        "text": "significa",
+        "start": 1.24,
+        "end": 2.12
+      },
+      {
+        "text": "oferta",
+        "start": 2.12,
+        "end": 2.74
+      },
+      {
+        "text": "final.",
+        "start": 2.74,
+        "end": 3.12
+      },
+      {
+        "text": "Última",
+        "start": 3.66,
+        "end": 3.98
+      },
+      {
+        "text": "proposta.",
+        "start": 3.98,
+        "end": 4.54
+      },
+      {
+        "text": "O",
+        "start": 5.24,
+        "end": 5.38
+      },
+      {
+        "text": "último",
+        "start": 5.38,
+        "end": 5.7
+      },
+      {
+        "text": "preço.",
+        "start": 5.7,
+        "end": 6.04
+      },
+      {
+        "text": "Não",
+        "start": 6.68,
+        "end": 6.9
+      },
+      {
+        "text": "desces",
+        "start": 6.9,
+        "end": 7.22
+      },
+      {
+        "text": "mais.",
+        "start": 7.22,
+        "end": 7.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02468",
+    "text": "Esta é a minha oferta final.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Esta é a minha oferta final.\",\"pt-PT\"]]",
+      "[[\"Esta é a minha oferta final.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 206.94,
+    "end": 209.01,
+    "words": [
+      {
+        "text": "Esta",
+        "start": 0.38,
+        "end": 0.72
+      },
+      {
+        "text": "é",
+        "start": 0.72,
+        "end": 0.84
+      },
+      {
+        "text": "a",
+        "start": 0.84,
+        "end": 0.9
+      },
+      {
+        "text": "minha",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "text": "oferta",
+        "start": 1.0,
+        "end": 1.3
+      },
+      {
+        "text": "final.",
+        "start": 1.3,
+        "end": 1.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02470",
+    "text": "Esta é a minha oferta final",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Esta é a minha oferta final\",\"pt-PT\"]]",
+      "[[\"Esta é a minha oferta final\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 209.01,
+    "end": 211.11,
+    "words": [
+      {
+        "text": "Esta",
+        "start": 0.37,
+        "end": 0.67
+      },
+      {
+        "text": "é",
+        "start": 0.67,
+        "end": 0.81
+      },
+      {
+        "text": "a",
+        "start": 0.81,
+        "end": 0.85
+      },
+      {
+        "text": "minha",
+        "start": 0.85,
+        "end": 0.93
+      },
+      {
+        "text": "oferta",
+        "start": 0.93,
+        "end": 1.23
+      },
+      {
+        "text": "final.",
+        "start": 1.23,
+        "end": 1.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02472",
+    "text": "Eu aceito as condições. Negócio fechado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu aceito as condições. Negócio fechado\",\"pt-PT\"]]",
+      "[[\"Eu aceito as condições. Negócio fechado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 211.11,
+    "end": 214.46,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.45,
+        "end": 0.63
+      },
+      {
+        "text": "aceito",
+        "start": 0.63,
+        "end": 0.93
+      },
+      {
+        "text": "as",
+        "start": 0.93,
+        "end": 1.03
+      },
+      {
+        "text": "condições.",
+        "start": 1.03,
+        "end": 1.43
+      },
+      {
+        "text": "Negócio",
+        "start": 2.07,
+        "end": 2.53
+      },
+      {
+        "text": "fechado.",
+        "start": 2.53,
+        "end": 2.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02473",
+    "text": "Fazer uma oferta, fazer uma proposta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fazer uma oferta, fazer uma proposta\",\"pt-PT\"]]",
+      "[[\"Fazer uma oferta, fazer uma proposta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 214.46,
+    "end": 217.27,
+    "words": [
+      {
+        "text": "Fazer",
+        "start": 0.38,
+        "end": 0.72
+      },
+      {
+        "text": "uma",
+        "start": 0.72,
+        "end": 0.84
+      },
+      {
+        "text": "oferta,",
+        "start": 0.84,
+        "end": 1.24
+      },
+      {
+        "text": "fazer",
+        "start": 1.62,
+        "end": 1.82
+      },
+      {
+        "text": "uma",
+        "start": 1.82,
+        "end": 2.02
+      },
+      {
+        "text": "proposta.",
+        "start": 2.02,
+        "end": 2.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02474",
+    "text": "Meio-termo, cedência",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Meio-termo, cedência\",\"pt-PT\"]]",
+      "[[\"Meio-termo, cedência\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 217.96,
+    "end": 219.16,
+    "words": [
+      {
+        "text": "termo,",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "text": "sedência.",
+        "start": 0.76,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02475",
+    "text": "Acordo, negócio",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Acordo, negócio\",\"pt-PT\"]]",
+      "[[\"Acordo, negócio\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 219.16,
+    "end": 221.24,
+    "words": [
+      {
+        "text": "Acordo",
+        "start": 0.0,
+        "end": 1.18
+      },
+      {
+        "text": "–",
+        "start": 1.18,
+        "end": 1.6
+      },
+      {
+        "text": "negócio",
+        "start": 1.6,
+        "end": 2.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02476",
+    "text": "Encontrar-se a meio caminho, ceder dos dois lados",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Encontrar-se a meio caminho, ceder dos dois lados\",\"pt-PT\"]]",
+      "[[\"Encontrar-se a meio caminho, ceder dos dois lados\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 221.24,
+    "end": 224.9,
+    "words": [
+      {
+        "text": "Encontrar",
+        "start": 0.0,
+        "end": 1.24
+      },
+      {
+        "text": "-se",
+        "start": 1.24,
+        "end": 1.4
+      },
+      {
+        "text": "a",
+        "start": 1.4,
+        "end": 1.48
+      },
+      {
+        "text": "meio",
+        "start": 1.48,
+        "end": 1.7
+      },
+      {
+        "text": "caminho",
+        "start": 1.7,
+        "end": 2.1
+      },
+      {
+        "text": "Ceder",
+        "start": 2.1,
+        "end": 2.86
+      },
+      {
+        "text": "dos",
+        "start": 2.86,
+        "end": 3.1
+      },
+      {
+        "text": "dois",
+        "start": 3.1,
+        "end": 3.3
+      },
+      {
+        "text": "lados",
+        "start": 3.3,
+        "end": 3.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02477",
+    "text": "Condições, termos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Condições, termos\",\"pt-PT\"]]",
+      "[[\"Condições, termos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 224.9,
+    "end": 227.36,
+    "words": [
+      {
+        "text": "Condições",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "text": "–",
+        "start": 1.2,
+        "end": 1.9
+      },
+      {
+        "text": "termos",
+        "start": 1.9,
+        "end": 2.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02478",
+    "text": "Oferta final, última proposta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Oferta final, última proposta\",\"pt-PT\"]]",
+      "[[\"Oferta final, última proposta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.7"
+    ],
+    "batch": "27",
+    "start": 227.36,
+    "end": 230.27,
+    "words": [
+      {
+        "text": "Oferta",
+        "start": 0.0,
+        "end": 0.92
+      },
+      {
+        "text": "final",
+        "start": 0.92,
+        "end": 1.2
+      },
+      {
+        "text": "Última",
+        "start": 1.2,
+        "end": 2.04
+      },
+      {
+        "text": "proposta",
+        "start": 2.04,
+        "end": 2.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02479",
+    "text": "Tema 8. Combinações fixas. Em inglês, certas palavras andam sempre juntas, e o verbo nem sempre é o do português: uma decisão faz-se, não se toma. Aprende cada combinação como um bloco.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 8. Combinações fixas. Em inglês, certas palavras andam sempre juntas, e o verbo nem sempre é o do português: uma decisão faz-se, não se toma. Aprende cada combinação como um bloco.\",\"pt-PT\"]]",
+      "[[\"Tema 8. Combinações fixas. Em inglês, certas palavras andam sempre juntas, e o verbo nem sempre é o do português: uma decisão faz-se, não se toma. Aprende cada combinação como um bloco.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.8"
+    ],
+    "batch": "27",
+    "start": 230.27,
+    "end": 244.7,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.33,
+        "end": 0.69
+      },
+      {
+        "text": "8",
+        "start": 0.69,
+        "end": 1.01
+      },
+      {
+        "text": "Combinações",
+        "start": 1.01,
+        "end": 2.09
+      },
+      {
+        "text": "fixas",
+        "start": 2.09,
+        "end": 2.81
+      },
+      {
+        "text": "Em",
+        "start": 3.31,
+        "end": 3.67
+      },
+      {
+        "text": "inglês,",
+        "start": 3.67,
+        "end": 4.15
+      },
+      {
+        "text": "certas",
+        "start": 4.33,
+        "end": 4.63
+      },
+      {
+        "text": "palavras",
+        "start": 4.63,
+        "end": 4.95
+      },
+      {
+        "text": "andam",
+        "start": 4.95,
+        "end": 5.35
+      },
+      {
+        "text": "sempre",
+        "start": 5.35,
+        "end": 5.81
+      },
+      {
+        "text": "juntas,",
+        "start": 5.81,
+        "end": 6.47
+      },
+      {
+        "text": "e",
+        "start": 6.47,
+        "end": 6.83
+      },
+      {
+        "text": "o",
+        "start": 6.83,
+        "end": 6.91
+      },
+      {
+        "text": "verbo",
+        "start": 6.91,
+        "end": 7.17
+      },
+      {
+        "text": "nem",
+        "start": 7.17,
+        "end": 7.41
+      },
+      {
+        "text": "sempre",
+        "start": 7.41,
+        "end": 7.73
+      },
+      {
+        "text": "há",
+        "start": 7.73,
+        "end": 7.97
+      },
+      {
+        "text": "o",
+        "start": 7.97,
+        "end": 8.05
+      },
+      {
+        "text": "do",
+        "start": 8.05,
+        "end": 8.09
+      },
+      {
+        "text": "português.",
+        "start": 8.09,
+        "end": 8.63
+      },
+      {
+        "text": "Uma",
+        "start": 9.05,
+        "end": 9.35
+      },
+      {
+        "text": "decisão",
+        "start": 9.35,
+        "end": 9.85
+      },
+      {
+        "text": "faz",
+        "start": 9.85,
+        "end": 10.33
+      },
+      {
+        "text": "-se,",
+        "start": 10.33,
+        "end": 10.67
+      },
+      {
+        "text": "não",
+        "start": 10.93,
+        "end": 11.29
+      },
+      {
+        "text": "se",
+        "start": 11.29,
+        "end": 11.47
+      },
+      {
+        "text": "toma.",
+        "start": 11.47,
+        "end": 11.79
+      },
+      {
+        "text": "Aprende",
+        "start": 12.23,
+        "end": 12.91
+      },
+      {
+        "text": "cada",
+        "start": 12.91,
+        "end": 13.19
+      },
+      {
+        "text": "combinação",
+        "start": 13.19,
+        "end": 13.65
+      },
+      {
+        "text": "como",
+        "start": 13.65,
+        "end": 13.97
+      },
+      {
+        "text": "um",
+        "start": 13.97,
+        "end": 14.09
+      },
+      {
+        "text": "bloco",
+        "start": 14.09,
+        "end": 14.43
+      }
+    ],
+    "ratio": 0.9688
+  },
+  {
+    "id": "sulafat-c8-c16-02481",
+    "text": "Make a decision significa Tomar uma decisão. Make, e nunca take, no inglês americano.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Make a decision significa Tomar uma decisão. Make, e nunca take, no inglês americano.\",\"pt-PT\"]]",
+      "[[\"Make a decision significa Tomar uma decisão. Make, e nunca take, no inglês americano.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.8"
+    ],
+    "batch": "27",
+    "start": 244.7,
+    "end": 251.56,
+    "words": [
+      {
+        "text": "Make",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "a",
+        "start": 0.94,
+        "end": 1.1
+      },
+      {
+        "text": "decision",
+        "start": 1.1,
+        "end": 1.38
+      },
+      {
+        "text": "significa",
+        "start": 1.38,
+        "end": 2.02
+      },
+      {
+        "text": "tomar",
+        "start": 2.02,
+        "end": 2.68
+      },
+      {
+        "text": "uma",
+        "start": 2.68,
+        "end": 2.94
+      },
+      {
+        "text": "decisão",
+        "start": 2.94,
+        "end": 3.44
+      },
+      {
+        "text": "Make",
+        "start": 3.44,
+        "end": 4.28
+      },
+      {
+        "text": "e",
+        "start": 4.28,
+        "end": 4.78
+      },
+      {
+        "text": "nunca",
+        "start": 4.78,
+        "end": 5.02
+      },
+      {
+        "text": "Take",
+        "start": 5.02,
+        "end": 5.48
+      },
+      {
+        "text": "no",
+        "start": 5.48,
+        "end": 5.88
+      },
+      {
+        "text": "inglês",
+        "start": 5.88,
+        "end": 6.2
+      },
+      {
+        "text": "americano.",
+        "start": 6.2,
+        "end": 6.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02483",
+    "text": "Preciso de tomar uma decisão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Preciso de tomar uma decisão.\",\"pt-PT\"]]",
+      "[[\"Preciso de tomar uma decisão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.8"
+    ],
+    "batch": "27",
+    "start": 251.56,
+    "end": 253.78,
+    "words": [
+      {
+        "text": "Preciso",
+        "start": 0.16,
+        "end": 0.84
+      },
+      {
+        "text": "de",
+        "start": 0.84,
+        "end": 0.98
+      },
+      {
+        "text": "tomar",
+        "start": 0.98,
+        "end": 1.18
+      },
+      {
+        "text": "uma",
+        "start": 1.18,
+        "end": 1.4
+      },
+      {
+        "text": "decisão.",
+        "start": 1.4,
+        "end": 1.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02485",
+    "text": "Do a favor significa Fazer um favor. Do, e não make.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Do a favor significa Fazer um favor. Do, e não make.\",\"pt-PT\"]]",
+      "[[\"Do a favor significa Fazer um favor. Do, e não make.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.8"
+    ],
+    "batch": "27",
+    "start": 253.78,
+    "end": 258.92,
+    "words": [
+      {
+        "text": "Do",
+        "start": 0.36,
+        "end": 0.52
+      },
+      {
+        "text": "a",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "text": "favor",
+        "start": 0.64,
+        "end": 0.98
+      },
+      {
+        "text": "significa",
+        "start": 0.98,
+        "end": 1.52
+      },
+      {
+        "text": "fazer",
+        "start": 1.52,
+        "end": 2.36
+      },
+      {
+        "text": "um",
+        "start": 2.36,
+        "end": 2.56
+      },
+      {
+        "text": "favor.",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "Do",
+        "start": 3.56,
+        "end": 3.9
+      },
+      {
+        "text": "e",
+        "start": 3.9,
+        "end": 4.36
+      },
+      {
+        "text": "não",
+        "start": 4.36,
+        "end": 4.5
+      },
+      {
+        "text": "make.",
+        "start": 4.5,
+        "end": 4.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02487",
+    "text": "Podes fazer-me um favor?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Podes fazer-me um favor?\",\"pt-PT\"]]",
+      "[[\"Podes fazer-me um favor?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.8"
+    ],
+    "batch": "27",
+    "start": 258.92,
+    "end": 260.67,
+    "words": [
+      {
+        "text": "Pode",
+        "start": 0.3,
+        "end": 0.62
+      },
+      {
+        "text": "-se",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "text": "fazer",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "text": "-me",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "um",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "favor.",
+        "start": 1.2,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02489",
+    "text": "Take a risk significa Correr um risco, arriscar. Take, e não run.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Take a risk significa Correr um risco, arriscar. Take, e não run.\",\"pt-PT\"]]",
+      "[[\"Take a risk significa Correr um risco, arriscar. Take, e não run.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.8"
+    ],
+    "batch": "27",
+    "start": 260.67,
+    "end": 267.54,
+    "words": [
+      {
+        "text": "Take",
+        "start": 0.37,
+        "end": 0.55
+      },
+      {
+        "text": "a",
+        "start": 0.55,
+        "end": 0.75
+      },
+      {
+        "text": "risk",
+        "start": 0.75,
+        "end": 1.19
+      },
+      {
+        "text": "significa",
+        "start": 1.19,
+        "end": 1.89
+      },
+      {
+        "text": "correr",
+        "start": 1.89,
+        "end": 2.81
+      },
+      {
+        "text": "um",
+        "start": 2.81,
+        "end": 3.09
+      },
+      {
+        "text": "risco.",
+        "start": 3.09,
+        "end": 3.61
+      },
+      {
+        "text": "A",
+        "start": 3.99,
+        "end": 4.09
+      },
+      {
+        "text": "riscar.",
+        "start": 4.09,
+        "end": 4.51
+      },
+      {
+        "text": "Take",
+        "start": 5.03,
+        "end": 5.41
+      },
+      {
+        "text": "e",
+        "start": 5.41,
+        "end": 5.99
+      },
+      {
+        "text": "não",
+        "start": 5.99,
+        "end": 6.15
+      },
+      {
+        "text": "run.",
+        "start": 6.15,
+        "end": 6.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02491",
+    "text": "Às vezes é preciso correr um risco.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Às vezes é preciso correr um risco.\",\"pt-PT\"]]",
+      "[[\"Às vezes é preciso correr um risco.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "15.8"
+    ],
+    "batch": "27",
+    "start": 267.54,
+    "end": 270.48,
+    "words": [
+      {
+        "text": "Às",
+        "start": 0.38,
+        "end": 0.94
+      },
+      {
+        "text": "vezes",
+        "start": 0.94,
+        "end": 1.24
+      },
+      {
+        "text": "é",
+        "start": 1.24,
+        "end": 1.44
+      },
+      {
+        "text": "preciso",
+        "start": 1.44,
+        "end": 1.8
+      },
+      {
+        "text": "correr",
+        "start": 1.8,
+        "end": 2.14
+      },
+      {
+        "text": "um",
+        "start": 2.14,
+        "end": 2.22
+      },
+      {
+        "text": "risco.",
+        "start": 2.22,
+        "end": 2.62
+      }
+    ],
+    "ratio": 1.0
+  }
+]

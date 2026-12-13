@@ -1,0 +1,3635 @@
+[
+  {
+    "id": "sulafat-c8-c16-00222",
+    "text": "After that significa Depois disso. After that quer dizer depois disso.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"After that significa Depois disso. After that quer dizer depois disso.\",\"pt-PT\"]]",
+      "[[\"After that significa Depois disso. After that quer dizer depois disso.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "03",
+    "start": 0,
+    "end": 6.85,
+    "words": [
+      {
+        "text": "After",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "text": "that",
+        "start": 0.56,
+        "end": 0.98
+      },
+      {
+        "text": "significa",
+        "start": 0.98,
+        "end": 1.56
+      },
+      {
+        "text": "depois",
+        "start": 1.56,
+        "end": 2.76
+      },
+      {
+        "text": "disso,",
+        "start": 2.76,
+        "end": 3.28
+      },
+      {
+        "text": "after",
+        "start": 3.44,
+        "end": 4.14
+      },
+      {
+        "text": "that",
+        "start": 4.14,
+        "end": 4.62
+      },
+      {
+        "text": "quer",
+        "start": 4.62,
+        "end": 5.06
+      },
+      {
+        "text": "dizer",
+        "start": 5.06,
+        "end": 5.34
+      },
+      {
+        "text": "depois",
+        "start": 5.34,
+        "end": 6.24
+      },
+      {
+        "text": "disso,",
+        "start": 6.24,
+        "end": 6.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00224",
+    "text": "Suddenly significa De repente. Suddenly quer dizer de repente.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Suddenly significa De repente. Suddenly quer dizer de repente.\",\"pt-PT\"]]",
+      "[[\"Suddenly significa De repente. Suddenly quer dizer de repente.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "03",
+    "start": 6.85,
+    "end": 13.83,
+    "words": [
+      {
+        "text": "suddenly",
+        "start": 0.11,
+        "end": 1.23
+      },
+      {
+        "text": "significa",
+        "start": 1.23,
+        "end": 2.43
+      },
+      {
+        "text": "de",
+        "start": 2.43,
+        "end": 3.07
+      },
+      {
+        "text": "repente,",
+        "start": 3.07,
+        "end": 3.55
+      },
+      {
+        "text": "suddenly",
+        "start": 4.17,
+        "end": 4.65
+      },
+      {
+        "text": "quer",
+        "start": 4.65,
+        "end": 5.27
+      },
+      {
+        "text": "dizer",
+        "start": 5.27,
+        "end": 5.55
+      },
+      {
+        "text": "de",
+        "start": 5.55,
+        "end": 6.07
+      },
+      {
+        "text": "repente,",
+        "start": 6.07,
+        "end": 6.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00226",
+    "text": "Finally significa Por fim. Finally quer dizer por fim.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Finally significa Por fim. Finally quer dizer por fim.\",\"pt-PT\"]]",
+      "[[\"Finally significa Por fim. Finally quer dizer por fim.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "03",
+    "start": 13.83,
+    "end": 19.8,
+    "words": [
+      {
+        "text": "finally",
+        "start": 0.49,
+        "end": 0.95
+      },
+      {
+        "text": "significa",
+        "start": 0.95,
+        "end": 2.09
+      },
+      {
+        "text": "por",
+        "start": 2.09,
+        "end": 2.71
+      },
+      {
+        "text": "fim,",
+        "start": 2.71,
+        "end": 3.03
+      },
+      {
+        "text": "finally",
+        "start": 3.53,
+        "end": 4.09
+      },
+      {
+        "text": "quer",
+        "start": 4.09,
+        "end": 4.63
+      },
+      {
+        "text": "dizer",
+        "start": 4.63,
+        "end": 4.87
+      },
+      {
+        "text": "por",
+        "start": 4.87,
+        "end": 5.31
+      },
+      {
+        "text": "fim,",
+        "start": 5.31,
+        "end": 5.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00228",
+    "text": "Primeiro eu comi, depois saí de casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Primeiro eu comi, depois saí de casa\",\"pt-PT\"]]",
+      "[[\"Primeiro eu comi, depois saí de casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "03",
+    "start": 19.8,
+    "end": 22.94,
+    "words": [
+      {
+        "text": "primeiro",
+        "start": 0.34,
+        "end": 0.76
+      },
+      {
+        "text": "eu",
+        "start": 0.76,
+        "end": 1.02
+      },
+      {
+        "text": "comi,",
+        "start": 1.02,
+        "end": 1.32
+      },
+      {
+        "text": "depois",
+        "start": 1.76,
+        "end": 2.0
+      },
+      {
+        "text": "saí",
+        "start": 2.0,
+        "end": 2.34
+      },
+      {
+        "text": "de",
+        "start": 2.34,
+        "end": 2.42
+      },
+      {
+        "text": "casa,",
+        "start": 2.42,
+        "end": 2.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00230",
+    "text": "Por fim, encontrámos a casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por fim, encontrámos a casa\",\"pt-PT\"]]",
+      "[[\"Por fim, encontrámos a casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "03",
+    "start": 22.94,
+    "end": 25.53,
+    "words": [
+      {
+        "text": "por",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "text": "fim",
+        "start": 0.6,
+        "end": 0.94
+      },
+      {
+        "text": "encontramos",
+        "start": 0.94,
+        "end": 1.56
+      },
+      {
+        "text": "a",
+        "start": 1.56,
+        "end": 1.96
+      },
+      {
+        "text": "casa,",
+        "start": 1.96,
+        "end": 2.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00231",
+    "text": "Depois disso",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Depois disso\",\"pt-PT\"]]",
+      "[[\"Depois disso\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "03",
+    "start": 25.53,
+    "end": 26.78,
+    "words": [
+      {
+        "text": "depois",
+        "start": 0.37,
+        "end": 0.77
+      },
+      {
+        "text": "disso",
+        "start": 0.77,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00232",
+    "text": "De repente",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"De repente\",\"pt-PT\"]]",
+      "[[\"De repente\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "03",
+    "start": 26.78,
+    "end": 28.73,
+    "words": [
+      {
+        "text": "de",
+        "start": 0.0,
+        "end": 1.14
+      },
+      {
+        "text": "repente,",
+        "start": 1.14,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00233",
+    "text": "Por fim",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por fim\",\"pt-PT\"]]",
+      "[[\"Por fim\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.9",
+      "11.7"
+    ],
+    "batch": "03",
+    "start": 28.73,
+    "end": 29.92,
+    "words": [
+      {
+        "text": "por",
+        "start": 0.37,
+        "end": 0.65
+      },
+      {
+        "text": "fim.",
+        "start": 0.65,
+        "end": 0.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00234",
+    "text": "Tema 10. Situação real: o fim de semana. Vais contar o teu fim de semana com os verbos que já conheces no passado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 10. Situação real: o fim de semana. Vais contar o teu fim de semana com os verbos que já conheces no passado.\",\"pt-PT\"]]",
+      "[[\"Tema 10. Situação real: o fim de semana. Vais contar o teu fim de semana com os verbos que já conheces no passado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 29.92,
+    "end": 37.96,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.28,
+        "end": 0.8
+      },
+      {
+        "text": "10.",
+        "start": 0.8,
+        "end": 1.18
+      },
+      {
+        "text": "Se",
+        "start": 1.52,
+        "end": 1.7
+      },
+      {
+        "text": "tu",
+        "start": 1.7,
+        "end": 1.82
+      },
+      {
+        "text": "acham",
+        "start": 1.82,
+        "end": 2.06
+      },
+      {
+        "text": "real,",
+        "start": 2.06,
+        "end": 2.32
+      },
+      {
+        "text": "o",
+        "start": 2.86,
+        "end": 2.94
+      },
+      {
+        "text": "fim",
+        "start": 2.94,
+        "end": 3.16
+      },
+      {
+        "text": "de",
+        "start": 3.16,
+        "end": 3.3
+      },
+      {
+        "text": "semana.",
+        "start": 3.3,
+        "end": 3.68
+      },
+      {
+        "text": "Vais",
+        "start": 4.24,
+        "end": 4.52
+      },
+      {
+        "text": "contar",
+        "start": 4.52,
+        "end": 4.78
+      },
+      {
+        "text": "o",
+        "start": 4.78,
+        "end": 4.98
+      },
+      {
+        "text": "teu",
+        "start": 4.98,
+        "end": 5.04
+      },
+      {
+        "text": "fim",
+        "start": 5.04,
+        "end": 5.22
+      },
+      {
+        "text": "de",
+        "start": 5.22,
+        "end": 5.32
+      },
+      {
+        "text": "semana",
+        "start": 5.32,
+        "end": 5.68
+      },
+      {
+        "text": "com",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "os",
+        "start": 5.92,
+        "end": 6.06
+      },
+      {
+        "text": "verbos",
+        "start": 6.06,
+        "end": 6.34
+      },
+      {
+        "text": "que",
+        "start": 6.34,
+        "end": 6.46
+      },
+      {
+        "text": "já",
+        "start": 6.46,
+        "end": 6.64
+      },
+      {
+        "text": "conheces",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "no",
+        "start": 7.04,
+        "end": 7.18
+      },
+      {
+        "text": "passado.",
+        "start": 7.18,
+        "end": 7.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00236",
+    "text": "How was your weekend? significa Como foi o teu fim de semana?. Pergunta habitual à segunda-feira entre colegas e amigos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"How was your weekend? significa Como foi o teu fim de semana?. Pergunta habitual à segunda-feira entre colegas e amigos.\",\"pt-PT\"]]",
+      "[[\"How was your weekend? significa Como foi o teu fim de semana?. Pergunta habitual à segunda-feira entre colegas e amigos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 37.96,
+    "end": 45.71,
+    "words": [
+      {
+        "text": "How",
+        "start": 0.58,
+        "end": 0.6
+      },
+      {
+        "text": "was",
+        "start": 0.6,
+        "end": 0.8
+      },
+      {
+        "text": "your",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "text": "weekend?",
+        "start": 0.92,
+        "end": 1.24
+      },
+      {
+        "text": "Significa",
+        "start": 1.9,
+        "end": 2.42
+      },
+      {
+        "text": "como",
+        "start": 2.42,
+        "end": 3.0
+      },
+      {
+        "text": "foi",
+        "start": 3.0,
+        "end": 3.26
+      },
+      {
+        "text": "o",
+        "start": 3.26,
+        "end": 3.36
+      },
+      {
+        "text": "teu",
+        "start": 3.36,
+        "end": 3.44
+      },
+      {
+        "text": "fim",
+        "start": 3.44,
+        "end": 3.62
+      },
+      {
+        "text": "de",
+        "start": 3.62,
+        "end": 3.7
+      },
+      {
+        "text": "semana.",
+        "start": 3.7,
+        "end": 4.04
+      },
+      {
+        "text": "Pergunta",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "habitual",
+        "start": 5.04,
+        "end": 5.48
+      },
+      {
+        "text": "à",
+        "start": 5.48,
+        "end": 5.68
+      },
+      {
+        "text": "segunda",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "-feira",
+        "start": 5.84,
+        "end": 6.28
+      },
+      {
+        "text": "entre",
+        "start": 6.28,
+        "end": 6.44
+      },
+      {
+        "text": "colegas",
+        "start": 6.44,
+        "end": 6.9
+      },
+      {
+        "text": "e",
+        "start": 6.9,
+        "end": 7.02
+      },
+      {
+        "text": "amigos.",
+        "start": 7.02,
+        "end": 7.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00238",
+    "text": "I went to the market significa Eu fui ao mercado. Went to mais o lugar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I went to the market significa Eu fui ao mercado. Went to mais o lugar.\",\"pt-PT\"]]",
+      "[[\"I went to the market significa Eu fui ao mercado. Went to mais o lugar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 45.71,
+    "end": 52.09,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.65
+      },
+      {
+        "text": "went",
+        "start": 0.65,
+        "end": 0.83
+      },
+      {
+        "text": "to",
+        "start": 0.83,
+        "end": 1.01
+      },
+      {
+        "text": "the",
+        "start": 1.01,
+        "end": 1.09
+      },
+      {
+        "text": "market.",
+        "start": 1.09,
+        "end": 1.39
+      },
+      {
+        "text": "Significa",
+        "start": 2.03,
+        "end": 2.55
+      },
+      {
+        "text": "eu",
+        "start": 2.55,
+        "end": 3.01
+      },
+      {
+        "text": "fui",
+        "start": 3.01,
+        "end": 3.27
+      },
+      {
+        "text": "ao",
+        "start": 3.27,
+        "end": 3.39
+      },
+      {
+        "text": "mercado.",
+        "start": 3.39,
+        "end": 3.69
+      },
+      {
+        "text": "Went",
+        "start": 4.31,
+        "end": 4.57
+      },
+      {
+        "text": "to",
+        "start": 4.57,
+        "end": 4.95
+      },
+      {
+        "text": "mais",
+        "start": 4.95,
+        "end": 5.53
+      },
+      {
+        "text": "o",
+        "start": 5.53,
+        "end": 5.69
+      },
+      {
+        "text": "lugar.",
+        "start": 5.69,
+        "end": 5.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00240",
+    "text": "I visited my family significa Eu visitei a minha família. Visit é regular: visited, com som id no fim.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I visited my family significa Eu visitei a minha família. Visit é regular: visited, com som id no fim.\",\"pt-PT\"]]",
+      "[[\"I visited my family significa Eu visitei a minha família. Visit é regular: visited, com som id no fim.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 52.09,
+    "end": 60.8,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.45,
+        "end": 0.55
+      },
+      {
+        "text": "visited",
+        "start": 0.55,
+        "end": 0.85
+      },
+      {
+        "text": "my",
+        "start": 0.85,
+        "end": 1.07
+      },
+      {
+        "text": "family.",
+        "start": 1.07,
+        "end": 1.45
+      },
+      {
+        "text": "Significa",
+        "start": 2.01,
+        "end": 2.53
+      },
+      {
+        "text": "eu",
+        "start": 2.53,
+        "end": 2.99
+      },
+      {
+        "text": "visitei",
+        "start": 2.99,
+        "end": 3.47
+      },
+      {
+        "text": "a",
+        "start": 3.47,
+        "end": 3.55
+      },
+      {
+        "text": "minha",
+        "start": 3.55,
+        "end": 3.65
+      },
+      {
+        "text": "família.",
+        "start": 3.65,
+        "end": 4.01
+      },
+      {
+        "text": "Vídeo",
+        "start": 4.73,
+        "end": 5.33
+      },
+      {
+        "text": "é",
+        "start": 5.33,
+        "end": 5.57
+      },
+      {
+        "text": "regular,",
+        "start": 5.57,
+        "end": 5.95
+      },
+      {
+        "text": "visited,",
+        "start": 6.23,
+        "end": 6.83
+      },
+      {
+        "text": "com",
+        "start": 7.19,
+        "end": 7.39
+      },
+      {
+        "text": "som",
+        "start": 7.39,
+        "end": 7.55
+      },
+      {
+        "text": "id",
+        "start": 7.55,
+        "end": 7.97
+      },
+      {
+        "text": "no",
+        "start": 7.97,
+        "end": 8.15
+      },
+      {
+        "text": "fim.",
+        "start": 8.15,
+        "end": 8.39
+      }
+    ],
+    "ratio": 0.9474
+  },
+  {
+    "id": "sulafat-c8-c16-00242",
+    "text": "It was amazing significa Foi incrível. Amazing é muito bom, incrível.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It was amazing significa Foi incrível. Amazing é muito bom, incrível.\",\"pt-PT\"]]",
+      "[[\"It was amazing significa Foi incrível. Amazing é muito bom, incrível.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 60.8,
+    "end": 67.57,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.32,
+        "end": 0.54
+      },
+      {
+        "text": "was",
+        "start": 0.54,
+        "end": 0.7
+      },
+      {
+        "text": "amazing,",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "text": "significa",
+        "start": 1.6,
+        "end": 2.04
+      },
+      {
+        "text": "foi",
+        "start": 2.04,
+        "end": 2.8
+      },
+      {
+        "text": "incrível.",
+        "start": 2.8,
+        "end": 3.38
+      },
+      {
+        "text": "Amazing",
+        "start": 4.06,
+        "end": 4.52
+      },
+      {
+        "text": "é",
+        "start": 4.52,
+        "end": 4.98
+      },
+      {
+        "text": "muito",
+        "start": 4.98,
+        "end": 5.28
+      },
+      {
+        "text": "bom,",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "incrível.",
+        "start": 5.86,
+        "end": 6.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00244",
+    "text": "I stayed at home significa Eu fiquei em casa. Stay é regular: stayed. At home, sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I stayed at home significa Eu fiquei em casa. Stay é regular: stayed. At home, sem the.\",\"pt-PT\"]]",
+      "[[\"I stayed at home significa Eu fiquei em casa. Stay é regular: stayed. At home, sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 67.57,
+    "end": 75.82,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.53
+      },
+      {
+        "text": "stayed",
+        "start": 0.53,
+        "end": 0.75
+      },
+      {
+        "text": "at",
+        "start": 0.75,
+        "end": 0.95
+      },
+      {
+        "text": "home,",
+        "start": 0.95,
+        "end": 1.23
+      },
+      {
+        "text": "significa",
+        "start": 1.61,
+        "end": 2.09
+      },
+      {
+        "text": "eu",
+        "start": 2.09,
+        "end": 2.61
+      },
+      {
+        "text": "fiquei",
+        "start": 2.61,
+        "end": 2.81
+      },
+      {
+        "text": "em",
+        "start": 2.81,
+        "end": 3.03
+      },
+      {
+        "text": "casa.",
+        "start": 3.03,
+        "end": 3.33
+      },
+      {
+        "text": "Stay",
+        "start": 3.99,
+        "end": 4.31
+      },
+      {
+        "text": "é",
+        "start": 4.31,
+        "end": 4.69
+      },
+      {
+        "text": "regular,",
+        "start": 4.69,
+        "end": 5.03
+      },
+      {
+        "text": "stayed.",
+        "start": 5.45,
+        "end": 5.75
+      },
+      {
+        "text": "At",
+        "start": 6.53,
+        "end": 6.73
+      },
+      {
+        "text": "home,",
+        "start": 6.73,
+        "end": 7.05
+      },
+      {
+        "text": "sem",
+        "start": 7.41,
+        "end": 7.55
+      },
+      {
+        "text": "dar.",
+        "start": 7.55,
+        "end": 7.79
+      }
+    ],
+    "ratio": 0.9412
+  },
+  {
+    "id": "sulafat-c8-c16-00246",
+    "text": "Como foi o teu fim de semana? Foi incrível",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Como foi o teu fim de semana? Foi incrível\",\"pt-PT\"]]",
+      "[[\"Como foi o teu fim de semana? Foi incrível\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 75.82,
+    "end": 79.28,
+    "words": [
+      {
+        "text": "Como",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "text": "foi",
+        "start": 0.6,
+        "end": 0.84
+      },
+      {
+        "text": "o",
+        "start": 0.84,
+        "end": 0.94
+      },
+      {
+        "text": "teu",
+        "start": 0.94,
+        "end": 1.04
+      },
+      {
+        "text": "fim",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "de",
+        "start": 1.2,
+        "end": 1.3
+      },
+      {
+        "text": "semana?",
+        "start": 1.3,
+        "end": 1.56
+      },
+      {
+        "text": "Foi",
+        "start": 2.36,
+        "end": 2.5
+      },
+      {
+        "text": "incrível.",
+        "start": 2.5,
+        "end": 3.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00248",
+    "text": "Eu visitei a minha família no fim de semana passado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu visitei a minha família no fim de semana passado\",\"pt-PT\"]]",
+      "[[\"Eu visitei a minha família no fim de semana passado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 79.28,
+    "end": 82.34,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.58
+      },
+      {
+        "text": "visitei",
+        "start": 0.58,
+        "end": 1.02
+      },
+      {
+        "text": "a",
+        "start": 1.02,
+        "end": 1.1
+      },
+      {
+        "text": "minha",
+        "start": 1.1,
+        "end": 1.2
+      },
+      {
+        "text": "família",
+        "start": 1.2,
+        "end": 1.66
+      },
+      {
+        "text": "no",
+        "start": 1.66,
+        "end": 1.86
+      },
+      {
+        "text": "fim",
+        "start": 1.86,
+        "end": 2.04
+      },
+      {
+        "text": "de",
+        "start": 2.04,
+        "end": 2.12
+      },
+      {
+        "text": "semana",
+        "start": 2.12,
+        "end": 2.36
+      },
+      {
+        "text": "passado.",
+        "start": 2.36,
+        "end": 2.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00249",
+    "text": "Como foi o teu fim de semana?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Como foi o teu fim de semana?\",\"pt-PT\"]]",
+      "[[\"Como foi o teu fim de semana?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 82.34,
+    "end": 84.1,
+    "words": [
+      {
+        "text": "Como",
+        "start": 0.44,
+        "end": 0.74
+      },
+      {
+        "text": "foi",
+        "start": 0.74,
+        "end": 0.98
+      },
+      {
+        "text": "o",
+        "start": 0.98,
+        "end": 1.08
+      },
+      {
+        "text": "teu",
+        "start": 1.08,
+        "end": 1.16
+      },
+      {
+        "text": "fim",
+        "start": 1.16,
+        "end": 1.34
+      },
+      {
+        "text": "de",
+        "start": 1.34,
+        "end": 1.44
+      },
+      {
+        "text": "semana?",
+        "start": 1.44,
+        "end": 1.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00250",
+    "text": "Eu fui ao mercado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu fui ao mercado\",\"pt-PT\"]]",
+      "[[\"Eu fui ao mercado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 84.1,
+    "end": 85.89,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "fui",
+        "start": 0.94,
+        "end": 1.1
+      },
+      {
+        "text": "ao",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "mercado,",
+        "start": 1.24,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00251",
+    "text": "Eu visitei a minha família",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu visitei a minha família\",\"pt-PT\"]]",
+      "[[\"Eu visitei a minha família\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 85.89,
+    "end": 88.11,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.19,
+        "end": 0.91
+      },
+      {
+        "text": "visitei",
+        "start": 0.91,
+        "end": 1.29
+      },
+      {
+        "text": "a",
+        "start": 1.29,
+        "end": 1.39
+      },
+      {
+        "text": "minha",
+        "start": 1.39,
+        "end": 1.49
+      },
+      {
+        "text": "família.",
+        "start": 1.49,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00252",
+    "text": "Foi incrível",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Foi incrível\",\"pt-PT\"]]",
+      "[[\"Foi incrível\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 88.11,
+    "end": 89.7,
+    "words": [
+      {
+        "text": "Foi",
+        "start": 0.29,
+        "end": 0.67
+      },
+      {
+        "text": "incrível.",
+        "start": 0.67,
+        "end": 1.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00253",
+    "text": "Eu fiquei em casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu fiquei em casa\",\"pt-PT\"]]",
+      "[[\"Eu fiquei em casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "03",
+    "start": 89.7,
+    "end": 91.37,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "text": "fiquei",
+        "start": 0.6,
+        "end": 0.8
+      },
+      {
+        "text": "em",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "casa.",
+        "start": 1.02,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00254",
+    "text": "Tema 11. Ações em andamento no passado. Para dizer o que estava a acontecer num momento do passado, usa was ou were mais o verbo com ing. When liga essa ação a outra que a interrompeu.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 11. Ações em andamento no passado. Para dizer o que estava a acontecer num momento do passado, usa was ou were mais o verbo com ing. When liga essa ação a outra que a interrompeu.\",\"pt-PT\"]]",
+      "[[\"Tema 11. Ações em andamento no passado. Para dizer o que estava a acontecer num momento do passado, usa was ou were mais o verbo com ing. When liga essa ação a outra que a interrompeu.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 91.37,
+    "end": 105.02,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.39,
+        "end": 0.65
+      },
+      {
+        "text": "11.",
+        "start": 0.65,
+        "end": 0.99
+      },
+      {
+        "text": "Ações",
+        "start": 1.45,
+        "end": 1.79
+      },
+      {
+        "text": "em",
+        "start": 1.79,
+        "end": 1.99
+      },
+      {
+        "text": "andamento",
+        "start": 1.99,
+        "end": 2.37
+      },
+      {
+        "text": "no",
+        "start": 2.37,
+        "end": 2.57
+      },
+      {
+        "text": "passado.",
+        "start": 2.57,
+        "end": 2.87
+      },
+      {
+        "text": "Para",
+        "start": 3.69,
+        "end": 3.81
+      },
+      {
+        "text": "dizer",
+        "start": 3.81,
+        "end": 4.07
+      },
+      {
+        "text": "o",
+        "start": 4.07,
+        "end": 4.23
+      },
+      {
+        "text": "que",
+        "start": 4.23,
+        "end": 4.27
+      },
+      {
+        "text": "estava",
+        "start": 4.27,
+        "end": 4.55
+      },
+      {
+        "text": "acontecendo",
+        "start": 4.55,
+        "end": 5.07
+      },
+      {
+        "text": "no",
+        "start": 5.07,
+        "end": 5.29
+      },
+      {
+        "text": "momento",
+        "start": 5.29,
+        "end": 5.61
+      },
+      {
+        "text": "do",
+        "start": 5.61,
+        "end": 5.77
+      },
+      {
+        "text": "passado,",
+        "start": 5.77,
+        "end": 6.11
+      },
+      {
+        "text": "usa",
+        "start": 6.45,
+        "end": 6.61
+      },
+      {
+        "text": "was",
+        "start": 6.61,
+        "end": 7.15
+      },
+      {
+        "text": "ou",
+        "start": 7.15,
+        "end": 7.69
+      },
+      {
+        "text": "were",
+        "start": 7.69,
+        "end": 8.17
+      },
+      {
+        "text": "mais",
+        "start": 8.17,
+        "end": 8.77
+      },
+      {
+        "text": "o",
+        "start": 8.77,
+        "end": 8.91
+      },
+      {
+        "text": "verbo",
+        "start": 8.91,
+        "end": 9.21
+      },
+      {
+        "text": "com",
+        "start": 9.21,
+        "end": 9.37
+      },
+      {
+        "text": "ing.",
+        "start": 9.37,
+        "end": 9.87
+      },
+      {
+        "text": "When",
+        "start": 10.61,
+        "end": 11.11
+      },
+      {
+        "text": "liga",
+        "start": 11.11,
+        "end": 11.69
+      },
+      {
+        "text": "essa",
+        "start": 11.69,
+        "end": 11.89
+      },
+      {
+        "text": "ação",
+        "start": 11.89,
+        "end": 12.13
+      },
+      {
+        "text": "à",
+        "start": 12.13,
+        "end": 12.29
+      },
+      {
+        "text": "outra",
+        "start": 12.29,
+        "end": 12.51
+      },
+      {
+        "text": "que",
+        "start": 12.51,
+        "end": 12.73
+      },
+      {
+        "text": "a",
+        "start": 12.73,
+        "end": 12.79
+      },
+      {
+        "text": "interrompeu.",
+        "start": 12.79,
+        "end": 13.31
+      }
+    ],
+    "ratio": 0.9444
+  },
+  {
+    "id": "sulafat-c8-c16-00256",
+    "text": "I was sleeping significa Eu estava a dormir. Was mais sleeping: a ação estava em andamento.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I was sleeping significa Eu estava a dormir. Was mais sleeping: a ação estava em andamento.\",\"pt-PT\"]]",
+      "[[\"I was sleeping significa Eu estava a dormir. Was mais sleeping: a ação estava em andamento.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 105.02,
+    "end": 111.8,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.34,
+        "end": 0.48
+      },
+      {
+        "text": "was",
+        "start": 0.48,
+        "end": 0.62
+      },
+      {
+        "text": "sleeping",
+        "start": 0.62,
+        "end": 1.1
+      },
+      {
+        "text": "significa",
+        "start": 1.1,
+        "end": 1.88
+      },
+      {
+        "text": "eu",
+        "start": 1.88,
+        "end": 2.54
+      },
+      {
+        "text": "estava",
+        "start": 2.54,
+        "end": 2.86
+      },
+      {
+        "text": "a",
+        "start": 2.86,
+        "end": 2.96
+      },
+      {
+        "text": "dormir.",
+        "start": 2.96,
+        "end": 3.18
+      },
+      {
+        "text": "Was",
+        "start": 4.0,
+        "end": 4.22
+      },
+      {
+        "text": "mais",
+        "start": 4.22,
+        "end": 4.74
+      },
+      {
+        "text": "sleeping.",
+        "start": 4.74,
+        "end": 5.3
+      },
+      {
+        "text": "Ação",
+        "start": 5.78,
+        "end": 6.0
+      },
+      {
+        "text": "estava",
+        "start": 6.0,
+        "end": 6.24
+      },
+      {
+        "text": "em",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "andamento.",
+        "start": 6.4,
+        "end": 6.78
+      }
+    ],
+    "ratio": 0.9375
+  },
+  {
+    "id": "sulafat-c8-c16-00258",
+    "text": "They were working significa Eles estavam a trabalhar. Com you, we e they usa-se were.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"They were working significa Eles estavam a trabalhar. Com you, we e they usa-se were.\",\"pt-PT\"]]",
+      "[[\"They were working significa Eles estavam a trabalhar. Com you, we e they usa-se were.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 111.8,
+    "end": 119.9,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.0,
+        "end": 1.06
+      },
+      {
+        "text": "were",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "text": "working.",
+        "start": 1.26,
+        "end": 1.7
+      },
+      {
+        "text": "Significa,",
+        "start": 2.0,
+        "end": 2.66
+      },
+      {
+        "text": "eles",
+        "start": 3.0,
+        "end": 3.18
+      },
+      {
+        "text": "estavam",
+        "start": 3.18,
+        "end": 3.54
+      },
+      {
+        "text": "a",
+        "start": 3.54,
+        "end": 3.7
+      },
+      {
+        "text": "trabalhar.",
+        "start": 3.7,
+        "end": 4.04
+      },
+      {
+        "text": "Com",
+        "start": 4.7,
+        "end": 4.84
+      },
+      {
+        "text": "you,",
+        "start": 4.84,
+        "end": 5.24
+      },
+      {
+        "text": "we",
+        "start": 5.66,
+        "end": 5.88
+      },
+      {
+        "text": "e",
+        "start": 5.88,
+        "end": 6.34
+      },
+      {
+        "text": "they",
+        "start": 6.34,
+        "end": 6.6
+      },
+      {
+        "text": "usasse",
+        "start": 6.6,
+        "end": 7.16
+      },
+      {
+        "text": "were.",
+        "start": 7.16,
+        "end": 7.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00260",
+    "text": "I was sleeping when you called significa Eu estava a dormir quando ligaste. A ação longa leva was mais ing. A ação curta, que interrompe, fica no passado simples.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I was sleeping when you called significa Eu estava a dormir quando ligaste. A ação longa leva was mais ing. A ação curta, que interrompe, fica no passado simples.\",\"pt-PT\"]]",
+      "[[\"I was sleeping when you called significa Eu estava a dormir quando ligaste. A ação longa leva was mais ing. A ação curta, que interrompe, fica no passado simples.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 119.9,
+    "end": 132.02,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "text": "was",
+        "start": 0.58,
+        "end": 0.7
+      },
+      {
+        "text": "sleeping",
+        "start": 0.7,
+        "end": 1.1
+      },
+      {
+        "text": "when",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "text": "you",
+        "start": 1.3,
+        "end": 1.44
+      },
+      {
+        "text": "called.",
+        "start": 1.44,
+        "end": 1.78
+      },
+      {
+        "text": "Significa,",
+        "start": 2.2,
+        "end": 2.74
+      },
+      {
+        "text": "eu",
+        "start": 3.1,
+        "end": 3.2
+      },
+      {
+        "text": "estava",
+        "start": 3.2,
+        "end": 3.48
+      },
+      {
+        "text": "a",
+        "start": 3.48,
+        "end": 3.74
+      },
+      {
+        "text": "dormir",
+        "start": 3.74,
+        "end": 3.74
+      },
+      {
+        "text": "quando",
+        "start": 3.74,
+        "end": 4.08
+      },
+      {
+        "text": "ligaste.",
+        "start": 4.08,
+        "end": 4.58
+      },
+      {
+        "text": "A",
+        "start": 5.34,
+        "end": 5.46
+      },
+      {
+        "text": "ação",
+        "start": 5.46,
+        "end": 5.68
+      },
+      {
+        "text": "longa",
+        "start": 5.68,
+        "end": 6.18
+      },
+      {
+        "text": "leva",
+        "start": 6.18,
+        "end": 6.5
+      },
+      {
+        "text": "was",
+        "start": 6.5,
+        "end": 7.02
+      },
+      {
+        "text": "mais",
+        "start": 7.02,
+        "end": 7.48
+      },
+      {
+        "text": "ing.",
+        "start": 7.48,
+        "end": 7.96
+      },
+      {
+        "text": "A",
+        "start": 8.54,
+        "end": 8.88
+      },
+      {
+        "text": "ação",
+        "start": 8.88,
+        "end": 9.08
+      },
+      {
+        "text": "curta",
+        "start": 9.08,
+        "end": 9.52
+      },
+      {
+        "text": "que",
+        "start": 9.52,
+        "end": 9.8
+      },
+      {
+        "text": "interrompe",
+        "start": 9.8,
+        "end": 10.34
+      },
+      {
+        "text": "fica",
+        "start": 10.34,
+        "end": 10.76
+      },
+      {
+        "text": "no",
+        "start": 10.76,
+        "end": 10.92
+      },
+      {
+        "text": "passado",
+        "start": 10.92,
+        "end": 11.26
+      },
+      {
+        "text": "simples.",
+        "start": 11.26,
+        "end": 11.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00262",
+    "text": "What were you doing? significa O que estavas a fazer?. Na pergunta, were vem antes da pessoa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What were you doing? significa O que estavas a fazer?. Na pergunta, were vem antes da pessoa.\",\"pt-PT\"]]",
+      "[[\"What were you doing? significa O que estavas a fazer?. Na pergunta, were vem antes da pessoa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 132.02,
+    "end": 140.48,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.48,
+        "end": 0.62
+      },
+      {
+        "text": "were",
+        "start": 0.62,
+        "end": 0.8
+      },
+      {
+        "text": "you",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "text": "doing?",
+        "start": 0.92,
+        "end": 1.18
+      },
+      {
+        "text": "Significa,",
+        "start": 1.82,
+        "end": 2.5
+      },
+      {
+        "text": "o",
+        "start": 3.02,
+        "end": 3.12
+      },
+      {
+        "text": "que",
+        "start": 3.12,
+        "end": 3.22
+      },
+      {
+        "text": "O",
+        "start": 3.22,
+        "end": 3.22
+      },
+      {
+        "text": "que",
+        "start": 3.22,
+        "end": 3.22
+      },
+      {
+        "text": "estávas",
+        "start": 3.22,
+        "end": 3.72
+      },
+      {
+        "text": "a",
+        "start": 3.72,
+        "end": 3.82
+      },
+      {
+        "text": "fazer?",
+        "start": 3.82,
+        "end": 4.12
+      },
+      {
+        "text": "Na",
+        "start": 4.76,
+        "end": 5.14
+      },
+      {
+        "text": "pergunta,",
+        "start": 5.14,
+        "end": 5.58
+      },
+      {
+        "text": "o",
+        "start": 6.2,
+        "end": 6.28
+      },
+      {
+        "text": "or",
+        "start": 6.28,
+        "end": 6.5
+      },
+      {
+        "text": "vem",
+        "start": 6.5,
+        "end": 6.96
+      },
+      {
+        "text": "antes",
+        "start": 6.96,
+        "end": 7.34
+      },
+      {
+        "text": "da",
+        "start": 7.34,
+        "end": 7.5
+      },
+      {
+        "text": "pessoa.",
+        "start": 7.5,
+        "end": 7.88
+      }
+    ],
+    "ratio": 0.9412
+  },
+  {
+    "id": "sulafat-c8-c16-00264",
+    "text": "I wasn't listening significa Eu não estava a ouvir. A negativa faz-se com wasn't ou weren't.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I wasn't listening significa Eu não estava a ouvir. A negativa faz-se com wasn't ou weren't.\",\"pt-PT\"]]",
+      "[[\"I wasn't listening significa Eu não estava a ouvir. A negativa faz-se com wasn't ou weren't.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 140.48,
+    "end": 149.32,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.58,
+        "end": 1.22
+      },
+      {
+        "text": "wasn't",
+        "start": 1.22,
+        "end": 1.62
+      },
+      {
+        "text": "listening.",
+        "start": 1.62,
+        "end": 2.0
+      },
+      {
+        "text": "Significa,",
+        "start": 2.42,
+        "end": 3.02
+      },
+      {
+        "text": "eu",
+        "start": 3.56,
+        "end": 3.7
+      },
+      {
+        "text": "não",
+        "start": 3.7,
+        "end": 3.9
+      },
+      {
+        "text": "estava",
+        "start": 3.9,
+        "end": 4.32
+      },
+      {
+        "text": "a",
+        "start": 4.32,
+        "end": 4.52
+      },
+      {
+        "text": "ouvir.",
+        "start": 4.52,
+        "end": 4.86
+      },
+      {
+        "text": "A",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "negativa",
+        "start": 5.84,
+        "end": 6.3
+      },
+      {
+        "text": "faz",
+        "start": 6.3,
+        "end": 6.62
+      },
+      {
+        "text": "-se",
+        "start": 6.62,
+        "end": 6.76
+      },
+      {
+        "text": "com",
+        "start": 6.76,
+        "end": 6.9
+      },
+      {
+        "text": "wasn't",
+        "start": 6.9,
+        "end": 7.58
+      },
+      {
+        "text": "ou",
+        "start": 7.58,
+        "end": 7.86
+      },
+      {
+        "text": "weren't.",
+        "start": 7.86,
+        "end": 8.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00266",
+    "text": "Ela estava a cozinhar quando eu cheguei a casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela estava a cozinhar quando eu cheguei a casa\",\"pt-PT\"]]",
+      "[[\"Ela estava a cozinhar quando eu cheguei a casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 149.32,
+    "end": 152.47,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.28,
+        "end": 0.54
+      },
+      {
+        "text": "estava",
+        "start": 0.54,
+        "end": 0.96
+      },
+      {
+        "text": "a",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "text": "cozinhar",
+        "start": 1.1,
+        "end": 1.46
+      },
+      {
+        "text": "quando",
+        "start": 1.46,
+        "end": 1.7
+      },
+      {
+        "text": "eu",
+        "start": 1.7,
+        "end": 1.86
+      },
+      {
+        "text": "cheguei",
+        "start": 1.86,
+        "end": 2.2
+      },
+      {
+        "text": "à",
+        "start": 2.2,
+        "end": 2.28
+      },
+      {
+        "text": "casa.",
+        "start": 2.28,
+        "end": 2.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00268",
+    "text": "O que estavas a fazer ontem à noite?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que estavas a fazer ontem à noite?\",\"pt-PT\"]]",
+      "[[\"O que estavas a fazer ontem à noite?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 152.47,
+    "end": 155.46,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.57,
+        "end": 0.67
+      },
+      {
+        "text": "que",
+        "start": 0.67,
+        "end": 0.79
+      },
+      {
+        "text": "estávas",
+        "start": 0.79,
+        "end": 1.25
+      },
+      {
+        "text": "a",
+        "start": 1.25,
+        "end": 1.37
+      },
+      {
+        "text": "fazer",
+        "start": 1.37,
+        "end": 1.63
+      },
+      {
+        "text": "ontem",
+        "start": 1.63,
+        "end": 1.95
+      },
+      {
+        "text": "à",
+        "start": 1.95,
+        "end": 2.11
+      },
+      {
+        "text": "noite?",
+        "start": 2.11,
+        "end": 2.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00269",
+    "text": "Eu estava a dormir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estava a dormir\",\"pt-PT\"]]",
+      "[[\"Eu estava a dormir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 155.46,
+    "end": 157.48,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "estava",
+        "start": 0.78,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "dormir.",
+        "start": 1.2,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00270",
+    "text": "Eles estavam a trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eles estavam a trabalhar\",\"pt-PT\"]]",
+      "[[\"Eles estavam a trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 157.48,
+    "end": 160.04,
+    "words": [
+      {
+        "text": "Eles",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "estavam",
+        "start": 0.88,
+        "end": 1.34
+      },
+      {
+        "text": "a",
+        "start": 1.34,
+        "end": 1.56
+      },
+      {
+        "text": "trabalhar.",
+        "start": 1.56,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00271",
+    "text": "Eu estava a dormir quando ligaste",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estava a dormir quando ligaste\",\"pt-PT\"]]",
+      "[[\"Eu estava a dormir quando ligaste\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 160.04,
+    "end": 162.32,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.6,
+        "end": 0.8
+      },
+      {
+        "text": "estava",
+        "start": 0.8,
+        "end": 1.1
+      },
+      {
+        "text": "a",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "dormir",
+        "start": 1.24,
+        "end": 1.44
+      },
+      {
+        "text": "quando",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "ligaste.",
+        "start": 1.76,
+        "end": 2.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00272",
+    "text": "O que estavas a fazer?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que estavas a fazer?\",\"pt-PT\"]]",
+      "[[\"O que estavas a fazer?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 162.32,
+    "end": 165.14,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.0,
+        "end": 0.66
+      },
+      {
+        "text": "que",
+        "start": 0.66,
+        "end": 1.42
+      },
+      {
+        "text": "estávas",
+        "start": 1.42,
+        "end": 1.96
+      },
+      {
+        "text": "a",
+        "start": 1.96,
+        "end": 2.06
+      },
+      {
+        "text": "fazer?",
+        "start": 2.06,
+        "end": 2.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00273",
+    "text": "Eu não estava a ouvir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não estava a ouvir\",\"pt-PT\"]]",
+      "[[\"Eu não estava a ouvir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "03",
+    "start": 165.14,
+    "end": 166.92,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.46,
+        "end": 0.74
+      },
+      {
+        "text": "não",
+        "start": 0.74,
+        "end": 0.86
+      },
+      {
+        "text": "estava",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "ouvir.",
+        "start": 1.28,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00275",
+    "text": "Tema 12. Could e couldn't. Could é o passado de can. Diz o que conseguias fazer antes. Couldn't diz o que não conseguias.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 12. Could e couldn't. Could é o passado de can. Diz o que conseguias fazer antes. Couldn't diz o que não conseguias.\",\"pt-PT\"]]",
+      "[[\"Tema 12. Could e couldn't. Could é o passado de can. Diz o que conseguias fazer antes. Couldn't diz o que não conseguias.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 166.92,
+    "end": 177.07,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.28,
+        "end": 0.68
+      },
+      {
+        "text": "12,",
+        "start": 0.68,
+        "end": 1.0
+      },
+      {
+        "text": "could",
+        "start": 1.34,
+        "end": 1.7
+      },
+      {
+        "text": "e",
+        "start": 1.7,
+        "end": 2.1
+      },
+      {
+        "text": "couldn't.",
+        "start": 2.1,
+        "end": 2.76
+      },
+      {
+        "text": "Could",
+        "start": 3.06,
+        "end": 3.62
+      },
+      {
+        "text": "é",
+        "start": 3.62,
+        "end": 3.9
+      },
+      {
+        "text": "o",
+        "start": 3.9,
+        "end": 3.96
+      },
+      {
+        "text": "passado",
+        "start": 3.96,
+        "end": 4.3
+      },
+      {
+        "text": "de",
+        "start": 4.3,
+        "end": 4.52
+      },
+      {
+        "text": "can.",
+        "start": 4.52,
+        "end": 4.94
+      },
+      {
+        "text": "Diz",
+        "start": 5.48,
+        "end": 5.68
+      },
+      {
+        "text": "o",
+        "start": 5.68,
+        "end": 5.78
+      },
+      {
+        "text": "que",
+        "start": 5.78,
+        "end": 5.86
+      },
+      {
+        "text": "conseguias",
+        "start": 5.86,
+        "end": 6.48
+      },
+      {
+        "text": "fazer",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "antes.",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "Couldn't,",
+        "start": 7.88,
+        "end": 8.52
+      },
+      {
+        "text": "diz",
+        "start": 8.52,
+        "end": 8.74
+      },
+      {
+        "text": "o",
+        "start": 8.74,
+        "end": 8.84
+      },
+      {
+        "text": "que",
+        "start": 8.84,
+        "end": 8.94
+      },
+      {
+        "text": "não",
+        "start": 8.94,
+        "end": 9.16
+      },
+      {
+        "text": "conseguias.",
+        "start": 9.16,
+        "end": 9.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00277",
+    "text": "I could swim significa Eu sabia nadar. Could mais o verbo na forma normal. Diz kud, sem pronunciar o l.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I could swim significa Eu sabia nadar. Could mais o verbo na forma normal. Diz kud, sem pronunciar o l.\",\"pt-PT\"]]",
+      "[[\"I could swim significa Eu sabia nadar. Could mais o verbo na forma normal. Diz kud, sem pronunciar o l.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 177.07,
+    "end": 186.76,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.61
+      },
+      {
+        "text": "could",
+        "start": 0.61,
+        "end": 0.87
+      },
+      {
+        "text": "swim,",
+        "start": 0.87,
+        "end": 1.29
+      },
+      {
+        "text": "significa.",
+        "start": 1.51,
+        "end": 1.95
+      },
+      {
+        "text": "Eu",
+        "start": 2.77,
+        "end": 2.91
+      },
+      {
+        "text": "sabia",
+        "start": 2.91,
+        "end": 3.23
+      },
+      {
+        "text": "nadar.",
+        "start": 3.23,
+        "end": 3.67
+      },
+      {
+        "text": "Could,",
+        "start": 4.35,
+        "end": 4.65
+      },
+      {
+        "text": "mais",
+        "start": 4.83,
+        "end": 5.05
+      },
+      {
+        "text": "o",
+        "start": 5.05,
+        "end": 5.21
+      },
+      {
+        "text": "verbo",
+        "start": 5.21,
+        "end": 5.51
+      },
+      {
+        "text": "na",
+        "start": 5.51,
+        "end": 5.65
+      },
+      {
+        "text": "forma",
+        "start": 5.65,
+        "end": 5.91
+      },
+      {
+        "text": "normal.",
+        "start": 5.91,
+        "end": 6.29
+      },
+      {
+        "text": "Diz",
+        "start": 7.05,
+        "end": 7.33
+      },
+      {
+        "text": "could,",
+        "start": 7.33,
+        "end": 7.77
+      },
+      {
+        "text": "sem",
+        "start": 8.41,
+        "end": 8.75
+      },
+      {
+        "text": "pronunciar",
+        "start": 8.75,
+        "end": 9.35
+      },
+      {
+        "text": "o",
+        "start": 9.35,
+        "end": 9.51
+      },
+      {
+        "text": "L.",
+        "start": 9.51,
+        "end": 9.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00279",
+    "text": "I couldn't sleep significa Eu não consegui dormir. Couldn't é could not.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I couldn't sleep significa Eu não consegui dormir. Couldn't é could not.\",\"pt-PT\"]]",
+      "[[\"I couldn't sleep significa Eu não consegui dormir. Couldn't é could not.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 186.76,
+    "end": 193.9,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 1.0
+      },
+      {
+        "text": "couldn't",
+        "start": 1.0,
+        "end": 1.44
+      },
+      {
+        "text": "sleep",
+        "start": 1.44,
+        "end": 1.82
+      },
+      {
+        "text": "significa",
+        "start": 1.82,
+        "end": 2.38
+      },
+      {
+        "text": "eu",
+        "start": 2.38,
+        "end": 3.46
+      },
+      {
+        "text": "não",
+        "start": 3.46,
+        "end": 3.7
+      },
+      {
+        "text": "consegui",
+        "start": 3.7,
+        "end": 4.2
+      },
+      {
+        "text": "dormir,",
+        "start": 4.2,
+        "end": 4.38
+      },
+      {
+        "text": "couldn't",
+        "start": 5.0,
+        "end": 5.88
+      },
+      {
+        "text": "é",
+        "start": 5.88,
+        "end": 5.98
+      },
+      {
+        "text": "could",
+        "start": 5.98,
+        "end": 6.42
+      },
+      {
+        "text": "not,",
+        "start": 6.42,
+        "end": 6.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00281",
+    "text": "Could you read? significa Tu sabias ler?. Na pergunta, could vem antes da pessoa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Could you read? significa Tu sabias ler?. Na pergunta, could vem antes da pessoa.\",\"pt-PT\"]]",
+      "[[\"Could you read? significa Tu sabias ler?. Na pergunta, could vem antes da pessoa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 193.9,
+    "end": 201.42,
+    "words": [
+      {
+        "text": "could",
+        "start": 0.42,
+        "end": 0.64
+      },
+      {
+        "text": "you",
+        "start": 0.64,
+        "end": 0.82
+      },
+      {
+        "text": "read",
+        "start": 0.82,
+        "end": 1.18
+      },
+      {
+        "text": "significa",
+        "start": 1.18,
+        "end": 2.26
+      },
+      {
+        "text": "tu",
+        "start": 2.26,
+        "end": 3.04
+      },
+      {
+        "text": "sabias",
+        "start": 3.04,
+        "end": 3.48
+      },
+      {
+        "text": "ler?",
+        "start": 3.48,
+        "end": 3.7
+      },
+      {
+        "text": "Na",
+        "start": 4.64,
+        "end": 4.72
+      },
+      {
+        "text": "pergunta",
+        "start": 4.72,
+        "end": 5.08
+      },
+      {
+        "text": "could",
+        "start": 5.08,
+        "end": 5.8
+      },
+      {
+        "text": "vem",
+        "start": 5.8,
+        "end": 6.22
+      },
+      {
+        "text": "antes",
+        "start": 6.22,
+        "end": 6.62
+      },
+      {
+        "text": "da",
+        "start": 6.62,
+        "end": 6.76
+      },
+      {
+        "text": "pessoa,",
+        "start": 6.76,
+        "end": 7.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00283",
+    "text": "I could swim when I was five significa Eu sabia nadar quando tinha cinco anos. When I was five: quando eu tinha cinco anos. A idade usa was.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I could swim when I was five significa Eu sabia nadar quando tinha cinco anos. When I was five: quando eu tinha cinco anos. A idade usa was.\",\"pt-PT\"]]",
+      "[[\"I could swim when I was five significa Eu sabia nadar quando tinha cinco anos. When I was five: quando eu tinha cinco anos. A idade usa was.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 201.42,
+    "end": 212.36,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "text": "could",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "swim",
+        "start": 0.86,
+        "end": 1.16
+      },
+      {
+        "text": "when",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "I",
+        "start": 1.4,
+        "end": 1.54
+      },
+      {
+        "text": "was",
+        "start": 1.54,
+        "end": 1.68
+      },
+      {
+        "text": "five,",
+        "start": 1.68,
+        "end": 2.06
+      },
+      {
+        "text": "significa",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "eu",
+        "start": 3.04,
+        "end": 3.92
+      },
+      {
+        "text": "sabia",
+        "start": 3.92,
+        "end": 4.22
+      },
+      {
+        "text": "nadar",
+        "start": 4.22,
+        "end": 4.64
+      },
+      {
+        "text": "quando",
+        "start": 4.64,
+        "end": 4.86
+      },
+      {
+        "text": "tinha",
+        "start": 4.86,
+        "end": 5.22
+      },
+      {
+        "text": "cinco",
+        "start": 5.22,
+        "end": 5.56
+      },
+      {
+        "text": "anos,",
+        "start": 5.56,
+        "end": 5.84
+      },
+      {
+        "text": "when",
+        "start": 6.78,
+        "end": 6.9
+      },
+      {
+        "text": "I",
+        "start": 6.9,
+        "end": 7.1
+      },
+      {
+        "text": "was",
+        "start": 7.1,
+        "end": 7.26
+      },
+      {
+        "text": "five,",
+        "start": 7.26,
+        "end": 7.68
+      },
+      {
+        "text": "quando",
+        "start": 8.28,
+        "end": 8.32
+      },
+      {
+        "text": "eu",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "tinha",
+        "start": 8.48,
+        "end": 8.68
+      },
+      {
+        "text": "cinco",
+        "start": 8.68,
+        "end": 9.04
+      },
+      {
+        "text": "anos,",
+        "start": 9.04,
+        "end": 9.42
+      },
+      {
+        "text": "a",
+        "start": 10.0,
+        "end": 10.16
+      },
+      {
+        "text": "idade",
+        "start": 10.16,
+        "end": 10.6
+      },
+      {
+        "text": "usa",
+        "start": 10.6,
+        "end": 10.94
+      }
+    ],
+    "ratio": 0.9643
+  },
+  {
+    "id": "sulafat-c8-c16-00285",
+    "text": "Eu não consegui dormir ontem à noite",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não consegui dormir ontem à noite\",\"pt-PT\"]]",
+      "[[\"Eu não consegui dormir ontem à noite\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 212.36,
+    "end": 215.85,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "text": "não",
+        "start": 0.56,
+        "end": 1.68
+      },
+      {
+        "text": "consegui",
+        "start": 1.68,
+        "end": 2.18
+      },
+      {
+        "text": "dormir",
+        "start": 2.18,
+        "end": 2.4
+      },
+      {
+        "text": "ontem",
+        "start": 2.4,
+        "end": 2.82
+      },
+      {
+        "text": "à",
+        "start": 2.82,
+        "end": 2.9
+      },
+      {
+        "text": "noite.",
+        "start": 2.9,
+        "end": 3.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00287",
+    "text": "Ela sabia ler quando tinha cinco anos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela sabia ler quando tinha cinco anos\",\"pt-PT\"]]",
+      "[[\"Ela sabia ler quando tinha cinco anos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 215.85,
+    "end": 218.93,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.33,
+        "end": 0.75
+      },
+      {
+        "text": "sabia",
+        "start": 0.75,
+        "end": 1.09
+      },
+      {
+        "text": "ler",
+        "start": 1.09,
+        "end": 1.35
+      },
+      {
+        "text": "quando",
+        "start": 1.35,
+        "end": 1.57
+      },
+      {
+        "text": "tinha",
+        "start": 1.57,
+        "end": 1.95
+      },
+      {
+        "text": "5",
+        "start": 1.95,
+        "end": 2.29
+      },
+      {
+        "text": "anos.",
+        "start": 2.29,
+        "end": 2.59
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-00288",
+    "text": "Eu sabia nadar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu sabia nadar\",\"pt-PT\"]]",
+      "[[\"Eu sabia nadar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 218.93,
+    "end": 220.59,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.49,
+        "end": 0.61
+      },
+      {
+        "text": "sabia",
+        "start": 0.61,
+        "end": 0.93
+      },
+      {
+        "text": "nadar.",
+        "start": 0.93,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00289",
+    "text": "Eu não consegui dormir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não consegui dormir\",\"pt-PT\"]]",
+      "[[\"Eu não consegui dormir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 220.59,
+    "end": 222.51,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.35,
+        "end": 0.57
+      },
+      {
+        "text": "não",
+        "start": 0.57,
+        "end": 0.75
+      },
+      {
+        "text": "consegui",
+        "start": 0.75,
+        "end": 1.25
+      },
+      {
+        "text": "dormir.",
+        "start": 1.25,
+        "end": 1.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00290",
+    "text": "Tu sabias ler?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tu sabias ler?\",\"pt-PT\"]]",
+      "[[\"Tu sabias ler?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 222.51,
+    "end": 224.1,
+    "words": [
+      {
+        "text": "Tu",
+        "start": 0.45,
+        "end": 0.59
+      },
+      {
+        "text": "sabias",
+        "start": 0.59,
+        "end": 0.97
+      },
+      {
+        "text": "ler?",
+        "start": 0.97,
+        "end": 1.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00291",
+    "text": "Eu sabia nadar quando tinha cinco anos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu sabia nadar quando tinha cinco anos\",\"pt-PT\"]]",
+      "[[\"Eu sabia nadar quando tinha cinco anos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "03",
+    "start": 224.1,
+    "end": 226.9,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.38,
+        "end": 0.54
+      },
+      {
+        "text": "sabia",
+        "start": 0.54,
+        "end": 0.86
+      },
+      {
+        "text": "nadar",
+        "start": 0.86,
+        "end": 1.26
+      },
+      {
+        "text": "quando",
+        "start": 1.26,
+        "end": 1.46
+      },
+      {
+        "text": "tinha",
+        "start": 1.46,
+        "end": 1.8
+      },
+      {
+        "text": "5",
+        "start": 1.8,
+        "end": 2.12
+      },
+      {
+        "text": "anos.",
+        "start": 2.12,
+        "end": 2.46
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-00292",
+    "text": "Tema 13. Movimento. Vais aprender movimento. Estas palavras mostram a direção do movimento e vêm depois do verbo: go into, walk across.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 13. Movimento. Vais aprender movimento. Estas palavras mostram a direção do movimento e vêm depois do verbo: go into, walk across.\",\"pt-PT\"]]",
+      "[[\"Tema 13. Movimento. Vais aprender movimento. Estas palavras mostram a direção do movimento e vêm depois do verbo: go into, walk across.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "03",
+    "start": 226.9,
+    "end": 238.46,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.34,
+        "end": 0.62
+      },
+      {
+        "text": "13.",
+        "start": 0.62,
+        "end": 0.98
+      },
+      {
+        "text": "Movimento.",
+        "start": 1.56,
+        "end": 2.12
+      },
+      {
+        "text": "Vais",
+        "start": 2.58,
+        "end": 3.04
+      },
+      {
+        "text": "aprender",
+        "start": 3.04,
+        "end": 3.4
+      },
+      {
+        "text": "movimento.",
+        "start": 3.4,
+        "end": 3.88
+      },
+      {
+        "text": "Estas",
+        "start": 4.8,
+        "end": 5.14
+      },
+      {
+        "text": "palavras",
+        "start": 5.14,
+        "end": 5.56
+      },
+      {
+        "text": "mostram",
+        "start": 5.56,
+        "end": 6.1
+      },
+      {
+        "text": "a",
+        "start": 6.1,
+        "end": 6.2
+      },
+      {
+        "text": "direção",
+        "start": 6.2,
+        "end": 6.64
+      },
+      {
+        "text": "do",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "movimento",
+        "start": 6.8,
+        "end": 7.1
+      },
+      {
+        "text": "e",
+        "start": 7.1,
+        "end": 7.76
+      },
+      {
+        "text": "vem",
+        "start": 7.76,
+        "end": 7.88
+      },
+      {
+        "text": "depois",
+        "start": 7.88,
+        "end": 8.18
+      },
+      {
+        "text": "do",
+        "start": 8.18,
+        "end": 8.34
+      },
+      {
+        "text": "verbo.",
+        "start": 8.34,
+        "end": 8.68
+      },
+      {
+        "text": "Go",
+        "start": 8.68,
+        "end": 9.5
+      },
+      {
+        "text": "into,",
+        "start": 9.5,
+        "end": 9.8
+      },
+      {
+        "text": "walk",
+        "start": 10.44,
+        "end": 10.66
+      },
+      {
+        "text": "across.",
+        "start": 10.66,
+        "end": 11.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00294",
+    "text": "Into significa Para dentro de. Into quer dizer para dentro de.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Into significa Para dentro de. Into quer dizer para dentro de.\",\"pt-PT\"]]",
+      "[[\"Into significa Para dentro de. Into quer dizer para dentro de.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "03",
+    "start": 238.46,
+    "end": 244.63,
+    "words": [
+      {
+        "text": "Into",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "text": "significa",
+        "start": 0.68,
+        "end": 1.44
+      },
+      {
+        "text": "para",
+        "start": 1.44,
+        "end": 2.3
+      },
+      {
+        "text": "dentro",
+        "start": 2.3,
+        "end": 2.66
+      },
+      {
+        "text": "de.",
+        "start": 2.66,
+        "end": 2.96
+      },
+      {
+        "text": "Into",
+        "start": 3.4,
+        "end": 3.78
+      },
+      {
+        "text": "quer",
+        "start": 3.78,
+        "end": 4.22
+      },
+      {
+        "text": "dizer",
+        "start": 4.22,
+        "end": 4.54
+      },
+      {
+        "text": "para",
+        "start": 4.54,
+        "end": 5.04
+      },
+      {
+        "text": "dentro",
+        "start": 5.04,
+        "end": 5.42
+      },
+      {
+        "text": "de.",
+        "start": 5.42,
+        "end": 5.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00296",
+    "text": "Out of significa Para fora de. Out of quer dizer para fora de.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Out of significa Para fora de. Out of quer dizer para fora de.\",\"pt-PT\"]]",
+      "[[\"Out of significa Para fora de. Out of quer dizer para fora de.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "03",
+    "start": 244.63,
+    "end": 250.95,
+    "words": [
+      {
+        "text": "Out",
+        "start": 0.39,
+        "end": 0.51
+      },
+      {
+        "text": "of",
+        "start": 0.51,
+        "end": 0.79
+      },
+      {
+        "text": "significa",
+        "start": 0.79,
+        "end": 1.29
+      },
+      {
+        "text": "para",
+        "start": 1.29,
+        "end": 2.37
+      },
+      {
+        "text": "fora",
+        "start": 2.37,
+        "end": 2.73
+      },
+      {
+        "text": "de.",
+        "start": 2.73,
+        "end": 2.97
+      },
+      {
+        "text": "Out",
+        "start": 3.65,
+        "end": 3.83
+      },
+      {
+        "text": "of",
+        "start": 3.83,
+        "end": 4.11
+      },
+      {
+        "text": "quer",
+        "start": 4.11,
+        "end": 4.53
+      },
+      {
+        "text": "dizer",
+        "start": 4.53,
+        "end": 4.83
+      },
+      {
+        "text": "para",
+        "start": 4.83,
+        "end": 5.31
+      },
+      {
+        "text": "fora",
+        "start": 5.31,
+        "end": 5.67
+      },
+      {
+        "text": "de.",
+        "start": 5.67,
+        "end": 5.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00298",
+    "text": "Through significa Através de. Through quer dizer através de.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Through significa Através de. Through quer dizer através de.\",\"pt-PT\"]]",
+      "[[\"Through significa Através de. Through quer dizer através de.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "03",
+    "start": 250.95,
+    "end": 256.76,
+    "words": [
+      {
+        "text": "Through",
+        "start": 0.39,
+        "end": 0.63
+      },
+      {
+        "text": "significa",
+        "start": 0.63,
+        "end": 1.63
+      },
+      {
+        "text": "através",
+        "start": 1.63,
+        "end": 2.43
+      },
+      {
+        "text": "de.",
+        "start": 2.43,
+        "end": 2.85
+      },
+      {
+        "text": "Through",
+        "start": 3.39,
+        "end": 3.77
+      },
+      {
+        "text": "quer",
+        "start": 3.77,
+        "end": 4.29
+      },
+      {
+        "text": "dizer",
+        "start": 4.29,
+        "end": 4.63
+      },
+      {
+        "text": "através",
+        "start": 4.63,
+        "end": 5.15
+      },
+      {
+        "text": "de.",
+        "start": 5.15,
+        "end": 5.53
+      }
+    ],
+    "ratio": 1.0
+  }
+]

@@ -1,0 +1,3530 @@
+[
+  {
+    "id": "sulafat-c8-c16-01722",
+    "text": "O trabalho tem de ser terminado hoje",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O trabalho tem de ser terminado hoje\",\"pt-PT\"]]",
+      "[[\"O trabalho tem de ser terminado hoje\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.1"
+    ],
+    "batch": "19",
+    "start": 0,
+    "end": 2.7,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "text": "trabalho",
+        "start": 0.3,
+        "end": 0.6
+      },
+      {
+        "text": "tem",
+        "start": 0.6,
+        "end": 0.96
+      },
+      {
+        "text": "de",
+        "start": 0.96,
+        "end": 1.08
+      },
+      {
+        "text": "ser",
+        "start": 1.08,
+        "end": 1.22
+      },
+      {
+        "text": "terminado",
+        "start": 1.22,
+        "end": 1.78
+      },
+      {
+        "text": "hoje.",
+        "start": 1.78,
+        "end": 2.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01723",
+    "text": "A estrada está a ser reparada",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A estrada está a ser reparada\",\"pt-PT\"]]",
+      "[[\"A estrada está a ser reparada\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.1"
+    ],
+    "batch": "19",
+    "start": 2.7,
+    "end": 5.44,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "estrada",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "está",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "ser",
+        "start": 1.68,
+        "end": 1.68
+      },
+      {
+        "text": "reparada.",
+        "start": 1.68,
+        "end": 2.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01724",
+    "text": "O e-mail foi enviado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O e-mail foi enviado\",\"pt-PT\"]]",
+      "[[\"O e-mail foi enviado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.1"
+    ],
+    "batch": "19",
+    "start": 5.44,
+    "end": 7.52,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.5,
+        "end": 0.58
+      },
+      {
+        "text": "e",
+        "start": 0.58,
+        "end": 0.72
+      },
+      {
+        "text": "-mail",
+        "start": 0.72,
+        "end": 0.86
+      },
+      {
+        "text": "foi",
+        "start": 0.86,
+        "end": 1.14
+      },
+      {
+        "text": "enviado.",
+        "start": 1.14,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01725",
+    "text": "Os resultados vão ser anunciados amanhã",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Os resultados vão ser anunciados amanhã\",\"pt-PT\"]]",
+      "[[\"Os resultados vão ser anunciados amanhã\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.1"
+    ],
+    "batch": "19",
+    "start": 7.52,
+    "end": 10.44,
+    "words": [
+      {
+        "text": "Os",
+        "start": 0.48,
+        "end": 0.6
+      },
+      {
+        "text": "resultados",
+        "start": 0.6,
+        "end": 1.04
+      },
+      {
+        "text": "vão",
+        "start": 1.04,
+        "end": 1.34
+      },
+      {
+        "text": "ser",
+        "start": 1.34,
+        "end": 1.5
+      },
+      {
+        "text": "anunciados",
+        "start": 1.5,
+        "end": 1.96
+      },
+      {
+        "text": "amanhã.",
+        "start": 1.96,
+        "end": 2.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01726",
+    "text": "Pode ser feito",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Pode ser feito\",\"pt-PT\"]]",
+      "[[\"Pode ser feito\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.1"
+    ],
+    "batch": "19",
+    "start": 10.44,
+    "end": 12.14,
+    "words": [
+      {
+        "text": "Pode",
+        "start": 0.44,
+        "end": 0.68
+      },
+      {
+        "text": "ser",
+        "start": 0.68,
+        "end": 0.9
+      },
+      {
+        "text": "feito.",
+        "start": 0.9,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01727",
+    "text": "O formulário tem de ser assinado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O formulário tem de ser assinado\",\"pt-PT\"]]",
+      "[[\"O formulário tem de ser assinado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.1"
+    ],
+    "batch": "19",
+    "start": 12.14,
+    "end": 14.81,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.52,
+        "end": 0.58
+      },
+      {
+        "text": "formulário",
+        "start": 0.58,
+        "end": 1.18
+      },
+      {
+        "text": "tem",
+        "start": 1.18,
+        "end": 1.42
+      },
+      {
+        "text": "de",
+        "start": 1.42,
+        "end": 1.56
+      },
+      {
+        "text": "ser",
+        "start": 1.56,
+        "end": 1.74
+      },
+      {
+        "text": "assinado.",
+        "start": 1.74,
+        "end": 2.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01728",
+    "text": "Tema 2. Have e get something done. Quando outra pessoa faz o serviço por ti, usa have ou get, mais a coisa, mais o particípio. I cut my hair: fui eu que cortei. I had my hair cut: alguém cortou por mim.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 2. Have e get something done. Quando outra pessoa faz o serviço por ti, usa have ou get, mais a coisa, mais o particípio. I cut my hair: fui eu que cortei. I had my hair cut: alguém cortou por mim.\",\"pt-PT\"]]",
+      "[[\"Tema 2. Have e get something done. Quando outra pessoa faz o serviço por ti, usa have ou get, mais a coisa, mais o particípio. I cut my hair: fui eu que cortei. I had my hair cut: alguém cortou por mim.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 14.81,
+    "end": 30.97,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.47,
+        "end": 0.67
+      },
+      {
+        "text": "2.",
+        "start": 0.67,
+        "end": 0.91
+      },
+      {
+        "text": "Have",
+        "start": 1.31,
+        "end": 1.65
+      },
+      {
+        "text": "e",
+        "start": 1.65,
+        "end": 2.07
+      },
+      {
+        "text": "get",
+        "start": 2.07,
+        "end": 2.27
+      },
+      {
+        "text": "something",
+        "start": 2.27,
+        "end": 2.59
+      },
+      {
+        "text": "done.",
+        "start": 2.59,
+        "end": 2.93
+      },
+      {
+        "text": "Quando",
+        "start": 3.65,
+        "end": 3.93
+      },
+      {
+        "text": "outra",
+        "start": 3.93,
+        "end": 4.19
+      },
+      {
+        "text": "pessoa",
+        "start": 4.19,
+        "end": 4.55
+      },
+      {
+        "text": "faz",
+        "start": 4.55,
+        "end": 4.87
+      },
+      {
+        "text": "o",
+        "start": 4.87,
+        "end": 4.99
+      },
+      {
+        "text": "serviço",
+        "start": 4.99,
+        "end": 5.39
+      },
+      {
+        "text": "por",
+        "start": 5.39,
+        "end": 5.59
+      },
+      {
+        "text": "ti,",
+        "start": 5.59,
+        "end": 5.83
+      },
+      {
+        "text": "usa",
+        "start": 6.25,
+        "end": 6.43
+      },
+      {
+        "text": "have",
+        "start": 6.43,
+        "end": 6.89
+      },
+      {
+        "text": "ou",
+        "start": 6.89,
+        "end": 7.29
+      },
+      {
+        "text": "get",
+        "start": 7.29,
+        "end": 7.67
+      },
+      {
+        "text": "mais",
+        "start": 7.67,
+        "end": 8.17
+      },
+      {
+        "text": "a",
+        "start": 8.17,
+        "end": 8.35
+      },
+      {
+        "text": "coisa",
+        "start": 8.35,
+        "end": 8.69
+      },
+      {
+        "text": "mais",
+        "start": 8.69,
+        "end": 9.23
+      },
+      {
+        "text": "o",
+        "start": 9.23,
+        "end": 9.35
+      },
+      {
+        "text": "participio.",
+        "start": 9.35,
+        "end": 10.01
+      },
+      {
+        "text": "I",
+        "start": 10.55,
+        "end": 10.85
+      },
+      {
+        "text": "cut",
+        "start": 10.85,
+        "end": 11.07
+      },
+      {
+        "text": "my",
+        "start": 11.07,
+        "end": 11.27
+      },
+      {
+        "text": "hair,",
+        "start": 11.27,
+        "end": 11.57
+      },
+      {
+        "text": "fui",
+        "start": 11.75,
+        "end": 11.97
+      },
+      {
+        "text": "ao",
+        "start": 11.97,
+        "end": 12.09
+      },
+      {
+        "text": "que",
+        "start": 12.09,
+        "end": 12.17
+      },
+      {
+        "text": "cortei.",
+        "start": 12.17,
+        "end": 12.53
+      },
+      {
+        "text": "I",
+        "start": 12.53,
+        "end": 13.41
+      },
+      {
+        "text": "had",
+        "start": 13.41,
+        "end": 13.69
+      },
+      {
+        "text": "my",
+        "start": 13.69,
+        "end": 13.95
+      },
+      {
+        "text": "haircut.",
+        "start": 13.95,
+        "end": 14.31
+      },
+      {
+        "text": "Alguém",
+        "start": 14.71,
+        "end": 15.07
+      },
+      {
+        "text": "cortou",
+        "start": 15.07,
+        "end": 15.41
+      },
+      {
+        "text": "por",
+        "start": 15.41,
+        "end": 15.59
+      },
+      {
+        "text": "mim.",
+        "start": 15.59,
+        "end": 15.75
+      }
+    ],
+    "ratio": 0.9524
+  },
+  {
+    "id": "sulafat-c8-c16-01730",
+    "text": "I had my hair cut significa Eu mandei cortar o cabelo. Had mais a coisa mais particípio: outra pessoa fez o serviço.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I had my hair cut significa Eu mandei cortar o cabelo. Had mais a coisa mais particípio: outra pessoa fez o serviço.\",\"pt-PT\"]]",
+      "[[\"I had my hair cut significa Eu mandei cortar o cabelo. Had mais a coisa mais particípio: outra pessoa fez o serviço.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 30.97,
+    "end": 39.89,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.69
+      },
+      {
+        "text": "had",
+        "start": 0.69,
+        "end": 0.95
+      },
+      {
+        "text": "my",
+        "start": 0.95,
+        "end": 1.17
+      },
+      {
+        "text": "haircut.",
+        "start": 1.17,
+        "end": 1.63
+      },
+      {
+        "text": "Significa,",
+        "start": 1.81,
+        "end": 2.27
+      },
+      {
+        "text": "eu",
+        "start": 2.51,
+        "end": 2.65
+      },
+      {
+        "text": "mandei",
+        "start": 2.65,
+        "end": 2.95
+      },
+      {
+        "text": "cortar",
+        "start": 2.95,
+        "end": 3.19
+      },
+      {
+        "text": "o",
+        "start": 3.19,
+        "end": 3.31
+      },
+      {
+        "text": "cabelo.",
+        "start": 3.31,
+        "end": 3.67
+      },
+      {
+        "text": "Had",
+        "start": 4.31,
+        "end": 4.57
+      },
+      {
+        "text": "mais",
+        "start": 4.57,
+        "end": 5.03
+      },
+      {
+        "text": "a",
+        "start": 5.03,
+        "end": 5.19
+      },
+      {
+        "text": "coisa,",
+        "start": 5.19,
+        "end": 5.51
+      },
+      {
+        "text": "mais",
+        "start": 5.89,
+        "end": 6.03
+      },
+      {
+        "text": "participio.",
+        "start": 6.03,
+        "end": 6.75
+      },
+      {
+        "text": "Outra",
+        "start": 7.13,
+        "end": 7.35
+      },
+      {
+        "text": "pessoa",
+        "start": 7.35,
+        "end": 7.69
+      },
+      {
+        "text": "fez",
+        "start": 7.69,
+        "end": 7.95
+      },
+      {
+        "text": "o",
+        "start": 7.95,
+        "end": 8.07
+      },
+      {
+        "text": "serviço.",
+        "start": 8.07,
+        "end": 8.51
+      }
+    ],
+    "ratio": 0.9545
+  },
+  {
+    "id": "sulafat-c8-c16-01732",
+    "text": "I need to get my phone fixed significa Eu preciso de mandar arranjar o telefone. Get é mais informal do que have. O sentido é o mesmo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I need to get my phone fixed significa Eu preciso de mandar arranjar o telefone. Get é mais informal do que have. O sentido é o mesmo.\",\"pt-PT\"]]",
+      "[[\"I need to get my phone fixed significa Eu preciso de mandar arranjar o telefone. Get é mais informal do que have. O sentido é o mesmo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 39.89,
+    "end": 48.84,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.55
+      },
+      {
+        "text": "need",
+        "start": 0.55,
+        "end": 0.77
+      },
+      {
+        "text": "to",
+        "start": 0.77,
+        "end": 0.97
+      },
+      {
+        "text": "get",
+        "start": 0.97,
+        "end": 1.09
+      },
+      {
+        "text": "my",
+        "start": 1.09,
+        "end": 1.25
+      },
+      {
+        "text": "phone",
+        "start": 1.25,
+        "end": 1.55
+      },
+      {
+        "text": "fixed.",
+        "start": 1.55,
+        "end": 1.89
+      },
+      {
+        "text": "Significa,",
+        "start": 2.17,
+        "end": 2.67
+      },
+      {
+        "text": "eu",
+        "start": 3.07,
+        "end": 3.17
+      },
+      {
+        "text": "preciso",
+        "start": 3.17,
+        "end": 3.49
+      },
+      {
+        "text": "de",
+        "start": 3.49,
+        "end": 3.67
+      },
+      {
+        "text": "mandar",
+        "start": 3.67,
+        "end": 3.85
+      },
+      {
+        "text": "arranjar",
+        "start": 3.85,
+        "end": 4.21
+      },
+      {
+        "text": "o",
+        "start": 4.21,
+        "end": 4.35
+      },
+      {
+        "text": "telefone.",
+        "start": 4.35,
+        "end": 4.75
+      },
+      {
+        "text": "Get",
+        "start": 5.29,
+        "end": 5.59
+      },
+      {
+        "text": "é",
+        "start": 5.59,
+        "end": 5.89
+      },
+      {
+        "text": "mais",
+        "start": 5.89,
+        "end": 6.07
+      },
+      {
+        "text": "informal",
+        "start": 6.07,
+        "end": 6.53
+      },
+      {
+        "text": "do",
+        "start": 6.53,
+        "end": 6.73
+      },
+      {
+        "text": "que",
+        "start": 6.73,
+        "end": 6.89
+      },
+      {
+        "text": "have.",
+        "start": 6.89,
+        "end": 7.21
+      },
+      {
+        "text": "O",
+        "start": 7.65,
+        "end": 7.75
+      },
+      {
+        "text": "sentido",
+        "start": 7.75,
+        "end": 8.01
+      },
+      {
+        "text": "é",
+        "start": 8.01,
+        "end": 8.15
+      },
+      {
+        "text": "o",
+        "start": 8.15,
+        "end": 8.21
+      },
+      {
+        "text": "mesmo.",
+        "start": 8.21,
+        "end": 8.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01734",
+    "text": "We had the house painted significa Nós mandámos pintar a casa. A ordem não muda: had, a coisa, o particípio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"We had the house painted significa Nós mandámos pintar a casa. A ordem não muda: had, a coisa, o particípio.\",\"pt-PT\"]]",
+      "[[\"We had the house painted significa Nós mandámos pintar a casa. A ordem não muda: had, a coisa, o particípio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 48.84,
+    "end": 57.92,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.52,
+        "end": 0.66
+      },
+      {
+        "text": "have",
+        "start": 0.66,
+        "end": 0.9
+      },
+      {
+        "text": "the",
+        "start": 0.9,
+        "end": 1.06
+      },
+      {
+        "text": "house",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "text": "painted.",
+        "start": 1.26,
+        "end": 1.62
+      },
+      {
+        "text": "Significa,",
+        "start": 2.06,
+        "end": 2.58
+      },
+      {
+        "text": "nós",
+        "start": 2.98,
+        "end": 3.16
+      },
+      {
+        "text": "mandamos",
+        "start": 3.16,
+        "end": 3.58
+      },
+      {
+        "text": "pintar",
+        "start": 3.58,
+        "end": 3.9
+      },
+      {
+        "text": "a",
+        "start": 3.9,
+        "end": 4.02
+      },
+      {
+        "text": "casa.",
+        "start": 4.02,
+        "end": 4.28
+      },
+      {
+        "text": "A",
+        "start": 4.28,
+        "end": 5.34
+      },
+      {
+        "text": "ordem",
+        "start": 5.34,
+        "end": 5.64
+      },
+      {
+        "text": "não",
+        "start": 5.64,
+        "end": 5.78
+      },
+      {
+        "text": "muda,",
+        "start": 5.78,
+        "end": 6.34
+      },
+      {
+        "text": "had,",
+        "start": 6.34,
+        "end": 6.82
+      },
+      {
+        "text": "a",
+        "start": 7.14,
+        "end": 7.32
+      },
+      {
+        "text": "coisa,",
+        "start": 7.32,
+        "end": 7.64
+      },
+      {
+        "text": "o",
+        "start": 7.98,
+        "end": 8.14
+      },
+      {
+        "text": "participio.",
+        "start": 8.14,
+        "end": 8.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01736",
+    "text": "She gets her car washed every week significa Ela manda lavar o carro todas as semanas. No presente: gets mais a coisa mais particípio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She gets her car washed every week significa Ela manda lavar o carro todas as semanas. No presente: gets mais a coisa mais particípio.\",\"pt-PT\"]]",
+      "[[\"She gets her car washed every week significa Ela manda lavar o carro todas as semanas. No presente: gets mais a coisa mais particípio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 57.92,
+    "end": 68.02,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.32,
+        "end": 0.62
+      },
+      {
+        "text": "gets",
+        "start": 0.62,
+        "end": 0.8
+      },
+      {
+        "text": "her",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "car",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "text": "washed",
+        "start": 1.22,
+        "end": 1.64
+      },
+      {
+        "text": "every",
+        "start": 1.64,
+        "end": 1.98
+      },
+      {
+        "text": "week,",
+        "start": 1.98,
+        "end": 2.36
+      },
+      {
+        "text": "significa",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "ela",
+        "start": 3.12,
+        "end": 3.96
+      },
+      {
+        "text": "manda",
+        "start": 3.96,
+        "end": 4.28
+      },
+      {
+        "text": "lavar",
+        "start": 4.28,
+        "end": 4.46
+      },
+      {
+        "text": "o",
+        "start": 4.46,
+        "end": 4.58
+      },
+      {
+        "text": "carro",
+        "start": 4.58,
+        "end": 4.84
+      },
+      {
+        "text": "todas",
+        "start": 4.84,
+        "end": 5.12
+      },
+      {
+        "text": "as",
+        "start": 5.12,
+        "end": 5.42
+      },
+      {
+        "text": "semanas.",
+        "start": 5.42,
+        "end": 5.72
+      },
+      {
+        "text": "No",
+        "start": 6.26,
+        "end": 6.42
+      },
+      {
+        "text": "presente,",
+        "start": 6.42,
+        "end": 6.66
+      },
+      {
+        "text": "gets,",
+        "start": 7.32,
+        "end": 7.54
+      },
+      {
+        "text": "mais",
+        "start": 7.84,
+        "end": 7.98
+      },
+      {
+        "text": "a",
+        "start": 7.98,
+        "end": 8.12
+      },
+      {
+        "text": "coisa,",
+        "start": 8.12,
+        "end": 8.4
+      },
+      {
+        "text": "mais",
+        "start": 8.78,
+        "end": 8.92
+      },
+      {
+        "text": "participio.",
+        "start": 8.92,
+        "end": 9.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01738",
+    "text": "Eu mandei arranjar o carro ontem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu mandei arranjar o carro ontem\",\"pt-PT\"]]",
+      "[[\"Eu mandei arranjar o carro ontem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 68.02,
+    "end": 70.36,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.58
+      },
+      {
+        "text": "mandei",
+        "start": 0.58,
+        "end": 0.88
+      },
+      {
+        "text": "arranjar",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "o",
+        "start": 1.2,
+        "end": 1.32
+      },
+      {
+        "text": "carro",
+        "start": 1.32,
+        "end": 1.5
+      },
+      {
+        "text": "ontem.",
+        "start": 1.5,
+        "end": 1.88
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01740",
+    "text": "Eu preciso de mandar cortar o cabelo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu preciso de mandar cortar o cabelo\",\"pt-PT\"]]",
+      "[[\"Eu preciso de mandar cortar o cabelo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 70.36,
+    "end": 72.88,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "text": "preciso",
+        "start": 0.6,
+        "end": 0.92
+      },
+      {
+        "text": "de",
+        "start": 0.92,
+        "end": 1.16
+      },
+      {
+        "text": "mandar",
+        "start": 1.16,
+        "end": 1.34
+      },
+      {
+        "text": "cortar",
+        "start": 1.34,
+        "end": 1.62
+      },
+      {
+        "text": "o",
+        "start": 1.62,
+        "end": 1.82
+      },
+      {
+        "text": "cabelo.",
+        "start": 1.82,
+        "end": 2.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01741",
+    "text": "Eu mandei cortar o cabelo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu mandei cortar o cabelo\",\"pt-PT\"]]",
+      "[[\"Eu mandei cortar o cabelo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 72.88,
+    "end": 74.88,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.38,
+        "end": 0.64
+      },
+      {
+        "text": "mandei",
+        "start": 0.64,
+        "end": 0.92
+      },
+      {
+        "text": "cortar",
+        "start": 0.92,
+        "end": 1.12
+      },
+      {
+        "text": "o",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "cabelo.",
+        "start": 1.28,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01742",
+    "text": "Eu preciso de mandar arranjar o telefone",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu preciso de mandar arranjar o telefone\",\"pt-PT\"]]",
+      "[[\"Eu preciso de mandar arranjar o telefone\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 74.88,
+    "end": 77.54,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.38,
+        "end": 0.6
+      },
+      {
+        "text": "preciso",
+        "start": 0.6,
+        "end": 0.94
+      },
+      {
+        "text": "de",
+        "start": 0.94,
+        "end": 1.16
+      },
+      {
+        "text": "mandar",
+        "start": 1.16,
+        "end": 1.34
+      },
+      {
+        "text": "arranjar",
+        "start": 1.34,
+        "end": 1.68
+      },
+      {
+        "text": "o",
+        "start": 1.68,
+        "end": 1.82
+      },
+      {
+        "text": "telefone.",
+        "start": 1.82,
+        "end": 2.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01743",
+    "text": "Nós mandámos pintar a casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós mandámos pintar a casa\",\"pt-PT\"]]",
+      "[[\"Nós mandámos pintar a casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 77.54,
+    "end": 79.4,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.4,
+        "end": 0.74
+      },
+      {
+        "text": "mandamos",
+        "start": 0.74,
+        "end": 1.14
+      },
+      {
+        "text": "pintar",
+        "start": 1.14,
+        "end": 1.48
+      },
+      {
+        "text": "a",
+        "start": 1.48,
+        "end": 1.56
+      },
+      {
+        "text": "casa.",
+        "start": 1.56,
+        "end": 1.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01744",
+    "text": "Ela manda lavar o carro todas as semanas",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela manda lavar o carro todas as semanas\",\"pt-PT\"]]",
+      "[[\"Ela manda lavar o carro todas as semanas\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.2"
+    ],
+    "batch": "19",
+    "start": 79.4,
+    "end": 82.46,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.0,
+        "end": 1.0
+      },
+      {
+        "text": "manda",
+        "start": 1.0,
+        "end": 1.32
+      },
+      {
+        "text": "lavar",
+        "start": 1.32,
+        "end": 1.52
+      },
+      {
+        "text": "o",
+        "start": 1.52,
+        "end": 1.64
+      },
+      {
+        "text": "carro",
+        "start": 1.64,
+        "end": 1.86
+      },
+      {
+        "text": "todas",
+        "start": 1.86,
+        "end": 2.14
+      },
+      {
+        "text": "as",
+        "start": 2.14,
+        "end": 2.42
+      },
+      {
+        "text": "semanas.",
+        "start": 2.42,
+        "end": 2.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01745",
+    "text": "Tema 3. Make, let e help someone do. Depois de make, let e help vem a pessoa e depois o verbo simples, sem to. Make é obrigar ou causar. Let é deixar. Help é ajudar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 3. Make, let e help someone do. Depois de make, let e help vem a pessoa e depois o verbo simples, sem to. Make é obrigar ou causar. Let é deixar. Help é ajudar.\",\"pt-PT\"]]",
+      "[[\"Tema 3. Make, let e help someone do. Depois de make, let e help vem a pessoa e depois o verbo simples, sem to. Make é obrigar ou causar. Let é deixar. Help é ajudar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 82.46,
+    "end": 98.37,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.34,
+        "end": 0.94
+      },
+      {
+        "text": "3",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "text": "Make,",
+        "start": 1.2,
+        "end": 1.92
+      },
+      {
+        "text": "let",
+        "start": 2.36,
+        "end": 2.64
+      },
+      {
+        "text": "e",
+        "start": 2.64,
+        "end": 3.18
+      },
+      {
+        "text": "help",
+        "start": 3.18,
+        "end": 3.42
+      },
+      {
+        "text": "someone",
+        "start": 3.42,
+        "end": 3.76
+      },
+      {
+        "text": "do",
+        "start": 3.76,
+        "end": 4.0
+      },
+      {
+        "text": "Depois",
+        "start": 4.0,
+        "end": 5.18
+      },
+      {
+        "text": "de",
+        "start": 5.18,
+        "end": 5.4
+      },
+      {
+        "text": "make,",
+        "start": 5.4,
+        "end": 5.68
+      },
+      {
+        "text": "let",
+        "start": 6.14,
+        "end": 6.42
+      },
+      {
+        "text": "e",
+        "start": 6.42,
+        "end": 6.8
+      },
+      {
+        "text": "help,",
+        "start": 6.8,
+        "end": 7.1
+      },
+      {
+        "text": "vem",
+        "start": 7.28,
+        "end": 7.54
+      },
+      {
+        "text": "a",
+        "start": 7.54,
+        "end": 7.66
+      },
+      {
+        "text": "pessoa",
+        "start": 7.66,
+        "end": 8.08
+      },
+      {
+        "text": "e",
+        "start": 8.08,
+        "end": 8.42
+      },
+      {
+        "text": "depois",
+        "start": 8.42,
+        "end": 8.64
+      },
+      {
+        "text": "o",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "verbo",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "simples,",
+        "start": 9.04,
+        "end": 9.38
+      },
+      {
+        "text": "sem",
+        "start": 9.74,
+        "end": 9.9
+      },
+      {
+        "text": "2.",
+        "start": 9.9,
+        "end": 10.24
+      },
+      {
+        "text": "Make",
+        "start": 10.66,
+        "end": 11.06
+      },
+      {
+        "text": "é",
+        "start": 11.06,
+        "end": 11.38
+      },
+      {
+        "text": "obrigar",
+        "start": 11.38,
+        "end": 11.84
+      },
+      {
+        "text": "ou",
+        "start": 11.84,
+        "end": 12.12
+      },
+      {
+        "text": "causar.",
+        "start": 12.12,
+        "end": 12.6
+      },
+      {
+        "text": "Let",
+        "start": 12.96,
+        "end": 13.26
+      },
+      {
+        "text": "é",
+        "start": 13.26,
+        "end": 13.64
+      },
+      {
+        "text": "deixar.",
+        "start": 13.64,
+        "end": 13.94
+      },
+      {
+        "text": "Help",
+        "start": 14.54,
+        "end": 14.76
+      },
+      {
+        "text": "é",
+        "start": 14.76,
+        "end": 15.08
+      },
+      {
+        "text": "ajudar.",
+        "start": 15.08,
+        "end": 15.4
+      }
+    ],
+    "ratio": 0.9714
+  },
+  {
+    "id": "sulafat-c8-c16-01747",
+    "text": "My boss made me stay significa O meu chefe obrigou-me a ficar. Make someone do: obrigar. O verbo vem sem to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"My boss made me stay significa O meu chefe obrigou-me a ficar. Make someone do: obrigar. O verbo vem sem to.\",\"pt-PT\"]]",
+      "[[\"My boss made me stay significa O meu chefe obrigou-me a ficar. Make someone do: obrigar. O verbo vem sem to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 98.37,
+    "end": 106.65,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.51,
+        "end": 0.61
+      },
+      {
+        "text": "boss",
+        "start": 0.61,
+        "end": 0.87
+      },
+      {
+        "text": "made",
+        "start": 0.87,
+        "end": 1.19
+      },
+      {
+        "text": "me",
+        "start": 1.19,
+        "end": 1.39
+      },
+      {
+        "text": "stay.",
+        "start": 1.39,
+        "end": 1.67
+      },
+      {
+        "text": "Significa",
+        "start": 1.97,
+        "end": 2.27
+      },
+      {
+        "text": "O",
+        "start": 2.57,
+        "end": 3.03
+      },
+      {
+        "text": "meu",
+        "start": 3.03,
+        "end": 3.15
+      },
+      {
+        "text": "chefe",
+        "start": 3.15,
+        "end": 3.53
+      },
+      {
+        "text": "obrigou",
+        "start": 3.53,
+        "end": 3.93
+      },
+      {
+        "text": "-me",
+        "start": 3.93,
+        "end": 4.05
+      },
+      {
+        "text": "a",
+        "start": 4.05,
+        "end": 4.15
+      },
+      {
+        "text": "ficar.",
+        "start": 4.15,
+        "end": 4.37
+      },
+      {
+        "text": "Make",
+        "start": 4.85,
+        "end": 5.11
+      },
+      {
+        "text": "someone",
+        "start": 5.11,
+        "end": 5.37
+      },
+      {
+        "text": "do.",
+        "start": 5.37,
+        "end": 5.71
+      },
+      {
+        "text": "Obrigar.",
+        "start": 5.97,
+        "end": 6.27
+      },
+      {
+        "text": "O",
+        "start": 6.93,
+        "end": 6.97
+      },
+      {
+        "text": "verbo",
+        "start": 6.97,
+        "end": 7.27
+      },
+      {
+        "text": "vem",
+        "start": 7.27,
+        "end": 7.45
+      },
+      {
+        "text": "sem",
+        "start": 7.45,
+        "end": 7.61
+      },
+      {
+        "text": "2.",
+        "start": 7.61,
+        "end": 7.87
+      }
+    ],
+    "ratio": 0.9524
+  },
+  {
+    "id": "sulafat-c8-c16-01749",
+    "text": "Let me help significa Deixa-me ajudar. Let someone do: deixar, permitir. Também sem to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Let me help significa Deixa-me ajudar. Let someone do: deixar, permitir. Também sem to.\",\"pt-PT\"]]",
+      "[[\"Let me help significa Deixa-me ajudar. Let someone do: deixar, permitir. Também sem to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 106.65,
+    "end": 114.05,
+    "words": [
+      {
+        "text": "Let",
+        "start": 0.41,
+        "end": 0.65
+      },
+      {
+        "text": "me",
+        "start": 0.65,
+        "end": 0.77
+      },
+      {
+        "text": "help.",
+        "start": 0.77,
+        "end": 1.07
+      },
+      {
+        "text": "Significa",
+        "start": 1.41,
+        "end": 1.99
+      },
+      {
+        "text": "significa,",
+        "start": 1.99,
+        "end": 2.05
+      },
+      {
+        "text": "deixa",
+        "start": 2.17,
+        "end": 2.55
+      },
+      {
+        "text": "me",
+        "start": 2.55,
+        "end": 2.73
+      },
+      {
+        "text": "ajudar,",
+        "start": 2.73,
+        "end": 2.99
+      },
+      {
+        "text": "let",
+        "start": 3.59,
+        "end": 3.75
+      },
+      {
+        "text": "someone",
+        "start": 3.75,
+        "end": 4.05
+      },
+      {
+        "text": "do,",
+        "start": 4.05,
+        "end": 4.35
+      },
+      {
+        "text": "deixar,",
+        "start": 4.65,
+        "end": 5.07
+      },
+      {
+        "text": "permitir,",
+        "start": 5.39,
+        "end": 5.83
+      },
+      {
+        "text": "também",
+        "start": 6.35,
+        "end": 6.59
+      },
+      {
+        "text": "sem",
+        "start": 6.59,
+        "end": 6.77
+      },
+      {
+        "text": "tu.",
+        "start": 6.77,
+        "end": 7.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01751",
+    "text": "She helped me carry the bags significa Ela ajudou-me a carregar os sacos. Help someone do: ajudar alguém a fazer.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She helped me carry the bags significa Ela ajudou-me a carregar os sacos. Help someone do: ajudar alguém a fazer.\",\"pt-PT\"]]",
+      "[[\"She helped me carry the bags significa Ela ajudou-me a carregar os sacos. Help someone do: ajudar alguém a fazer.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 114.05,
+    "end": 121.8,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.37,
+        "end": 0.65
+      },
+      {
+        "text": "helped",
+        "start": 0.65,
+        "end": 0.91
+      },
+      {
+        "text": "me",
+        "start": 0.91,
+        "end": 1.13
+      },
+      {
+        "text": "carry",
+        "start": 1.13,
+        "end": 1.35
+      },
+      {
+        "text": "the",
+        "start": 1.35,
+        "end": 1.53
+      },
+      {
+        "text": "bags,",
+        "start": 1.53,
+        "end": 1.83
+      },
+      {
+        "text": "significa,",
+        "start": 2.21,
+        "end": 2.63
+      },
+      {
+        "text": "ela",
+        "start": 3.25,
+        "end": 3.41
+      },
+      {
+        "text": "ajudou",
+        "start": 3.41,
+        "end": 3.83
+      },
+      {
+        "text": "me",
+        "start": 3.83,
+        "end": 3.95
+      },
+      {
+        "text": "a",
+        "start": 3.95,
+        "end": 4.01
+      },
+      {
+        "text": "carregar",
+        "start": 4.01,
+        "end": 4.31
+      },
+      {
+        "text": "os",
+        "start": 4.31,
+        "end": 4.49
+      },
+      {
+        "text": "sacos,",
+        "start": 4.49,
+        "end": 4.87
+      },
+      {
+        "text": "help",
+        "start": 5.25,
+        "end": 5.45
+      },
+      {
+        "text": "someone",
+        "start": 5.45,
+        "end": 5.75
+      },
+      {
+        "text": "do,",
+        "start": 5.75,
+        "end": 6.03
+      },
+      {
+        "text": "ajudar",
+        "start": 6.39,
+        "end": 6.67
+      },
+      {
+        "text": "alguém",
+        "start": 6.67,
+        "end": 6.95
+      },
+      {
+        "text": "a",
+        "start": 6.95,
+        "end": 7.07
+      },
+      {
+        "text": "fazer.",
+        "start": 7.07,
+        "end": 7.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01753",
+    "text": "My parents let me go out significa Os meus pais deixaram-me sair. O passado de let é igual: let.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"My parents let me go out significa Os meus pais deixaram-me sair. O passado de let é igual: let.\",\"pt-PT\"]]",
+      "[[\"My parents let me go out significa Os meus pais deixaram-me sair. O passado de let é igual: let.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 121.8,
+    "end": 128.99,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.4,
+        "end": 0.74
+      },
+      {
+        "text": "parents",
+        "start": 0.74,
+        "end": 1.1
+      },
+      {
+        "text": "let",
+        "start": 1.1,
+        "end": 1.36
+      },
+      {
+        "text": "me",
+        "start": 1.36,
+        "end": 1.46
+      },
+      {
+        "text": "go",
+        "start": 1.46,
+        "end": 1.62
+      },
+      {
+        "text": "out,",
+        "start": 1.62,
+        "end": 1.92
+      },
+      {
+        "text": "significa,",
+        "start": 2.16,
+        "end": 2.5
+      },
+      {
+        "text": "os",
+        "start": 3.04,
+        "end": 3.14
+      },
+      {
+        "text": "meus",
+        "start": 3.14,
+        "end": 3.28
+      },
+      {
+        "text": "pais",
+        "start": 3.28,
+        "end": 3.56
+      },
+      {
+        "text": "deixaram",
+        "start": 3.56,
+        "end": 4.08
+      },
+      {
+        "text": "me",
+        "start": 4.08,
+        "end": 4.22
+      },
+      {
+        "text": "sair,",
+        "start": 4.22,
+        "end": 4.46
+      },
+      {
+        "text": "o",
+        "start": 5.06,
+        "end": 5.14
+      },
+      {
+        "text": "passado",
+        "start": 5.14,
+        "end": 5.42
+      },
+      {
+        "text": "de",
+        "start": 5.42,
+        "end": 5.66
+      },
+      {
+        "text": "let",
+        "start": 5.66,
+        "end": 5.84
+      },
+      {
+        "text": "é",
+        "start": 5.84,
+        "end": 6.02
+      },
+      {
+        "text": "igual,",
+        "start": 6.02,
+        "end": 6.22
+      },
+      {
+        "text": "let.",
+        "start": 6.72,
+        "end": 6.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01755",
+    "text": "This song makes me cry significa Esta música faz-me chorar. Make também é causar uma reação.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"This song makes me cry significa Esta música faz-me chorar. Make também é causar uma reação.\",\"pt-PT\"]]",
+      "[[\"This song makes me cry significa Esta música faz-me chorar. Make também é causar uma reação.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 128.99,
+    "end": 137.12,
+    "words": [
+      {
+        "text": "This",
+        "start": 0.27,
+        "end": 0.63
+      },
+      {
+        "text": "song's",
+        "start": 0.63,
+        "end": 1.29
+      },
+      {
+        "text": "cry",
+        "start": 1.29,
+        "end": 1.77
+      },
+      {
+        "text": "significa,",
+        "start": 1.77,
+        "end": 2.57
+      },
+      {
+        "text": "esta",
+        "start": 3.27,
+        "end": 3.57
+      },
+      {
+        "text": "música",
+        "start": 3.57,
+        "end": 4.03
+      },
+      {
+        "text": "faz",
+        "start": 4.03,
+        "end": 4.55
+      },
+      {
+        "text": "me",
+        "start": 4.55,
+        "end": 4.75
+      },
+      {
+        "text": "chorar,",
+        "start": 4.75,
+        "end": 5.21
+      },
+      {
+        "text": "make",
+        "start": 5.87,
+        "end": 6.17
+      },
+      {
+        "text": "também",
+        "start": 6.17,
+        "end": 6.91
+      },
+      {
+        "text": "a",
+        "start": 6.91,
+        "end": 7.07
+      },
+      {
+        "text": "causar",
+        "start": 7.07,
+        "end": 7.49
+      },
+      {
+        "text": "uma",
+        "start": 7.49,
+        "end": 7.65
+      },
+      {
+        "text": "reação.",
+        "start": 7.65,
+        "end": 8.13
+      }
+    ],
+    "ratio": 0.8125
+  },
+  {
+    "id": "sulafat-c8-c16-01757",
+    "text": "A minha mãe obrigou-me a limpar o quarto",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A minha mãe obrigou-me a limpar o quarto\",\"pt-PT\"]]",
+      "[[\"A minha mãe obrigou-me a limpar o quarto\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 137.12,
+    "end": 140.41,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.0,
+        "end": 1.16
+      },
+      {
+        "text": "minha",
+        "start": 1.16,
+        "end": 1.34
+      },
+      {
+        "text": "mãe",
+        "start": 1.34,
+        "end": 1.6
+      },
+      {
+        "text": "obrigou",
+        "start": 1.6,
+        "end": 2.02
+      },
+      {
+        "text": "-me",
+        "start": 2.02,
+        "end": 2.12
+      },
+      {
+        "text": "a",
+        "start": 2.12,
+        "end": 2.22
+      },
+      {
+        "text": "limpar",
+        "start": 2.22,
+        "end": 2.48
+      },
+      {
+        "text": "o",
+        "start": 2.48,
+        "end": 2.6
+      },
+      {
+        "text": "quarto.",
+        "start": 2.6,
+        "end": 2.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01759",
+    "text": "Deixa-me ajudar-te",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deixa-me ajudar-te\",\"pt-PT\"]]",
+      "[[\"Deixa-me ajudar-te\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 140.41,
+    "end": 141.72,
+    "words": [
+      {
+        "text": "Deixe",
+        "start": 0.39,
+        "end": 0.91
+      },
+      {
+        "text": "-me",
+        "start": 0.91,
+        "end": 1.05
+      },
+      {
+        "text": "ajudar",
+        "start": 1.05,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01760",
+    "text": "O meu chefe obrigou-me a ficar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu chefe obrigou-me a ficar\",\"pt-PT\"]]",
+      "[[\"O meu chefe obrigou-me a ficar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 142.41,
+    "end": 144.62,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.39,
+        "end": 0.61
+      },
+      {
+        "text": "meu",
+        "start": 0.61,
+        "end": 0.71
+      },
+      {
+        "text": "chefe",
+        "start": 0.71,
+        "end": 1.07
+      },
+      {
+        "text": "obrigou",
+        "start": 1.07,
+        "end": 1.43
+      },
+      {
+        "text": "-me",
+        "start": 1.43,
+        "end": 1.51
+      },
+      {
+        "text": "a",
+        "start": 1.51,
+        "end": 1.59
+      },
+      {
+        "text": "ficar.",
+        "start": 1.59,
+        "end": 1.77
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01761",
+    "text": "Deixa-me ajudar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deixa-me ajudar\",\"pt-PT\"]]",
+      "[[\"Deixa-me ajudar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 144.62,
+    "end": 146.26,
+    "words": [
+      {
+        "text": "Deixe",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "-me",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "text": "ajudar.",
+        "start": 0.88,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01762",
+    "text": "Ela ajudou-me a carregar os sacos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela ajudou-me a carregar os sacos\",\"pt-PT\"]]",
+      "[[\"Ela ajudou-me a carregar os sacos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 146.26,
+    "end": 148.82,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.48,
+        "end": 0.66
+      },
+      {
+        "text": "ajudou",
+        "start": 0.66,
+        "end": 1.06
+      },
+      {
+        "text": "-me",
+        "start": 1.06,
+        "end": 1.14
+      },
+      {
+        "text": "a",
+        "start": 1.14,
+        "end": 1.26
+      },
+      {
+        "text": "carregar",
+        "start": 1.26,
+        "end": 1.58
+      },
+      {
+        "text": "os",
+        "start": 1.58,
+        "end": 1.78
+      },
+      {
+        "text": "sacos.",
+        "start": 1.78,
+        "end": 2.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01763",
+    "text": "Os meus pais deixaram-me sair",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Os meus pais deixaram-me sair\",\"pt-PT\"]]",
+      "[[\"Os meus pais deixaram-me sair\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 148.82,
+    "end": 151.19,
+    "words": [
+      {
+        "text": "Os",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "text": "meus",
+        "start": 0.54,
+        "end": 0.68
+      },
+      {
+        "text": "pais",
+        "start": 0.68,
+        "end": 0.96
+      },
+      {
+        "text": "deixaram",
+        "start": 0.96,
+        "end": 1.5
+      },
+      {
+        "text": "-me",
+        "start": 1.5,
+        "end": 1.64
+      },
+      {
+        "text": "sair.",
+        "start": 1.64,
+        "end": 1.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01764",
+    "text": "Esta música faz-me chorar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Esta música faz-me chorar\",\"pt-PT\"]]",
+      "[[\"Esta música faz-me chorar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.3"
+    ],
+    "batch": "19",
+    "start": 151.19,
+    "end": 153.56,
+    "words": [
+      {
+        "text": "Esta",
+        "start": 0.47,
+        "end": 0.71
+      },
+      {
+        "text": "música",
+        "start": 0.71,
+        "end": 1.13
+      },
+      {
+        "text": "faz",
+        "start": 1.13,
+        "end": 1.45
+      },
+      {
+        "text": "-me",
+        "start": 1.45,
+        "end": 1.55
+      },
+      {
+        "text": "chorar.",
+        "start": 1.55,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01765",
+    "text": "Tema 4. Orações relativas que acrescentam. Na 12ª, who e which serviam para identificar. Agora acrescentam uma informação extra, entre vírgulas. Atenção: aqui não se pode usar that.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 4. Orações relativas que acrescentam. Na 12ª, who e which serviam para identificar. Agora acrescentam uma informação extra, entre vírgulas. Atenção: aqui não se pode usar that.\",\"pt-PT\"]]",
+      "[[\"Tema 4. Orações relativas que acrescentam. Na 12ª, who e which serviam para identificar. Agora acrescentam uma informação extra, entre vírgulas. Atenção: aqui não se pode usar that.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 153.56,
+    "end": 167.88,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 0.64
+      },
+      {
+        "text": "4.",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "Orações",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "relativas",
+        "start": 1.92,
+        "end": 2.7
+      },
+      {
+        "text": "que",
+        "start": 2.7,
+        "end": 2.82
+      },
+      {
+        "text": "acrescentam.",
+        "start": 2.82,
+        "end": 3.52
+      },
+      {
+        "text": "Na",
+        "start": 4.16,
+        "end": 4.38
+      },
+      {
+        "text": "décima,",
+        "start": 4.38,
+        "end": 4.84
+      },
+      {
+        "text": "Hu",
+        "start": 5.24,
+        "end": 5.4
+      },
+      {
+        "text": "e",
+        "start": 5.4,
+        "end": 5.72
+      },
+      {
+        "text": "Wich",
+        "start": 5.72,
+        "end": 6.02
+      },
+      {
+        "text": "serviam",
+        "start": 6.02,
+        "end": 6.62
+      },
+      {
+        "text": "para",
+        "start": 6.62,
+        "end": 6.84
+      },
+      {
+        "text": "identificar.",
+        "start": 6.84,
+        "end": 7.46
+      },
+      {
+        "text": "Agora",
+        "start": 8.02,
+        "end": 8.28
+      },
+      {
+        "text": "acrescentam",
+        "start": 8.28,
+        "end": 8.98
+      },
+      {
+        "text": "uma",
+        "start": 8.98,
+        "end": 9.14
+      },
+      {
+        "text": "informação",
+        "start": 9.14,
+        "end": 9.4
+      },
+      {
+        "text": "extra,",
+        "start": 9.4,
+        "end": 10.02
+      },
+      {
+        "text": "entre",
+        "start": 10.36,
+        "end": 10.54
+      },
+      {
+        "text": "vírgulas.",
+        "start": 10.54,
+        "end": 11.02
+      },
+      {
+        "text": "Atenção,",
+        "start": 11.02,
+        "end": 12.06
+      },
+      {
+        "text": "aqui",
+        "start": 12.42,
+        "end": 12.62
+      },
+      {
+        "text": "não",
+        "start": 12.62,
+        "end": 12.88
+      },
+      {
+        "text": "se",
+        "start": 12.88,
+        "end": 13.06
+      },
+      {
+        "text": "pode",
+        "start": 13.06,
+        "end": 13.32
+      },
+      {
+        "text": "usar",
+        "start": 13.32,
+        "end": 13.48
+      },
+      {
+        "text": "a",
+        "start": 13.48,
+        "end": 13.66
+      },
+      {
+        "text": "dat.",
+        "start": 13.66,
+        "end": 13.84
+      }
+    ],
+    "ratio": 0.9286
+  },
+  {
+    "id": "sulafat-c8-c16-01767",
+    "text": "My brother, who lives in Maputo, is a doctor significa O meu irmão, que mora em Maputo, é médico. Entre vírgulas, who acrescenta uma informação extra sobre uma pessoa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"My brother, who lives in Maputo, is a doctor significa O meu irmão, que mora em Maputo, é médico. Entre vírgulas, who acrescenta uma informação extra sobre uma pessoa.\",\"pt-PT\"]]",
+      "[[\"My brother, who lives in Maputo, is a doctor significa O meu irmão, que mora em Maputo, é médico. Entre vírgulas, who acrescenta uma informação extra sobre uma pessoa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 167.88,
+    "end": 179.49,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "brother,",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "who",
+        "start": 1.12,
+        "end": 1.24
+      },
+      {
+        "text": "lives",
+        "start": 1.24,
+        "end": 1.44
+      },
+      {
+        "text": "in",
+        "start": 1.44,
+        "end": 1.58
+      },
+      {
+        "text": "Maputo,",
+        "start": 1.58,
+        "end": 1.94
+      },
+      {
+        "text": "is",
+        "start": 2.2,
+        "end": 2.42
+      },
+      {
+        "text": "a",
+        "start": 2.42,
+        "end": 2.54
+      },
+      {
+        "text": "doctor.",
+        "start": 2.54,
+        "end": 2.8
+      },
+      {
+        "text": "Significa",
+        "start": 3.4,
+        "end": 3.98
+      },
+      {
+        "text": "o",
+        "start": 3.98,
+        "end": 4.42
+      },
+      {
+        "text": "meu",
+        "start": 4.42,
+        "end": 4.54
+      },
+      {
+        "text": "irmão",
+        "start": 4.54,
+        "end": 4.88
+      },
+      {
+        "text": "que",
+        "start": 4.88,
+        "end": 5.1
+      },
+      {
+        "text": "mora",
+        "start": 5.1,
+        "end": 5.36
+      },
+      {
+        "text": "em",
+        "start": 5.36,
+        "end": 5.42
+      },
+      {
+        "text": "Maputo",
+        "start": 5.42,
+        "end": 5.84
+      },
+      {
+        "text": "é",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "médico.",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "Entre",
+        "start": 7.4,
+        "end": 7.62
+      },
+      {
+        "text": "vírgulas,",
+        "start": 7.62,
+        "end": 8.06
+      },
+      {
+        "text": "who",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "acrescenta",
+        "start": 8.56,
+        "end": 9.28
+      },
+      {
+        "text": "uma",
+        "start": 9.28,
+        "end": 9.4
+      },
+      {
+        "text": "informação",
+        "start": 9.4,
+        "end": 9.72
+      },
+      {
+        "text": "extra",
+        "start": 9.72,
+        "end": 10.22
+      },
+      {
+        "text": "sobre",
+        "start": 10.22,
+        "end": 10.54
+      },
+      {
+        "text": "uma",
+        "start": 10.54,
+        "end": 10.7
+      },
+      {
+        "text": "pessoa.",
+        "start": 10.7,
+        "end": 11.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01769",
+    "text": "This phone, which I bought last year, is slow significa Este telefone, que comprei no ano passado, é lento. Which acrescenta informação sobre uma coisa. Nunca that entre vírgulas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"This phone, which I bought last year, is slow significa Este telefone, que comprei no ano passado, é lento. Which acrescenta informação sobre uma coisa. Nunca that entre vírgulas.\",\"pt-PT\"]]",
+      "[[\"This phone, which I bought last year, is slow significa Este telefone, que comprei no ano passado, é lento. Which acrescenta informação sobre uma coisa. Nunca that entre vírgulas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 179.49,
+    "end": 192.36,
+    "words": [
+      {
+        "text": "This",
+        "start": 0.55,
+        "end": 0.77
+      },
+      {
+        "text": "phone,",
+        "start": 0.77,
+        "end": 1.09
+      },
+      {
+        "text": "which",
+        "start": 1.21,
+        "end": 1.39
+      },
+      {
+        "text": "I",
+        "start": 1.39,
+        "end": 1.51
+      },
+      {
+        "text": "bought",
+        "start": 1.51,
+        "end": 1.65
+      },
+      {
+        "text": "last",
+        "start": 1.65,
+        "end": 1.91
+      },
+      {
+        "text": "year,",
+        "start": 1.91,
+        "end": 2.19
+      },
+      {
+        "text": "is",
+        "start": 2.53,
+        "end": 2.63
+      },
+      {
+        "text": "slow.",
+        "start": 2.63,
+        "end": 2.93
+      },
+      {
+        "text": "Significa",
+        "start": 3.47,
+        "end": 4.07
+      },
+      {
+        "text": "este",
+        "start": 4.07,
+        "end": 4.65
+      },
+      {
+        "text": "telefone",
+        "start": 4.65,
+        "end": 5.15
+      },
+      {
+        "text": "que",
+        "start": 5.15,
+        "end": 5.33
+      },
+      {
+        "text": "comprei",
+        "start": 5.33,
+        "end": 5.65
+      },
+      {
+        "text": "no",
+        "start": 5.65,
+        "end": 5.79
+      },
+      {
+        "text": "ano",
+        "start": 5.79,
+        "end": 5.85
+      },
+      {
+        "text": "passado",
+        "start": 5.85,
+        "end": 6.23
+      },
+      {
+        "text": "é",
+        "start": 6.23,
+        "end": 6.79
+      },
+      {
+        "text": "lento.",
+        "start": 6.79,
+        "end": 7.11
+      },
+      {
+        "text": "Which",
+        "start": 7.71,
+        "end": 8.15
+      },
+      {
+        "text": "acrescenta",
+        "start": 8.15,
+        "end": 8.81
+      },
+      {
+        "text": "informação",
+        "start": 8.81,
+        "end": 9.11
+      },
+      {
+        "text": "sobre",
+        "start": 9.11,
+        "end": 9.71
+      },
+      {
+        "text": "uma",
+        "start": 9.71,
+        "end": 9.87
+      },
+      {
+        "text": "coisa.",
+        "start": 9.87,
+        "end": 10.21
+      },
+      {
+        "text": "Nunca",
+        "start": 10.91,
+        "end": 11.25
+      },
+      {
+        "text": "dat",
+        "start": 11.25,
+        "end": 11.57
+      },
+      {
+        "text": "entre",
+        "start": 11.57,
+        "end": 12.09
+      },
+      {
+        "text": "vírgulas.",
+        "start": 12.09,
+        "end": 12.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01771",
+    "text": "He was late, which annoyed me significa Ele atrasou-se, o que me irritou. Aqui which refere-se à frase inteira: o que.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He was late, which annoyed me significa Ele atrasou-se, o que me irritou. Aqui which refere-se à frase inteira: o que.\",\"pt-PT\"]]",
+      "[[\"He was late, which annoyed me significa Ele atrasou-se, o que me irritou. Aqui which refere-se à frase inteira: o que.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 192.36,
+    "end": 201.83,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "was",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "late",
+        "start": 1.04,
+        "end": 1.34
+      },
+      {
+        "text": "which",
+        "start": 1.34,
+        "end": 1.72
+      },
+      {
+        "text": "annoyed",
+        "start": 1.72,
+        "end": 2.02
+      },
+      {
+        "text": "me.",
+        "start": 2.02,
+        "end": 2.24
+      },
+      {
+        "text": "Significa,",
+        "start": 2.8,
+        "end": 3.3
+      },
+      {
+        "text": "ele",
+        "start": 3.56,
+        "end": 3.74
+      },
+      {
+        "text": "atrasou",
+        "start": 3.74,
+        "end": 4.22
+      },
+      {
+        "text": "-se",
+        "start": 4.22,
+        "end": 4.44
+      },
+      {
+        "text": "o",
+        "start": 4.44,
+        "end": 4.76
+      },
+      {
+        "text": "que",
+        "start": 4.76,
+        "end": 4.84
+      },
+      {
+        "text": "me",
+        "start": 4.84,
+        "end": 4.96
+      },
+      {
+        "text": "irritou.",
+        "start": 4.96,
+        "end": 5.32
+      },
+      {
+        "text": "Aqui,",
+        "start": 6.02,
+        "end": 6.3
+      },
+      {
+        "text": "Witte",
+        "start": 6.64,
+        "end": 6.86
+      },
+      {
+        "text": "refere",
+        "start": 6.86,
+        "end": 7.12
+      },
+      {
+        "text": "-se",
+        "start": 7.12,
+        "end": 7.34
+      },
+      {
+        "text": "à",
+        "start": 7.34,
+        "end": 7.46
+      },
+      {
+        "text": "frase",
+        "start": 7.46,
+        "end": 7.66
+      },
+      {
+        "text": "inteira,",
+        "start": 7.66,
+        "end": 8.28
+      },
+      {
+        "text": "ok.",
+        "start": 8.56,
+        "end": 9.0
+      }
+    ],
+    "ratio": 0.9048
+  },
+  {
+    "id": "sulafat-c8-c16-01773",
+    "text": "She passed the exam, which is great significa Ela passou no exame, o que é ótimo. Which comenta tudo o que foi dito antes.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She passed the exam, which is great significa Ela passou no exame, o que é ótimo. Which comenta tudo o que foi dito antes.\",\"pt-PT\"]]",
+      "[[\"She passed the exam, which is great significa Ela passou no exame, o que é ótimo. Which comenta tudo o que foi dito antes.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 201.83,
+    "end": 210.71,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.47,
+        "end": 0.67
+      },
+      {
+        "text": "passed",
+        "start": 0.67,
+        "end": 0.93
+      },
+      {
+        "text": "the",
+        "start": 0.93,
+        "end": 1.09
+      },
+      {
+        "text": "exam,",
+        "start": 1.09,
+        "end": 1.41
+      },
+      {
+        "text": "which",
+        "start": 1.79,
+        "end": 1.95
+      },
+      {
+        "text": "is",
+        "start": 1.95,
+        "end": 2.07
+      },
+      {
+        "text": "great.",
+        "start": 2.07,
+        "end": 2.37
+      },
+      {
+        "text": "Significa,",
+        "start": 2.89,
+        "end": 3.43
+      },
+      {
+        "text": "ela",
+        "start": 3.77,
+        "end": 3.95
+      },
+      {
+        "text": "passou",
+        "start": 3.95,
+        "end": 4.29
+      },
+      {
+        "text": "no",
+        "start": 4.29,
+        "end": 4.53
+      },
+      {
+        "text": "exame,",
+        "start": 4.53,
+        "end": 4.85
+      },
+      {
+        "text": "o",
+        "start": 5.19,
+        "end": 5.27
+      },
+      {
+        "text": "que",
+        "start": 5.27,
+        "end": 5.39
+      },
+      {
+        "text": "é",
+        "start": 5.39,
+        "end": 5.47
+      },
+      {
+        "text": "ótimo.",
+        "start": 5.47,
+        "end": 5.87
+      },
+      {
+        "text": "Witte",
+        "start": 6.41,
+        "end": 6.77
+      },
+      {
+        "text": "comenta",
+        "start": 6.77,
+        "end": 7.19
+      },
+      {
+        "text": "tudo",
+        "start": 7.19,
+        "end": 7.53
+      },
+      {
+        "text": "o",
+        "start": 7.53,
+        "end": 7.67
+      },
+      {
+        "text": "que",
+        "start": 7.67,
+        "end": 7.71
+      },
+      {
+        "text": "foi",
+        "start": 7.71,
+        "end": 7.85
+      },
+      {
+        "text": "dito",
+        "start": 7.85,
+        "end": 8.03
+      },
+      {
+        "text": "antes.",
+        "start": 8.03,
+        "end": 8.39
+      }
+    ],
+    "ratio": 0.9583
+  },
+  {
+    "id": "sulafat-c8-c16-01775",
+    "text": "A minha irmã, que mora na Beira, é professora",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A minha irmã, que mora na Beira, é professora\",\"pt-PT\"]]",
+      "[[\"A minha irmã, que mora na Beira, é professora\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 210.71,
+    "end": 214.12,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.49,
+        "end": 0.59
+      },
+      {
+        "text": "minha",
+        "start": 0.59,
+        "end": 0.73
+      },
+      {
+        "text": "irmã,",
+        "start": 0.73,
+        "end": 1.05
+      },
+      {
+        "text": "que",
+        "start": 1.27,
+        "end": 1.39
+      },
+      {
+        "text": "mora",
+        "start": 1.39,
+        "end": 1.71
+      },
+      {
+        "text": "na",
+        "start": 1.71,
+        "end": 1.81
+      },
+      {
+        "text": "beira,",
+        "start": 1.81,
+        "end": 2.13
+      },
+      {
+        "text": "é",
+        "start": 2.39,
+        "end": 2.49
+      },
+      {
+        "text": "professora.",
+        "start": 2.49,
+        "end": 3.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01777",
+    "text": "Ele esqueceu-se do meu aniversário, o que me irritou",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele esqueceu-se do meu aniversário, o que me irritou\",\"pt-PT\"]]",
+      "[[\"Ele esqueceu-se do meu aniversário, o que me irritou\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 214.12,
+    "end": 217.51,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.4,
+        "end": 0.54
+      },
+      {
+        "text": "esqueceu",
+        "start": 0.54,
+        "end": 0.96
+      },
+      {
+        "text": "-se",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "do",
+        "start": 1.12,
+        "end": 1.26
+      },
+      {
+        "text": "meu",
+        "start": 1.26,
+        "end": 1.36
+      },
+      {
+        "text": "aniversário,",
+        "start": 1.36,
+        "end": 2.0
+      },
+      {
+        "text": "o",
+        "start": 2.34,
+        "end": 2.42
+      },
+      {
+        "text": "que",
+        "start": 2.42,
+        "end": 2.5
+      },
+      {
+        "text": "me",
+        "start": 2.5,
+        "end": 2.62
+      },
+      {
+        "text": "irritou.",
+        "start": 2.62,
+        "end": 2.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01778",
+    "text": "O meu irmão, que mora em Maputo, é médico",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu irmão, que mora em Maputo, é médico\",\"pt-PT\"]]",
+      "[[\"O meu irmão, que mora em Maputo, é médico\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 217.51,
+    "end": 220.26,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.41,
+        "end": 0.51
+      },
+      {
+        "text": "meu",
+        "start": 0.51,
+        "end": 0.61
+      },
+      {
+        "text": "irmão,",
+        "start": 0.61,
+        "end": 0.95
+      },
+      {
+        "text": "que",
+        "start": 1.13,
+        "end": 1.23
+      },
+      {
+        "text": "mora",
+        "start": 1.23,
+        "end": 1.51
+      },
+      {
+        "text": "em",
+        "start": 1.51,
+        "end": 1.59
+      },
+      {
+        "text": "Maputo,",
+        "start": 1.59,
+        "end": 1.97
+      },
+      {
+        "text": "é",
+        "start": 2.31,
+        "end": 2.43
+      },
+      {
+        "text": "médico.",
+        "start": 2.43,
+        "end": 2.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01779",
+    "text": "Este telefone, que comprei no ano passado, é lento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Este telefone, que comprei no ano passado, é lento\",\"pt-PT\"]]",
+      "[[\"Este telefone, que comprei no ano passado, é lento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 220.26,
+    "end": 224.33,
+    "words": [
+      {
+        "text": "esse",
+        "start": 0.0,
+        "end": 1.18
+      },
+      {
+        "text": "telefone",
+        "start": 1.18,
+        "end": 1.76
+      },
+      {
+        "text": "que",
+        "start": 1.76,
+        "end": 1.98
+      },
+      {
+        "text": "comprei",
+        "start": 1.98,
+        "end": 2.32
+      },
+      {
+        "text": "no",
+        "start": 2.32,
+        "end": 2.42
+      },
+      {
+        "text": "ano",
+        "start": 2.42,
+        "end": 2.52
+      },
+      {
+        "text": "passado",
+        "start": 2.52,
+        "end": 2.88
+      },
+      {
+        "text": "é",
+        "start": 2.88,
+        "end": 3.48
+      },
+      {
+        "text": "lento.",
+        "start": 3.48,
+        "end": 3.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01780",
+    "text": "Ele atrasou-se, o que me irritou",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele atrasou-se, o que me irritou\",\"pt-PT\"]]",
+      "[[\"Ele atrasou-se, o que me irritou\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 224.33,
+    "end": 227.04,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.27,
+        "end": 0.75
+      },
+      {
+        "text": "atrasou",
+        "start": 0.75,
+        "end": 1.23
+      },
+      {
+        "text": "-se",
+        "start": 1.23,
+        "end": 1.45
+      },
+      {
+        "text": "o",
+        "start": 1.45,
+        "end": 1.81
+      },
+      {
+        "text": "que",
+        "start": 1.81,
+        "end": 1.89
+      },
+      {
+        "text": "me",
+        "start": 1.89,
+        "end": 2.01
+      },
+      {
+        "text": "irritou.",
+        "start": 2.01,
+        "end": 2.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01781",
+    "text": "Ela passou no exame, o que é ótimo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela passou no exame, o que é ótimo\",\"pt-PT\"]]",
+      "[[\"Ela passou no exame, o que é ótimo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.4"
+    ],
+    "batch": "19",
+    "start": 227.04,
+    "end": 229.8,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.3,
+        "end": 0.58
+      },
+      {
+        "text": "passou",
+        "start": 0.58,
+        "end": 0.86
+      },
+      {
+        "text": "no",
+        "start": 0.86,
+        "end": 1.0
+      },
+      {
+        "text": "exame,",
+        "start": 1.0,
+        "end": 1.34
+      },
+      {
+        "text": "o",
+        "start": 1.74,
+        "end": 1.84
+      },
+      {
+        "text": "que",
+        "start": 1.84,
+        "end": 1.96
+      },
+      {
+        "text": "é",
+        "start": 1.96,
+        "end": 2.04
+      },
+      {
+        "text": "ótimo.",
+        "start": 2.04,
+        "end": 2.4
+      }
+    ],
+    "ratio": 1.0
+  }
+]

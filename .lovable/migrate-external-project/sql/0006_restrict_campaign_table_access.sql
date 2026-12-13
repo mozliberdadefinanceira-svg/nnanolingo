@@ -1,0 +1,1 @@
+REVOKE ALL ON public.campaign_visits FROM anon, authenticated;

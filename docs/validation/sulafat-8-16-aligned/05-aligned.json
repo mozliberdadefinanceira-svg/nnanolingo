@@ -1,0 +1,3810 @@
+[
+  {
+    "id": "sulafat-c8-c16-00382",
+    "text": "I won't forget significa Eu não vou esquecer. Won't é will not. É uma promessa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I won't forget significa Eu não vou esquecer. Won't é will not. É uma promessa.\",\"pt-PT\"]]",
+      "[[\"I won't forget significa Eu não vou esquecer. Won't é will not. É uma promessa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 0,
+    "end": 7.22,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "text": "won't",
+        "start": 0.4,
+        "end": 0.7
+      },
+      {
+        "text": "forget",
+        "start": 0.7,
+        "end": 1.04
+      },
+      {
+        "text": "significa",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "eu",
+        "start": 1.76,
+        "end": 2.42
+      },
+      {
+        "text": "não",
+        "start": 2.42,
+        "end": 2.62
+      },
+      {
+        "text": "vou",
+        "start": 2.62,
+        "end": 2.86
+      },
+      {
+        "text": "esquecer.",
+        "start": 2.86,
+        "end": 3.34
+      },
+      {
+        "text": "Won't",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "é",
+        "start": 4.48,
+        "end": 4.76
+      },
+      {
+        "text": "will",
+        "start": 4.76,
+        "end": 5.24
+      },
+      {
+        "text": "not.",
+        "start": 5.24,
+        "end": 5.66
+      },
+      {
+        "text": "É",
+        "start": 6.04,
+        "end": 6.16
+      },
+      {
+        "text": "uma",
+        "start": 6.16,
+        "end": 6.24
+      },
+      {
+        "text": "promessa.",
+        "start": 6.24,
+        "end": 6.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00384",
+    "text": "Will you come? significa Tu vens?. Na pergunta, will vem antes da pessoa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Will you come? significa Tu vens?. Na pergunta, will vem antes da pessoa.\",\"pt-PT\"]]",
+      "[[\"Will you come? significa Tu vens?. Na pergunta, will vem antes da pessoa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 7.22,
+    "end": 13.68,
+    "words": [
+      {
+        "text": "Will",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "text": "you",
+        "start": 0.64,
+        "end": 0.76
+      },
+      {
+        "text": "come?",
+        "start": 0.76,
+        "end": 1.02
+      },
+      {
+        "text": "Significa",
+        "start": 1.5,
+        "end": 1.96
+      },
+      {
+        "text": "tu",
+        "start": 1.96,
+        "end": 2.32
+      },
+      {
+        "text": "vens?",
+        "start": 2.32,
+        "end": 2.52
+      },
+      {
+        "text": "Na",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "pergunta,",
+        "start": 3.52,
+        "end": 3.88
+      },
+      {
+        "text": "will",
+        "start": 4.38,
+        "end": 4.68
+      },
+      {
+        "text": "vem",
+        "start": 4.68,
+        "end": 5.06
+      },
+      {
+        "text": "antes",
+        "start": 5.06,
+        "end": 5.5
+      },
+      {
+        "text": "da",
+        "start": 5.5,
+        "end": 5.66
+      },
+      {
+        "text": "pessoa.",
+        "start": 5.66,
+        "end": 5.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00386",
+    "text": "It will rain tomorrow significa Vai chover amanhã. Previsão sobre o futuro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It will rain tomorrow significa Vai chover amanhã. Previsão sobre o futuro.\",\"pt-PT\"]]",
+      "[[\"It will rain tomorrow significa Vai chover amanhã. Previsão sobre o futuro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 13.68,
+    "end": 19.28,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "will",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "rain",
+        "start": 0.72,
+        "end": 1.0
+      },
+      {
+        "text": "tomorrow.",
+        "start": 1.0,
+        "end": 1.44
+      },
+      {
+        "text": "Significa",
+        "start": 1.84,
+        "end": 2.34
+      },
+      {
+        "text": "vai",
+        "start": 2.34,
+        "end": 2.78
+      },
+      {
+        "text": "chover",
+        "start": 2.78,
+        "end": 3.12
+      },
+      {
+        "text": "amanhã.",
+        "start": 3.12,
+        "end": 3.56
+      },
+      {
+        "text": "Previsão",
+        "start": 4.14,
+        "end": 4.54
+      },
+      {
+        "text": "sobre",
+        "start": 4.54,
+        "end": 4.78
+      },
+      {
+        "text": "o",
+        "start": 4.78,
+        "end": 4.88
+      },
+      {
+        "text": "futuro.",
+        "start": 4.88,
+        "end": 5.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00388",
+    "text": "Eu ligo-te amanhã",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu ligo-te amanhã\",\"pt-PT\"]]",
+      "[[\"Eu ligo-te amanhã\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 19.28,
+    "end": 20.86,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.58
+      },
+      {
+        "text": "ligo",
+        "start": 0.58,
+        "end": 0.8
+      },
+      {
+        "text": "-te",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "text": "amanhã.",
+        "start": 0.92,
+        "end": 1.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00390",
+    "text": "Eu não vou esquecer o teu nome",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não vou esquecer o teu nome\",\"pt-PT\"]]",
+      "[[\"Eu não vou esquecer o teu nome\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 20.86,
+    "end": 22.95,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.28,
+        "end": 0.5
+      },
+      {
+        "text": "não",
+        "start": 0.5,
+        "end": 0.64
+      },
+      {
+        "text": "vou",
+        "start": 0.64,
+        "end": 0.82
+      },
+      {
+        "text": "esquecer",
+        "start": 0.82,
+        "end": 1.2
+      },
+      {
+        "text": "o",
+        "start": 1.2,
+        "end": 1.32
+      },
+      {
+        "text": "teu",
+        "start": 1.32,
+        "end": 1.38
+      },
+      {
+        "text": "nome.",
+        "start": 1.38,
+        "end": 1.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00391",
+    "text": "Eu vou ajudar-te",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou ajudar-te\",\"pt-PT\"]]",
+      "[[\"Eu vou ajudar-te\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 22.95,
+    "end": 23.88,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.41,
+        "end": 0.55
+      },
+      {
+        "text": "vou",
+        "start": 0.55,
+        "end": 0.67
+      },
+      {
+        "text": "ajudar",
+        "start": 0.67,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00392",
+    "text": "Eu ligo-te",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu ligo-te\",\"pt-PT\"]]",
+      "[[\"Eu ligo-te\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 24.53,
+    "end": 25.74,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.33,
+        "end": 0.49
+      },
+      {
+        "text": "ligo",
+        "start": 0.49,
+        "end": 0.73
+      },
+      {
+        "text": "-te.",
+        "start": 0.73,
+        "end": 0.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00393",
+    "text": "Eu não vou esquecer",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não vou esquecer\",\"pt-PT\"]]",
+      "[[\"Eu não vou esquecer\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 25.74,
+    "end": 27.09,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.3,
+        "end": 0.44
+      },
+      {
+        "text": "não",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "text": "vou",
+        "start": 0.56,
+        "end": 0.7
+      },
+      {
+        "text": "esquecer.",
+        "start": 0.7,
+        "end": 1.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00394",
+    "text": "Tu vens?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tu vens?\",\"pt-PT\"]]",
+      "[[\"Tu vens?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 27.09,
+    "end": 28.08,
+    "words": [
+      {
+        "text": "Tu",
+        "start": 0.27,
+        "end": 0.43
+      },
+      {
+        "text": "vens.",
+        "start": 0.43,
+        "end": 0.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00395",
+    "text": "Vai chover amanhã",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vai chover amanhã\",\"pt-PT\"]]",
+      "[[\"Vai chover amanhã\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "05",
+    "start": 28.08,
+    "end": 29.26,
+    "words": [
+      {
+        "text": "Vai",
+        "start": 0.34,
+        "end": 0.58
+      },
+      {
+        "text": "chover",
+        "start": 0.58,
+        "end": 0.84
+      },
+      {
+        "text": "amanhã.",
+        "start": 0.84,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00396",
+    "text": "Tema 3. Presente contínuo para combinações. Quando já combinaste algo com alguém, com dia e hora, podes usar o presente contínuo com sentido de futuro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 3. Presente contínuo para combinações. Quando já combinaste algo com alguém, com dia e hora, podes usar o presente contínuo com sentido de futuro.\",\"pt-PT\"]]",
+      "[[\"Tema 3. Presente contínuo para combinações. Quando já combinaste algo com alguém, com dia e hora, podes usar o presente contínuo com sentido de futuro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 29.26,
+    "end": 39.91,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "3.",
+        "start": 1.04,
+        "end": 1.34
+      },
+      {
+        "text": "Presente",
+        "start": 1.86,
+        "end": 2.34
+      },
+      {
+        "text": "contínuo",
+        "start": 2.34,
+        "end": 2.9
+      },
+      {
+        "text": "para",
+        "start": 2.9,
+        "end": 3.12
+      },
+      {
+        "text": "combinações.",
+        "start": 3.12,
+        "end": 3.92
+      },
+      {
+        "text": "Quando",
+        "start": 4.46,
+        "end": 4.72
+      },
+      {
+        "text": "já",
+        "start": 4.72,
+        "end": 4.9
+      },
+      {
+        "text": "combinaste",
+        "start": 4.9,
+        "end": 5.4
+      },
+      {
+        "text": "algo",
+        "start": 5.4,
+        "end": 5.72
+      },
+      {
+        "text": "com",
+        "start": 5.72,
+        "end": 5.92
+      },
+      {
+        "text": "alguém,",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "com",
+        "start": 6.46,
+        "end": 6.54
+      },
+      {
+        "text": "dia",
+        "start": 6.54,
+        "end": 6.84
+      },
+      {
+        "text": "e",
+        "start": 6.84,
+        "end": 7.0
+      },
+      {
+        "text": "hora,",
+        "start": 7.0,
+        "end": 7.24
+      },
+      {
+        "text": "podes",
+        "start": 7.6,
+        "end": 7.94
+      },
+      {
+        "text": "usar",
+        "start": 7.94,
+        "end": 8.12
+      },
+      {
+        "text": "o",
+        "start": 8.12,
+        "end": 8.24
+      },
+      {
+        "text": "presente",
+        "start": 8.24,
+        "end": 8.52
+      },
+      {
+        "text": "contínuo",
+        "start": 8.52,
+        "end": 9.16
+      },
+      {
+        "text": "com",
+        "start": 9.16,
+        "end": 9.36
+      },
+      {
+        "text": "o",
+        "start": 9.36,
+        "end": 9.42
+      },
+      {
+        "text": "sentido",
+        "start": 9.42,
+        "end": 9.68
+      },
+      {
+        "text": "de",
+        "start": 9.68,
+        "end": 9.88
+      },
+      {
+        "text": "futuro.",
+        "start": 9.88,
+        "end": 10.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00398",
+    "text": "I'm meeting Ana on Friday significa Eu vou encontrar-me com a Ana na sexta-feira. Já está combinado com a Ana.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'm meeting Ana on Friday significa Eu vou encontrar-me com a Ana na sexta-feira. Já está combinado com a Ana.\",\"pt-PT\"]]",
+      "[[\"I'm meeting Ana on Friday significa Eu vou encontrar-me com a Ana na sexta-feira. Já está combinado com a Ana.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 39.91,
+    "end": 46.98,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.41,
+        "end": 0.49
+      },
+      {
+        "text": "meeting",
+        "start": 0.49,
+        "end": 0.75
+      },
+      {
+        "text": "Ana",
+        "start": 0.75,
+        "end": 1.11
+      },
+      {
+        "text": "on",
+        "start": 1.11,
+        "end": 1.35
+      },
+      {
+        "text": "Friday",
+        "start": 1.35,
+        "end": 1.71
+      },
+      {
+        "text": "significa",
+        "start": 1.71,
+        "end": 2.35
+      },
+      {
+        "text": "eu",
+        "start": 2.35,
+        "end": 2.95
+      },
+      {
+        "text": "vou",
+        "start": 2.95,
+        "end": 3.07
+      },
+      {
+        "text": "encontrar",
+        "start": 3.07,
+        "end": 3.43
+      },
+      {
+        "text": "-me",
+        "start": 3.43,
+        "end": 3.63
+      },
+      {
+        "text": "com",
+        "start": 3.63,
+        "end": 3.81
+      },
+      {
+        "text": "a",
+        "start": 3.81,
+        "end": 3.95
+      },
+      {
+        "text": "Ana",
+        "start": 3.95,
+        "end": 4.15
+      },
+      {
+        "text": "na",
+        "start": 4.15,
+        "end": 4.35
+      },
+      {
+        "text": "sexta",
+        "start": 4.35,
+        "end": 4.71
+      },
+      {
+        "text": "-feira.",
+        "start": 4.71,
+        "end": 5.01
+      },
+      {
+        "text": "Já",
+        "start": 5.49,
+        "end": 5.69
+      },
+      {
+        "text": "está",
+        "start": 5.69,
+        "end": 5.85
+      },
+      {
+        "text": "combinado",
+        "start": 5.85,
+        "end": 6.31
+      },
+      {
+        "text": "com",
+        "start": 6.31,
+        "end": 6.47
+      },
+      {
+        "text": "a",
+        "start": 6.47,
+        "end": 6.55
+      },
+      {
+        "text": "Ana.",
+        "start": 6.55,
+        "end": 6.75
+      }
+    ],
+    "ratio": 0.95
+  },
+  {
+    "id": "sulafat-c8-c16-00400",
+    "text": "We're leaving at seven significa Nós saímos às sete. A hora já está marcada.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"We're leaving at seven significa Nós saímos às sete. A hora já está marcada.\",\"pt-PT\"]]",
+      "[[\"We're leaving at seven significa Nós saímos às sete. A hora já está marcada.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 46.98,
+    "end": 52.51,
+    "words": [
+      {
+        "text": "We're",
+        "start": 0.32,
+        "end": 0.52
+      },
+      {
+        "text": "leaving",
+        "start": 0.52,
+        "end": 0.76
+      },
+      {
+        "text": "at",
+        "start": 0.76,
+        "end": 0.98
+      },
+      {
+        "text": "7.",
+        "start": 0.98,
+        "end": 1.26
+      },
+      {
+        "text": "Significa",
+        "start": 1.78,
+        "end": 2.3
+      },
+      {
+        "text": "nós",
+        "start": 2.3,
+        "end": 2.64
+      },
+      {
+        "text": "saímos",
+        "start": 2.64,
+        "end": 3.0
+      },
+      {
+        "text": "a",
+        "start": 3.0,
+        "end": 3.18
+      },
+      {
+        "text": "7.",
+        "start": 3.18,
+        "end": 3.48
+      },
+      {
+        "text": "A",
+        "start": 4.04,
+        "end": 4.2
+      },
+      {
+        "text": "hora",
+        "start": 4.2,
+        "end": 4.38
+      },
+      {
+        "text": "já",
+        "start": 4.38,
+        "end": 4.62
+      },
+      {
+        "text": "está",
+        "start": 4.62,
+        "end": 4.76
+      },
+      {
+        "text": "marcada.",
+        "start": 4.76,
+        "end": 5.22
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-00402",
+    "text": "What are you doing tonight? significa O que vais fazer hoje à noite?. Pergunta habitual antes de fazer um convite.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What are you doing tonight? significa O que vais fazer hoje à noite?. Pergunta habitual antes de fazer um convite.\",\"pt-PT\"]]",
+      "[[\"What are you doing tonight? significa O que vais fazer hoje à noite?. Pergunta habitual antes de fazer um convite.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 52.51,
+    "end": 59.28,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.31,
+        "end": 0.43
+      },
+      {
+        "text": "are",
+        "start": 0.43,
+        "end": 0.55
+      },
+      {
+        "text": "you",
+        "start": 0.55,
+        "end": 0.67
+      },
+      {
+        "text": "doing",
+        "start": 0.67,
+        "end": 0.87
+      },
+      {
+        "text": "tonight?",
+        "start": 0.87,
+        "end": 1.21
+      },
+      {
+        "text": "Significa",
+        "start": 1.89,
+        "end": 2.41
+      },
+      {
+        "text": "o",
+        "start": 2.41,
+        "end": 2.75
+      },
+      {
+        "text": "que",
+        "start": 2.75,
+        "end": 2.81
+      },
+      {
+        "text": "vais",
+        "start": 2.81,
+        "end": 2.97
+      },
+      {
+        "text": "fazer",
+        "start": 2.97,
+        "end": 3.27
+      },
+      {
+        "text": "hoje",
+        "start": 3.27,
+        "end": 3.45
+      },
+      {
+        "text": "à",
+        "start": 3.45,
+        "end": 3.55
+      },
+      {
+        "text": "noite.",
+        "start": 3.55,
+        "end": 3.73
+      },
+      {
+        "text": "Pergunta",
+        "start": 3.73,
+        "end": 4.75
+      },
+      {
+        "text": "habitual",
+        "start": 4.75,
+        "end": 5.23
+      },
+      {
+        "text": "antes",
+        "start": 5.23,
+        "end": 5.59
+      },
+      {
+        "text": "de",
+        "start": 5.59,
+        "end": 5.75
+      },
+      {
+        "text": "fazer",
+        "start": 5.75,
+        "end": 5.95
+      },
+      {
+        "text": "um",
+        "start": 5.95,
+        "end": 6.07
+      },
+      {
+        "text": "convite.",
+        "start": 6.07,
+        "end": 6.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00404",
+    "text": "I'm not working tomorrow significa Eu não trabalho amanhã. Negativa: já está decidido que não trabalhas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'm not working tomorrow significa Eu não trabalho amanhã. Negativa: já está decidido que não trabalhas.\",\"pt-PT\"]]",
+      "[[\"I'm not working tomorrow significa Eu não trabalho amanhã. Negativa: já está decidido que não trabalhas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 59.28,
+    "end": 67.12,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.26,
+        "end": 0.66
+      },
+      {
+        "text": "not",
+        "start": 0.66,
+        "end": 0.8
+      },
+      {
+        "text": "working",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "tomorrow.",
+        "start": 1.12,
+        "end": 1.54
+      },
+      {
+        "text": "Significa,",
+        "start": 2.12,
+        "end": 2.74
+      },
+      {
+        "text": "eu",
+        "start": 3.04,
+        "end": 3.12
+      },
+      {
+        "text": "não",
+        "start": 3.12,
+        "end": 3.26
+      },
+      {
+        "text": "trabalho",
+        "start": 3.26,
+        "end": 3.6
+      },
+      {
+        "text": "amanhã.",
+        "start": 3.6,
+        "end": 3.98
+      },
+      {
+        "text": "Negativa.",
+        "start": 4.66,
+        "end": 5.1
+      },
+      {
+        "text": "Já",
+        "start": 5.62,
+        "end": 5.82
+      },
+      {
+        "text": "está",
+        "start": 5.82,
+        "end": 6.02
+      },
+      {
+        "text": "decidido",
+        "start": 6.02,
+        "end": 6.52
+      },
+      {
+        "text": "que",
+        "start": 6.52,
+        "end": 6.72
+      },
+      {
+        "text": "não",
+        "start": 6.72,
+        "end": 6.92
+      },
+      {
+        "text": "trabalhas.",
+        "start": 6.92,
+        "end": 7.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00406",
+    "text": "Eu vou encontrar-me com o meu amigo no sábado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou encontrar-me com o meu amigo no sábado\",\"pt-PT\"]]",
+      "[[\"Eu vou encontrar-me com o meu amigo no sábado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 67.12,
+    "end": 69.76,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.56
+      },
+      {
+        "text": "vou",
+        "start": 0.56,
+        "end": 0.7
+      },
+      {
+        "text": "encontrar",
+        "start": 0.7,
+        "end": 1.0
+      },
+      {
+        "text": "-me",
+        "start": 1.0,
+        "end": 1.22
+      },
+      {
+        "text": "com",
+        "start": 1.22,
+        "end": 1.38
+      },
+      {
+        "text": "meu",
+        "start": 1.38,
+        "end": 1.52
+      },
+      {
+        "text": "amigo",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "no",
+        "start": 1.76,
+        "end": 1.94
+      },
+      {
+        "text": "sábado.",
+        "start": 1.94,
+        "end": 2.34
+      }
+    ],
+    "ratio": 0.8889
+  },
+  {
+    "id": "sulafat-c8-c16-00407",
+    "text": "O que vais fazer hoje à noite?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que vais fazer hoje à noite?\",\"pt-PT\"]]",
+      "[[\"O que vais fazer hoje à noite?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 69.76,
+    "end": 71.42,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.3,
+        "end": 0.42
+      },
+      {
+        "text": "que",
+        "start": 0.42,
+        "end": 0.48
+      },
+      {
+        "text": "vais",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "fazer",
+        "start": 0.64,
+        "end": 0.92
+      },
+      {
+        "text": "hoje",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "à",
+        "start": 1.06,
+        "end": 1.16
+      },
+      {
+        "text": "noite?",
+        "start": 1.16,
+        "end": 1.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00408",
+    "text": "Eu vou encontrar-me com a Ana na sexta-feira",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou encontrar-me com a Ana na sexta-feira\",\"pt-PT\"]]",
+      "[[\"Eu vou encontrar-me com a Ana na sexta-feira\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 71.42,
+    "end": 74.08,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.38,
+        "end": 0.54
+      },
+      {
+        "text": "vou",
+        "start": 0.54,
+        "end": 0.64
+      },
+      {
+        "text": "encontrar",
+        "start": 0.64,
+        "end": 0.94
+      },
+      {
+        "text": "-me",
+        "start": 0.94,
+        "end": 1.14
+      },
+      {
+        "text": "com",
+        "start": 1.14,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.38
+      },
+      {
+        "text": "Ana",
+        "start": 1.38,
+        "end": 1.56
+      },
+      {
+        "text": "na",
+        "start": 1.56,
+        "end": 1.74
+      },
+      {
+        "text": "sexta",
+        "start": 1.74,
+        "end": 2.06
+      },
+      {
+        "text": "-feira.",
+        "start": 2.06,
+        "end": 2.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00409",
+    "text": "Nós saímos às sete",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós saímos às sete\",\"pt-PT\"]]",
+      "[[\"Nós saímos às sete\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 74.08,
+    "end": 75.77,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.28,
+        "end": 0.52
+      },
+      {
+        "text": "saímos",
+        "start": 0.52,
+        "end": 0.82
+      },
+      {
+        "text": "às",
+        "start": 0.82,
+        "end": 1.02
+      },
+      {
+        "text": "sete.",
+        "start": 1.02,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00410",
+    "text": "Eu não trabalho amanhã",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não trabalho amanhã\",\"pt-PT\"]]",
+      "[[\"Eu não trabalho amanhã\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "05",
+    "start": 75.77,
+    "end": 77.36,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.31,
+        "end": 0.43
+      },
+      {
+        "text": "não",
+        "start": 0.43,
+        "end": 0.55
+      },
+      {
+        "text": "trabalho",
+        "start": 0.55,
+        "end": 0.87
+      },
+      {
+        "text": "amanhã.",
+        "start": 0.87,
+        "end": 1.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00411",
+    "text": "Tema 4. Comparar: -er than e more than. Para comparar, os adjetivos curtos ganham er. Os compridos levam more antes. Em ambos os casos segue-se than.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 4. Comparar: -er than e more than. Para comparar, os adjetivos curtos ganham er. Os compridos levam more antes. Em ambos os casos segue-se than.\",\"pt-PT\"]]",
+      "[[\"Tema 4. Comparar: -er than e more than. Para comparar, os adjetivos curtos ganham er. Os compridos levam more antes. Em ambos os casos segue-se than.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 77.36,
+    "end": 90.4,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.32,
+        "end": 0.5
+      },
+      {
+        "text": "4.",
+        "start": 0.5,
+        "end": 0.88
+      },
+      {
+        "text": "Comparar",
+        "start": 1.36,
+        "end": 2.0
+      },
+      {
+        "text": "e",
+        "start": 2.0,
+        "end": 2.48
+      },
+      {
+        "text": "R",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "than,",
+        "start": 2.8,
+        "end": 3.16
+      },
+      {
+        "text": "e",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "more",
+        "start": 3.76,
+        "end": 4.22
+      },
+      {
+        "text": "than.",
+        "start": 4.22,
+        "end": 4.54
+      },
+      {
+        "text": "Para",
+        "start": 4.94,
+        "end": 5.1
+      },
+      {
+        "text": "comparar,",
+        "start": 5.1,
+        "end": 5.6
+      },
+      {
+        "text": "os",
+        "start": 5.92,
+        "end": 6.06
+      },
+      {
+        "text": "adjetivos",
+        "start": 6.06,
+        "end": 6.5
+      },
+      {
+        "text": "curtos",
+        "start": 6.5,
+        "end": 6.98
+      },
+      {
+        "text": "ganham",
+        "start": 6.98,
+        "end": 7.28
+      },
+      {
+        "text": "ER.",
+        "start": 7.28,
+        "end": 7.74
+      },
+      {
+        "text": "Os",
+        "start": 7.74,
+        "end": 8.44
+      },
+      {
+        "text": "compridos",
+        "start": 8.44,
+        "end": 8.9
+      },
+      {
+        "text": "levam",
+        "start": 8.9,
+        "end": 9.34
+      },
+      {
+        "text": "more",
+        "start": 9.34,
+        "end": 9.68
+      },
+      {
+        "text": "antes,",
+        "start": 9.68,
+        "end": 10.14
+      },
+      {
+        "text": "em",
+        "start": 10.54,
+        "end": 10.82
+      },
+      {
+        "text": "ambos",
+        "start": 10.82,
+        "end": 11.02
+      },
+      {
+        "text": "os",
+        "start": 11.02,
+        "end": 11.18
+      },
+      {
+        "text": "casos",
+        "start": 11.18,
+        "end": 11.44
+      },
+      {
+        "text": "segue",
+        "start": 11.44,
+        "end": 11.96
+      },
+      {
+        "text": "-se",
+        "start": 11.96,
+        "end": 12.16
+      },
+      {
+        "text": "then.",
+        "start": 12.16,
+        "end": 12.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00413",
+    "text": "Bigger than significa Maior do que. Big dobra o g e ganha er.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Bigger than significa Maior do que. Big dobra o g e ganha er.\",\"pt-PT\"]]",
+      "[[\"Bigger than significa Maior do que. Big dobra o g e ganha er.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 90.4,
+    "end": 95.91,
+    "words": [
+      {
+        "text": "Bigger",
+        "start": 0.38,
+        "end": 0.66
+      },
+      {
+        "text": "than",
+        "start": 0.66,
+        "end": 0.9
+      },
+      {
+        "text": "significa",
+        "start": 0.9,
+        "end": 1.56
+      },
+      {
+        "text": "maior",
+        "start": 1.56,
+        "end": 2.28
+      },
+      {
+        "text": "do",
+        "start": 2.28,
+        "end": 2.52
+      },
+      {
+        "text": "que.",
+        "start": 2.52,
+        "end": 2.7
+      },
+      {
+        "text": "Big,",
+        "start": 3.1,
+        "end": 3.4
+      },
+      {
+        "text": "dobra",
+        "start": 3.62,
+        "end": 3.98
+      },
+      {
+        "text": "o",
+        "start": 3.98,
+        "end": 4.12
+      },
+      {
+        "text": "G",
+        "start": 4.12,
+        "end": 4.32
+      },
+      {
+        "text": "e",
+        "start": 4.32,
+        "end": 4.58
+      },
+      {
+        "text": "ganha",
+        "start": 4.58,
+        "end": 4.84
+      },
+      {
+        "text": "er.",
+        "start": 4.84,
+        "end": 5.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00415",
+    "text": "A minha casa é maior do que a tua casa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A minha casa é maior do que a tua casa.\",\"pt-PT\"]]",
+      "[[\"A minha casa é maior do que a tua casa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 95.91,
+    "end": 98.81,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.37,
+        "end": 0.61
+      },
+      {
+        "text": "minha",
+        "start": 0.61,
+        "end": 0.73
+      },
+      {
+        "text": "casa",
+        "start": 0.73,
+        "end": 1.11
+      },
+      {
+        "text": "é",
+        "start": 1.11,
+        "end": 1.37
+      },
+      {
+        "text": "maior",
+        "start": 1.37,
+        "end": 1.69
+      },
+      {
+        "text": "do",
+        "start": 1.69,
+        "end": 1.87
+      },
+      {
+        "text": "que",
+        "start": 1.87,
+        "end": 1.97
+      },
+      {
+        "text": "a",
+        "start": 1.97,
+        "end": 2.07
+      },
+      {
+        "text": "tua",
+        "start": 2.07,
+        "end": 2.17
+      },
+      {
+        "text": "casa.",
+        "start": 2.17,
+        "end": 2.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00417",
+    "text": "Smaller than significa Mais pequeno do que. Small mais er.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Smaller than significa Mais pequeno do que. Small mais er.\",\"pt-PT\"]]",
+      "[[\"Smaller than significa Mais pequeno do que. Small mais er.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 98.81,
+    "end": 103.92,
+    "words": [
+      {
+        "text": "Smaller",
+        "start": 0.41,
+        "end": 0.79
+      },
+      {
+        "text": "than",
+        "start": 0.79,
+        "end": 0.99
+      },
+      {
+        "text": "significa",
+        "start": 0.99,
+        "end": 1.75
+      },
+      {
+        "text": "mais",
+        "start": 1.75,
+        "end": 2.33
+      },
+      {
+        "text": "pequeno",
+        "start": 2.33,
+        "end": 2.77
+      },
+      {
+        "text": "do",
+        "start": 2.77,
+        "end": 2.93
+      },
+      {
+        "text": "que.",
+        "start": 2.93,
+        "end": 3.09
+      },
+      {
+        "text": "Small",
+        "start": 3.55,
+        "end": 3.89
+      },
+      {
+        "text": "mais",
+        "start": 3.89,
+        "end": 4.33
+      },
+      {
+        "text": "er.",
+        "start": 4.33,
+        "end": 4.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00419",
+    "text": "O gato é mais pequeno do que o cão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O gato é mais pequeno do que o cão.\",\"pt-PT\"]]",
+      "[[\"O gato é mais pequeno do que o cão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 103.92,
+    "end": 106.27,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.32,
+        "end": 0.6
+      },
+      {
+        "text": "gato",
+        "start": 0.6,
+        "end": 0.86
+      },
+      {
+        "text": "é",
+        "start": 0.86,
+        "end": 0.96
+      },
+      {
+        "text": "mais",
+        "start": 0.96,
+        "end": 1.14
+      },
+      {
+        "text": "pequeno",
+        "start": 1.14,
+        "end": 1.52
+      },
+      {
+        "text": "do",
+        "start": 1.52,
+        "end": 1.66
+      },
+      {
+        "text": "que",
+        "start": 1.66,
+        "end": 1.76
+      },
+      {
+        "text": "o",
+        "start": 1.76,
+        "end": 1.84
+      },
+      {
+        "text": "cão.",
+        "start": 1.84,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00421",
+    "text": "Cheaper than significa Mais barato do que. Cheap mais er.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cheaper than significa Mais barato do que. Cheap mais er.\",\"pt-PT\"]]",
+      "[[\"Cheaper than significa Mais barato do que. Cheap mais er.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 106.27,
+    "end": 111.02,
+    "words": [
+      {
+        "text": "Cheaper",
+        "start": 0.35,
+        "end": 0.65
+      },
+      {
+        "text": "than",
+        "start": 0.65,
+        "end": 0.89
+      },
+      {
+        "text": "significa",
+        "start": 0.89,
+        "end": 1.57
+      },
+      {
+        "text": "mais",
+        "start": 1.57,
+        "end": 2.11
+      },
+      {
+        "text": "barato",
+        "start": 2.11,
+        "end": 2.53
+      },
+      {
+        "text": "do",
+        "start": 2.53,
+        "end": 2.69
+      },
+      {
+        "text": "que.",
+        "start": 2.69,
+        "end": 2.85
+      },
+      {
+        "text": "Cheep",
+        "start": 3.25,
+        "end": 3.69
+      },
+      {
+        "text": "mais",
+        "start": 3.69,
+        "end": 4.01
+      },
+      {
+        "text": "er.",
+        "start": 4.01,
+        "end": 4.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00423",
+    "text": "O arroz é mais barato do que a carne.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O arroz é mais barato do que a carne.\",\"pt-PT\"]]",
+      "[[\"O arroz é mais barato do que a carne.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 111.02,
+    "end": 113.04,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.26,
+        "end": 0.5
+      },
+      {
+        "text": "arroz",
+        "start": 0.5,
+        "end": 0.74
+      },
+      {
+        "text": "é",
+        "start": 0.74,
+        "end": 0.88
+      },
+      {
+        "text": "mais",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "barato",
+        "start": 1.04,
+        "end": 1.4
+      },
+      {
+        "text": "do",
+        "start": 1.4,
+        "end": 1.54
+      },
+      {
+        "text": "que",
+        "start": 1.54,
+        "end": 1.66
+      },
+      {
+        "text": "a",
+        "start": 1.66,
+        "end": 1.74
+      },
+      {
+        "text": "carne.",
+        "start": 1.74,
+        "end": 2.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00425",
+    "text": "More beautiful than significa Mais bonito do que. Beautiful é comprido: usa-se more, sem er.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"More beautiful than significa Mais bonito do que. Beautiful é comprido: usa-se more, sem er.\",\"pt-PT\"]]",
+      "[[\"More beautiful than significa Mais bonito do que. Beautiful é comprido: usa-se more, sem er.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 113.04,
+    "end": 122.2,
+    "words": [
+      {
+        "text": "More",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "text": "beautiful",
+        "start": 0.8,
+        "end": 1.24
+      },
+      {
+        "text": "than",
+        "start": 1.24,
+        "end": 1.54
+      },
+      {
+        "text": "significa",
+        "start": 1.54,
+        "end": 2.18
+      },
+      {
+        "text": "mais",
+        "start": 2.18,
+        "end": 2.96
+      },
+      {
+        "text": "bonito",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "do",
+        "start": 3.36,
+        "end": 3.58
+      },
+      {
+        "text": "que.",
+        "start": 3.58,
+        "end": 3.72
+      },
+      {
+        "text": "Beautiful",
+        "start": 4.12,
+        "end": 4.72
+      },
+      {
+        "text": "é",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "cumprido,",
+        "start": 5.28,
+        "end": 5.94
+      },
+      {
+        "text": "usa",
+        "start": 6.28,
+        "end": 6.6
+      },
+      {
+        "text": "-se",
+        "start": 6.6,
+        "end": 6.86
+      },
+      {
+        "text": "more",
+        "start": 6.86,
+        "end": 7.44
+      },
+      {
+        "text": "sem",
+        "start": 7.44,
+        "end": 8.12
+      },
+      {
+        "text": "er.",
+        "start": 8.12,
+        "end": 8.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00427",
+    "text": "Maputo é mais bonita do que a minha cidade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Maputo é mais bonita do que a minha cidade.\",\"pt-PT\"]]",
+      "[[\"Maputo é mais bonita do que a minha cidade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 122.2,
+    "end": 126.5,
+    "words": [
+      {
+        "text": "Maputo",
+        "start": 0.5,
+        "end": 1.24
+      },
+      {
+        "text": "é",
+        "start": 1.24,
+        "end": 1.5
+      },
+      {
+        "text": "mais",
+        "start": 1.5,
+        "end": 1.86
+      },
+      {
+        "text": "bonita",
+        "start": 1.86,
+        "end": 2.44
+      },
+      {
+        "text": "do",
+        "start": 2.44,
+        "end": 2.64
+      },
+      {
+        "text": "que",
+        "start": 2.64,
+        "end": 2.78
+      },
+      {
+        "text": "a",
+        "start": 2.78,
+        "end": 2.88
+      },
+      {
+        "text": "minha",
+        "start": 2.88,
+        "end": 3.02
+      },
+      {
+        "text": "cidade.",
+        "start": 3.02,
+        "end": 3.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00429",
+    "text": "More expensive than significa Mais caro do que. Expensive é comprido: more expensive.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"More expensive than significa Mais caro do que. Expensive é comprido: more expensive.\",\"pt-PT\"]]",
+      "[[\"More expensive than significa Mais caro do que. Expensive é comprido: more expensive.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 126.5,
+    "end": 134.49,
+    "words": [
+      {
+        "text": "More",
+        "start": 0.8,
+        "end": 1.0
+      },
+      {
+        "text": "expensive",
+        "start": 1.0,
+        "end": 1.64
+      },
+      {
+        "text": "than",
+        "start": 1.64,
+        "end": 1.98
+      },
+      {
+        "text": "significa",
+        "start": 1.98,
+        "end": 2.62
+      },
+      {
+        "text": "mais",
+        "start": 2.62,
+        "end": 3.3
+      },
+      {
+        "text": "caro",
+        "start": 3.3,
+        "end": 3.88
+      },
+      {
+        "text": "do",
+        "start": 3.88,
+        "end": 4.08
+      },
+      {
+        "text": "que.",
+        "start": 4.08,
+        "end": 4.34
+      },
+      {
+        "text": "Expensive",
+        "start": 5.0,
+        "end": 5.64
+      },
+      {
+        "text": "é",
+        "start": 5.64,
+        "end": 5.82
+      },
+      {
+        "text": "cumprido,",
+        "start": 5.82,
+        "end": 6.24
+      },
+      {
+        "text": "more",
+        "start": 6.62,
+        "end": 6.86
+      },
+      {
+        "text": "expensive.",
+        "start": 6.86,
+        "end": 7.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00431",
+    "text": "O carro é mais caro do que a bicicleta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O carro é mais caro do que a bicicleta.\",\"pt-PT\"]]",
+      "[[\"O carro é mais caro do que a bicicleta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 134.49,
+    "end": 137.89,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.55,
+        "end": 0.67
+      },
+      {
+        "text": "carro",
+        "start": 0.67,
+        "end": 1.03
+      },
+      {
+        "text": "é",
+        "start": 1.03,
+        "end": 1.25
+      },
+      {
+        "text": "mais",
+        "start": 1.25,
+        "end": 1.53
+      },
+      {
+        "text": "caro",
+        "start": 1.53,
+        "end": 2.03
+      },
+      {
+        "text": "do",
+        "start": 2.03,
+        "end": 2.11
+      },
+      {
+        "text": "que",
+        "start": 2.11,
+        "end": 2.23
+      },
+      {
+        "text": "a",
+        "start": 2.23,
+        "end": 2.33
+      },
+      {
+        "text": "bicicleta.",
+        "start": 2.33,
+        "end": 2.95
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00433",
+    "text": "O meu irmão é mais alto do que eu",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu irmão é mais alto do que eu\",\"pt-PT\"]]",
+      "[[\"O meu irmão é mais alto do que eu\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 137.89,
+    "end": 140.94,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.45,
+        "end": 1.05
+      },
+      {
+        "text": "meu",
+        "start": 1.05,
+        "end": 1.19
+      },
+      {
+        "text": "irmão",
+        "start": 1.19,
+        "end": 1.59
+      },
+      {
+        "text": "é",
+        "start": 1.59,
+        "end": 1.73
+      },
+      {
+        "text": "mais",
+        "start": 1.73,
+        "end": 2.07
+      },
+      {
+        "text": "alto",
+        "start": 2.07,
+        "end": 2.45
+      },
+      {
+        "text": "do",
+        "start": 2.45,
+        "end": 2.69
+      },
+      {
+        "text": "que",
+        "start": 2.69,
+        "end": 2.85
+      },
+      {
+        "text": "eu.",
+        "start": 2.85,
+        "end": 3.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00435",
+    "text": "A carne é mais cara do que o arroz",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A carne é mais cara do que o arroz\",\"pt-PT\"]]",
+      "[[\"A carne é mais cara do que o arroz\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 140.94,
+    "end": 145.02,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.0,
+        "end": 0.92
+      },
+      {
+        "text": "carne",
+        "start": 0.92,
+        "end": 1.9
+      },
+      {
+        "text": "é",
+        "start": 1.9,
+        "end": 2.14
+      },
+      {
+        "text": "mais",
+        "start": 2.14,
+        "end": 2.4
+      },
+      {
+        "text": "cara",
+        "start": 2.4,
+        "end": 2.82
+      },
+      {
+        "text": "do",
+        "start": 2.82,
+        "end": 3.08
+      },
+      {
+        "text": "que",
+        "start": 3.08,
+        "end": 3.2
+      },
+      {
+        "text": "o",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "arroz,",
+        "start": 3.28,
+        "end": 3.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00436",
+    "text": "Maior do que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Maior do que\",\"pt-PT\"]]",
+      "[[\"Maior do que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 145.02,
+    "end": 147.34,
+    "words": [
+      {
+        "text": "maior",
+        "start": 0.38,
+        "end": 1.36
+      },
+      {
+        "text": "do",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "que,",
+        "start": 1.68,
+        "end": 1.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00437",
+    "text": "Mais pequeno do que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Mais pequeno do que\",\"pt-PT\"]]",
+      "[[\"Mais pequeno do que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 147.34,
+    "end": 149.72,
+    "words": [
+      {
+        "text": "mais",
+        "start": 0.42,
+        "end": 0.9
+      },
+      {
+        "text": "pequeno",
+        "start": 0.9,
+        "end": 1.5
+      },
+      {
+        "text": "do",
+        "start": 1.5,
+        "end": 1.72
+      },
+      {
+        "text": "que,",
+        "start": 1.72,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00438",
+    "text": "Mais barato do que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Mais barato do que\",\"pt-PT\"]]",
+      "[[\"Mais barato do que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 149.72,
+    "end": 151.8,
+    "words": [
+      {
+        "text": "mais",
+        "start": 0.42,
+        "end": 0.76
+      },
+      {
+        "text": "barato",
+        "start": 0.76,
+        "end": 1.28
+      },
+      {
+        "text": "do",
+        "start": 1.28,
+        "end": 1.48
+      },
+      {
+        "text": "que,",
+        "start": 1.48,
+        "end": 1.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00439",
+    "text": "Mais bonito do que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Mais bonito do que\",\"pt-PT\"]]",
+      "[[\"Mais bonito do que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 151.8,
+    "end": 153.97,
+    "words": [
+      {
+        "text": "mais",
+        "start": 0.36,
+        "end": 0.76
+      },
+      {
+        "text": "bonito",
+        "start": 0.76,
+        "end": 1.22
+      },
+      {
+        "text": "do",
+        "start": 1.22,
+        "end": 1.58
+      },
+      {
+        "text": "que,",
+        "start": 1.58,
+        "end": 1.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00440",
+    "text": "Mais caro do que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Mais caro do que\",\"pt-PT\"]]",
+      "[[\"Mais caro do que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.4"
+    ],
+    "batch": "05",
+    "start": 153.97,
+    "end": 156.17,
+    "words": [
+      {
+        "text": "mais",
+        "start": 0.35,
+        "end": 0.89
+      },
+      {
+        "text": "caro",
+        "start": 0.89,
+        "end": 1.41
+      },
+      {
+        "text": "do",
+        "start": 1.41,
+        "end": 1.55
+      },
+      {
+        "text": "que.",
+        "start": 1.55,
+        "end": 1.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00443",
+    "text": "Tema 5. Better, worse e as... as. Good e bad têm comparativos próprios. Para dizer que duas coisas são iguais, usa as, adjetivo, as.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 5. Better, worse e as... as. Good e bad têm comparativos próprios. Para dizer que duas coisas são iguais, usa as, adjetivo, as.\",\"pt-PT\"]]",
+      "[[\"Tema 5. Better, worse e as... as. Good e bad têm comparativos próprios. Para dizer que duas coisas são iguais, usa as, adjetivo, as.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 156.17,
+    "end": 170.85,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.39,
+        "end": 0.79
+      },
+      {
+        "text": "5",
+        "start": 0.79,
+        "end": 1.15
+      },
+      {
+        "text": "Better,",
+        "start": 1.15,
+        "end": 2.27
+      },
+      {
+        "text": "wars",
+        "start": 2.85,
+        "end": 3.43
+      },
+      {
+        "text": "e",
+        "start": 3.43,
+        "end": 3.99
+      },
+      {
+        "text": "as",
+        "start": 3.99,
+        "end": 4.85
+      },
+      {
+        "text": "as.",
+        "start": 4.85,
+        "end": 5.45
+      },
+      {
+        "text": "Good",
+        "start": 6.17,
+        "end": 6.77
+      },
+      {
+        "text": "e",
+        "start": 6.77,
+        "end": 6.95
+      },
+      {
+        "text": "bad",
+        "start": 6.95,
+        "end": 7.25
+      },
+      {
+        "text": "tem",
+        "start": 7.25,
+        "end": 7.61
+      },
+      {
+        "text": "comparativos",
+        "start": 7.61,
+        "end": 8.33
+      },
+      {
+        "text": "próprios.",
+        "start": 8.33,
+        "end": 8.97
+      },
+      {
+        "text": "Para",
+        "start": 8.97,
+        "end": 9.51
+      },
+      {
+        "text": "dizer",
+        "start": 9.51,
+        "end": 9.79
+      },
+      {
+        "text": "que",
+        "start": 9.79,
+        "end": 9.97
+      },
+      {
+        "text": "duas",
+        "start": 9.97,
+        "end": 10.15
+      },
+      {
+        "text": "coisas",
+        "start": 10.15,
+        "end": 10.43
+      },
+      {
+        "text": "são",
+        "start": 10.43,
+        "end": 10.67
+      },
+      {
+        "text": "iguais,",
+        "start": 10.67,
+        "end": 11.11
+      },
+      {
+        "text": "usa",
+        "start": 11.33,
+        "end": 11.77
+      },
+      {
+        "text": "as",
+        "start": 11.77,
+        "end": 12.65
+      },
+      {
+        "text": "adjetivo",
+        "start": 12.65,
+        "end": 13.57
+      },
+      {
+        "text": "as.",
+        "start": 13.57,
+        "end": 14.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00445",
+    "text": "Better than significa Melhor do que. Comparativo de good. Nunca digas more good.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Better than significa Melhor do que. Comparativo de good. Nunca digas more good.\",\"pt-PT\"]]",
+      "[[\"Better than significa Melhor do que. Comparativo de good. Nunca digas more good.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 170.85,
+    "end": 178.56,
+    "words": [
+      {
+        "text": "Better",
+        "start": 0.47,
+        "end": 0.79
+      },
+      {
+        "text": "than",
+        "start": 0.79,
+        "end": 1.21
+      },
+      {
+        "text": "significa",
+        "start": 1.21,
+        "end": 1.71
+      },
+      {
+        "text": "melhor",
+        "start": 1.71,
+        "end": 2.45
+      },
+      {
+        "text": "do",
+        "start": 2.45,
+        "end": 2.75
+      },
+      {
+        "text": "que.",
+        "start": 2.75,
+        "end": 2.97
+      },
+      {
+        "text": "Comparativo",
+        "start": 3.55,
+        "end": 4.17
+      },
+      {
+        "text": "de",
+        "start": 4.17,
+        "end": 4.41
+      },
+      {
+        "text": "good.",
+        "start": 4.41,
+        "end": 4.91
+      },
+      {
+        "text": "Nunca",
+        "start": 5.35,
+        "end": 5.83
+      },
+      {
+        "text": "digas",
+        "start": 5.83,
+        "end": 6.27
+      },
+      {
+        "text": "more",
+        "start": 6.27,
+        "end": 6.79
+      },
+      {
+        "text": "good.",
+        "start": 6.79,
+        "end": 7.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00447",
+    "text": "Este telefone é melhor do que o meu.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Este telefone é melhor do que o meu.\",\"pt-PT\"]]",
+      "[[\"Este telefone é melhor do que o meu.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 178.56,
+    "end": 181.51,
+    "words": [
+      {
+        "text": "Este",
+        "start": 0.54,
+        "end": 0.82
+      },
+      {
+        "text": "telefone",
+        "start": 0.82,
+        "end": 1.5
+      },
+      {
+        "text": "é",
+        "start": 1.5,
+        "end": 1.64
+      },
+      {
+        "text": "melhor",
+        "start": 1.64,
+        "end": 1.98
+      },
+      {
+        "text": "do",
+        "start": 1.98,
+        "end": 2.24
+      },
+      {
+        "text": "que",
+        "start": 2.24,
+        "end": 2.32
+      },
+      {
+        "text": "o",
+        "start": 2.32,
+        "end": 2.42
+      },
+      {
+        "text": "meu.",
+        "start": 2.42,
+        "end": 2.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00449",
+    "text": "Worse than significa Pior do que. Comparativo de bad.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Worse than significa Pior do que. Comparativo de bad.\",\"pt-PT\"]]",
+      "[[\"Worse than significa Pior do que. Comparativo de bad.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 181.51,
+    "end": 186.51,
+    "words": [
+      {
+        "text": "Worst",
+        "start": 0.45,
+        "end": 0.97
+      },
+      {
+        "text": "than",
+        "start": 0.97,
+        "end": 1.21
+      },
+      {
+        "text": "significa",
+        "start": 1.21,
+        "end": 1.79
+      },
+      {
+        "text": "pior",
+        "start": 1.79,
+        "end": 2.31
+      },
+      {
+        "text": "do",
+        "start": 2.31,
+        "end": 2.61
+      },
+      {
+        "text": "que.",
+        "start": 2.61,
+        "end": 2.83
+      },
+      {
+        "text": "Comparativo",
+        "start": 3.25,
+        "end": 3.85
+      },
+      {
+        "text": "de",
+        "start": 3.85,
+        "end": 4.07
+      },
+      {
+        "text": "bad.",
+        "start": 4.07,
+        "end": 4.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00451",
+    "text": "Hoje está pior do que ontem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Hoje está pior do que ontem.\",\"pt-PT\"]]",
+      "[[\"Hoje está pior do que ontem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 186.51,
+    "end": 189.38,
+    "words": [
+      {
+        "text": "Hoje",
+        "start": 0.49,
+        "end": 0.87
+      },
+      {
+        "text": "está",
+        "start": 0.87,
+        "end": 1.21
+      },
+      {
+        "text": "pior",
+        "start": 1.21,
+        "end": 1.55
+      },
+      {
+        "text": "do",
+        "start": 1.55,
+        "end": 1.79
+      },
+      {
+        "text": "que",
+        "start": 1.79,
+        "end": 1.91
+      },
+      {
+        "text": "ontem.",
+        "start": 1.91,
+        "end": 2.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00453",
+    "text": "As tall as significa Tão alto como. Igualdade: as mais adjetivo mais as.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As tall as significa Tão alto como. Igualdade: as mais adjetivo mais as.\",\"pt-PT\"]]",
+      "[[\"As tall as significa Tão alto como. Igualdade: as mais adjetivo mais as.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 189.38,
+    "end": 197.52,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.6,
+        "end": 0.84
+      },
+      {
+        "text": "tall",
+        "start": 0.84,
+        "end": 1.22
+      },
+      {
+        "text": "as",
+        "start": 1.22,
+        "end": 1.66
+      },
+      {
+        "text": "significa",
+        "start": 1.66,
+        "end": 2.22
+      },
+      {
+        "text": "tão",
+        "start": 2.22,
+        "end": 2.78
+      },
+      {
+        "text": "alto",
+        "start": 2.78,
+        "end": 3.22
+      },
+      {
+        "text": "como.",
+        "start": 3.22,
+        "end": 3.62
+      },
+      {
+        "text": "igualdade.",
+        "start": 3.62,
+        "end": 4.74
+      },
+      {
+        "text": "As",
+        "start": 5.08,
+        "end": 5.5
+      },
+      {
+        "text": "mais",
+        "start": 5.5,
+        "end": 5.98
+      },
+      {
+        "text": "adjetivo,",
+        "start": 5.98,
+        "end": 6.78
+      },
+      {
+        "text": "mais",
+        "start": 6.9,
+        "end": 7.22
+      },
+      {
+        "text": "as.",
+        "start": 7.22,
+        "end": 7.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00455",
+    "text": "Ela é tão alta como a mãe.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela é tão alta como a mãe.\",\"pt-PT\"]]",
+      "[[\"Ela é tão alta como a mãe.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 197.52,
+    "end": 200.12,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.38,
+        "end": 0.62
+      },
+      {
+        "text": "é",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "text": "tão",
+        "start": 0.76,
+        "end": 1.02
+      },
+      {
+        "text": "alta",
+        "start": 1.02,
+        "end": 1.46
+      },
+      {
+        "text": "como",
+        "start": 1.46,
+        "end": 1.76
+      },
+      {
+        "text": "a",
+        "start": 1.76,
+        "end": 1.88
+      },
+      {
+        "text": "mãe.",
+        "start": 1.88,
+        "end": 2.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00457",
+    "text": "Not as big as significa Não tão grande como. Com not, dizes que uma coisa é menos do que a outra.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Not as big as significa Não tão grande como. Com not, dizes que uma coisa é menos do que a outra.\",\"pt-PT\"]]",
+      "[[\"Not as big as significa Não tão grande como. Com not, dizes que uma coisa é menos do que a outra.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 200.12,
+    "end": 208.32,
+    "words": [
+      {
+        "text": "Not",
+        "start": 0.52,
+        "end": 0.82
+      },
+      {
+        "text": "as",
+        "start": 0.82,
+        "end": 1.1
+      },
+      {
+        "text": "big",
+        "start": 1.1,
+        "end": 1.36
+      },
+      {
+        "text": "as",
+        "start": 1.36,
+        "end": 1.82
+      },
+      {
+        "text": "significa",
+        "start": 1.82,
+        "end": 2.38
+      },
+      {
+        "text": "não",
+        "start": 2.38,
+        "end": 3.08
+      },
+      {
+        "text": "tão",
+        "start": 3.08,
+        "end": 3.4
+      },
+      {
+        "text": "grande",
+        "start": 3.4,
+        "end": 3.8
+      },
+      {
+        "text": "como.",
+        "start": 3.8,
+        "end": 4.16
+      },
+      {
+        "text": "Com",
+        "start": 4.8,
+        "end": 5.1
+      },
+      {
+        "text": "not,",
+        "start": 5.1,
+        "end": 5.52
+      },
+      {
+        "text": "dizes",
+        "start": 5.64,
+        "end": 6.08
+      },
+      {
+        "text": "que",
+        "start": 6.08,
+        "end": 6.2
+      },
+      {
+        "text": "uma",
+        "start": 6.2,
+        "end": 6.34
+      },
+      {
+        "text": "coisa",
+        "start": 6.34,
+        "end": 6.56
+      },
+      {
+        "text": "é",
+        "start": 6.56,
+        "end": 6.74
+      },
+      {
+        "text": "menos",
+        "start": 6.74,
+        "end": 7.06
+      },
+      {
+        "text": "do",
+        "start": 7.06,
+        "end": 7.26
+      },
+      {
+        "text": "que",
+        "start": 7.26,
+        "end": 7.38
+      },
+      {
+        "text": "a",
+        "start": 7.38,
+        "end": 7.48
+      },
+      {
+        "text": "outra.",
+        "start": 7.48,
+        "end": 7.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00459",
+    "text": "A minha casa não é tão grande como a tua.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A minha casa não é tão grande como a tua.\",\"pt-PT\"]]",
+      "[[\"A minha casa não é tão grande como a tua.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 208.32,
+    "end": 211.44,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "minha",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "casa",
+        "start": 0.78,
+        "end": 1.16
+      },
+      {
+        "text": "não",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "é",
+        "start": 1.4,
+        "end": 1.56
+      },
+      {
+        "text": "tão",
+        "start": 1.56,
+        "end": 1.8
+      },
+      {
+        "text": "grande",
+        "start": 1.8,
+        "end": 2.14
+      },
+      {
+        "text": "como",
+        "start": 2.14,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.42
+      },
+      {
+        "text": "tua.",
+        "start": 2.42,
+        "end": 2.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00461",
+    "text": "O meu carro não é tão rápido como o teu carro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu carro não é tão rápido como o teu carro\",\"pt-PT\"]]",
+      "[[\"O meu carro não é tão rápido como o teu carro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 211.44,
+    "end": 214.8,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.5,
+        "end": 0.64
+      },
+      {
+        "text": "meu",
+        "start": 0.64,
+        "end": 0.76
+      },
+      {
+        "text": "carro",
+        "start": 0.76,
+        "end": 1.08
+      },
+      {
+        "text": "não",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "text": "é",
+        "start": 1.28,
+        "end": 1.48
+      },
+      {
+        "text": "tão",
+        "start": 1.48,
+        "end": 1.68
+      },
+      {
+        "text": "rápido",
+        "start": 1.68,
+        "end": 2.06
+      },
+      {
+        "text": "como",
+        "start": 2.06,
+        "end": 2.36
+      },
+      {
+        "text": "o",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "text": "teu",
+        "start": 2.48,
+        "end": 2.54
+      },
+      {
+        "text": "carro.",
+        "start": 2.54,
+        "end": 2.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00463",
+    "text": "O chá é melhor do que o café",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O chá é melhor do que o café\",\"pt-PT\"]]",
+      "[[\"O chá é melhor do que o café\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 214.8,
+    "end": 217.34,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.44,
+        "end": 0.6
+      },
+      {
+        "text": "chá",
+        "start": 0.6,
+        "end": 0.98
+      },
+      {
+        "text": "é",
+        "start": 0.98,
+        "end": 1.14
+      },
+      {
+        "text": "melhor",
+        "start": 1.14,
+        "end": 1.46
+      },
+      {
+        "text": "do",
+        "start": 1.46,
+        "end": 1.64
+      },
+      {
+        "text": "que",
+        "start": 1.64,
+        "end": 1.84
+      },
+      {
+        "text": "o",
+        "start": 1.84,
+        "end": 1.88
+      },
+      {
+        "text": "café.",
+        "start": 1.88,
+        "end": 2.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00464",
+    "text": "Melhor do que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Melhor do que\",\"pt-PT\"]]",
+      "[[\"Melhor do que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 217.34,
+    "end": 219.07,
+    "words": [
+      {
+        "text": "Melhor",
+        "start": 0.34,
+        "end": 1.1
+      },
+      {
+        "text": "do",
+        "start": 1.1,
+        "end": 1.26
+      },
+      {
+        "text": "que.",
+        "start": 1.26,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00465",
+    "text": "Pior do que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Pior do que\",\"pt-PT\"]]",
+      "[[\"Pior do que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 219.07,
+    "end": 220.98,
+    "words": [
+      {
+        "text": "Pior",
+        "start": 0.25,
+        "end": 1.03
+      },
+      {
+        "text": "do",
+        "start": 1.03,
+        "end": 1.25
+      },
+      {
+        "text": "que.",
+        "start": 1.25,
+        "end": 1.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00466",
+    "text": "Tão alto como",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tão alto como\",\"pt-PT\"]]",
+      "[[\"Tão alto como\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 220.98,
+    "end": 222.9,
+    "words": [
+      {
+        "text": "Tão",
+        "start": 0.44,
+        "end": 0.7
+      },
+      {
+        "text": "alto",
+        "start": 0.7,
+        "end": 1.1
+      },
+      {
+        "text": "como.",
+        "start": 1.1,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00467",
+    "text": "Não tão grande como",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não tão grande como\",\"pt-PT\"]]",
+      "[[\"Não tão grande como\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.5"
+    ],
+    "batch": "05",
+    "start": 222.9,
+    "end": 225.23,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.42,
+        "end": 0.8
+      },
+      {
+        "text": "tão",
+        "start": 0.8,
+        "end": 1.1
+      },
+      {
+        "text": "grande",
+        "start": 1.1,
+        "end": 1.5
+      },
+      {
+        "text": "como.",
+        "start": 1.5,
+        "end": 1.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00468",
+    "text": "Tema 6. O maior, o melhor: superlativos. Para dizer que algo está acima de todos, os adjetivos curtos ganham est e os compridos levam most. Antes vem sempre the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 6. O maior, o melhor: superlativos. Para dizer que algo está acima de todos, os adjetivos curtos ganham est e os compridos levam most. Antes vem sempre the.\",\"pt-PT\"]]",
+      "[[\"Tema 6. O maior, o melhor: superlativos. Para dizer que algo está acima de todos, os adjetivos curtos ganham est e os compridos levam most. Antes vem sempre the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "05",
+    "start": 225.23,
+    "end": 240.0,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.49,
+        "end": 0.79
+      },
+      {
+        "text": "6.",
+        "start": 0.79,
+        "end": 1.07
+      },
+      {
+        "text": "O",
+        "start": 1.71,
+        "end": 1.87
+      },
+      {
+        "text": "maior.",
+        "start": 1.87,
+        "end": 2.31
+      },
+      {
+        "text": "O",
+        "start": 2.81,
+        "end": 2.89
+      },
+      {
+        "text": "melhor.",
+        "start": 2.89,
+        "end": 3.31
+      },
+      {
+        "text": "Superlativos.",
+        "start": 3.81,
+        "end": 4.61
+      },
+      {
+        "text": "Para",
+        "start": 5.37,
+        "end": 5.53
+      },
+      {
+        "text": "dizer",
+        "start": 5.53,
+        "end": 5.79
+      },
+      {
+        "text": "que",
+        "start": 5.79,
+        "end": 6.03
+      },
+      {
+        "text": "algo",
+        "start": 6.03,
+        "end": 6.25
+      },
+      {
+        "text": "está",
+        "start": 6.25,
+        "end": 6.51
+      },
+      {
+        "text": "acima",
+        "start": 6.51,
+        "end": 6.99
+      },
+      {
+        "text": "de",
+        "start": 6.99,
+        "end": 7.17
+      },
+      {
+        "text": "todos,",
+        "start": 7.17,
+        "end": 7.49
+      },
+      {
+        "text": "os",
+        "start": 7.89,
+        "end": 8.05
+      },
+      {
+        "text": "aditivos",
+        "start": 8.05,
+        "end": 8.53
+      },
+      {
+        "text": "curtos",
+        "start": 8.53,
+        "end": 9.03
+      },
+      {
+        "text": "ganham",
+        "start": 9.03,
+        "end": 9.39
+      },
+      {
+        "text": "EST",
+        "start": 9.39,
+        "end": 10.01
+      },
+      {
+        "text": "e",
+        "start": 10.01,
+        "end": 10.81
+      },
+      {
+        "text": "os",
+        "start": 10.81,
+        "end": 10.93
+      },
+      {
+        "text": "compridos",
+        "start": 10.93,
+        "end": 11.35
+      },
+      {
+        "text": "levam",
+        "start": 11.35,
+        "end": 11.75
+      },
+      {
+        "text": "MOST.",
+        "start": 11.75,
+        "end": 12.37
+      },
+      {
+        "text": "antes",
+        "start": 12.37,
+        "end": 13.19
+      },
+      {
+        "text": "vem",
+        "start": 13.19,
+        "end": 13.43
+      },
+      {
+        "text": "sempre",
+        "start": 13.43,
+        "end": 13.81
+      },
+      {
+        "text": "the.",
+        "start": 13.81,
+        "end": 14.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00470",
+    "text": "The biggest significa O maior. Big dobra o g e ganha est.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The biggest significa O maior. Big dobra o g e ganha est.\",\"pt-PT\"]]",
+      "[[\"The biggest significa O maior. Big dobra o g e ganha est.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "05",
+    "start": 240.0,
+    "end": 246.65,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.38,
+        "end": 0.7
+      },
+      {
+        "text": "biggest",
+        "start": 0.7,
+        "end": 1.18
+      },
+      {
+        "text": "significa",
+        "start": 1.18,
+        "end": 1.74
+      },
+      {
+        "text": "o",
+        "start": 1.74,
+        "end": 2.42
+      },
+      {
+        "text": "maior.",
+        "start": 2.42,
+        "end": 2.92
+      },
+      {
+        "text": "Big",
+        "start": 3.64,
+        "end": 4.08
+      },
+      {
+        "text": "dobra",
+        "start": 4.08,
+        "end": 4.74
+      },
+      {
+        "text": "o",
+        "start": 4.74,
+        "end": 4.84
+      },
+      {
+        "text": "G",
+        "start": 4.84,
+        "end": 5.08
+      },
+      {
+        "text": "e",
+        "start": 5.08,
+        "end": 5.38
+      },
+      {
+        "text": "ganha",
+        "start": 5.38,
+        "end": 5.68
+      },
+      {
+        "text": "EST.",
+        "start": 5.68,
+        "end": 6.24
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00472",
+    "text": "Esta é a maior cidade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Esta é a maior cidade.\",\"pt-PT\"]]",
+      "[[\"Esta é a maior cidade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.6"
+    ],
+    "batch": "05",
+    "start": 246.65,
+    "end": 249.16,
+    "words": [
+      {
+        "text": "Esta",
+        "start": 0.41,
+        "end": 0.85
+      },
+      {
+        "text": "é",
+        "start": 0.85,
+        "end": 1.05
+      },
+      {
+        "text": "a",
+        "start": 1.05,
+        "end": 1.13
+      },
+      {
+        "text": "maior",
+        "start": 1.13,
+        "end": 1.57
+      },
+      {
+        "text": "cidade.",
+        "start": 1.57,
+        "end": 2.01
+      }
+    ],
+    "ratio": 1.0
+  }
+]

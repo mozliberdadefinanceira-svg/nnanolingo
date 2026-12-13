@@ -1,0 +1,144 @@
+{
+ "note": "Revisão das 39 falas sinalizadas pela medição (Whisper small). Aceites: diferenças de transcrição (números, grafias, palavras portuguesas transcritas em inglês). Excluídas: fala ausente/cortada ou limites duvidosos; continuam com a voz do aparelho. As 12 excluídas foram regravadas individualmente (retake-01..12) e verificadas; números aparecem como algarismos na transcrição.",
+ "excluded": [
+  {
+   "id": "sulafat-c8-c16-01358",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c8-c16-00871",
+   "reason": "só 'We' medido"
+  },
+  {
+   "id": "sulafat-c8-c16-01022",
+   "reason": "fim cortado na medição"
+  },
+  {
+   "id": "sulafat-c8-c16-01024",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c8-c16-01026",
+   "reason": "início em falta"
+  },
+  {
+   "id": "sulafat-c8-c16-01925",
+   "reason": "ouvido 'Diaries'"
+  },
+  {
+   "id": "sulafat-c8-c16-02644",
+   "reason": "limites trocados com a linha seguinte"
+  },
+  {
+   "id": "sulafat-c8-c16-02646",
+   "reason": "limites trocados"
+  },
+  {
+   "id": "sulafat-c8-c16-00300",
+   "reason": "repetição em falta"
+  },
+  {
+   "id": "sulafat-c8-c16-00302",
+   "reason": "repetição em falta"
+  },
+  {
+   "id": "sulafat-c8-c16-00824",
+   "reason": "fim em falta"
+  },
+  {
+   "id": "sulafat-c8-c16-01562",
+   "reason": "fim em falta"
+  }
+ ],
+ "accepted": [
+  "sulafat-c8-c16-00055",
+  "sulafat-c8-c16-00339",
+  "sulafat-c8-c16-01008",
+  "sulafat-c8-c16-01165",
+  "sulafat-c8-c16-01171",
+  "sulafat-c8-c16-01265",
+  "sulafat-c8-c16-01473",
+  "sulafat-c8-c16-01501",
+  "sulafat-c8-c16-01517",
+  "sulafat-c8-c16-01653",
+  "sulafat-c8-c16-01714",
+  "sulafat-c8-c16-01924",
+  "sulafat-c8-c16-01930",
+  "sulafat-c8-c16-01936",
+  "sulafat-c8-c16-01938",
+  "sulafat-c8-c16-02105",
+  "sulafat-c8-c16-02107",
+  "sulafat-c8-c16-02146",
+  "sulafat-c8-c16-02637",
+  "sulafat-c8-c16-02639",
+  "sulafat-c8-c16-02641",
+  "sulafat-c8-c16-02648",
+  "sulafat-c8-c16-02670",
+  "sulafat-c8-c16-02636",
+  "sulafat-c8-c16-02645",
+  "sulafat-c8-c16-02647",
+  "sulafat-c8-c16-02669"
+ ],
+ "retaken": [
+  {
+   "id": "sulafat-c8-c16-01358",
+   "file": "sulafat-classes-8-16-retake-01.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-00871",
+   "file": "sulafat-classes-8-16-retake-02.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-01022",
+   "file": "sulafat-classes-8-16-retake-03.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-01024",
+   "file": "sulafat-classes-8-16-retake-04.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-01026",
+   "file": "sulafat-classes-8-16-retake-05.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-01925",
+   "file": "sulafat-classes-8-16-retake-06.mp3",
+   "ratio": 0.667
+  },
+  {
+   "id": "sulafat-c8-c16-02644",
+   "file": "sulafat-classes-8-16-retake-07.mp3",
+   "ratio": 0.41
+  },
+  {
+   "id": "sulafat-c8-c16-02646",
+   "file": "sulafat-classes-8-16-retake-08.mp3",
+   "ratio": 0.555
+  },
+  {
+   "id": "sulafat-c8-c16-00300",
+   "file": "sulafat-classes-8-16-retake-09.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-00302",
+   "file": "sulafat-classes-8-16-retake-10.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-00824",
+   "file": "sulafat-classes-8-16-retake-11.mp3",
+   "ratio": 1.0
+  },
+  {
+   "id": "sulafat-c8-c16-01562",
+   "file": "sulafat-classes-8-16-retake-12.mp3",
+   "ratio": 0.952
+  }
+ ]
+}

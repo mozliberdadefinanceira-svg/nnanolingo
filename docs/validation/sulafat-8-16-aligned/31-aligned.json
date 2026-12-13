@@ -1,0 +1,5357 @@
+[
+  {
+    "id": "sulafat-c8-c16-00002",
+    "text": "I worked yesterday",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I worked yesterday\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.1"
+    ],
+    "batch": "31",
+    "start": 0,
+    "end": 1.53,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "text": "worked",
+        "start": 0.38,
+        "end": 0.62
+      },
+      {
+        "text": "yesterday.",
+        "start": 0.62,
+        "end": 1.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00004",
+    "text": "We played soccer",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We played soccer\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.1"
+    ],
+    "batch": "31",
+    "start": 1.53,
+    "end": 4.05,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.43,
+        "end": 1.13
+      },
+      {
+        "text": "played",
+        "start": 1.13,
+        "end": 1.55
+      },
+      {
+        "text": "soccer.",
+        "start": 1.55,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00006",
+    "text": "She studied English",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She studied English\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.1"
+    ],
+    "batch": "31",
+    "start": 4.05,
+    "end": 6.28,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.59,
+        "end": 0.89
+      },
+      {
+        "text": "studied",
+        "start": 0.89,
+        "end": 1.31
+      },
+      {
+        "text": "English.",
+        "start": 1.31,
+        "end": 1.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00008",
+    "text": "I wanted water",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I wanted water\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.1"
+    ],
+    "batch": "31",
+    "start": 6.28,
+    "end": 8.55,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "text": "wanted",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "water.",
+        "start": 1.28,
+        "end": 1.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00010",
+    "text": "He cooked dinner",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He cooked dinner\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.1"
+    ],
+    "batch": "31",
+    "start": 8.55,
+    "end": 10.46,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.59,
+        "end": 0.83
+      },
+      {
+        "text": "cooked",
+        "start": 0.83,
+        "end": 1.11
+      },
+      {
+        "text": "dinner.",
+        "start": 1.11,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00012",
+    "text": "I worked and studied yesterday",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I worked and studied yesterday\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.1"
+    ],
+    "batch": "31",
+    "start": 10.46,
+    "end": 13.38,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.5,
+        "end": 0.92
+      },
+      {
+        "text": "worked",
+        "start": 0.92,
+        "end": 1.22
+      },
+      {
+        "text": "and",
+        "start": 1.22,
+        "end": 1.52
+      },
+      {
+        "text": "studied",
+        "start": 1.52,
+        "end": 1.86
+      },
+      {
+        "text": "yesterday.",
+        "start": 1.86,
+        "end": 2.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00014",
+    "text": "She cooked dinner yesterday",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She cooked dinner yesterday\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.1"
+    ],
+    "batch": "31",
+    "start": 13.38,
+    "end": 15.87,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.52,
+        "end": 0.9
+      },
+      {
+        "text": "cooked",
+        "start": 0.9,
+        "end": 1.18
+      },
+      {
+        "text": "dinner",
+        "start": 1.18,
+        "end": 1.52
+      },
+      {
+        "text": "yesterday.",
+        "start": 1.52,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00022",
+    "text": "I went",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I went\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 15.87,
+    "end": 17.28,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.49,
+        "end": 0.75
+      },
+      {
+        "text": "went.",
+        "start": 0.75,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00024",
+    "text": "I went to school yesterday.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I went to school yesterday.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 17.28,
+    "end": 19.72,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.92
+      },
+      {
+        "text": "went",
+        "start": 0.92,
+        "end": 1.1
+      },
+      {
+        "text": "to",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "text": "school",
+        "start": 1.3,
+        "end": 1.54
+      },
+      {
+        "text": "yesterday.",
+        "start": 1.54,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00026",
+    "text": "I had",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I had\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 19.72,
+    "end": 21.36,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.44,
+        "end": 0.9
+      },
+      {
+        "text": "had.",
+        "start": 0.9,
+        "end": 1.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00028",
+    "text": "I had a car.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I had a car.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 21.36,
+    "end": 23.2,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.42,
+        "end": 0.9
+      },
+      {
+        "text": "had",
+        "start": 0.9,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.24
+      },
+      {
+        "text": "car.",
+        "start": 1.24,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00030",
+    "text": "I did",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I did\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 23.2,
+    "end": 24.78,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.26,
+        "end": 0.94
+      },
+      {
+        "text": "did.",
+        "start": 0.94,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00032",
+    "text": "I did my homework.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I did my homework.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 24.78,
+    "end": 26.76,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.84
+      },
+      {
+        "text": "did",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "text": "my",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "homework.",
+        "start": 1.2,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00034",
+    "text": "I ate",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I ate\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 26.76,
+    "end": 28.3,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.9
+      },
+      {
+        "text": "ate.",
+        "start": 0.9,
+        "end": 1.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00036",
+    "text": "I ate rice and fish.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I ate rice and fish.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 28.3,
+    "end": 30.74,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.32,
+        "end": 0.94
+      },
+      {
+        "text": "ate",
+        "start": 0.94,
+        "end": 1.18
+      },
+      {
+        "text": "rice",
+        "start": 1.18,
+        "end": 1.44
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.74
+      },
+      {
+        "text": "fish.",
+        "start": 1.74,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00038",
+    "text": "I drank",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I drank\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 30.74,
+    "end": 32.2,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.44,
+        "end": 0.74
+      },
+      {
+        "text": "drank.",
+        "start": 0.74,
+        "end": 1.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00040",
+    "text": "I drank water.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I drank water.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 32.2,
+    "end": 34.01,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.42,
+        "end": 0.76
+      },
+      {
+        "text": "drank",
+        "start": 0.76,
+        "end": 1.0
+      },
+      {
+        "text": "water.",
+        "start": 1.0,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00042",
+    "text": "I went to the market and ate fish",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I went to the market and ate fish\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 34.01,
+    "end": 36.85,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.81
+      },
+      {
+        "text": "went",
+        "start": 0.81,
+        "end": 0.97
+      },
+      {
+        "text": "to",
+        "start": 0.97,
+        "end": 1.13
+      },
+      {
+        "text": "the",
+        "start": 1.13,
+        "end": 1.23
+      },
+      {
+        "text": "market",
+        "start": 1.23,
+        "end": 1.55
+      },
+      {
+        "text": "and",
+        "start": 1.55,
+        "end": 1.85
+      },
+      {
+        "text": "ate",
+        "start": 1.85,
+        "end": 2.07
+      },
+      {
+        "text": "fish.",
+        "start": 2.07,
+        "end": 2.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00044",
+    "text": "She had a car",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She had a car\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2"
+    ],
+    "batch": "31",
+    "start": 36.85,
+    "end": 38.78,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.45,
+        "end": 0.81
+      },
+      {
+        "text": "had",
+        "start": 0.81,
+        "end": 1.05
+      },
+      {
+        "text": "a",
+        "start": 1.05,
+        "end": 1.13
+      },
+      {
+        "text": "car.",
+        "start": 1.13,
+        "end": 1.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00051",
+    "text": "fish",
+    "lang": "en-US",
+    "keys": [
+      "[[\"fish\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2",
+      "10.9"
+    ],
+    "batch": "31",
+    "start": 38.78,
+    "end": 40.36,
+    "words": [
+      {
+        "text": "Fish.",
+        "start": 0.54,
+        "end": 1.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00052",
+    "text": "market",
+    "lang": "en-US",
+    "keys": [
+      "[[\"market\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.2",
+      "10.4"
+    ],
+    "batch": "31",
+    "start": 40.36,
+    "end": 41.77,
+    "words": [
+      {
+        "text": "Market.",
+        "start": 0.5,
+        "end": 0.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00054",
+    "text": "I saw",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I saw\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 41.77,
+    "end": 43.31,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.85
+      },
+      {
+        "text": "saw.",
+        "start": 0.85,
+        "end": 1.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00056",
+    "text": "I saw my friend yesterday.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I saw my friend yesterday.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 43.31,
+    "end": 45.32,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.33,
+        "end": 0.87
+      },
+      {
+        "text": "saw",
+        "start": 0.87,
+        "end": 1.13
+      },
+      {
+        "text": "my",
+        "start": 1.13,
+        "end": 1.33
+      },
+      {
+        "text": "friend",
+        "start": 1.33,
+        "end": 1.59
+      },
+      {
+        "text": "yesterday.",
+        "start": 1.59,
+        "end": 2.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00058",
+    "text": "I came",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I came\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 45.32,
+    "end": 47.16,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "text": "came.",
+        "start": 1.2,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00060",
+    "text": "She came home.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She came home.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 47.16,
+    "end": 49.2,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.32,
+        "end": 0.94
+      },
+      {
+        "text": "came",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "text": "home.",
+        "start": 1.2,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00062",
+    "text": "I got",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I got\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 49.2,
+    "end": 50.55,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.52,
+        "end": 0.7
+      },
+      {
+        "text": "got.",
+        "start": 0.7,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00064",
+    "text": "I got a message.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I got a message.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 50.55,
+    "end": 52.63,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.35,
+        "end": 0.81
+      },
+      {
+        "text": "got",
+        "start": 0.81,
+        "end": 1.03
+      },
+      {
+        "text": "a",
+        "start": 1.03,
+        "end": 1.21
+      },
+      {
+        "text": "message.",
+        "start": 1.21,
+        "end": 1.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00066",
+    "text": "I made",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I made\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 52.63,
+    "end": 54.04,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.53,
+        "end": 0.71
+      },
+      {
+        "text": "made.",
+        "start": 0.71,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00068",
+    "text": "I made dinner.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I made dinner.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 54.04,
+    "end": 55.85,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.82
+      },
+      {
+        "text": "made",
+        "start": 0.82,
+        "end": 1.06
+      },
+      {
+        "text": "dinner.",
+        "start": 1.06,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00070",
+    "text": "I took",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I took\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 55.85,
+    "end": 57.21,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.71
+      },
+      {
+        "text": "took.",
+        "start": 0.71,
+        "end": 0.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00072",
+    "text": "I took the bus.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I took the bus.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 57.21,
+    "end": 59.07,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.37,
+        "end": 0.83
+      },
+      {
+        "text": "took",
+        "start": 0.83,
+        "end": 1.05
+      },
+      {
+        "text": "the",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "text": "bus.",
+        "start": 1.25,
+        "end": 1.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00074",
+    "text": "I took the bus and saw my friend",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I took the bus and saw my friend\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 59.07,
+    "end": 62.01,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.37,
+        "end": 0.69
+      },
+      {
+        "text": "took",
+        "start": 0.69,
+        "end": 0.91
+      },
+      {
+        "text": "the",
+        "start": 0.91,
+        "end": 1.13
+      },
+      {
+        "text": "bus",
+        "start": 1.13,
+        "end": 1.39
+      },
+      {
+        "text": "and",
+        "start": 1.39,
+        "end": 1.67
+      },
+      {
+        "text": "saw",
+        "start": 1.67,
+        "end": 1.91
+      },
+      {
+        "text": "my",
+        "start": 1.91,
+        "end": 2.11
+      },
+      {
+        "text": "friend.",
+        "start": 2.11,
+        "end": 2.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00076",
+    "text": "He made dinner",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He made dinner\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3"
+    ],
+    "batch": "31",
+    "start": 62.01,
+    "end": 63.8,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.55,
+        "end": 0.77
+      },
+      {
+        "text": "made",
+        "start": 0.77,
+        "end": 0.99
+      },
+      {
+        "text": "dinner.",
+        "start": 0.99,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00082",
+    "text": "dinner",
+    "lang": "en-US",
+    "keys": [
+      "[[\"dinner\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3",
+      "9.10",
+      "10.5"
+    ],
+    "batch": "31",
+    "start": 63.8,
+    "end": 65.13,
+    "words": [
+      {
+        "text": "Dinner.",
+        "start": 0.48,
+        "end": 0.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00084",
+    "text": "message",
+    "lang": "en-US",
+    "keys": [
+      "[[\"message\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3",
+      "8.4",
+      "10.5",
+      "10.6"
+    ],
+    "batch": "31",
+    "start": 65.13,
+    "end": 66.65,
+    "words": [
+      {
+        "text": "Message.",
+        "start": 0.53,
+        "end": 0.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00085",
+    "text": "friend",
+    "lang": "en-US",
+    "keys": [
+      "[[\"friend\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.3",
+      "8.5",
+      "9.3",
+      "12.8"
+    ],
+    "batch": "31",
+    "start": 66.65,
+    "end": 67.98,
+    "words": [
+      {
+        "text": "Friend.",
+        "start": 0.53,
+        "end": 0.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00087",
+    "text": "I bought",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I bought\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 67.98,
+    "end": 69.38,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "bought.",
+        "start": 0.72,
+        "end": 1.0
+      },
+      {
+        "text": "bought.",
+        "start": 1.0,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00089",
+    "text": "I bought bread.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I bought bread.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 69.38,
+    "end": 71.11,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.22,
+        "end": 0.78
+      },
+      {
+        "text": "bought",
+        "start": 0.78,
+        "end": 1.0
+      },
+      {
+        "text": "bread.",
+        "start": 1.0,
+        "end": 1.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00091",
+    "text": "I said",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I said\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 71.11,
+    "end": 72.6,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.75
+      },
+      {
+        "text": "said.",
+        "start": 0.75,
+        "end": 1.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00093",
+    "text": "She said hello.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She said hello.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 72.6,
+    "end": 74.4,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.4,
+        "end": 0.78
+      },
+      {
+        "text": "said",
+        "start": 0.78,
+        "end": 1.04
+      },
+      {
+        "text": "hello.",
+        "start": 1.04,
+        "end": 1.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00095",
+    "text": "I gave",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I gave\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 74.4,
+    "end": 75.83,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.76
+      },
+      {
+        "text": "gave.",
+        "start": 0.76,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00097",
+    "text": "I gave him a book.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I gave him a book.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 75.83,
+    "end": 77.84,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.37,
+        "end": 0.83
+      },
+      {
+        "text": "gave",
+        "start": 0.83,
+        "end": 1.09
+      },
+      {
+        "text": "him",
+        "start": 1.09,
+        "end": 1.29
+      },
+      {
+        "text": "a",
+        "start": 1.29,
+        "end": 1.41
+      },
+      {
+        "text": "book.",
+        "start": 1.41,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00099",
+    "text": "I wrote",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I wrote\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 77.84,
+    "end": 79.26,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.44,
+        "end": 0.7
+      },
+      {
+        "text": "wrote.",
+        "start": 0.7,
+        "end": 0.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00101",
+    "text": "I wrote a message.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I wrote a message.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 79.26,
+    "end": 81.19,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "wrote",
+        "start": 0.76,
+        "end": 1.0
+      },
+      {
+        "text": "a",
+        "start": 1.0,
+        "end": 1.18
+      },
+      {
+        "text": "message.",
+        "start": 1.18,
+        "end": 1.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00103",
+    "text": "I read",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I read\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 81.19,
+    "end": 82.53,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.49,
+        "end": 0.71
+      },
+      {
+        "text": "read.",
+        "start": 0.71,
+        "end": 1.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00105",
+    "text": "I read a book yesterday.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I read a book yesterday.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 82.53,
+    "end": 84.73,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.33,
+        "end": 0.81
+      },
+      {
+        "text": "read",
+        "start": 0.81,
+        "end": 1.05
+      },
+      {
+        "text": "a",
+        "start": 1.05,
+        "end": 1.17
+      },
+      {
+        "text": "book",
+        "start": 1.17,
+        "end": 1.35
+      },
+      {
+        "text": "yesterday.",
+        "start": 1.35,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00107",
+    "text": "I bought a book and read it",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I bought a book and read it\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 84.73,
+    "end": 87.24,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.49,
+        "end": 0.79
+      },
+      {
+        "text": "bought",
+        "start": 0.79,
+        "end": 1.05
+      },
+      {
+        "text": "a",
+        "start": 1.05,
+        "end": 1.23
+      },
+      {
+        "text": "book",
+        "start": 1.23,
+        "end": 1.49
+      },
+      {
+        "text": "and",
+        "start": 1.49,
+        "end": 1.75
+      },
+      {
+        "text": "read",
+        "start": 1.75,
+        "end": 1.95
+      },
+      {
+        "text": "it.",
+        "start": 1.95,
+        "end": 2.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00109",
+    "text": "She wrote a message",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She wrote a message\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.4"
+    ],
+    "batch": "31",
+    "start": 87.24,
+    "end": 88.6,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.4,
+        "end": 0.66
+      },
+      {
+        "text": "wrote",
+        "start": 0.66,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.08
+      },
+      {
+        "text": "message.",
+        "start": 1.08,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00117",
+    "text": "I slept",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I slept\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 88.6,
+    "end": 90.4,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 1.18
+      },
+      {
+        "text": "slept.",
+        "start": 1.18,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00119",
+    "text": "I slept well.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I slept well.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 90.4,
+    "end": 92.41,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.24,
+        "end": 0.92
+      },
+      {
+        "text": "slept",
+        "start": 0.92,
+        "end": 1.26
+      },
+      {
+        "text": "well.",
+        "start": 1.26,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00121",
+    "text": "I spoke",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I spoke\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 92.41,
+    "end": 93.82,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.71
+      },
+      {
+        "text": "spoke.",
+        "start": 0.71,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00123",
+    "text": "I spoke English.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I spoke English.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 93.82,
+    "end": 95.65,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.36,
+        "end": 0.8
+      },
+      {
+        "text": "spoke",
+        "start": 0.8,
+        "end": 1.06
+      },
+      {
+        "text": "English.",
+        "start": 1.06,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00125",
+    "text": "I left",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I left\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 95.65,
+    "end": 97.25,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.89
+      },
+      {
+        "text": "left.",
+        "start": 0.89,
+        "end": 1.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00127",
+    "text": "I left home at seven.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I left home at seven.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 97.25,
+    "end": 99.49,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.75
+      },
+      {
+        "text": "left",
+        "start": 0.75,
+        "end": 1.03
+      },
+      {
+        "text": "home",
+        "start": 1.03,
+        "end": 1.33
+      },
+      {
+        "text": "at",
+        "start": 1.33,
+        "end": 1.59
+      },
+      {
+        "text": "seven.",
+        "start": 1.59,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00129",
+    "text": "I found",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I found\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 99.49,
+    "end": 100.96,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.35,
+        "end": 0.71
+      },
+      {
+        "text": "found.",
+        "start": 0.71,
+        "end": 1.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00131",
+    "text": "I found my phone.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I found my phone.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 100.96,
+    "end": 102.94,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.74
+      },
+      {
+        "text": "found",
+        "start": 0.74,
+        "end": 1.06
+      },
+      {
+        "text": "my",
+        "start": 1.06,
+        "end": 1.28
+      },
+      {
+        "text": "phone.",
+        "start": 1.28,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00133",
+    "text": "I knew",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I knew\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 102.94,
+    "end": 104.23,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "knew.",
+        "start": 0.64,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00135",
+    "text": "I knew the answer.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I knew the answer.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 104.23,
+    "end": 106.14,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.37,
+        "end": 0.79
+      },
+      {
+        "text": "knew",
+        "start": 0.79,
+        "end": 1.03
+      },
+      {
+        "text": "the",
+        "start": 1.03,
+        "end": 1.21
+      },
+      {
+        "text": "answer.",
+        "start": 1.21,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00137",
+    "text": "I left home and found my friend",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I left home and found my friend\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 106.14,
+    "end": 109.0,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.78
+      },
+      {
+        "text": "left",
+        "start": 0.78,
+        "end": 1.02
+      },
+      {
+        "text": "home",
+        "start": 1.02,
+        "end": 1.4
+      },
+      {
+        "text": "and",
+        "start": 1.4,
+        "end": 1.6
+      },
+      {
+        "text": "found",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "my",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "friend.",
+        "start": 2.16,
+        "end": 2.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00139",
+    "text": "We slept well",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We slept well\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.5"
+    ],
+    "batch": "31",
+    "start": 109.0,
+    "end": 110.81,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.42,
+        "end": 0.68
+      },
+      {
+        "text": "slept",
+        "start": 0.68,
+        "end": 0.98
+      },
+      {
+        "text": "well.",
+        "start": 0.98,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00147",
+    "text": "I thought",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I thought\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 110.81,
+    "end": 112.15,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.43,
+        "end": 0.69
+      },
+      {
+        "text": "thought.",
+        "start": 0.69,
+        "end": 1.01
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00149",
+    "text": "I thought about you.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I thought about you.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 112.15,
+    "end": 114.05,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.33,
+        "end": 0.85
+      },
+      {
+        "text": "thought",
+        "start": 0.85,
+        "end": 1.09
+      },
+      {
+        "text": "about",
+        "start": 1.09,
+        "end": 1.27
+      },
+      {
+        "text": "you.",
+        "start": 1.27,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00151",
+    "text": "I told",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I told\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 114.05,
+    "end": 115.44,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.33,
+        "end": 0.71
+      },
+      {
+        "text": "told.",
+        "start": 0.71,
+        "end": 1.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00153",
+    "text": "I told her my name.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I told her my name.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 115.44,
+    "end": 117.66,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.32,
+        "end": 0.84
+      },
+      {
+        "text": "told",
+        "start": 0.84,
+        "end": 1.06
+      },
+      {
+        "text": "her",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "text": "my",
+        "start": 1.26,
+        "end": 1.44
+      },
+      {
+        "text": "name.",
+        "start": 1.44,
+        "end": 1.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00155",
+    "text": "I met",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I met\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 117.66,
+    "end": 118.9,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "text": "met.",
+        "start": 0.68,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00157",
+    "text": "I met your brother.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I met your brother.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 118.9,
+    "end": 120.84,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.32,
+        "end": 0.84
+      },
+      {
+        "text": "met",
+        "start": 0.84,
+        "end": 1.02
+      },
+      {
+        "text": "your",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "text": "brother.",
+        "start": 1.22,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00159",
+    "text": "I paid",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I paid\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 120.84,
+    "end": 122.34,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "paid.",
+        "start": 0.7,
+        "end": 1.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00161",
+    "text": "I paid by card.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I paid by card.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 122.34,
+    "end": 124.37,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.42,
+        "end": 0.68
+      },
+      {
+        "text": "paid",
+        "start": 0.68,
+        "end": 1.02
+      },
+      {
+        "text": "by",
+        "start": 1.02,
+        "end": 1.26
+      },
+      {
+        "text": "card.",
+        "start": 1.26,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00163",
+    "text": "I began",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I began\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 124.37,
+    "end": 125.81,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.51,
+        "end": 0.67
+      },
+      {
+        "text": "began.",
+        "start": 0.67,
+        "end": 1.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00165",
+    "text": "I began to study.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I began to study.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 125.81,
+    "end": 127.82,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.37,
+        "end": 0.85
+      },
+      {
+        "text": "began",
+        "start": 0.85,
+        "end": 1.19
+      },
+      {
+        "text": "to",
+        "start": 1.19,
+        "end": 1.45
+      },
+      {
+        "text": "study.",
+        "start": 1.45,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00167",
+    "text": "I met your sister and told her my name",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I met your sister and told her my name\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 127.82,
+    "end": 130.7,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.3,
+        "end": 0.44
+      },
+      {
+        "text": "met",
+        "start": 0.44,
+        "end": 0.62
+      },
+      {
+        "text": "your",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "text": "sister",
+        "start": 0.76,
+        "end": 1.14
+      },
+      {
+        "text": "and",
+        "start": 1.14,
+        "end": 1.54
+      },
+      {
+        "text": "told",
+        "start": 1.54,
+        "end": 1.78
+      },
+      {
+        "text": "her",
+        "start": 1.78,
+        "end": 1.98
+      },
+      {
+        "text": "my",
+        "start": 1.98,
+        "end": 2.14
+      },
+      {
+        "text": "name.",
+        "start": 2.14,
+        "end": 2.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00169",
+    "text": "He paid for the food",
+    "lang": "en-US",
+    "keys": [
+      "[[\"He paid for the food\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 130.7,
+    "end": 132.83,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "text": "paid",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "for",
+        "start": 0.88,
+        "end": 1.06
+      },
+      {
+        "text": "the",
+        "start": 1.06,
+        "end": 1.18
+      },
+      {
+        "text": "food.",
+        "start": 1.18,
+        "end": 1.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00176",
+    "text": "sister",
+    "lang": "en-US",
+    "keys": [
+      "[[\"sister\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6"
+    ],
+    "batch": "31",
+    "start": 132.83,
+    "end": 134.12,
+    "words": [
+      {
+        "text": "sister",
+        "start": 0.69,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00177",
+    "text": "brother",
+    "lang": "en-US",
+    "keys": [
+      "[[\"brother\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.6",
+      "9.4",
+      "10.5",
+      "11.7"
+    ],
+    "batch": "31",
+    "start": 134.12,
+    "end": 134.72,
+    "words": [
+      {
+        "text": "brother",
+        "start": 0.0,
+        "end": 0.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00179",
+    "text": "Did you go?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Did you go?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "31",
+    "start": 134.72,
+    "end": 136.16,
+    "words": [
+      {
+        "text": "did",
+        "start": 0.0,
+        "end": 1.12
+      },
+      {
+        "text": "you",
+        "start": 1.12,
+        "end": 1.22
+      },
+      {
+        "text": "go",
+        "start": 1.22,
+        "end": 1.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00181",
+    "text": "I didn't go",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I didn't go\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "31",
+    "start": 136.16,
+    "end": 137.68,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 1.06
+      },
+      {
+        "text": "didn't",
+        "start": 1.06,
+        "end": 1.32
+      },
+      {
+        "text": "go",
+        "start": 1.32,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00183",
+    "text": "Yes, I did",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Yes, I did\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "31",
+    "start": 137.68,
+    "end": 139.1,
+    "words": [
+      {
+        "text": "yes",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "I",
+        "start": 1.1,
+        "end": 1.26
+      },
+      {
+        "text": "did",
+        "start": 1.26,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00185",
+    "text": "No, I didn't",
+    "lang": "en-US",
+    "keys": [
+      "[[\"No, I didn't\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "31",
+    "start": 139.1,
+    "end": 140.76,
+    "words": [
+      {
+        "text": "no",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "I",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "didn't",
+        "start": 1.24,
+        "end": 1.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00187",
+    "text": "What did you eat?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What did you eat?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "31",
+    "start": 140.76,
+    "end": 142.12,
+    "words": [
+      {
+        "text": "what",
+        "start": 0.0,
+        "end": 0.76
+      },
+      {
+        "text": "did",
+        "start": 0.76,
+        "end": 0.94
+      },
+      {
+        "text": "you",
+        "start": 0.94,
+        "end": 1.08
+      },
+      {
+        "text": "eat",
+        "start": 1.08,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00189",
+    "text": "Did you see my phone? No, I didn't",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Did you see my phone? No, I didn't\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "31",
+    "start": 142.12,
+    "end": 145.38,
+    "words": [
+      {
+        "text": "did",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "you",
+        "start": 0.94,
+        "end": 1.06
+      },
+      {
+        "text": "see",
+        "start": 1.06,
+        "end": 1.2
+      },
+      {
+        "text": "my",
+        "start": 1.2,
+        "end": 1.34
+      },
+      {
+        "text": "phone",
+        "start": 1.34,
+        "end": 1.64
+      },
+      {
+        "text": "no",
+        "start": 1.64,
+        "end": 2.72
+      },
+      {
+        "text": "I",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "didn't",
+        "start": 2.88,
+        "end": 3.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00191",
+    "text": "She didn't work yesterday",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She didn't work yesterday\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.7"
+    ],
+    "batch": "31",
+    "start": 145.38,
+    "end": 147.02,
+    "words": [
+      {
+        "text": "she",
+        "start": 0.0,
+        "end": 0.82
+      },
+      {
+        "text": "didn't",
+        "start": 0.82,
+        "end": 1.06
+      },
+      {
+        "text": "work",
+        "start": 1.06,
+        "end": 1.22
+      },
+      {
+        "text": "yesterday",
+        "start": 1.22,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00199",
+    "text": "Last night",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Last night\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "31",
+    "start": 147.02,
+    "end": 148.64,
+    "words": [
+      {
+        "text": "last",
+        "start": 0.0,
+        "end": 1.26
+      },
+      {
+        "text": "night",
+        "start": 1.26,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00201",
+    "text": "Last week",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Last week\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "31",
+    "start": 148.64,
+    "end": 149.94,
+    "words": [
+      {
+        "text": "last",
+        "start": 0.0,
+        "end": 0.96
+      },
+      {
+        "text": "week",
+        "start": 0.96,
+        "end": 1.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00203",
+    "text": "Last year",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Last year\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "31",
+    "start": 149.94,
+    "end": 151.3,
+    "words": [
+      {
+        "text": "last",
+        "start": 0.0,
+        "end": 0.96
+      },
+      {
+        "text": "year",
+        "start": 0.96,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00205",
+    "text": "Two days ago",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Two days ago\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "31",
+    "start": 151.3,
+    "end": 152.84,
+    "words": [
+      {
+        "text": "two",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "days",
+        "start": 1.04,
+        "end": 1.24
+      },
+      {
+        "text": "ago",
+        "start": 1.24,
+        "end": 1.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00207",
+    "text": "In 2020",
+    "lang": "en-US",
+    "keys": [
+      "[[\"In 2020\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "31",
+    "start": 152.84,
+    "end": 154.32,
+    "words": [
+      {
+        "text": "in",
+        "start": 0.0,
+        "end": 1.0
+      },
+      {
+        "text": "2020",
+        "start": 1.0,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00209",
+    "text": "I went to Beira last week",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I went to Beira last week\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "31",
+    "start": 154.32,
+    "end": 156.62,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "went",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "text": "to",
+        "start": 1.24,
+        "end": 1.44
+      },
+      {
+        "text": "Bayre",
+        "start": 1.44,
+        "end": 1.7
+      },
+      {
+        "text": "last",
+        "start": 1.7,
+        "end": 1.96
+      },
+      {
+        "text": "week",
+        "start": 1.96,
+        "end": 2.3
+      }
+    ],
+    "ratio": 0.8333
+  },
+  {
+    "id": "sulafat-c8-c16-00211",
+    "text": "I met her two days ago",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I met her two days ago\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.8"
+    ],
+    "batch": "31",
+    "start": 156.62,
+    "end": 158.97,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.92
+      },
+      {
+        "text": "met",
+        "start": 0.92,
+        "end": 1.06
+      },
+      {
+        "text": "her",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "text": "two",
+        "start": 1.26,
+        "end": 1.48
+      },
+      {
+        "text": "days",
+        "start": 1.48,
+        "end": 1.7
+      },
+      {
+        "text": "ago.",
+        "start": 1.7,
+        "end": 1.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00219",
+    "text": "Then",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Then\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "31",
+    "start": 158.97,
+    "end": 160.02,
+    "words": [
+      {
+        "text": "Then,",
+        "start": 0.37,
+        "end": 0.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00221",
+    "text": "After that",
+    "lang": "en-US",
+    "keys": [
+      "[[\"After that\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "31",
+    "start": 160.02,
+    "end": 161.49,
+    "words": [
+      {
+        "text": "after",
+        "start": 0.36,
+        "end": 0.86
+      },
+      {
+        "text": "that,",
+        "start": 0.86,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00223",
+    "text": "Suddenly",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Suddenly\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "31",
+    "start": 161.49,
+    "end": 162.67,
+    "words": [
+      {
+        "text": "suddenly,",
+        "start": 0.35,
+        "end": 0.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00225",
+    "text": "Finally",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Finally\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "31",
+    "start": 162.67,
+    "end": 163.96,
+    "words": [
+      {
+        "text": "finally,",
+        "start": 0.35,
+        "end": 0.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00227",
+    "text": "First I ate, then I left home",
+    "lang": "en-US",
+    "keys": [
+      "[[\"First I ate, then I left home\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "31",
+    "start": 163.96,
+    "end": 166.79,
+    "words": [
+      {
+        "text": "first",
+        "start": 0.42,
+        "end": 0.7
+      },
+      {
+        "text": "I",
+        "start": 0.7,
+        "end": 1.02
+      },
+      {
+        "text": "ate,",
+        "start": 1.02,
+        "end": 1.34
+      },
+      {
+        "text": "then",
+        "start": 1.68,
+        "end": 1.88
+      },
+      {
+        "text": "I",
+        "start": 1.88,
+        "end": 2.02
+      },
+      {
+        "text": "left",
+        "start": 2.02,
+        "end": 2.2
+      },
+      {
+        "text": "home.",
+        "start": 2.2,
+        "end": 2.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00229",
+    "text": "Finally, we found the house",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Finally, we found the house\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.9"
+    ],
+    "batch": "31",
+    "start": 166.79,
+    "end": 168.97,
+    "words": [
+      {
+        "text": "Finally,",
+        "start": 0.29,
+        "end": 0.83
+      },
+      {
+        "text": "we",
+        "start": 1.05,
+        "end": 1.13
+      },
+      {
+        "text": "found",
+        "start": 1.13,
+        "end": 1.35
+      },
+      {
+        "text": "the",
+        "start": 1.35,
+        "end": 1.51
+      },
+      {
+        "text": "house.",
+        "start": 1.51,
+        "end": 1.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00235",
+    "text": "How was your weekend?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"How was your weekend?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "31",
+    "start": 168.97,
+    "end": 170.42,
+    "words": [
+      {
+        "text": "How",
+        "start": 0.45,
+        "end": 0.59
+      },
+      {
+        "text": "was",
+        "start": 0.59,
+        "end": 0.73
+      },
+      {
+        "text": "your",
+        "start": 0.73,
+        "end": 0.83
+      },
+      {
+        "text": "weekend?",
+        "start": 0.83,
+        "end": 1.07
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00237",
+    "text": "I went to the market",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I went to the market\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "31",
+    "start": 170.42,
+    "end": 172.02,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.64
+      },
+      {
+        "text": "went",
+        "start": 0.64,
+        "end": 0.76
+      },
+      {
+        "text": "to",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "market.",
+        "start": 0.96,
+        "end": 1.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00239",
+    "text": "I visited my family",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I visited my family\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "31",
+    "start": 172.02,
+    "end": 173.9,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "visited",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "my",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "family.",
+        "start": 1.12,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00241",
+    "text": "It was amazing",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It was amazing\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "31",
+    "start": 173.9,
+    "end": 175.32,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.4,
+        "end": 0.5
+      },
+      {
+        "text": "was",
+        "start": 0.5,
+        "end": 0.62
+      },
+      {
+        "text": "amazing.",
+        "start": 0.62,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00243",
+    "text": "I stayed at home",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I stayed at home\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "31",
+    "start": 175.32,
+    "end": 176.88,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.36,
+        "end": 0.6
+      },
+      {
+        "text": "stayed",
+        "start": 0.6,
+        "end": 0.78
+      },
+      {
+        "text": "at",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "text": "home.",
+        "start": 0.96,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00245",
+    "text": "How was your weekend? It was amazing",
+    "lang": "en-US",
+    "keys": [
+      "[[\"How was your weekend? It was amazing\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "31",
+    "start": 176.88,
+    "end": 179.74,
+    "words": [
+      {
+        "text": "How",
+        "start": 0.4,
+        "end": 0.54
+      },
+      {
+        "text": "was",
+        "start": 0.54,
+        "end": 0.66
+      },
+      {
+        "text": "your",
+        "start": 0.66,
+        "end": 0.76
+      },
+      {
+        "text": "weekend?",
+        "start": 0.76,
+        "end": 1.02
+      },
+      {
+        "text": "It",
+        "start": 1.7,
+        "end": 1.94
+      },
+      {
+        "text": "was",
+        "start": 1.94,
+        "end": 2.06
+      },
+      {
+        "text": "amazing.",
+        "start": 2.06,
+        "end": 2.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00247",
+    "text": "I visited my family last weekend",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I visited my family last weekend\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.10"
+    ],
+    "batch": "31",
+    "start": 179.74,
+    "end": 182.23,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.6
+      },
+      {
+        "text": "visited",
+        "start": 0.6,
+        "end": 0.92
+      },
+      {
+        "text": "my",
+        "start": 0.92,
+        "end": 1.16
+      },
+      {
+        "text": "family",
+        "start": 1.16,
+        "end": 1.52
+      },
+      {
+        "text": "last",
+        "start": 1.52,
+        "end": 1.8
+      },
+      {
+        "text": "weekend.",
+        "start": 1.8,
+        "end": 2.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00255",
+    "text": "I was sleeping",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I was sleeping\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "31",
+    "start": 182.23,
+    "end": 183.69,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.35,
+        "end": 0.59
+      },
+      {
+        "text": "was",
+        "start": 0.59,
+        "end": 0.73
+      },
+      {
+        "text": "sleeping.",
+        "start": 0.73,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00257",
+    "text": "They were working",
+    "lang": "en-US",
+    "keys": [
+      "[[\"They were working\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "31",
+    "start": 183.69,
+    "end": 185.13,
+    "words": [
+      {
+        "text": "They",
+        "start": 0.41,
+        "end": 0.63
+      },
+      {
+        "text": "were",
+        "start": 0.63,
+        "end": 0.79
+      },
+      {
+        "text": "working.",
+        "start": 0.79,
+        "end": 1.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00259",
+    "text": "I was sleeping when you called",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I was sleeping when you called\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "31",
+    "start": 185.13,
+    "end": 187.18,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.33,
+        "end": 0.65
+      },
+      {
+        "text": "was",
+        "start": 0.65,
+        "end": 0.77
+      },
+      {
+        "text": "sleeping",
+        "start": 0.77,
+        "end": 1.11
+      },
+      {
+        "text": "when",
+        "start": 1.11,
+        "end": 1.33
+      },
+      {
+        "text": "you",
+        "start": 1.33,
+        "end": 1.43
+      },
+      {
+        "text": "called.",
+        "start": 1.43,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00261",
+    "text": "What were you doing?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What were you doing?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "31",
+    "start": 188.02,
+    "end": 188.69,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.0,
+        "end": 0.0
+      },
+      {
+        "text": "were",
+        "start": 0.0,
+        "end": 0.0
+      },
+      {
+        "text": "you",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "text": "doing?",
+        "start": 0.12,
+        "end": 0.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00263",
+    "text": "I wasn't listening",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I wasn't listening\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "31",
+    "start": 188.69,
+    "end": 190.39,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.31,
+        "end": 0.69
+      },
+      {
+        "text": "wasn't",
+        "start": 0.69,
+        "end": 1.01
+      },
+      {
+        "text": "listening.",
+        "start": 1.01,
+        "end": 1.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00265",
+    "text": "She was cooking when I came home",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She was cooking when I came home\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "31",
+    "start": 190.39,
+    "end": 192.62,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.35,
+        "end": 0.65
+      },
+      {
+        "text": "was",
+        "start": 0.65,
+        "end": 0.81
+      },
+      {
+        "text": "cooking",
+        "start": 0.81,
+        "end": 1.09
+      },
+      {
+        "text": "when",
+        "start": 1.09,
+        "end": 1.33
+      },
+      {
+        "text": "I",
+        "start": 1.33,
+        "end": 1.47
+      },
+      {
+        "text": "came",
+        "start": 1.47,
+        "end": 1.61
+      },
+      {
+        "text": "home.",
+        "start": 1.61,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00267",
+    "text": "What were you doing last night?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What were you doing last night?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11"
+    ],
+    "batch": "31",
+    "start": 192.62,
+    "end": 194.58,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.34,
+        "end": 0.66
+      },
+      {
+        "text": "were",
+        "start": 0.66,
+        "end": 0.78
+      },
+      {
+        "text": "you",
+        "start": 0.78,
+        "end": 0.9
+      },
+      {
+        "text": "doing",
+        "start": 0.9,
+        "end": 1.1
+      },
+      {
+        "text": "last",
+        "start": 1.1,
+        "end": 1.36
+      },
+      {
+        "text": "night?",
+        "start": 1.36,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00274",
+    "text": "night",
+    "lang": "en-US",
+    "keys": [
+      "[[\"night\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.11",
+      "8.12",
+      "10.17",
+      "11.6"
+    ],
+    "batch": "31",
+    "start": 194.58,
+    "end": 195.67,
+    "words": [
+      {
+        "text": "Night.",
+        "start": 0.34,
+        "end": 0.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00276",
+    "text": "I could swim",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I could swim\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "31",
+    "start": 195.67,
+    "end": 197.08,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.59
+      },
+      {
+        "text": "could",
+        "start": 0.59,
+        "end": 0.73
+      },
+      {
+        "text": "swim.",
+        "start": 0.73,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00278",
+    "text": "I couldn't sleep",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I couldn't sleep\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "31",
+    "start": 197.08,
+    "end": 198.6,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.62
+      },
+      {
+        "text": "couldn't",
+        "start": 0.62,
+        "end": 0.88
+      },
+      {
+        "text": "sleep.",
+        "start": 0.88,
+        "end": 1.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00280",
+    "text": "Could you read?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Could you read?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "31",
+    "start": 198.6,
+    "end": 199.91,
+    "words": [
+      {
+        "text": "Could",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "you",
+        "start": 0.64,
+        "end": 0.76
+      },
+      {
+        "text": "read?",
+        "start": 0.76,
+        "end": 0.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00282",
+    "text": "I could swim when I was five",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I could swim when I was five\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "31",
+    "start": 199.91,
+    "end": 201.96,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.33,
+        "end": 0.65
+      },
+      {
+        "text": "could",
+        "start": 0.65,
+        "end": 0.77
+      },
+      {
+        "text": "swim",
+        "start": 0.77,
+        "end": 1.01
+      },
+      {
+        "text": "when",
+        "start": 1.01,
+        "end": 1.17
+      },
+      {
+        "text": "I",
+        "start": 1.17,
+        "end": 1.29
+      },
+      {
+        "text": "was",
+        "start": 1.29,
+        "end": 1.41
+      },
+      {
+        "text": "five.",
+        "start": 1.41,
+        "end": 1.67
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00284",
+    "text": "I couldn't sleep last night",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I couldn't sleep last night\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "31",
+    "start": 201.96,
+    "end": 203.91,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.54
+      },
+      {
+        "text": "couldn't",
+        "start": 0.54,
+        "end": 0.8
+      },
+      {
+        "text": "sleep",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "last",
+        "start": 1.02,
+        "end": 1.28
+      },
+      {
+        "text": "night.",
+        "start": 1.28,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00286",
+    "text": "She could read when she was five",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She could read when she was five\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.12"
+    ],
+    "batch": "31",
+    "start": 203.91,
+    "end": 206.09,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.39,
+        "end": 0.59
+      },
+      {
+        "text": "could",
+        "start": 0.59,
+        "end": 0.75
+      },
+      {
+        "text": "read",
+        "start": 0.75,
+        "end": 0.97
+      },
+      {
+        "text": "when",
+        "start": 0.97,
+        "end": 1.17
+      },
+      {
+        "text": "she",
+        "start": 1.17,
+        "end": 1.29
+      },
+      {
+        "text": "was",
+        "start": 1.29,
+        "end": 1.45
+      },
+      {
+        "text": "five.",
+        "start": 1.45,
+        "end": 1.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00293",
+    "text": "Into",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Into\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 206.09,
+    "end": 207.19,
+    "words": [
+      {
+        "text": "Into.",
+        "start": 0.39,
+        "end": 0.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00295",
+    "text": "Out of",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Out of\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 207.19,
+    "end": 208.51,
+    "words": [
+      {
+        "text": "Out",
+        "start": 0.41,
+        "end": 0.71
+      },
+      {
+        "text": "of.",
+        "start": 0.71,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00297",
+    "text": "Through",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Through\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 208.51,
+    "end": 209.64,
+    "words": [
+      {
+        "text": "Through.",
+        "start": 0.39,
+        "end": 0.65
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00299",
+    "text": "Across",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Across\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 209.64,
+    "end": 210.82,
+    "words": [
+      {
+        "text": "Across.",
+        "start": 0.48,
+        "end": 0.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00301",
+    "text": "Along",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Along\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 210.82,
+    "end": 212.2,
+    "words": [
+      {
+        "text": "Along.",
+        "start": 0.46,
+        "end": 0.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00303",
+    "text": "Past",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Past\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 212.2,
+    "end": 213.32,
+    "words": [
+      {
+        "text": "Past.",
+        "start": 0.44,
+        "end": 0.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00305",
+    "text": "She went into the house",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She went into the house\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 213.32,
+    "end": 215.17,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.46,
+        "end": 0.7
+      },
+      {
+        "text": "went",
+        "start": 0.7,
+        "end": 0.86
+      },
+      {
+        "text": "into",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.26
+      },
+      {
+        "text": "house.",
+        "start": 1.26,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00307",
+    "text": "We walked along the river",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We walked along the river\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "31",
+    "start": 215.17,
+    "end": 216.64,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.39,
+        "end": 0.63
+      },
+      {
+        "text": "walked",
+        "start": 0.63,
+        "end": 0.87
+      },
+      {
+        "text": "along",
+        "start": 0.87,
+        "end": 1.07
+      },
+      {
+        "text": "the",
+        "start": 1.07,
+        "end": 1.29
+      },
+      {
+        "text": "river.",
+        "start": 1.29,
+        "end": 1.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00316",
+    "text": "First name",
+    "lang": "en-US",
+    "keys": [
+      "[[\"First name\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "31",
+    "start": 216.64,
+    "end": 218.23,
+    "words": [
+      {
+        "text": "First",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "name,",
+        "start": 1.04,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00318",
+    "text": "Last name",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Last name\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "31",
+    "start": 218.23,
+    "end": 219.74,
+    "words": [
+      {
+        "text": "last",
+        "start": 0.21,
+        "end": 0.83
+      },
+      {
+        "text": "name,",
+        "start": 0.83,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00320",
+    "text": "Date of birth",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Date of birth\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "31",
+    "start": 219.74,
+    "end": 221.05,
+    "words": [
+      {
+        "text": "date",
+        "start": 0.32,
+        "end": 0.6
+      },
+      {
+        "text": "of",
+        "start": 0.6,
+        "end": 0.7
+      },
+      {
+        "text": "birth,",
+        "start": 0.7,
+        "end": 0.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00322",
+    "text": "Address",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Address\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "31",
+    "start": 221.05,
+    "end": 222.24,
+    "words": [
+      {
+        "text": "address,",
+        "start": 0.33,
+        "end": 0.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00324",
+    "text": "ZIP code",
+    "lang": "en-US",
+    "keys": [
+      "[[\"ZIP code\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "31",
+    "start": 222.24,
+    "end": 223.55,
+    "words": [
+      {
+        "text": "zip",
+        "start": 0.44,
+        "end": 0.66
+      },
+      {
+        "text": "code.",
+        "start": 0.66,
+        "end": 0.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00326",
+    "text": "My last name is Macuácua",
+    "lang": "en-US",
+    "keys": [
+      "[[\"My last name is Macuácua\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "31",
+    "start": 223.55,
+    "end": 225.67,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.37,
+        "end": 0.59
+      },
+      {
+        "text": "last",
+        "start": 0.59,
+        "end": 0.87
+      },
+      {
+        "text": "name",
+        "start": 0.87,
+        "end": 1.13
+      },
+      {
+        "text": "is",
+        "start": 1.13,
+        "end": 1.31
+      },
+      {
+        "text": "MacWalkWa.",
+        "start": 1.31,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00328",
+    "text": "What is your address?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What is your address?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "31",
+    "start": 225.67,
+    "end": 227.35,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.19,
+        "end": 0.71
+      },
+      {
+        "text": "is",
+        "start": 0.71,
+        "end": 0.83
+      },
+      {
+        "text": "your",
+        "start": 0.83,
+        "end": 0.95
+      },
+      {
+        "text": "address?",
+        "start": 0.95,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00336",
+    "text": "What did you do yesterday?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What did you do yesterday?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "31",
+    "start": 227.35,
+    "end": 229.02,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.43,
+        "end": 0.63
+      },
+      {
+        "text": "did",
+        "start": 0.63,
+        "end": 0.79
+      },
+      {
+        "text": "you",
+        "start": 0.79,
+        "end": 0.89
+      },
+      {
+        "text": "do",
+        "start": 0.89,
+        "end": 1.05
+      },
+      {
+        "text": "yesterday?",
+        "start": 1.05,
+        "end": 1.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00338",
+    "text": "I woke up at six",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I woke up at six\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "31",
+    "start": 229.02,
+    "end": 230.64,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.3,
+        "end": 0.48
+      },
+      {
+        "text": "woke",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "up",
+        "start": 0.64,
+        "end": 0.82
+      },
+      {
+        "text": "at",
+        "start": 0.82,
+        "end": 0.94
+      },
+      {
+        "text": "six,",
+        "start": 0.94,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00340",
+    "text": "Then I went to work",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Then I went to work\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "31",
+    "start": 230.64,
+    "end": 233.42,
+    "words": [
+      {
+        "text": "then",
+        "start": 0.24,
+        "end": 1.42
+      },
+      {
+        "text": "I",
+        "start": 1.42,
+        "end": 1.7
+      },
+      {
+        "text": "went",
+        "start": 1.7,
+        "end": 1.84
+      },
+      {
+        "text": "to",
+        "start": 1.84,
+        "end": 2.06
+      },
+      {
+        "text": "work.",
+        "start": 2.06,
+        "end": 2.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00342",
+    "text": "I didn't watch television",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I didn't watch television\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "31",
+    "start": 233.42,
+    "end": 235.61,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.48,
+        "end": 0.94
+      },
+      {
+        "text": "didn't",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "text": "watch",
+        "start": 1.2,
+        "end": 1.42
+      },
+      {
+        "text": "television.",
+        "start": 1.42,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00344",
+    "text": "I was tired, so I slept",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I was tired, so I slept\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "31",
+    "start": 235.61,
+    "end": 238.29,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.97
+      },
+      {
+        "text": "was",
+        "start": 0.97,
+        "end": 1.09
+      },
+      {
+        "text": "tired,",
+        "start": 1.09,
+        "end": 1.41
+      },
+      {
+        "text": "so",
+        "start": 1.57,
+        "end": 1.79
+      },
+      {
+        "text": "I",
+        "start": 1.79,
+        "end": 1.93
+      },
+      {
+        "text": "slept.",
+        "start": 1.93,
+        "end": 2.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00346",
+    "text": "What did you do yesterday? I went to work",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What did you do yesterday? I went to work\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "31",
+    "start": 238.29,
+    "end": 241.96,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.57,
+        "end": 0.95
+      },
+      {
+        "text": "did",
+        "start": 0.95,
+        "end": 1.07
+      },
+      {
+        "text": "you",
+        "start": 1.07,
+        "end": 1.19
+      },
+      {
+        "text": "do",
+        "start": 1.19,
+        "end": 1.33
+      },
+      {
+        "text": "yesterday?",
+        "start": 1.33,
+        "end": 1.61
+      },
+      {
+        "text": "I",
+        "start": 2.45,
+        "end": 2.69
+      },
+      {
+        "text": "went",
+        "start": 2.69,
+        "end": 2.83
+      },
+      {
+        "text": "to",
+        "start": 2.83,
+        "end": 2.97
+      },
+      {
+        "text": "work.",
+        "start": 2.97,
+        "end": 3.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00348",
+    "text": "First I woke up, then I ate",
+    "lang": "en-US",
+    "keys": [
+      "[[\"First I woke up, then I ate\",\"en-US\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "31",
+    "start": 241.96,
+    "end": 245.47,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "I",
+        "start": 1.26,
+        "end": 1.36
+      },
+      {
+        "text": "woke",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "up,",
+        "start": 1.52,
+        "end": 1.86
+      },
+      {
+        "text": "then",
+        "start": 2.22,
+        "end": 2.52
+      },
+      {
+        "text": "I",
+        "start": 2.52,
+        "end": 2.8
+      },
+      {
+        "text": "ate.",
+        "start": 2.8,
+        "end": 3.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00356",
+    "text": "I am going to travel",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I am going to travel\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "31",
+    "start": 245.47,
+    "end": 247.63,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.45,
+        "end": 0.89
+      },
+      {
+        "text": "am",
+        "start": 0.89,
+        "end": 1.09
+      },
+      {
+        "text": "going",
+        "start": 1.09,
+        "end": 1.27
+      },
+      {
+        "text": "to",
+        "start": 1.27,
+        "end": 1.45
+      },
+      {
+        "text": "travel.",
+        "start": 1.45,
+        "end": 1.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00358",
+    "text": "She is going to study",
+    "lang": "en-US",
+    "keys": [
+      "[[\"She is going to study\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "31",
+    "start": 247.63,
+    "end": 249.59,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.35,
+        "end": 0.73
+      },
+      {
+        "text": "is",
+        "start": 0.73,
+        "end": 0.87
+      },
+      {
+        "text": "going",
+        "start": 0.87,
+        "end": 1.03
+      },
+      {
+        "text": "to",
+        "start": 1.03,
+        "end": 1.19
+      },
+      {
+        "text": "study.",
+        "start": 1.19,
+        "end": 1.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00360",
+    "text": "We are not going to work",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We are not going to work\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "31",
+    "start": 249.59,
+    "end": 251.99,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.51,
+        "end": 0.87
+      },
+      {
+        "text": "are",
+        "start": 0.87,
+        "end": 1.13
+      },
+      {
+        "text": "not",
+        "start": 1.13,
+        "end": 1.33
+      },
+      {
+        "text": "going",
+        "start": 1.33,
+        "end": 1.55
+      },
+      {
+        "text": "to",
+        "start": 1.55,
+        "end": 1.69
+      },
+      {
+        "text": "work.",
+        "start": 1.69,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00362",
+    "text": "Are you going to come?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Are you going to come?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "31",
+    "start": 251.99,
+    "end": 254.05,
+    "words": [
+      {
+        "text": "Are",
+        "start": 0.47,
+        "end": 0.91
+      },
+      {
+        "text": "you",
+        "start": 0.91,
+        "end": 1.01
+      },
+      {
+        "text": "going",
+        "start": 1.01,
+        "end": 1.21
+      },
+      {
+        "text": "to",
+        "start": 1.21,
+        "end": 1.33
+      },
+      {
+        "text": "come?",
+        "start": 1.33,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00364",
+    "text": "What are you going to do?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What are you going to do?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "31",
+    "start": 254.05,
+    "end": 256.02,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.49,
+        "end": 0.81
+      },
+      {
+        "text": "are",
+        "start": 0.81,
+        "end": 0.89
+      },
+      {
+        "text": "you",
+        "start": 0.89,
+        "end": 1.01
+      },
+      {
+        "text": "going",
+        "start": 1.01,
+        "end": 1.19
+      },
+      {
+        "text": "to",
+        "start": 1.19,
+        "end": 1.33
+      },
+      {
+        "text": "do?",
+        "start": 1.33,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00367",
+    "text": "I am going to visit my family",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I am going to visit my family\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "31",
+    "start": 256.02,
+    "end": 258.65,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.9
+      },
+      {
+        "text": "am",
+        "start": 0.9,
+        "end": 1.08
+      },
+      {
+        "text": "going",
+        "start": 1.08,
+        "end": 1.24
+      },
+      {
+        "text": "to",
+        "start": 1.24,
+        "end": 1.4
+      },
+      {
+        "text": "visit",
+        "start": 1.4,
+        "end": 1.58
+      },
+      {
+        "text": "my",
+        "start": 1.58,
+        "end": 1.76
+      },
+      {
+        "text": "family.",
+        "start": 1.76,
+        "end": 2.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00369",
+    "text": "What are you going to do tomorrow?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"What are you going to do tomorrow?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "31",
+    "start": 258.65,
+    "end": 261.12,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.51,
+        "end": 0.95
+      },
+      {
+        "text": "are",
+        "start": 0.95,
+        "end": 1.03
+      },
+      {
+        "text": "you",
+        "start": 1.03,
+        "end": 1.11
+      },
+      {
+        "text": "going",
+        "start": 1.11,
+        "end": 1.29
+      },
+      {
+        "text": "to",
+        "start": 1.29,
+        "end": 1.43
+      },
+      {
+        "text": "do",
+        "start": 1.43,
+        "end": 1.53
+      },
+      {
+        "text": "tomorrow?",
+        "start": 1.53,
+        "end": 1.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00377",
+    "text": "I will help you",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I will help you\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "31",
+    "start": 261.12,
+    "end": 263.22,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.62,
+        "end": 1.04
+      },
+      {
+        "text": "will",
+        "start": 1.04,
+        "end": 1.16
+      },
+      {
+        "text": "help",
+        "start": 1.16,
+        "end": 1.38
+      },
+      {
+        "text": "you.",
+        "start": 1.38,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00379",
+    "text": "I'll call you",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'll call you\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "31",
+    "start": 263.22,
+    "end": 265.08,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.54,
+        "end": 0.98
+      },
+      {
+        "text": "call",
+        "start": 0.98,
+        "end": 1.16
+      },
+      {
+        "text": "you.",
+        "start": 1.16,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00381",
+    "text": "I won't forget",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I won't forget\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "31",
+    "start": 265.08,
+    "end": 266.89,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.5,
+        "end": 0.9
+      },
+      {
+        "text": "won't",
+        "start": 0.9,
+        "end": 1.08
+      },
+      {
+        "text": "forget.",
+        "start": 1.08,
+        "end": 1.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00383",
+    "text": "Will you come?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Will you come?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "31",
+    "start": 266.89,
+    "end": 268.69,
+    "words": [
+      {
+        "text": "Will",
+        "start": 0.47,
+        "end": 0.91
+      },
+      {
+        "text": "you",
+        "start": 0.91,
+        "end": 1.03
+      },
+      {
+        "text": "come?",
+        "start": 1.03,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00385",
+    "text": "It will rain tomorrow",
+    "lang": "en-US",
+    "keys": [
+      "[[\"It will rain tomorrow\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "31",
+    "start": 268.69,
+    "end": 270.6,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.55,
+        "end": 0.75
+      },
+      {
+        "text": "will",
+        "start": 0.75,
+        "end": 0.87
+      },
+      {
+        "text": "rain",
+        "start": 0.87,
+        "end": 1.09
+      },
+      {
+        "text": "tomorrow.",
+        "start": 1.09,
+        "end": 1.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00387",
+    "text": "I'll call you tomorrow",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'll call you tomorrow\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "31",
+    "start": 270.6,
+    "end": 272.62,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.52,
+        "end": 0.96
+      },
+      {
+        "text": "call",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "you",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "tomorrow.",
+        "start": 1.28,
+        "end": 1.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00389",
+    "text": "I won't forget your name",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I won't forget your name\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "31",
+    "start": 272.62,
+    "end": 273.98,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.42,
+        "end": 0.62
+      },
+      {
+        "text": "won't",
+        "start": 0.62,
+        "end": 0.8
+      },
+      {
+        "text": "forget",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "your",
+        "start": 1.02,
+        "end": 1.16
+      },
+      {
+        "text": "name.",
+        "start": 1.16,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00397",
+    "text": "I'm meeting Ana on Friday",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'm meeting Ana on Friday\",\"en-US\"]]"
+    ],
+    "topics": [
+      "9.3"
+    ],
+    "batch": "31",
+    "start": 273.98,
+    "end": 276.84,
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.0,
+        "end": 1.24
+      },
+      {
+        "text": "meeting",
+        "start": 1.24,
+        "end": 1.4
+      },
+      {
+        "text": "Anna",
+        "start": 1.4,
+        "end": 1.76
+      },
+      {
+        "text": "on",
+        "start": 1.76,
+        "end": 2.02
+      },
+      {
+        "text": "Friday.",
+        "start": 2.02,
+        "end": 2.3
+      }
+    ],
+    "ratio": 1.0
+  }
+]

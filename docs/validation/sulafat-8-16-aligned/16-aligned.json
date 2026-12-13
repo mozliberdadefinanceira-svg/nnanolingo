@@ -1,0 +1,3647 @@
+[
+  {
+    "id": "sulafat-c8-c16-01474",
+    "text": "Tema 4. Verbos seguidos de to. Depois de outros verbos, o verbo seguinte leva to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 4. Verbos seguidos de to. Depois de outros verbos, o verbo seguinte leva to.\",\"pt-PT\"]]",
+      "[[\"Tema 4. Verbos seguidos de to. Depois de outros verbos, o verbo seguinte leva to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 0,
+    "end": 8.615,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "text": "4.",
+        "start": 0.6,
+        "end": 1.0
+      },
+      {
+        "text": "Verbo",
+        "start": 1.48,
+        "end": 2.02
+      },
+      {
+        "text": "seguidos",
+        "start": 2.02,
+        "end": 2.62
+      },
+      {
+        "text": "de",
+        "start": 2.62,
+        "end": 2.88
+      },
+      {
+        "text": "2",
+        "start": 2.88,
+        "end": 3.58
+      },
+      {
+        "text": "Depois",
+        "start": 3.58,
+        "end": 4.8
+      },
+      {
+        "text": "de",
+        "start": 4.8,
+        "end": 5.08
+      },
+      {
+        "text": "outros",
+        "start": 5.08,
+        "end": 5.42
+      },
+      {
+        "text": "verbos,",
+        "start": 5.42,
+        "end": 6.08
+      },
+      {
+        "text": "o",
+        "start": 6.34,
+        "end": 6.42
+      },
+      {
+        "text": "verbo",
+        "start": 6.42,
+        "end": 6.72
+      },
+      {
+        "text": "seguinte",
+        "start": 6.72,
+        "end": 7.1
+      },
+      {
+        "text": "leva",
+        "start": 7.1,
+        "end": 7.64
+      },
+      {
+        "text": "2",
+        "start": 7.64,
+        "end": 8.3
+      }
+    ],
+    "ratio": 0.8667
+  },
+  {
+    "id": "sulafat-c8-c16-01476",
+    "text": "I decided to stay significa Eu decidi ficar. Decide mais to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I decided to stay significa Eu decidi ficar. Decide mais to.\",\"pt-PT\"]]",
+      "[[\"I decided to stay significa Eu decidi ficar. Decide mais to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 8.615,
+    "end": 14.84,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.315,
+        "end": 0.745
+      },
+      {
+        "text": "decided",
+        "start": 0.745,
+        "end": 1.145
+      },
+      {
+        "text": "to",
+        "start": 1.145,
+        "end": 1.445
+      },
+      {
+        "text": "stay.",
+        "start": 1.445,
+        "end": 1.845
+      },
+      {
+        "text": "Significa",
+        "start": 2.185,
+        "end": 2.985
+      },
+      {
+        "text": "eu",
+        "start": 2.985,
+        "end": 3.445
+      },
+      {
+        "text": "decidir",
+        "start": 3.445,
+        "end": 3.885
+      },
+      {
+        "text": "ficar.",
+        "start": 3.885,
+        "end": 4.285
+      },
+      {
+        "text": "Decide",
+        "start": 4.925,
+        "end": 5.505
+      },
+      {
+        "text": "mais",
+        "start": 5.505,
+        "end": 5.885
+      },
+      {
+        "text": "2",
+        "start": 5.885,
+        "end": 6.225
+      }
+    ],
+    "ratio": 0.9091
+  },
+  {
+    "id": "sulafat-c8-c16-01478",
+    "text": "I hope to see you significa Eu espero ver-te. Hope mais to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I hope to see you significa Eu espero ver-te. Hope mais to.\",\"pt-PT\"]]",
+      "[[\"I hope to see you significa Eu espero ver-te. Hope mais to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 14.84,
+    "end": 20.96,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "hope",
+        "start": 0.94,
+        "end": 1.14
+      },
+      {
+        "text": "to",
+        "start": 1.14,
+        "end": 1.32
+      },
+      {
+        "text": "see",
+        "start": 1.32,
+        "end": 1.56
+      },
+      {
+        "text": "you.",
+        "start": 1.56,
+        "end": 1.86
+      },
+      {
+        "text": "Significa",
+        "start": 2.22,
+        "end": 2.98
+      },
+      {
+        "text": "eu",
+        "start": 2.98,
+        "end": 3.56
+      },
+      {
+        "text": "espero",
+        "start": 3.56,
+        "end": 3.86
+      },
+      {
+        "text": "ver",
+        "start": 3.86,
+        "end": 4.14
+      },
+      {
+        "text": "-te.",
+        "start": 4.14,
+        "end": 4.36
+      },
+      {
+        "text": "Hope",
+        "start": 4.92,
+        "end": 5.22
+      },
+      {
+        "text": "mais",
+        "start": 5.22,
+        "end": 5.7
+      },
+      {
+        "text": "2",
+        "start": 5.7,
+        "end": 6.12
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-01480",
+    "text": "I plan to travel significa Eu planeio viajar. Plan mais to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I plan to travel significa Eu planeio viajar. Plan mais to.\",\"pt-PT\"]]",
+      "[[\"I plan to travel significa Eu planeio viajar. Plan mais to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 20.96,
+    "end": 27.46,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.88
+      },
+      {
+        "text": "plan",
+        "start": 0.88,
+        "end": 1.14
+      },
+      {
+        "text": "to",
+        "start": 1.14,
+        "end": 1.32
+      },
+      {
+        "text": "travel.",
+        "start": 1.32,
+        "end": 1.74
+      },
+      {
+        "text": "Significa",
+        "start": 2.28,
+        "end": 3.02
+      },
+      {
+        "text": "eu",
+        "start": 3.02,
+        "end": 3.5
+      },
+      {
+        "text": "planeio",
+        "start": 3.5,
+        "end": 4.04
+      },
+      {
+        "text": "viajar.",
+        "start": 4.04,
+        "end": 4.64
+      },
+      {
+        "text": "Plan",
+        "start": 5.14,
+        "end": 5.62
+      },
+      {
+        "text": "mais",
+        "start": 5.62,
+        "end": 6.14
+      },
+      {
+        "text": "2",
+        "start": 6.14,
+        "end": 6.5
+      }
+    ],
+    "ratio": 0.9091
+  },
+  {
+    "id": "sulafat-c8-c16-01482",
+    "text": "I promise to call significa Eu prometo ligar. Promise mais to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I promise to call significa Eu prometo ligar. Promise mais to.\",\"pt-PT\"]]",
+      "[[\"I promise to call significa Eu prometo ligar. Promise mais to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 27.46,
+    "end": 33.96,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "promise",
+        "start": 0.94,
+        "end": 1.26
+      },
+      {
+        "text": "to",
+        "start": 1.26,
+        "end": 1.48
+      },
+      {
+        "text": "call.",
+        "start": 1.48,
+        "end": 1.8
+      },
+      {
+        "text": "Significa,",
+        "start": 2.36,
+        "end": 3.0
+      },
+      {
+        "text": "eu",
+        "start": 3.28,
+        "end": 3.5
+      },
+      {
+        "text": "prometo",
+        "start": 3.5,
+        "end": 3.96
+      },
+      {
+        "text": "ligar.",
+        "start": 3.96,
+        "end": 4.32
+      },
+      {
+        "text": "Promise,",
+        "start": 5.02,
+        "end": 5.24
+      },
+      {
+        "text": "mais",
+        "start": 5.68,
+        "end": 5.76
+      },
+      {
+        "text": "2.",
+        "start": 5.76,
+        "end": 6.08
+      }
+    ],
+    "ratio": 0.9091
+  },
+  {
+    "id": "sulafat-c8-c16-01484",
+    "text": "He refused to pay significa Ele recusou-se a pagar. Refuse mais to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He refused to pay significa Ele recusou-se a pagar. Refuse mais to.\",\"pt-PT\"]]",
+      "[[\"He refused to pay significa Ele recusou-se a pagar. Refuse mais to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 33.96,
+    "end": 40.83,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.42,
+        "end": 0.64
+      },
+      {
+        "text": "refused",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "to",
+        "start": 0.96,
+        "end": 1.24
+      },
+      {
+        "text": "pay.",
+        "start": 1.24,
+        "end": 1.5
+      },
+      {
+        "text": "Significa,",
+        "start": 2.2,
+        "end": 2.8
+      },
+      {
+        "text": "ele",
+        "start": 3.22,
+        "end": 3.38
+      },
+      {
+        "text": "recusou",
+        "start": 3.38,
+        "end": 3.96
+      },
+      {
+        "text": "-se",
+        "start": 3.96,
+        "end": 4.12
+      },
+      {
+        "text": "a",
+        "start": 4.12,
+        "end": 4.2
+      },
+      {
+        "text": "pagar.",
+        "start": 4.2,
+        "end": 4.44
+      },
+      {
+        "text": "Refuse,",
+        "start": 5.18,
+        "end": 5.64
+      },
+      {
+        "text": "mais",
+        "start": 5.96,
+        "end": 6.12
+      },
+      {
+        "text": "2.",
+        "start": 6.12,
+        "end": 6.42
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-01486",
+    "text": "I can't afford to buy it significa Eu não tenho dinheiro para o comprar. Afford: ter dinheiro suficiente. Usa-se quase sempre com can ou can't.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I can't afford to buy it significa Eu não tenho dinheiro para o comprar. Afford: ter dinheiro suficiente. Usa-se quase sempre com can ou can't.\",\"pt-PT\"]]",
+      "[[\"I can't afford to buy it significa Eu não tenho dinheiro para o comprar. Afford: ter dinheiro suficiente. Usa-se quase sempre com can ou can't.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 40.83,
+    "end": 52.06,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.45,
+        "end": 0.57
+      },
+      {
+        "text": "can't",
+        "start": 0.57,
+        "end": 0.87
+      },
+      {
+        "text": "afford",
+        "start": 0.87,
+        "end": 1.13
+      },
+      {
+        "text": "to",
+        "start": 1.13,
+        "end": 1.33
+      },
+      {
+        "text": "buy",
+        "start": 1.33,
+        "end": 1.55
+      },
+      {
+        "text": "it.",
+        "start": 1.55,
+        "end": 1.77
+      },
+      {
+        "text": "Significa,",
+        "start": 2.43,
+        "end": 3.03
+      },
+      {
+        "text": "eu",
+        "start": 3.51,
+        "end": 3.63
+      },
+      {
+        "text": "não",
+        "start": 3.63,
+        "end": 3.75
+      },
+      {
+        "text": "tenho",
+        "start": 3.75,
+        "end": 4.09
+      },
+      {
+        "text": "dinheiro",
+        "start": 4.09,
+        "end": 4.43
+      },
+      {
+        "text": "para",
+        "start": 4.43,
+        "end": 4.67
+      },
+      {
+        "text": "o",
+        "start": 4.67,
+        "end": 4.79
+      },
+      {
+        "text": "comprar.",
+        "start": 4.79,
+        "end": 5.07
+      },
+      {
+        "text": "Afford,",
+        "start": 5.83,
+        "end": 6.29
+      },
+      {
+        "text": "ter",
+        "start": 6.87,
+        "end": 6.99
+      },
+      {
+        "text": "dinheiro",
+        "start": 6.99,
+        "end": 7.31
+      },
+      {
+        "text": "suficiente.",
+        "start": 7.31,
+        "end": 7.83
+      },
+      {
+        "text": "Usa",
+        "start": 8.63,
+        "end": 8.89
+      },
+      {
+        "text": "-se",
+        "start": 8.89,
+        "end": 9.01
+      },
+      {
+        "text": "quase",
+        "start": 9.01,
+        "end": 9.21
+      },
+      {
+        "text": "sempre",
+        "start": 9.21,
+        "end": 9.69
+      },
+      {
+        "text": "com",
+        "start": 9.69,
+        "end": 9.97
+      },
+      {
+        "text": "can",
+        "start": 9.97,
+        "end": 10.29
+      },
+      {
+        "text": "ou",
+        "start": 10.29,
+        "end": 10.75
+      },
+      {
+        "text": "can't.",
+        "start": 10.75,
+        "end": 11.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01488",
+    "text": "Eu decidi estudar inglês",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu decidi estudar inglês\",\"pt-PT\"]]",
+      "[[\"Eu decidi estudar inglês\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 52.06,
+    "end": 54.74,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.88
+      },
+      {
+        "text": "decidi",
+        "start": 0.88,
+        "end": 1.38
+      },
+      {
+        "text": "estudar",
+        "start": 1.38,
+        "end": 1.9
+      },
+      {
+        "text": "inglês.",
+        "start": 1.9,
+        "end": 2.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01490",
+    "text": "Eu espero ver-te amanhã",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu espero ver-te amanhã\",\"pt-PT\"]]",
+      "[[\"Eu espero ver-te amanhã\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 54.74,
+    "end": 56.74,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.26,
+        "end": 0.66
+      },
+      {
+        "text": "espero",
+        "start": 0.66,
+        "end": 0.98
+      },
+      {
+        "text": "ver",
+        "start": 0.98,
+        "end": 1.2
+      },
+      {
+        "text": "-te",
+        "start": 1.2,
+        "end": 1.3
+      },
+      {
+        "text": "amanhã.",
+        "start": 1.3,
+        "end": 1.64
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01491",
+    "text": "Eu decidi ficar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu decidi ficar\",\"pt-PT\"]]",
+      "[[\"Eu decidi ficar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 56.74,
+    "end": 58.56,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.36,
+        "end": 0.6
+      },
+      {
+        "text": "decidi",
+        "start": 0.6,
+        "end": 1.02
+      },
+      {
+        "text": "ficar.",
+        "start": 1.02,
+        "end": 1.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01492",
+    "text": "Eu espero ver-te",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu espero ver-te\",\"pt-PT\"]]",
+      "[[\"Eu espero ver-te\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 58.56,
+    "end": 60.3,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "text": "espero",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "ver",
+        "start": 0.88,
+        "end": 1.16
+      },
+      {
+        "text": "-te.",
+        "start": 1.16,
+        "end": 1.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01493",
+    "text": "Eu planeio viajar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu planeio viajar\",\"pt-PT\"]]",
+      "[[\"Eu planeio viajar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 60.3,
+    "end": 62.21,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.38,
+        "end": 0.52
+      },
+      {
+        "text": "planeio",
+        "start": 0.52,
+        "end": 0.96
+      },
+      {
+        "text": "viajar.",
+        "start": 0.96,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01494",
+    "text": "Eu prometo ligar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu prometo ligar\",\"pt-PT\"]]",
+      "[[\"Eu prometo ligar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 62.21,
+    "end": 63.94,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.41,
+        "end": 0.53
+      },
+      {
+        "text": "prometo",
+        "start": 0.53,
+        "end": 0.99
+      },
+      {
+        "text": "ligar.",
+        "start": 0.99,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01495",
+    "text": "Ele recusou-se a pagar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele recusou-se a pagar\",\"pt-PT\"]]",
+      "[[\"Ele recusou-se a pagar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 63.94,
+    "end": 65.87,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "recusou",
+        "start": 0.58,
+        "end": 1.1
+      },
+      {
+        "text": "-se",
+        "start": 1.1,
+        "end": 1.22
+      },
+      {
+        "text": "a",
+        "start": 1.22,
+        "end": 1.3
+      },
+      {
+        "text": "pagar.",
+        "start": 1.3,
+        "end": 1.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01496",
+    "text": "Eu não tenho dinheiro para o comprar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não tenho dinheiro para o comprar\",\"pt-PT\"]]",
+      "[[\"Eu não tenho dinheiro para o comprar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.4"
+    ],
+    "batch": "16",
+    "start": 65.87,
+    "end": 67.78,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.43,
+        "end": 0.59
+      },
+      {
+        "text": "não",
+        "start": 0.59,
+        "end": 0.71
+      },
+      {
+        "text": "tenho",
+        "start": 0.71,
+        "end": 0.95
+      },
+      {
+        "text": "dinheiro",
+        "start": 0.95,
+        "end": 1.27
+      },
+      {
+        "text": "para",
+        "start": 1.27,
+        "end": 1.49
+      },
+      {
+        "text": "o",
+        "start": 1.49,
+        "end": 1.61
+      },
+      {
+        "text": "comprar.",
+        "start": 1.61,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01497",
+    "text": "Tema 5. Preposição mais -ing. Depois de uma preposição, como in, at ou after, o verbo leva sempre ing.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 5. Preposição mais -ing. Depois de uma preposição, como in, at ou after, o verbo leva sempre ing.\",\"pt-PT\"]]",
+      "[[\"Tema 5. Preposição mais -ing. Depois de uma preposição, como in, at ou after, o verbo leva sempre ing.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 67.78,
+    "end": 80.21,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 1.18
+      },
+      {
+        "text": "5",
+        "start": 1.18,
+        "end": 1.5
+      },
+      {
+        "text": "–",
+        "start": 1.5,
+        "end": 1.94
+      },
+      {
+        "text": "preposição",
+        "start": 1.94,
+        "end": 2.84
+      },
+      {
+        "text": "mais",
+        "start": 2.84,
+        "end": 3.36
+      },
+      {
+        "text": "ING",
+        "start": 3.36,
+        "end": 4.32
+      },
+      {
+        "text": "Depois",
+        "start": 4.32,
+        "end": 5.42
+      },
+      {
+        "text": "de",
+        "start": 5.42,
+        "end": 5.62
+      },
+      {
+        "text": "uma",
+        "start": 5.62,
+        "end": 5.74
+      },
+      {
+        "text": "preposição,",
+        "start": 5.74,
+        "end": 6.42
+      },
+      {
+        "text": "como",
+        "start": 6.76,
+        "end": 6.94
+      },
+      {
+        "text": "IN,",
+        "start": 6.94,
+        "end": 7.42
+      },
+      {
+        "text": "AT,",
+        "start": 7.9,
+        "end": 8.1
+      },
+      {
+        "text": "ou",
+        "start": 8.64,
+        "end": 8.76
+      },
+      {
+        "text": "AFTER,",
+        "start": 8.76,
+        "end": 9.32
+      },
+      {
+        "text": "o",
+        "start": 9.86,
+        "end": 9.94
+      },
+      {
+        "text": "verbo",
+        "start": 9.94,
+        "end": 10.26
+      },
+      {
+        "text": "leva",
+        "start": 10.26,
+        "end": 10.48
+      },
+      {
+        "text": "sempre",
+        "start": 10.48,
+        "end": 10.98
+      },
+      {
+        "text": "ING.",
+        "start": 10.98,
+        "end": 12.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01499",
+    "text": "I am interested in learning significa Eu estou interessado em aprender. Interested in mais ing.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I am interested in learning significa Eu estou interessado em aprender. Interested in mais ing.\",\"pt-PT\"]]",
+      "[[\"I am interested in learning significa Eu estou interessado em aprender. Interested in mais ing.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 80.21,
+    "end": 88.42,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.39,
+        "end": 0.49
+      },
+      {
+        "text": "am",
+        "start": 0.49,
+        "end": 0.59
+      },
+      {
+        "text": "interested",
+        "start": 0.59,
+        "end": 1.01
+      },
+      {
+        "text": "in",
+        "start": 1.01,
+        "end": 1.31
+      },
+      {
+        "text": "learning,",
+        "start": 1.31,
+        "end": 1.67
+      },
+      {
+        "text": "significa",
+        "start": 2.29,
+        "end": 2.71
+      },
+      {
+        "text": "eu",
+        "start": 2.71,
+        "end": 3.51
+      },
+      {
+        "text": "estou",
+        "start": 3.51,
+        "end": 3.73
+      },
+      {
+        "text": "interessado",
+        "start": 3.73,
+        "end": 4.37
+      },
+      {
+        "text": "em",
+        "start": 4.37,
+        "end": 4.47
+      },
+      {
+        "text": "aprender.",
+        "start": 4.47,
+        "end": 4.85
+      },
+      {
+        "text": "Interested",
+        "start": 5.71,
+        "end": 6.17
+      },
+      {
+        "text": "in",
+        "start": 6.17,
+        "end": 6.55
+      },
+      {
+        "text": "mais",
+        "start": 6.55,
+        "end": 7.11
+      },
+      {
+        "text": "ING.",
+        "start": 7.11,
+        "end": 7.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01501",
+    "text": "She is good at cooking significa Ela é boa a cozinhar. Good at mais ing.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She is good at cooking significa Ela é boa a cozinhar. Good at mais ing.\",\"pt-PT\"]]",
+      "[[\"She is good at cooking significa Ela é boa a cozinhar. Good at mais ing.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 88.42,
+    "end": 94.06,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.4,
+        "end": 0.58
+      },
+      {
+        "text": "is",
+        "start": 0.58,
+        "end": 0.7
+      },
+      {
+        "text": "good",
+        "start": 0.7,
+        "end": 0.9
+      },
+      {
+        "text": "at",
+        "start": 0.9,
+        "end": 1.02
+      },
+      {
+        "text": "cooking,",
+        "start": 1.02,
+        "end": 1.3
+      },
+      {
+        "text": "significa",
+        "start": 2.06,
+        "end": 2.6
+      },
+      {
+        "text": "ela",
+        "start": 2.6,
+        "end": 3.3
+      },
+      {
+        "text": "é",
+        "start": 3.3,
+        "end": 3.44
+      },
+      {
+        "text": "boa",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "a",
+        "start": 3.6,
+        "end": 3.8
+      },
+      {
+        "text": "cozinhar.",
+        "start": 3.8,
+        "end": 4.16
+      }
+    ],
+    "ratio": 0.7333
+  },
+  {
+    "id": "sulafat-c8-c16-01503",
+    "text": "After eating, I went out significa Depois de comer, eu saí. After mais ing.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"After eating, I went out significa Depois de comer, eu saí. After mais ing.\",\"pt-PT\"]]",
+      "[[\"After eating, I went out significa Depois de comer, eu saí. After mais ing.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 94.06,
+    "end": 103.43,
+    "words": [
+      {
+        "text": "After",
+        "start": 1.48,
+        "end": 2.18
+      },
+      {
+        "text": "eating,",
+        "start": 2.18,
+        "end": 2.54
+      },
+      {
+        "text": "I",
+        "start": 2.86,
+        "end": 3.06
+      },
+      {
+        "text": "went",
+        "start": 3.06,
+        "end": 3.24
+      },
+      {
+        "text": "out.",
+        "start": 3.24,
+        "end": 3.7
+      },
+      {
+        "text": "Significa,",
+        "start": 4.36,
+        "end": 4.82
+      },
+      {
+        "text": "depois",
+        "start": 5.1,
+        "end": 5.4
+      },
+      {
+        "text": "de",
+        "start": 5.4,
+        "end": 5.66
+      },
+      {
+        "text": "comer,",
+        "start": 5.66,
+        "end": 5.94
+      },
+      {
+        "text": "eu",
+        "start": 6.28,
+        "end": 6.36
+      },
+      {
+        "text": "saí.",
+        "start": 6.36,
+        "end": 6.7
+      },
+      {
+        "text": "After",
+        "start": 7.86,
+        "end": 7.86
+      },
+      {
+        "text": "mais",
+        "start": 7.86,
+        "end": 8.32
+      },
+      {
+        "text": "ENG.",
+        "start": 8.32,
+        "end": 9.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01505",
+    "text": "Before leaving, call me significa Antes de saíres, liga-me. Before mais ing.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Before leaving, call me significa Antes de saíres, liga-me. Before mais ing.\",\"pt-PT\"]]",
+      "[[\"Before leaving, call me significa Antes de saíres, liga-me. Before mais ing.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 103.43,
+    "end": 111.42,
+    "words": [
+      {
+        "text": "Before",
+        "start": 0.33,
+        "end": 0.73
+      },
+      {
+        "text": "leaving,",
+        "start": 0.73,
+        "end": 1.15
+      },
+      {
+        "text": "call",
+        "start": 1.59,
+        "end": 1.85
+      },
+      {
+        "text": "me.",
+        "start": 1.85,
+        "end": 2.09
+      },
+      {
+        "text": "Significa,",
+        "start": 2.69,
+        "end": 3.39
+      },
+      {
+        "text": "antes",
+        "start": 3.63,
+        "end": 3.97
+      },
+      {
+        "text": "de",
+        "start": 3.97,
+        "end": 4.13
+      },
+      {
+        "text": "sairis,",
+        "start": 4.13,
+        "end": 4.69
+      },
+      {
+        "text": "liga",
+        "start": 4.89,
+        "end": 5.15
+      },
+      {
+        "text": "-me.",
+        "start": 5.15,
+        "end": 5.31
+      },
+      {
+        "text": "Before",
+        "start": 6.01,
+        "end": 6.39
+      },
+      {
+        "text": "mais",
+        "start": 6.39,
+        "end": 6.95
+      },
+      {
+        "text": "ENG.",
+        "start": 6.95,
+        "end": 7.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01507",
+    "text": "Thank you for helping significa Obrigado por ajudares. For mais ing.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Thank you for helping significa Obrigado por ajudares. For mais ing.\",\"pt-PT\"]]",
+      "[[\"Thank you for helping significa Obrigado por ajudares. For mais ing.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 111.42,
+    "end": 118.33,
+    "words": [
+      {
+        "text": "Thank",
+        "start": 0.3,
+        "end": 0.74
+      },
+      {
+        "text": "you",
+        "start": 0.74,
+        "end": 0.94
+      },
+      {
+        "text": "for",
+        "start": 0.94,
+        "end": 1.08
+      },
+      {
+        "text": "helping.",
+        "start": 1.08,
+        "end": 1.38
+      },
+      {
+        "text": "Significa,",
+        "start": 2.08,
+        "end": 2.78
+      },
+      {
+        "text": "obrigado",
+        "start": 3.04,
+        "end": 3.58
+      },
+      {
+        "text": "por",
+        "start": 3.58,
+        "end": 3.88
+      },
+      {
+        "text": "ajudar",
+        "start": 3.88,
+        "end": 4.2
+      },
+      {
+        "text": "-es.",
+        "start": 4.2,
+        "end": 4.48
+      },
+      {
+        "text": "4",
+        "start": 4.48,
+        "end": 5.36
+      },
+      {
+        "text": "mais",
+        "start": 5.36,
+        "end": 5.96
+      },
+      {
+        "text": "ING.",
+        "start": 5.96,
+        "end": 6.66
+      }
+    ],
+    "ratio": 0.9091
+  },
+  {
+    "id": "sulafat-c8-c16-01509",
+    "text": "Eu estou interessado em aprender inglês",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estou interessado em aprender inglês\",\"pt-PT\"]]",
+      "[[\"Eu estou interessado em aprender inglês\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 118.33,
+    "end": 121.22,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.25,
+        "end": 0.63
+      },
+      {
+        "text": "estou",
+        "start": 0.63,
+        "end": 0.85
+      },
+      {
+        "text": "interessado",
+        "start": 0.85,
+        "end": 1.51
+      },
+      {
+        "text": "em",
+        "start": 1.51,
+        "end": 1.63
+      },
+      {
+        "text": "aprender",
+        "start": 1.63,
+        "end": 2.01
+      },
+      {
+        "text": "inglês.",
+        "start": 2.01,
+        "end": 2.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01511",
+    "text": "Obrigado por teres vindo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Obrigado por teres vindo\",\"pt-PT\"]]",
+      "[[\"Obrigado por teres vindo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 121.22,
+    "end": 123.32,
+    "words": [
+      {
+        "text": "Obrigado",
+        "start": 0.32,
+        "end": 0.94
+      },
+      {
+        "text": "por",
+        "start": 0.94,
+        "end": 1.14
+      },
+      {
+        "text": "teres",
+        "start": 1.14,
+        "end": 1.44
+      },
+      {
+        "text": "vindo.",
+        "start": 1.44,
+        "end": 1.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01512",
+    "text": "Eu estou interessado em aprender",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estou interessado em aprender\",\"pt-PT\"]]",
+      "[[\"Eu estou interessado em aprender\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 123.32,
+    "end": 125.73,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.42,
+        "end": 0.56
+      },
+      {
+        "text": "estou",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "text": "interessado",
+        "start": 0.78,
+        "end": 1.44
+      },
+      {
+        "text": "em",
+        "start": 1.44,
+        "end": 1.58
+      },
+      {
+        "text": "aprender.",
+        "start": 1.58,
+        "end": 1.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01513",
+    "text": "Ela é boa a cozinhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela é boa a cozinhar\",\"pt-PT\"]]",
+      "[[\"Ela é boa a cozinhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 125.73,
+    "end": 127.57,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.45,
+        "end": 0.61
+      },
+      {
+        "text": "é",
+        "start": 0.61,
+        "end": 0.75
+      },
+      {
+        "text": "boa",
+        "start": 0.75,
+        "end": 0.91
+      },
+      {
+        "text": "a",
+        "start": 0.91,
+        "end": 1.09
+      },
+      {
+        "text": "cozinhar.",
+        "start": 1.09,
+        "end": 1.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01514",
+    "text": "Depois de comer, eu saí",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Depois de comer, eu saí\",\"pt-PT\"]]",
+      "[[\"Depois de comer, eu saí\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 127.57,
+    "end": 129.86,
+    "words": [
+      {
+        "text": "Depois",
+        "start": 0.39,
+        "end": 0.71
+      },
+      {
+        "text": "de",
+        "start": 0.71,
+        "end": 0.91
+      },
+      {
+        "text": "comer,",
+        "start": 0.91,
+        "end": 1.23
+      },
+      {
+        "text": "eu",
+        "start": 1.53,
+        "end": 1.63
+      },
+      {
+        "text": "saí.",
+        "start": 1.63,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01515",
+    "text": "Antes de saíres, liga-me",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Antes de saíres, liga-me\",\"pt-PT\"]]",
+      "[[\"Antes de saíres, liga-me\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 129.86,
+    "end": 132.25,
+    "words": [
+      {
+        "text": "Antes",
+        "start": 0.36,
+        "end": 0.72
+      },
+      {
+        "text": "de",
+        "start": 0.72,
+        "end": 0.9
+      },
+      {
+        "text": "saíres,",
+        "start": 0.9,
+        "end": 1.38
+      },
+      {
+        "text": "liga",
+        "start": 1.62,
+        "end": 1.86
+      },
+      {
+        "text": "-me.",
+        "start": 1.86,
+        "end": 2.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01516",
+    "text": "Obrigado por ajudares",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Obrigado por ajudares\",\"pt-PT\"]]",
+      "[[\"Obrigado por ajudares\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.5"
+    ],
+    "batch": "16",
+    "start": 132.25,
+    "end": 133.68,
+    "words": [
+      {
+        "text": "Obrigado",
+        "start": 0.33,
+        "end": 0.93
+      },
+      {
+        "text": "por",
+        "start": 0.93,
+        "end": 1.11
+      },
+      {
+        "text": "ajudar",
+        "start": 1.11,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01517",
+    "text": "Tema 6. Bored ou boring? Advérbios. Adjetivos com ed dizem como te sentes. Com ing, dizem como a coisa é. Os advérbios ganham ly, mas hard, fast e well são especiais.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 6. Bored ou boring? Advérbios. Adjetivos com ed dizem como te sentes. Com ing, dizem como a coisa é. Os advérbios ganham ly, mas hard, fast e well são especiais.\",\"pt-PT\"]]",
+      "[[\"Tema 6. Bored ou boring? Advérbios. Adjetivos com ed dizem como te sentes. Com ing, dizem como a coisa é. Os advérbios ganham ly, mas hard, fast e well são especiais.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 134.34,
+    "end": 152.42,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.4,
+        "end": 0.6
+      },
+      {
+        "text": "6.",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "text": "Bored",
+        "start": 1.46,
+        "end": 1.94
+      },
+      {
+        "text": "ou",
+        "start": 1.94,
+        "end": 2.42
+      },
+      {
+        "text": "Boring?",
+        "start": 2.42,
+        "end": 2.86
+      },
+      {
+        "text": "Adverbios.",
+        "start": 3.56,
+        "end": 4.3
+      },
+      {
+        "text": "Adjetivos",
+        "start": 4.96,
+        "end": 5.7
+      },
+      {
+        "text": "com",
+        "start": 5.7,
+        "end": 5.94
+      },
+      {
+        "text": "EDD",
+        "start": 5.94,
+        "end": 6.96
+      },
+      {
+        "text": "dizem",
+        "start": 6.96,
+        "end": 10.44
+      },
+      {
+        "text": "como",
+        "start": 10.44,
+        "end": 10.62
+      },
+      {
+        "text": "te",
+        "start": 10.62,
+        "end": 11.36
+      },
+      {
+        "text": "Os",
+        "start": 11.36,
+        "end": 12.26
+      },
+      {
+        "text": "adverbios",
+        "start": 12.26,
+        "end": 12.9
+      },
+      {
+        "text": "ganham",
+        "start": 12.9,
+        "end": 13.26
+      },
+      {
+        "text": "L,",
+        "start": 13.26,
+        "end": 13.58
+      },
+      {
+        "text": "Y,",
+        "start": 13.66,
+        "end": 14.0
+      },
+      {
+        "text": "mas",
+        "start": 14.38,
+        "end": 14.7
+      },
+      {
+        "text": "Hard,",
+        "start": 14.7,
+        "end": 15.14
+      },
+      {
+        "text": "Fast",
+        "start": 15.52,
+        "end": 15.92
+      },
+      {
+        "text": "e",
+        "start": 15.92,
+        "end": 16.44
+      },
+      {
+        "text": "Well",
+        "start": 16.44,
+        "end": 16.7
+      },
+      {
+        "text": "são",
+        "start": 16.7,
+        "end": 17.16
+      },
+      {
+        "text": "especiais.",
+        "start": 17.16,
+        "end": 17.72
+      }
+    ],
+    "ratio": 0.7419
+  },
+  {
+    "id": "sulafat-c8-c16-01519",
+    "text": "I am bored significa Eu estou aborrecido. Bored: é o que sentes.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I am bored significa Eu estou aborrecido. Bored: é o que sentes.\",\"pt-PT\"]]",
+      "[[\"I am bored significa Eu estou aborrecido. Bored: é o que sentes.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 152.42,
+    "end": 159.4,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.36,
+        "end": 0.56
+      },
+      {
+        "text": "am",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "bored",
+        "start": 0.72,
+        "end": 1.18
+      },
+      {
+        "text": "significa",
+        "start": 1.18,
+        "end": 1.82
+      },
+      {
+        "text": "eu",
+        "start": 1.82,
+        "end": 2.7
+      },
+      {
+        "text": "estou",
+        "start": 2.7,
+        "end": 3.04
+      },
+      {
+        "text": "aborrecido.",
+        "start": 3.04,
+        "end": 3.92
+      },
+      {
+        "text": "Bored",
+        "start": 4.46,
+        "end": 5.08
+      },
+      {
+        "text": "é",
+        "start": 5.08,
+        "end": 5.54
+      },
+      {
+        "text": "o",
+        "start": 5.54,
+        "end": 5.62
+      },
+      {
+        "text": "que",
+        "start": 5.62,
+        "end": 5.72
+      },
+      {
+        "text": "sente",
+        "start": 5.72,
+        "end": 6.02
+      },
+      {
+        "text": "-se.",
+        "start": 6.02,
+        "end": 6.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01521",
+    "text": "The movie is boring significa O filme é aborrecido. Boring: é como o filme é. I am boring quer dizer que tu és aborrecido.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The movie is boring significa O filme é aborrecido. Boring: é como o filme é. I am boring quer dizer que tu és aborrecido.\",\"pt-PT\"]]",
+      "[[\"The movie is boring significa O filme é aborrecido. Boring: é como o filme é. I am boring quer dizer que tu és aborrecido.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 159.4,
+    "end": 170.34,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.48,
+        "end": 0.6
+      },
+      {
+        "text": "movie",
+        "start": 0.6,
+        "end": 0.96
+      },
+      {
+        "text": "is",
+        "start": 0.96,
+        "end": 1.24
+      },
+      {
+        "text": "boring",
+        "start": 1.24,
+        "end": 1.62
+      },
+      {
+        "text": "significa",
+        "start": 1.62,
+        "end": 2.68
+      },
+      {
+        "text": "o",
+        "start": 2.68,
+        "end": 3.28
+      },
+      {
+        "text": "filme",
+        "start": 3.28,
+        "end": 3.66
+      },
+      {
+        "text": "é",
+        "start": 3.66,
+        "end": 3.84
+      },
+      {
+        "text": "aborrecido.",
+        "start": 3.84,
+        "end": 4.58
+      },
+      {
+        "text": "Boring",
+        "start": 5.18,
+        "end": 5.68
+      },
+      {
+        "text": "é",
+        "start": 5.68,
+        "end": 6.26
+      },
+      {
+        "text": "como",
+        "start": 6.26,
+        "end": 6.48
+      },
+      {
+        "text": "o",
+        "start": 6.48,
+        "end": 6.7
+      },
+      {
+        "text": "filme",
+        "start": 6.7,
+        "end": 6.88
+      },
+      {
+        "text": "é.",
+        "start": 6.88,
+        "end": 7.16
+      },
+      {
+        "text": "I",
+        "start": 7.74,
+        "end": 7.94
+      },
+      {
+        "text": "am",
+        "start": 7.94,
+        "end": 8.04
+      },
+      {
+        "text": "boring",
+        "start": 8.04,
+        "end": 8.44
+      },
+      {
+        "text": "quer",
+        "start": 8.44,
+        "end": 8.96
+      },
+      {
+        "text": "dizer",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "que",
+        "start": 9.2,
+        "end": 9.42
+      },
+      {
+        "text": "tu",
+        "start": 9.42,
+        "end": 9.7
+      },
+      {
+        "text": "és",
+        "start": 9.7,
+        "end": 9.94
+      },
+      {
+        "text": "aborrecido.",
+        "start": 9.94,
+        "end": 10.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01523",
+    "text": "She speaks slowly significa Ela fala devagar. Slow mais ly: como ela fala.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She speaks slowly significa Ela fala devagar. Slow mais ly: como ela fala.\",\"pt-PT\"]]",
+      "[[\"She speaks slowly significa Ela fala devagar. Slow mais ly: como ela fala.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 170.34,
+    "end": 178.25,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.36,
+        "end": 0.54
+      },
+      {
+        "text": "speaks",
+        "start": 0.54,
+        "end": 0.94
+      },
+      {
+        "text": "slowly",
+        "start": 0.94,
+        "end": 1.52
+      },
+      {
+        "text": "significa",
+        "start": 1.52,
+        "end": 2.44
+      },
+      {
+        "text": "ela",
+        "start": 2.44,
+        "end": 3.1
+      },
+      {
+        "text": "fala",
+        "start": 3.1,
+        "end": 3.46
+      },
+      {
+        "text": "devagar.",
+        "start": 3.46,
+        "end": 3.94
+      },
+      {
+        "text": "Slow",
+        "start": 3.94,
+        "end": 5.04
+      },
+      {
+        "text": "mais",
+        "start": 5.04,
+        "end": 5.62
+      },
+      {
+        "text": "Lee,",
+        "start": 5.62,
+        "end": 6.3
+      },
+      {
+        "text": "como",
+        "start": 6.7,
+        "end": 7.04
+      },
+      {
+        "text": "ela",
+        "start": 7.04,
+        "end": 7.18
+      },
+      {
+        "text": "fala.",
+        "start": 7.18,
+        "end": 7.52
+      }
+    ],
+    "ratio": 0.9231
+  },
+  {
+    "id": "sulafat-c8-c16-01525",
+    "text": "He works hard significa Ele trabalha muito. Hard não ganha ly. Hardly quer dizer quase não.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"He works hard significa Ele trabalha muito. Hard não ganha ly. Hardly quer dizer quase não.\",\"pt-PT\"]]",
+      "[[\"He works hard significa Ele trabalha muito. Hard não ganha ly. Hardly quer dizer quase não.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 178.25,
+    "end": 187.48,
+    "words": [
+      {
+        "text": "He",
+        "start": 0.39,
+        "end": 0.77
+      },
+      {
+        "text": "works",
+        "start": 0.77,
+        "end": 1.09
+      },
+      {
+        "text": "hard,",
+        "start": 1.09,
+        "end": 1.69
+      },
+      {
+        "text": "significa",
+        "start": 1.97,
+        "end": 2.55
+      },
+      {
+        "text": "ele",
+        "start": 2.55,
+        "end": 3.23
+      },
+      {
+        "text": "trabalha",
+        "start": 3.23,
+        "end": 3.79
+      },
+      {
+        "text": "muito.",
+        "start": 3.79,
+        "end": 4.15
+      },
+      {
+        "text": "Hard",
+        "start": 4.85,
+        "end": 5.19
+      },
+      {
+        "text": "não",
+        "start": 5.19,
+        "end": 5.65
+      },
+      {
+        "text": "ganha",
+        "start": 5.65,
+        "end": 5.91
+      },
+      {
+        "text": "Lee.",
+        "start": 5.91,
+        "end": 6.15
+      },
+      {
+        "text": "Hardly",
+        "start": 6.77,
+        "end": 7.29
+      },
+      {
+        "text": "quer",
+        "start": 7.29,
+        "end": 7.71
+      },
+      {
+        "text": "dizer",
+        "start": 7.71,
+        "end": 7.99
+      },
+      {
+        "text": "quase",
+        "start": 7.99,
+        "end": 8.49
+      },
+      {
+        "text": "não.",
+        "start": 8.49,
+        "end": 8.73
+      }
+    ],
+    "ratio": 0.9375
+  },
+  {
+    "id": "sulafat-c8-c16-01527",
+    "text": "She drives fast significa Ela conduz depressa. Fast não muda.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She drives fast significa Ela conduz depressa. Fast não muda.\",\"pt-PT\"]]",
+      "[[\"She drives fast significa Ela conduz depressa. Fast não muda.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 187.48,
+    "end": 194.29,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.5,
+        "end": 0.7
+      },
+      {
+        "text": "drives",
+        "start": 0.7,
+        "end": 1.14
+      },
+      {
+        "text": "fast,",
+        "start": 1.14,
+        "end": 1.76
+      },
+      {
+        "text": "significa",
+        "start": 2.28,
+        "end": 2.88
+      },
+      {
+        "text": "ela",
+        "start": 2.88,
+        "end": 3.34
+      },
+      {
+        "text": "conduz",
+        "start": 3.34,
+        "end": 3.88
+      },
+      {
+        "text": "de",
+        "start": 3.88,
+        "end": 4.0
+      },
+      {
+        "text": "pressa.",
+        "start": 4.0,
+        "end": 4.54
+      },
+      {
+        "text": "Fast",
+        "start": 5.1,
+        "end": 5.4
+      },
+      {
+        "text": "não",
+        "start": 5.4,
+        "end": 5.98
+      },
+      {
+        "text": "muda.",
+        "start": 5.98,
+        "end": 6.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01529",
+    "text": "You speak English well significa Tu falas bem inglês. Well é o advérbio de good. Nunca speak good.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"You speak English well significa Tu falas bem inglês. Well é o advérbio de good. Nunca speak good.\",\"pt-PT\"]]",
+      "[[\"You speak English well significa Tu falas bem inglês. Well é o advérbio de good. Nunca speak good.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 194.29,
+    "end": 202.74,
+    "words": [
+      {
+        "text": "You",
+        "start": 0.49,
+        "end": 0.61
+      },
+      {
+        "text": "speak",
+        "start": 0.61,
+        "end": 0.83
+      },
+      {
+        "text": "English",
+        "start": 0.83,
+        "end": 1.21
+      },
+      {
+        "text": "well,",
+        "start": 1.21,
+        "end": 1.59
+      },
+      {
+        "text": "significa",
+        "start": 2.01,
+        "end": 2.67
+      },
+      {
+        "text": "tu",
+        "start": 2.67,
+        "end": 3.09
+      },
+      {
+        "text": "falas",
+        "start": 3.09,
+        "end": 3.53
+      },
+      {
+        "text": "bem",
+        "start": 3.53,
+        "end": 3.77
+      },
+      {
+        "text": "inglês.",
+        "start": 3.77,
+        "end": 4.35
+      },
+      {
+        "text": "Well",
+        "start": 4.81,
+        "end": 5.23
+      },
+      {
+        "text": "é",
+        "start": 5.23,
+        "end": 5.65
+      },
+      {
+        "text": "o",
+        "start": 5.65,
+        "end": 5.75
+      },
+      {
+        "text": "adverbo",
+        "start": 5.75,
+        "end": 6.17
+      },
+      {
+        "text": "de",
+        "start": 6.17,
+        "end": 6.37
+      },
+      {
+        "text": "good,",
+        "start": 6.37,
+        "end": 6.71
+      },
+      {
+        "text": "nunca",
+        "start": 7.29,
+        "end": 7.63
+      },
+      {
+        "text": "speak",
+        "start": 7.63,
+        "end": 8.01
+      },
+      {
+        "text": "good.",
+        "start": 8.01,
+        "end": 8.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01531",
+    "text": "Eu estou aborrecido porque o filme é aborrecido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estou aborrecido porque o filme é aborrecido\",\"pt-PT\"]]",
+      "[[\"Eu estou aborrecido porque o filme é aborrecido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 202.74,
+    "end": 207.21,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 1.5
+      },
+      {
+        "text": "estou",
+        "start": 1.5,
+        "end": 1.74
+      },
+      {
+        "text": "aborrecido",
+        "start": 1.74,
+        "end": 2.54
+      },
+      {
+        "text": "porque",
+        "start": 2.54,
+        "end": 2.84
+      },
+      {
+        "text": "o",
+        "start": 2.84,
+        "end": 3.02
+      },
+      {
+        "text": "filme",
+        "start": 3.02,
+        "end": 3.42
+      },
+      {
+        "text": "é",
+        "start": 3.42,
+        "end": 3.68
+      },
+      {
+        "text": "aborrecido,",
+        "start": 3.68,
+        "end": 4.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01532",
+    "text": "Eu estou aborrecido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estou aborrecido\",\"pt-PT\"]]",
+      "[[\"Eu estou aborrecido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 207.21,
+    "end": 209.26,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.09,
+        "end": 0.85
+      },
+      {
+        "text": "estou",
+        "start": 0.85,
+        "end": 1.13
+      },
+      {
+        "text": "aborrecido,",
+        "start": 1.13,
+        "end": 1.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01533",
+    "text": "O filme é aborrecido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O filme é aborrecido\",\"pt-PT\"]]",
+      "[[\"O filme é aborrecido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 209.26,
+    "end": 211.9,
+    "words": [
+      {
+        "text": "o",
+        "start": 0.22,
+        "end": 0.86
+      },
+      {
+        "text": "filme",
+        "start": 0.86,
+        "end": 1.18
+      },
+      {
+        "text": "é",
+        "start": 1.18,
+        "end": 1.5
+      },
+      {
+        "text": "aborrecido,",
+        "start": 1.5,
+        "end": 2.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01534",
+    "text": "Ela fala devagar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela fala devagar\",\"pt-PT\"]]",
+      "[[\"Ela fala devagar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 211.9,
+    "end": 213.96,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "text": "fala",
+        "start": 0.64,
+        "end": 1.0
+      },
+      {
+        "text": "devagar,",
+        "start": 1.0,
+        "end": 1.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01535",
+    "text": "Ele trabalha muito",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele trabalha muito\",\"pt-PT\"]]",
+      "[[\"Ele trabalha muito\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 213.96,
+    "end": 215.96,
+    "words": [
+      {
+        "text": "ele",
+        "start": 0.52,
+        "end": 0.7
+      },
+      {
+        "text": "trabalha",
+        "start": 0.7,
+        "end": 1.18
+      },
+      {
+        "text": "muito,",
+        "start": 1.18,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01536",
+    "text": "Ela conduz depressa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela conduz depressa\",\"pt-PT\"]]",
+      "[[\"Ela conduz depressa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 215.96,
+    "end": 218.15,
+    "words": [
+      {
+        "text": "ela",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "conduz",
+        "start": 0.7,
+        "end": 1.24
+      },
+      {
+        "text": "depressa,",
+        "start": 1.24,
+        "end": 1.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01537",
+    "text": "Tu falas bem inglês",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tu falas bem inglês\",\"pt-PT\"]]",
+      "[[\"Tu falas bem inglês\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.6"
+    ],
+    "batch": "16",
+    "start": 218.15,
+    "end": 220.5,
+    "words": [
+      {
+        "text": "tu",
+        "start": 0.33,
+        "end": 0.67
+      },
+      {
+        "text": "falas",
+        "start": 0.67,
+        "end": 1.11
+      },
+      {
+        "text": "bem",
+        "start": 1.11,
+        "end": 1.39
+      },
+      {
+        "text": "inglês.",
+        "start": 1.39,
+        "end": 1.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01538",
+    "text": "Tema 7. Too, enough, so e such. Too é demasiado. Enough é suficiente e vem depois do adjetivo. So e such dão força: so com adjetivo, such com nome.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 7. Too, enough, so e such. Too é demasiado. Enough é suficiente e vem depois do adjetivo. So e such dão força: so com adjetivo, such com nome.\",\"pt-PT\"]]",
+      "[[\"Tema 7. Too, enough, so e such. Too é demasiado. Enough é suficiente e vem depois do adjetivo. So e such dão força: so com adjetivo, such com nome.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 220.5,
+    "end": 236.54,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 0.8
+      },
+      {
+        "text": "7,",
+        "start": 0.8,
+        "end": 1.22
+      },
+      {
+        "text": "too,",
+        "start": 1.76,
+        "end": 2.04
+      },
+      {
+        "text": "enough,",
+        "start": 2.42,
+        "end": 2.72
+      },
+      {
+        "text": "so",
+        "start": 3.32,
+        "end": 3.52
+      },
+      {
+        "text": "e",
+        "start": 3.52,
+        "end": 4.04
+      },
+      {
+        "text": "such,",
+        "start": 4.04,
+        "end": 4.36
+      },
+      {
+        "text": "too",
+        "start": 5.02,
+        "end": 5.52
+      },
+      {
+        "text": "é",
+        "start": 5.52,
+        "end": 5.8
+      },
+      {
+        "text": "demasiado,",
+        "start": 5.8,
+        "end": 6.22
+      },
+      {
+        "text": "enough",
+        "start": 6.98,
+        "end": 7.38
+      },
+      {
+        "text": "é",
+        "start": 7.38,
+        "end": 7.74
+      },
+      {
+        "text": "suficiente",
+        "start": 7.74,
+        "end": 8.28
+      },
+      {
+        "text": "e",
+        "start": 8.28,
+        "end": 8.94
+      },
+      {
+        "text": "vem",
+        "start": 8.94,
+        "end": 9.06
+      },
+      {
+        "text": "depois",
+        "start": 9.06,
+        "end": 9.48
+      },
+      {
+        "text": "do",
+        "start": 9.48,
+        "end": 9.68
+      },
+      {
+        "text": "adjetivo.",
+        "start": 9.68,
+        "end": 10.2
+      },
+      {
+        "text": "Sou",
+        "start": 10.2,
+        "end": 11.14
+      },
+      {
+        "text": "e",
+        "start": 11.14,
+        "end": 11.44
+      },
+      {
+        "text": "such",
+        "start": 11.44,
+        "end": 11.84
+      },
+      {
+        "text": "dão",
+        "start": 11.84,
+        "end": 12.26
+      },
+      {
+        "text": "força.",
+        "start": 12.26,
+        "end": 12.68
+      },
+      {
+        "text": "Sou",
+        "start": 13.16,
+        "end": 13.5
+      },
+      {
+        "text": "com",
+        "start": 13.5,
+        "end": 13.7
+      },
+      {
+        "text": "adjetivo,",
+        "start": 13.7,
+        "end": 14.3
+      },
+      {
+        "text": "such",
+        "start": 14.52,
+        "end": 14.9
+      },
+      {
+        "text": "com",
+        "start": 14.9,
+        "end": 15.14
+      },
+      {
+        "text": "nome.",
+        "start": 15.14,
+        "end": 15.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01540",
+    "text": "It is too expensive significa É demasiado caro. Too vem antes do adjetivo e mostra um problema.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It is too expensive significa É demasiado caro. Too vem antes do adjetivo e mostra um problema.\",\"pt-PT\"]]",
+      "[[\"It is too expensive significa É demasiado caro. Too vem antes do adjetivo e mostra um problema.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 236.54,
+    "end": 244.95,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.54,
+        "end": 0.68
+      },
+      {
+        "text": "is",
+        "start": 0.68,
+        "end": 0.84
+      },
+      {
+        "text": "too",
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "text": "expensive.",
+        "start": 1.12,
+        "end": 1.74
+      },
+      {
+        "text": "Significa",
+        "start": 2.24,
+        "end": 2.84
+      },
+      {
+        "text": "é",
+        "start": 2.84,
+        "end": 3.28
+      },
+      {
+        "text": "demasiado",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "caro.",
+        "start": 3.76,
+        "end": 4.34
+      },
+      {
+        "text": "Two",
+        "start": 4.94,
+        "end": 5.16
+      },
+      {
+        "text": "vem",
+        "start": 5.16,
+        "end": 5.56
+      },
+      {
+        "text": "antes",
+        "start": 5.56,
+        "end": 6.0
+      },
+      {
+        "text": "do",
+        "start": 6.0,
+        "end": 6.16
+      },
+      {
+        "text": "adjetivo",
+        "start": 6.16,
+        "end": 6.72
+      },
+      {
+        "text": "e",
+        "start": 6.72,
+        "end": 7.18
+      },
+      {
+        "text": "mostram",
+        "start": 7.18,
+        "end": 7.5
+      },
+      {
+        "text": "problema.",
+        "start": 7.5,
+        "end": 7.86
+      }
+    ],
+    "ratio": 0.9412
+  },
+  {
+    "id": "sulafat-c8-c16-01542",
+    "text": "It is big enough significa É suficientemente grande. Enough vem depois do adjetivo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It is big enough significa É suficientemente grande. Enough vem depois do adjetivo.\",\"pt-PT\"]]",
+      "[[\"It is big enough significa É suficientemente grande. Enough vem depois do adjetivo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 244.95,
+    "end": 252.05,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.55,
+        "end": 0.65
+      },
+      {
+        "text": "is",
+        "start": 0.65,
+        "end": 0.81
+      },
+      {
+        "text": "big",
+        "start": 0.81,
+        "end": 1.05
+      },
+      {
+        "text": "enough.",
+        "start": 1.05,
+        "end": 1.31
+      },
+      {
+        "text": "Significa",
+        "start": 1.83,
+        "end": 2.43
+      },
+      {
+        "text": "é",
+        "start": 2.43,
+        "end": 2.77
+      },
+      {
+        "text": "suficientemente",
+        "start": 2.77,
+        "end": 3.59
+      },
+      {
+        "text": "grande.",
+        "start": 3.59,
+        "end": 3.95
+      },
+      {
+        "text": "Enough",
+        "start": 4.71,
+        "end": 5.01
+      },
+      {
+        "text": "vem",
+        "start": 5.01,
+        "end": 5.43
+      },
+      {
+        "text": "depois",
+        "start": 5.43,
+        "end": 5.89
+      },
+      {
+        "text": "do",
+        "start": 5.89,
+        "end": 6.13
+      },
+      {
+        "text": "adjetivo.",
+        "start": 6.13,
+        "end": 6.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01544",
+    "text": "I don't have enough money significa Eu não tenho dinheiro suficiente. Com um nome, enough vem antes.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I don't have enough money significa Eu não tenho dinheiro suficiente. Com um nome, enough vem antes.\",\"pt-PT\"]]",
+      "[[\"I don't have enough money significa Eu não tenho dinheiro suficiente. Com um nome, enough vem antes.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 252.05,
+    "end": 259.48,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.59
+      },
+      {
+        "text": "don't",
+        "start": 0.59,
+        "end": 0.85
+      },
+      {
+        "text": "have",
+        "start": 0.85,
+        "end": 1.09
+      },
+      {
+        "text": "enough",
+        "start": 1.09,
+        "end": 1.35
+      },
+      {
+        "text": "money.",
+        "start": 1.35,
+        "end": 1.69
+      },
+      {
+        "text": "Significa",
+        "start": 2.13,
+        "end": 2.79
+      },
+      {
+        "text": "eu",
+        "start": 2.79,
+        "end": 3.17
+      },
+      {
+        "text": "não",
+        "start": 3.17,
+        "end": 3.35
+      },
+      {
+        "text": "tenho",
+        "start": 3.35,
+        "end": 3.65
+      },
+      {
+        "text": "dinheiro",
+        "start": 3.65,
+        "end": 4.03
+      },
+      {
+        "text": "suficiente.",
+        "start": 4.03,
+        "end": 4.53
+      },
+      {
+        "text": "Com",
+        "start": 5.29,
+        "end": 5.53
+      },
+      {
+        "text": "um",
+        "start": 5.53,
+        "end": 5.67
+      },
+      {
+        "text": "nome,",
+        "start": 5.67,
+        "end": 6.01
+      },
+      {
+        "text": "enough",
+        "start": 6.27,
+        "end": 6.65
+      },
+      {
+        "text": "vem",
+        "start": 6.65,
+        "end": 7.01
+      },
+      {
+        "text": "antes.",
+        "start": 7.01,
+        "end": 7.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01546",
+    "text": "It is so beautiful significa É tão bonito. So mais adjetivo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It is so beautiful significa É tão bonito. So mais adjetivo.\",\"pt-PT\"]]",
+      "[[\"It is so beautiful significa É tão bonito. So mais adjetivo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 259.48,
+    "end": 266.29,
+    "words": [
+      {
+        "text": "Eres",
+        "start": 0.0,
+        "end": 1.46
+      },
+      {
+        "text": "so",
+        "start": 1.46,
+        "end": 1.76
+      },
+      {
+        "text": "beautiful",
+        "start": 1.76,
+        "end": 2.14
+      },
+      {
+        "text": "significa",
+        "start": 2.14,
+        "end": 2.96
+      },
+      {
+        "text": "é",
+        "start": 2.96,
+        "end": 3.82
+      },
+      {
+        "text": "tão",
+        "start": 3.82,
+        "end": 4.12
+      },
+      {
+        "text": "bonito,",
+        "start": 4.12,
+        "end": 4.52
+      },
+      {
+        "text": "so",
+        "start": 5.08,
+        "end": 5.46
+      },
+      {
+        "text": "mais",
+        "start": 5.46,
+        "end": 5.94
+      },
+      {
+        "text": "adjetivo.",
+        "start": 5.94,
+        "end": 6.54
+      }
+    ],
+    "ratio": 0.8182
+  },
+  {
+    "id": "sulafat-c8-c16-01548",
+    "text": "It is such a beautiful day significa Está um dia tão bonito. Such mais a mais adjetivo mais nome.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"It is such a beautiful day significa Está um dia tão bonito. Such mais a mais adjetivo mais nome.\",\"pt-PT\"]]",
+      "[[\"It is such a beautiful day significa Está um dia tão bonito. Such mais a mais adjetivo mais nome.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 266.29,
+    "end": 275.64,
+    "words": [
+      {
+        "text": "Eres",
+        "start": 0.27,
+        "end": 0.85
+      },
+      {
+        "text": "such",
+        "start": 0.85,
+        "end": 1.15
+      },
+      {
+        "text": "a",
+        "start": 1.15,
+        "end": 1.31
+      },
+      {
+        "text": "beautiful",
+        "start": 1.31,
+        "end": 1.57
+      },
+      {
+        "text": "day",
+        "start": 1.57,
+        "end": 1.97
+      },
+      {
+        "text": "significa",
+        "start": 1.97,
+        "end": 2.95
+      },
+      {
+        "text": "está",
+        "start": 2.95,
+        "end": 3.73
+      },
+      {
+        "text": "um",
+        "start": 3.73,
+        "end": 3.89
+      },
+      {
+        "text": "dia",
+        "start": 3.89,
+        "end": 4.03
+      },
+      {
+        "text": "tão",
+        "start": 4.03,
+        "end": 4.37
+      },
+      {
+        "text": "bonito,",
+        "start": 4.37,
+        "end": 4.81
+      },
+      {
+        "text": "such",
+        "start": 5.33,
+        "end": 5.85
+      },
+      {
+        "text": "mais",
+        "start": 5.85,
+        "end": 6.35
+      },
+      {
+        "text": "a",
+        "start": 6.35,
+        "end": 6.75
+      },
+      {
+        "text": "mais",
+        "start": 6.75,
+        "end": 7.35
+      },
+      {
+        "text": "adjetivo,",
+        "start": 7.35,
+        "end": 8.13
+      },
+      {
+        "text": "mais",
+        "start": 8.53,
+        "end": 8.67
+      },
+      {
+        "text": "nome.",
+        "start": 8.67,
+        "end": 9.01
+      }
+    ],
+    "ratio": 0.8947
+  },
+  {
+    "id": "sulafat-c8-c16-01550",
+    "text": "Este telefone é demasiado caro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Este telefone é demasiado caro\",\"pt-PT\"]]",
+      "[[\"Este telefone é demasiado caro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 275.64,
+    "end": 278.74,
+    "words": [
+      {
+        "text": "Este",
+        "start": 0.34,
+        "end": 0.86
+      },
+      {
+        "text": "telefone",
+        "start": 0.86,
+        "end": 1.48
+      },
+      {
+        "text": "é",
+        "start": 1.48,
+        "end": 1.68
+      },
+      {
+        "text": "demasiado",
+        "start": 1.68,
+        "end": 2.04
+      },
+      {
+        "text": "caro,",
+        "start": 2.04,
+        "end": 2.98
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01552",
+    "text": "É um livro tão bom",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É um livro tão bom\",\"pt-PT\"]]",
+      "[[\"É um livro tão bom\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 278.74,
+    "end": 280.61,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.12,
+        "end": 0.3
+      },
+      {
+        "text": "um",
+        "start": 0.3,
+        "end": 0.42
+      },
+      {
+        "text": "livro",
+        "start": 0.42,
+        "end": 0.7
+      },
+      {
+        "text": "tão",
+        "start": 0.7,
+        "end": 1.06
+      },
+      {
+        "text": "bom,",
+        "start": 1.06,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01553",
+    "text": "É demasiado caro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É demasiado caro\",\"pt-PT\"]]",
+      "[[\"É demasiado caro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 280.61,
+    "end": 282.74,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.39,
+        "end": 0.49
+      },
+      {
+        "text": "demasiado",
+        "start": 0.49,
+        "end": 0.87
+      },
+      {
+        "text": "caro,",
+        "start": 0.87,
+        "end": 2.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01554",
+    "text": "É suficientemente grande",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É suficientemente grande\",\"pt-PT\"]]",
+      "[[\"É suficientemente grande\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 282.74,
+    "end": 284.3,
+    "words": [
+      {
+        "text": "é",
+        "start": 0.1,
+        "end": 0.22
+      },
+      {
+        "text": "suficientemente",
+        "start": 0.22,
+        "end": 1.1
+      },
+      {
+        "text": "grande.",
+        "start": 1.1,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01555",
+    "text": "Eu não tenho dinheiro suficiente",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não tenho dinheiro suficiente\",\"pt-PT\"]]",
+      "[[\"Eu não tenho dinheiro suficiente\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 284.3,
+    "end": 287.07,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.98
+      },
+      {
+        "text": "não",
+        "start": 0.98,
+        "end": 1.18
+      },
+      {
+        "text": "tenho",
+        "start": 1.18,
+        "end": 1.46
+      },
+      {
+        "text": "dinheiro",
+        "start": 1.46,
+        "end": 1.84
+      },
+      {
+        "text": "suficiente.",
+        "start": 1.84,
+        "end": 2.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01556",
+    "text": "É tão bonito",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É tão bonito\",\"pt-PT\"]]",
+      "[[\"É tão bonito\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 287.07,
+    "end": 288.92,
+    "words": [
+      {
+        "text": "É",
+        "start": 0.27,
+        "end": 0.57
+      },
+      {
+        "text": "tão",
+        "start": 0.57,
+        "end": 0.95
+      },
+      {
+        "text": "bonito.",
+        "start": 0.95,
+        "end": 1.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01557",
+    "text": "Está um dia tão bonito",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Está um dia tão bonito\",\"pt-PT\"]]",
+      "[[\"Está um dia tão bonito\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "12.7"
+    ],
+    "batch": "16",
+    "start": 288.92,
+    "end": 291.08,
+    "words": [
+      {
+        "text": "Está",
+        "start": 0.4,
+        "end": 0.68
+      },
+      {
+        "text": "um",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "dia",
+        "start": 0.86,
+        "end": 1.02
+      },
+      {
+        "text": "tão",
+        "start": 1.02,
+        "end": 1.34
+      },
+      {
+        "text": "bonito.",
+        "start": 1.34,
+        "end": 1.74
+      }
+    ],
+    "ratio": 1.0
+  }
+]

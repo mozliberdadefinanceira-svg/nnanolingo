@@ -1,0 +1,102 @@
+import { lesson as l } from "./authoring";
+import type { ClassSpec } from "./spec";
+
+/** 13ª classe — Factos, processos e tecnologia (curriculum v6). */
+export const CLASS_13: ClassSpec = { n: 13, stage: "B2 · Factos, processos e tecnologia", title: "Factos, processos e tecnologia", goal: "Entender e explicar como as coisas funcionam, ler notícias e textos informativos.", lessons: [
+ l("13.1", "Voz passiva noutros tempos", "🏗️", "Na 12ª aprendeste a passiva simples: is made, was built. Agora vem a passiva noutros tempos. O segredo é sempre o mesmo: uma forma de be mais o particípio.", [
+  ["The road is being repaired", "A estrada está a ser reparada", "Is being mais particípio: está a acontecer agora."],
+  ["The email has been sent", "O e-mail foi enviado", "Has been mais particípio: já aconteceu e o resultado conta agora."],
+  ["The results will be announced tomorrow", "Os resultados vão ser anunciados amanhã", "Will be mais particípio: no futuro."],
+  ["It can be done", "Pode ser feito", "Can be mais particípio: é possível."],
+  ["The form must be signed", "O formulário tem de ser assinado", "Must be mais particípio: é obrigatório."],
+ ], [["My phone is being fixed", "O meu telefone está a ser arranjado", "en-pt"], ["The work must be finished today", "O trabalho tem de ser terminado hoje", "pt-en"]]),
+ l("13.2", "Have e get something done", "💇", "Quando outra pessoa faz o serviço por ti, usa have ou get, mais a coisa, mais o particípio. I cut my hair: fui eu que cortei. I had my hair cut: alguém cortou por mim.", [
+  ["I had my hair cut", "Eu mandei cortar o cabelo", "Had mais a coisa mais particípio: outra pessoa fez o serviço."],
+  ["I need to get my phone fixed", "Eu preciso de mandar arranjar o telefone", "Get é mais informal do que have. O sentido é o mesmo."],
+  ["We had the house painted", "Nós mandámos pintar a casa", "A ordem não muda: had, a coisa, o particípio."],
+  ["She gets her car washed every week", "Ela manda lavar o carro todas as semanas", "No presente: gets mais a coisa mais particípio."],
+ ], [["I had my car repaired yesterday", "Eu mandei arranjar o carro ontem", "en-pt"], ["I need to get my hair cut", "Eu preciso de mandar cortar o cabelo", "pt-en"]]),
+ l("13.3", "Make, let e help someone do", "🫱", "Depois de make, let e help vem a pessoa e depois o verbo simples, sem to. Make é obrigar ou causar. Let é deixar. Help é ajudar.", [
+  ["My boss made me stay", "O meu chefe obrigou-me a ficar", "Make someone do: obrigar. O verbo vem sem to."],
+  ["Let me help", "Deixa-me ajudar", "Let someone do: deixar, permitir. Também sem to."],
+  ["She helped me carry the bags", "Ela ajudou-me a carregar os sacos", "Help someone do: ajudar alguém a fazer."],
+  ["My parents let me go out", "Os meus pais deixaram-me sair", "O passado de let é igual: let."],
+  ["This song makes me cry", "Esta música faz-me chorar", "Make também é causar uma reação."],
+ ], [["My mother made me clean my room", "A minha mãe obrigou-me a limpar o quarto", "en-pt"], ["Let me help you", "Deixa-me ajudar-te", "pt-en"]]),
+ l("13.4", "Orações relativas que acrescentam", "➕", "Na 12ª, who e which serviam para identificar. Agora acrescentam uma informação extra, entre vírgulas. Atenção: aqui não se pode usar that.", [
+  ["My brother, who lives in Maputo, is a doctor", "O meu irmão, que mora em Maputo, é médico", "Entre vírgulas, who acrescenta uma informação extra sobre uma pessoa."],
+  ["This phone, which I bought last year, is slow", "Este telefone, que comprei no ano passado, é lento", "Which acrescenta informação sobre uma coisa. Nunca that entre vírgulas."],
+  ["He was late, which annoyed me", "Ele atrasou-se, o que me irritou", "Aqui which refere-se à frase inteira: o que."],
+  ["She passed the exam, which is great", "Ela passou no exame, o que é ótimo", "Which comenta tudo o que foi dito antes."],
+ ], [["My sister, who lives in Beira, is a teacher", "A minha irmã, que mora na Beira, é professora", "en-pt"], ["He forgot my birthday, which annoyed me", "Ele esqueceu-se do meu aniversário, o que me irritou", "pt-en"]]),
+ l("13.5", "Preposições que acompanham palavras (1)", "🧲", "Algumas palavras pedem sempre a mesma preposição, e nem sempre é a do português. Aprende a palavra e a preposição juntas.", [
+  ["Good at", "Bom em", "Good at: ser bom numa coisa. At, e não in.", "She is good at math.", "Ela é boa em matemática."],
+  ["Afraid of", "Com medo de", "Afraid of: ter medo de.", "I am afraid of dogs.", "Eu tenho medo de cães."],
+  ["Interested in", "Interessado em", "Interested in: ter interesse em.", "He is interested in music.", "Ele está interessado em música."],
+  ["Depend on", "Depender de", "On, e nunca of.", "It depends on the weather.", "Depende do tempo."],
+  ["Wait for", "Esperar por", "Wait pede for antes da pessoa ou coisa.", "I am waiting for the bus.", "Estou à espera do autocarro."],
+  ["Listen to", "Ouvir, escutar", "Listen pede sempre to antes do que ouves.", "I listen to music.", "Eu ouço música."],
+ ], [["It depends on the price", "Depende do preço", "en-pt"], ["I am waiting for my friend", "Estou à espera do meu amigo", "pt-en"]]),
+ l("13.6", "Preposições que acompanham palavras (2)", "🧲", "Mais palavras com preposição fixa. Repara sobretudo em married to e different from.", [
+  ["Proud of", "Orgulhoso de", "Proud of: ter orgulho em.", "I am proud of you.", "Tenho orgulho em ti."],
+  ["Responsible for", "Responsável por", "Responsible for: ter a responsabilidade de.", "She is responsible for the team.", "Ela é responsável pela equipa."],
+  ["Worried about", "Preocupado com", "About, e não with.", "I am worried about the exam.", "Estou preocupado com o exame."],
+  ["Married to", "Casado com", "To, e nunca with.", "He is married to a doctor.", "Ele é casado com uma médica."],
+  ["Different from", "Diferente de", "Different from é a forma mais segura no inglês americano.", "My phone is different from yours.", "O meu telefone é diferente do teu."],
+  ["Similar to", "Parecido com, semelhante a", "Similar pede to.", "Your bag is similar to mine.", "A tua mala é parecida com a minha."],
+ ], [["I am proud of my family", "Tenho orgulho na minha família", "en-pt", ["Estou orgulhoso da minha família", "Eu tenho orgulho na minha família"]], ["She is married to my brother", "Ela é casada com o meu irmão", "pt-en"]]),
+ l("13.7", "Formar palavras (parte 1)", "🧩", "Um pedaço no fim da palavra muda a sua função. Com estes seis finais, uma palavra que conheces passa a dar duas ou três.", [
+  ["Information", "Informação", "Inform mais tion dá um nome: information.", "I need more information.", "Preciso de mais informação."],
+  ["Payment", "Pagamento", "Pay mais ment dá um nome: payment.", "The payment is late.", "O pagamento está atrasado."],
+  ["Happiness", "Felicidade", "Happy mais ness. O y passa a i: happiness.", "Money is not happiness.", "Dinheiro não é felicidade."],
+  ["Teacher", "Professor", "Teach mais er: a pessoa que faz. Com or também: visitor, director.", "My teacher is American.", "O meu professor é americano."],
+  ["Careful", "Cuidadoso", "Care mais ful: com cuidado.", "Be careful.", "Tem cuidado."],
+  ["Careless", "Descuidado", "Care mais less: sem cuidado.", "It was a careless mistake.", "Foi um erro descuidado."],
+ ], [["Be careful with the payment", "Tem cuidado com o pagamento", "en-pt"], ["I need more information", "Preciso de mais informação", "pt-en"]]),
+ l("13.8", "O jeito americano: medidas", "📏", "Nos Estados Unidos não se usam metros, quilos nem graus Celsius no dia a dia. Estas são as medidas que vais ouvir.", [
+  ["Miles", "Milhas", "Para distâncias. Uma milha é cerca de um quilómetro e seiscentos metros.", "The store is two miles away.", "A loja fica a duas milhas."],
+  ["Feet", "Pés", "Para alturas e comprimentos. Um pé é cerca de trinta centímetros. No singular: foot.", "He is six feet tall.", "Ele tem seis pés de altura."],
+  ["Inches", "Polegadas", "Uma polegada é cerca de dois centímetros e meio.", "The screen is six inches.", "O ecrã tem seis polegadas."],
+  ["Pounds", "Libras", "Para pesos. Uma libra é quase meio quilo.", "The baby weighs eight pounds.", "O bebé pesa oito libras."],
+  ["Gallons", "Galões", "Para líquidos. Um galão é quase quatro litros.", "I need two gallons of water.", "Preciso de dois galões de água."],
+  ["Fahrenheit", "Fahrenheit", "Para a temperatura. Setenta graus Fahrenheit é um dia agradável; trinta e dois é o ponto em que a água gela.", "It is seventy degrees Fahrenheit.", "Estão setenta graus Fahrenheit."],
+ ], [["The beach is five miles away", "A praia fica a cinco milhas", "en-pt"], ["He is six feet tall", "Ele tem seis pés de altura", "pt-en"]]),
+ l("13.9", "O jeito americano: datas, moedas e telefone", "🪙", "Nos Estados Unidos, a data escreve-se com o mês primeiro, cada moeda tem um nome próprio e os telefones começam por um código de área.", [
+  ["The month comes first", "O mês vem primeiro", "A data americana é mês, dia, ano. Três barra quatro é quatro de março, e não três de abril."],
+  ["Cent", "Cêntimo, centavo", "Um dólar tem cem cents.", "It costs fifty cents.", "Custa cinquenta cêntimos."],
+  ["Nickel", "Moeda de cinco cêntimos, moeda de cinco centavos", "A moeda de cinco cents."],
+  ["Dime", "Moeda de dez cêntimos, moeda de dez centavos", "A moeda de dez cents. É a mais pequena."],
+  ["Quarter", "Moeda de vinte e cinco cêntimos, moeda de vinte e cinco centavos", "A moeda de vinte e cinco cents: um quarto de dólar."],
+  ["Area code", "Código de área, indicativo", "Os três primeiros números de um telefone americano. Dizem a região.", "What is your area code?", "Qual é o teu código de área?"],
+ ], [["Do you have a quarter?", "Tens uma moeda de vinte e cinco cêntimos?", "en-pt", ["Tens uma moeda de vinte e cinco centavos?", "Você tem uma moeda de vinte e cinco centavos?"]], ["It costs fifty cents", "Custa cinquenta cêntimos", "pt-en"]]),
+ l("13.10", "Ortografia americana e britânica", "🔤", "No NanoLingo escreves sempre à americana. Mas vais encontrar a escrita britânica em livros e sites. Esta aula é só para a reconheceres: a palavra e o significado são os mesmos.", [
+  ["Color", "Cor", "Os americanos escrevem color. Os britânicos acrescentam um u antes do r.", "What color is it?", "De que cor é?"],
+  ["Center", "Centro", "Os americanos terminam em e r. Os britânicos trocam para r e.", "The bank is in the center.", "O banco fica no centro."],
+  ["Organize", "Organizar", "Os americanos escrevem com z. Os britânicos escrevem muitas vezes com s.", "I need to organize my day.", "Preciso de organizar o meu dia."],
+  ["Program", "Programa", "Os americanos escrevem program. Os britânicos escrevem uma forma mais longa, com m, m, e no fim.", "I like this TV program.", "Gosto deste programa de televisão."],
+  ["Traveled", "Viajou, viajado", "Os americanos escrevem com um l. Os britânicos dobram o l.", "She traveled a lot.", "Ela viajou muito."],
+  ["Check", "Cheque", "O papel do banco. Os americanos escrevem check; os britânicos terminam em q, u, e. Check também é verificar.", "Can I pay by check?", "Posso pagar com cheque?"],
+ ], [["My favorite color is blue", "A minha cor favorita é azul", "en-pt", ["A minha cor preferida é azul"]], ["We traveled to the city center", "Nós viajámos para o centro da cidade", "pt-en"]]),
+ l("13.11", "Situação real: serviços online", "💻", "Palavras para criar uma conta, entrar e gerir uma assinatura em sites e aplicações.", [
+  ["Sign up", "Registar-se, criar conta", "Criar uma conta nova.", "Sign up with your email.", "Regista-te com o teu e-mail."],
+  ["Log in", "Iniciar sessão, entrar", "Entrar numa conta que já existe.", "I can't log in.", "Não consigo iniciar sessão."],
+  ["Reset password", "Redefinir a palavra-passe, redefinir a senha", "Criar uma palavra-passe nova quando esqueces a antiga.", "I need to reset my password.", "Preciso de redefinir a minha palavra-passe."],
+  ["Update", "Atualizar", "Pôr a versão mais recente.", "Update the app.", "Atualiza a aplicação."],
+  ["Subscription", "Assinatura, subscrição", "O pagamento que se repete todos os meses ou anos.", "My subscription ends in May.", "A minha assinatura acaba em maio."],
+  ["Cancel", "Cancelar", "Terminar um serviço ou um pedido.", "I want to cancel my subscription.", "Quero cancelar a minha assinatura."],
+ ], [["I can't log in. I need to reset my password", "Não consigo iniciar sessão. Preciso de redefinir a minha palavra-passe", "en-pt", ["Não consigo entrar. Preciso de redefinir a minha senha"]], ["I want to cancel my subscription", "Quero cancelar a minha assinatura", "pt-en"]]),
+ l("13.12", "Complementar: phrasal verbs de tecnologia", "🔌", "Aula complementar: podes fazê-la ou saltá-la sem perder a sequência. São quatro phrasal verbs que aparecem em telefones e computadores.", [
+  ["Set up", "Configurar, instalar", "Preparar um aparelho ou uma conta para funcionar.", "I need to set up my new phone.", "Preciso de configurar o meu telefone novo."],
+  ["Back up", "Fazer uma cópia de segurança, fazer backup", "Guardar uma cópia dos teus ficheiros.", "Back up your photos.", "Faz uma cópia de segurança das tuas fotos."],
+  ["Log out", "Terminar sessão, sair", "O contrário de log in.", "Don't forget to log out.", "Não te esqueças de terminar sessão."],
+  ["Plug in", "Ligar à tomada", "Ligar um aparelho à eletricidade.", "Plug in the charger.", "Liga o carregador à tomada."],
+ ], [["I need to set up my new phone", "Preciso de configurar o meu telefone novo", "en-pt"], ["Don't forget to log out", "Não te esqueças de terminar sessão", "pt-en", undefined, ["Do not forget to log out"]]]),
+ l("13.13", "Conversa final: explicar como algo funciona", "💬", "Vais explicar ao NanoLingo como funciona uma encomenda online, com a passiva e as palavras desta classe.", [
+  ["Let me explain how it works", "Deixa-me explicar como funciona", "Let me mais verbo: uma boa maneira de começar."],
+  ["First you sign up and log in", "Primeiro registas-te e inicias sessão", "Os dois verbos dos serviços online."],
+  ["Then the order is sent to the store", "Depois o pedido é enviado para a loja", "Passiva simples: is sent."],
+  ["The payment can be made by phone", "O pagamento pode ser feito pelo telefone", "Can be mais particípio."],
+  ["The order is being prepared", "O pedido está a ser preparado", "Is being mais particípio: está a acontecer agora."],
+  ["It depends on the distance", "Depende da distância", "Depend pede on."],
+ ], [["The order has been delivered", "O pedido foi entregue", "en-pt"], ["Let me explain how the payment is made", "Deixa-me explicar como o pagamento é feito", "pt-en"]]),
+] };

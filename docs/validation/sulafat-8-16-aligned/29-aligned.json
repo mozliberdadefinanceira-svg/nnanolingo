@@ -1,0 +1,3786 @@
+[
+  {
+    "id": "sulafat-c8-c16-02578",
+    "text": "Aguardo a sua resposta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Aguardo a sua resposta\",\"pt-PT\"]]",
+      "[[\"Aguardo a sua resposta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.2"
+    ],
+    "batch": "29",
+    "start": 0,
+    "end": 1.84,
+    "words": [
+      {
+        "text": "Aguardo",
+        "start": 0.0,
+        "end": 0.76
+      },
+      {
+        "text": "a",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "text": "sua",
+        "start": 0.9,
+        "end": 1.04
+      },
+      {
+        "text": "resposta,",
+        "start": 1.04,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02579",
+    "text": "Com os melhores cumprimentos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Com os melhores cumprimentos\",\"pt-PT\"]]",
+      "[[\"Com os melhores cumprimentos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.2"
+    ],
+    "batch": "29",
+    "start": 1.84,
+    "end": 4.32,
+    "words": [
+      {
+        "text": "com",
+        "start": 0.22,
+        "end": 0.88
+      },
+      {
+        "text": "os",
+        "start": 0.88,
+        "end": 1.02
+      },
+      {
+        "text": "melhores",
+        "start": 1.02,
+        "end": 1.36
+      },
+      {
+        "text": "comprimentos.",
+        "start": 1.36,
+        "end": 2.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02580",
+    "text": "Tema 3. Reuniões e apresentações. Estas expressões organizam uma reunião: abrir, mudar de ponto, explicar, receber perguntas e concluir.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 3. Reuniões e apresentações. Estas expressões organizam uma reunião: abrir, mudar de ponto, explicar, receber perguntas e concluir.\",\"pt-PT\"]]",
+      "[[\"Tema 3. Reuniões e apresentações. Estas expressões organizam uma reunião: abrir, mudar de ponto, explicar, receber perguntas e concluir.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 4.32,
+    "end": 16.2,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.42,
+        "end": 1.06
+      },
+      {
+        "text": "3.",
+        "start": 1.06,
+        "end": 1.34
+      },
+      {
+        "text": "Reuniões",
+        "start": 1.86,
+        "end": 2.34
+      },
+      {
+        "text": "e",
+        "start": 2.34,
+        "end": 2.56
+      },
+      {
+        "text": "apresentações.",
+        "start": 2.56,
+        "end": 3.34
+      },
+      {
+        "text": "Estas",
+        "start": 4.04,
+        "end": 4.5
+      },
+      {
+        "text": "expressões",
+        "start": 4.5,
+        "end": 5.1
+      },
+      {
+        "text": "organizam",
+        "start": 5.1,
+        "end": 5.78
+      },
+      {
+        "text": "uma",
+        "start": 5.78,
+        "end": 5.94
+      },
+      {
+        "text": "reunião.",
+        "start": 5.94,
+        "end": 6.32
+      },
+      {
+        "text": "Abrir,",
+        "start": 6.8,
+        "end": 7.22
+      },
+      {
+        "text": "mudar",
+        "start": 7.62,
+        "end": 7.84
+      },
+      {
+        "text": "de",
+        "start": 7.84,
+        "end": 8.04
+      },
+      {
+        "text": "ponto,",
+        "start": 8.04,
+        "end": 8.34
+      },
+      {
+        "text": "explicar,",
+        "start": 8.76,
+        "end": 9.24
+      },
+      {
+        "text": "receber",
+        "start": 9.68,
+        "end": 9.94
+      },
+      {
+        "text": "perguntas",
+        "start": 9.94,
+        "end": 10.68
+      },
+      {
+        "text": "e",
+        "start": 10.68,
+        "end": 10.86
+      },
+      {
+        "text": "concluir.",
+        "start": 10.86,
+        "end": 11.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02582",
+    "text": "Agenda significa Ordem de trabalhos, pauta. Lista dos assuntos da reunião; não é a agenda pessoal.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Agenda significa Ordem de trabalhos, pauta. Lista dos assuntos da reunião; não é a agenda pessoal.\",\"pt-PT\"]]",
+      "[[\"Agenda significa Ordem de trabalhos, pauta. Lista dos assuntos da reunião; não é a agenda pessoal.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 16.2,
+    "end": 24.08,
+    "words": [
+      {
+        "text": "Agenda",
+        "start": 0.5,
+        "end": 0.92
+      },
+      {
+        "text": "significa",
+        "start": 0.92,
+        "end": 1.7
+      },
+      {
+        "text": "ordem",
+        "start": 1.7,
+        "end": 2.28
+      },
+      {
+        "text": "de",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "text": "trabalhos,",
+        "start": 2.4,
+        "end": 2.98
+      },
+      {
+        "text": "pauta.",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "Lista",
+        "start": 4.22,
+        "end": 4.42
+      },
+      {
+        "text": "dos",
+        "start": 4.42,
+        "end": 4.62
+      },
+      {
+        "text": "assuntos",
+        "start": 4.62,
+        "end": 5.04
+      },
+      {
+        "text": "da",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "reunião",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "não",
+        "start": 5.6,
+        "end": 6.12
+      },
+      {
+        "text": "é",
+        "start": 6.12,
+        "end": 6.38
+      },
+      {
+        "text": "a",
+        "start": 6.38,
+        "end": 6.5
+      },
+      {
+        "text": "agenda",
+        "start": 6.5,
+        "end": 6.92
+      },
+      {
+        "text": "pessoal.",
+        "start": 6.92,
+        "end": 7.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02584",
+    "text": "Let's get started significa Vamos começar. Abre a reunião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Let's get started significa Vamos começar. Abre a reunião.\",\"pt-PT\"]]",
+      "[[\"Let's get started significa Vamos começar. Abre a reunião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 24.08,
+    "end": 28.3,
+    "words": [
+      {
+        "text": "Let's",
+        "start": 0.48,
+        "end": 0.78
+      },
+      {
+        "text": "get",
+        "start": 0.78,
+        "end": 0.92
+      },
+      {
+        "text": "started.",
+        "start": 0.92,
+        "end": 1.28
+      },
+      {
+        "text": "Significa",
+        "start": 1.62,
+        "end": 2.14
+      },
+      {
+        "text": "vamos",
+        "start": 2.14,
+        "end": 2.5
+      },
+      {
+        "text": "começar.",
+        "start": 2.5,
+        "end": 2.94
+      },
+      {
+        "text": "Abre",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "reunião.",
+        "start": 3.84,
+        "end": 4.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02586",
+    "text": "Moving on significa Passando ao próximo ponto. Sinaliza uma mudança de assunto.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Moving on significa Passando ao próximo ponto. Sinaliza uma mudança de assunto.\",\"pt-PT\"]]",
+      "[[\"Moving on significa Passando ao próximo ponto. Sinaliza uma mudança de assunto.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 28.3,
+    "end": 34.76,
+    "words": [
+      {
+        "text": "Moving",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "on",
+        "start": 1.1,
+        "end": 1.5
+      },
+      {
+        "text": "significa",
+        "start": 1.5,
+        "end": 1.98
+      },
+      {
+        "text": "passando",
+        "start": 1.98,
+        "end": 2.84
+      },
+      {
+        "text": "ao",
+        "start": 2.84,
+        "end": 2.96
+      },
+      {
+        "text": "próximo",
+        "start": 2.96,
+        "end": 3.32
+      },
+      {
+        "text": "ponto,",
+        "start": 3.32,
+        "end": 3.76
+      },
+      {
+        "text": "sinalizam",
+        "start": 4.14,
+        "end": 4.92
+      },
+      {
+        "text": "uma",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "text": "mudança",
+        "start": 5.04,
+        "end": 5.46
+      },
+      {
+        "text": "de",
+        "start": 5.46,
+        "end": 5.62
+      },
+      {
+        "text": "assunto.",
+        "start": 5.62,
+        "end": 5.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02588",
+    "text": "My main point is significa O meu ponto principal é. Destaca a ideia central.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"My main point is significa O meu ponto principal é. Destaca a ideia central.\",\"pt-PT\"]]",
+      "[[\"My main point is significa O meu ponto principal é. Destaca a ideia central.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 34.76,
+    "end": 41.0,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.5,
+        "end": 0.68
+      },
+      {
+        "text": "main",
+        "start": 0.68,
+        "end": 0.92
+      },
+      {
+        "text": "point",
+        "start": 0.92,
+        "end": 1.22
+      },
+      {
+        "text": "is,",
+        "start": 1.22,
+        "end": 1.66
+      },
+      {
+        "text": "significa",
+        "start": 1.98,
+        "end": 2.4
+      },
+      {
+        "text": "o",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "meu",
+        "start": 2.8,
+        "end": 2.9
+      },
+      {
+        "text": "ponto",
+        "start": 2.9,
+        "end": 3.2
+      },
+      {
+        "text": "principal",
+        "start": 3.2,
+        "end": 3.78
+      },
+      {
+        "text": "é,",
+        "start": 3.78,
+        "end": 4.08
+      },
+      {
+        "text": "destaca",
+        "start": 4.54,
+        "end": 5.0
+      },
+      {
+        "text": "a",
+        "start": 5.0,
+        "end": 5.16
+      },
+      {
+        "text": "ideia",
+        "start": 5.16,
+        "end": 5.38
+      },
+      {
+        "text": "central.",
+        "start": 5.38,
+        "end": 5.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02590",
+    "text": "Any questions? significa Alguma pergunta?. Convida o público a participar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Any questions? significa Alguma pergunta?. Convida o público a participar.\",\"pt-PT\"]]",
+      "[[\"Any questions? significa Alguma pergunta?. Convida o público a participar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 41.0,
+    "end": 46.54,
+    "words": [
+      {
+        "text": "Any",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "text": "questions?",
+        "start": 0.6,
+        "end": 1.06
+      },
+      {
+        "text": "Significa",
+        "start": 1.58,
+        "end": 2.04
+      },
+      {
+        "text": "alguma",
+        "start": 2.04,
+        "end": 2.44
+      },
+      {
+        "text": "pergunta?",
+        "start": 2.44,
+        "end": 2.94
+      },
+      {
+        "text": "Convida",
+        "start": 3.7,
+        "end": 4.04
+      },
+      {
+        "text": "o",
+        "start": 4.04,
+        "end": 4.2
+      },
+      {
+        "text": "público",
+        "start": 4.2,
+        "end": 4.5
+      },
+      {
+        "text": "a",
+        "start": 4.5,
+        "end": 4.7
+      },
+      {
+        "text": "participar.",
+        "start": 4.7,
+        "end": 5.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02592",
+    "text": "To wrap up significa Para concluir. Anuncia o resumo final.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"To wrap up significa Para concluir. Anuncia o resumo final.\",\"pt-PT\"]]",
+      "[[\"To wrap up significa Para concluir. Anuncia o resumo final.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 46.54,
+    "end": 51.51,
+    "words": [
+      {
+        "text": "To",
+        "start": 0.46,
+        "end": 0.62
+      },
+      {
+        "text": "wrap",
+        "start": 0.62,
+        "end": 0.84
+      },
+      {
+        "text": "up,",
+        "start": 0.84,
+        "end": 1.2
+      },
+      {
+        "text": "significa",
+        "start": 1.38,
+        "end": 1.78
+      },
+      {
+        "text": "para",
+        "start": 1.78,
+        "end": 2.28
+      },
+      {
+        "text": "concluir,",
+        "start": 2.28,
+        "end": 2.88
+      },
+      {
+        "text": "anuncia",
+        "start": 3.38,
+        "end": 3.8
+      },
+      {
+        "text": "o",
+        "start": 3.8,
+        "end": 3.94
+      },
+      {
+        "text": "resumo",
+        "start": 3.94,
+        "end": 4.28
+      },
+      {
+        "text": "final.",
+        "start": 4.28,
+        "end": 4.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02594",
+    "text": "Vamos começar. O meu ponto principal é o custo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vamos começar. O meu ponto principal é o custo\",\"pt-PT\"]]",
+      "[[\"Vamos começar. O meu ponto principal é o custo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 51.51,
+    "end": 55.38,
+    "words": [
+      {
+        "text": "Vamos",
+        "start": 0.39,
+        "end": 0.69
+      },
+      {
+        "text": "começar.",
+        "start": 0.69,
+        "end": 1.09
+      },
+      {
+        "text": "O",
+        "start": 1.89,
+        "end": 2.01
+      },
+      {
+        "text": "meu",
+        "start": 2.01,
+        "end": 2.13
+      },
+      {
+        "text": "ponto",
+        "start": 2.13,
+        "end": 2.43
+      },
+      {
+        "text": "principal",
+        "start": 2.43,
+        "end": 2.95
+      },
+      {
+        "text": "é",
+        "start": 2.95,
+        "end": 3.27
+      },
+      {
+        "text": "o",
+        "start": 3.27,
+        "end": 3.37
+      },
+      {
+        "text": "custo.",
+        "start": 3.37,
+        "end": 3.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02596",
+    "text": "Para concluir, precisamos de mais tempo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para concluir, precisamos de mais tempo\",\"pt-PT\"]]",
+      "[[\"Para concluir, precisamos de mais tempo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 55.38,
+    "end": 58.58,
+    "words": [
+      {
+        "text": "Para",
+        "start": 0.0,
+        "end": 0.88
+      },
+      {
+        "text": "concluir,",
+        "start": 0.88,
+        "end": 1.48
+      },
+      {
+        "text": "precisamos",
+        "start": 1.62,
+        "end": 2.0
+      },
+      {
+        "text": "de",
+        "start": 2.0,
+        "end": 2.22
+      },
+      {
+        "text": "mais",
+        "start": 2.22,
+        "end": 2.42
+      },
+      {
+        "text": "tempo.",
+        "start": 2.42,
+        "end": 2.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02597",
+    "text": "Ordem de trabalhos, pauta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ordem de trabalhos, pauta\",\"pt-PT\"]]",
+      "[[\"Ordem de trabalhos, pauta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 58.58,
+    "end": 61.07,
+    "words": [
+      {
+        "text": "Ordem",
+        "start": 0.42,
+        "end": 0.8
+      },
+      {
+        "text": "de",
+        "start": 0.8,
+        "end": 0.94
+      },
+      {
+        "text": "trabalhos,",
+        "start": 0.94,
+        "end": 1.5
+      },
+      {
+        "text": "pauta.",
+        "start": 1.72,
+        "end": 2.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02598",
+    "text": "Vamos começar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vamos começar\",\"pt-PT\"]]",
+      "[[\"Vamos começar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 61.07,
+    "end": 62.56,
+    "words": [
+      {
+        "text": "Vamos",
+        "start": 0.35,
+        "end": 0.63
+      },
+      {
+        "text": "começar.",
+        "start": 0.63,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02599",
+    "text": "Passando ao próximo ponto",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Passando ao próximo ponto\",\"pt-PT\"]]",
+      "[[\"Passando ao próximo ponto\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 62.56,
+    "end": 64.77,
+    "words": [
+      {
+        "text": "Passando",
+        "start": 0.44,
+        "end": 0.9
+      },
+      {
+        "text": "ao",
+        "start": 0.9,
+        "end": 1.04
+      },
+      {
+        "text": "próximo",
+        "start": 1.04,
+        "end": 1.38
+      },
+      {
+        "text": "ponto.",
+        "start": 1.38,
+        "end": 1.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02600",
+    "text": "O meu ponto principal é",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu ponto principal é\",\"pt-PT\"]]",
+      "[[\"O meu ponto principal é\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 64.77,
+    "end": 66.92,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.41,
+        "end": 0.53
+      },
+      {
+        "text": "meu",
+        "start": 0.53,
+        "end": 0.63
+      },
+      {
+        "text": "ponto",
+        "start": 0.63,
+        "end": 0.95
+      },
+      {
+        "text": "principal",
+        "start": 0.95,
+        "end": 1.43
+      },
+      {
+        "text": "é...",
+        "start": 1.43,
+        "end": 1.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02601",
+    "text": "Alguma pergunta?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Alguma pergunta?\",\"pt-PT\"]]",
+      "[[\"Alguma pergunta?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 66.92,
+    "end": 68.36,
+    "words": [
+      {
+        "text": "Alguma",
+        "start": 0.34,
+        "end": 0.62
+      },
+      {
+        "text": "pergunta?",
+        "start": 0.62,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02602",
+    "text": "Para concluir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para concluir\",\"pt-PT\"]]",
+      "[[\"Para concluir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.3"
+    ],
+    "batch": "29",
+    "start": 68.36,
+    "end": 69.96,
+    "words": [
+      {
+        "text": "Para",
+        "start": 0.44,
+        "end": 0.6
+      },
+      {
+        "text": "concluir.",
+        "start": 0.6,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02603",
+    "text": "Tema 4. Procurar emprego nos EUA: candidatura. O résumé americano resume experiência e competências. Não inclui fotografia, idade nem estado civil. A cover letter explica por que és adequado ao cargo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 4. Procurar emprego nos EUA: candidatura. O résumé americano resume experiência e competências. Não inclui fotografia, idade nem estado civil. A cover letter explica por que és adequado ao cargo.\",\"pt-PT\"]]",
+      "[[\"Tema 4. Procurar emprego nos EUA: candidatura. O résumé americano resume experiência e competências. Não inclui fotografia, idade nem estado civil. A cover letter explica por que és adequado ao cargo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 69.96,
+    "end": 85.15,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 0.62
+      },
+      {
+        "text": "4.",
+        "start": 0.62,
+        "end": 1.0
+      },
+      {
+        "text": "Procurar",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "emprego",
+        "start": 1.84,
+        "end": 2.26
+      },
+      {
+        "text": "nos",
+        "start": 2.26,
+        "end": 2.44
+      },
+      {
+        "text": "Estados",
+        "start": 2.44,
+        "end": 2.76
+      },
+      {
+        "text": "Unidos.",
+        "start": 2.76,
+        "end": 3.2
+      },
+      {
+        "text": "Candidatura.",
+        "start": 3.66,
+        "end": 4.24
+      },
+      {
+        "text": "O",
+        "start": 4.94,
+        "end": 5.08
+      },
+      {
+        "text": "resume",
+        "start": 5.08,
+        "end": 5.34
+      },
+      {
+        "text": "americano",
+        "start": 5.34,
+        "end": 6.06
+      },
+      {
+        "text": "resume",
+        "start": 6.06,
+        "end": 6.58
+      },
+      {
+        "text": "experiência",
+        "start": 6.58,
+        "end": 7.2
+      },
+      {
+        "text": "e",
+        "start": 7.2,
+        "end": 7.4
+      },
+      {
+        "text": "competências.",
+        "start": 7.4,
+        "end": 7.98
+      },
+      {
+        "text": "Não",
+        "start": 8.38,
+        "end": 8.64
+      },
+      {
+        "text": "inclui",
+        "start": 8.64,
+        "end": 9.0
+      },
+      {
+        "text": "fotografia,",
+        "start": 9.0,
+        "end": 9.66
+      },
+      {
+        "text": "idade,",
+        "start": 9.92,
+        "end": 10.34
+      },
+      {
+        "text": "nem",
+        "start": 10.66,
+        "end": 10.7
+      },
+      {
+        "text": "estado",
+        "start": 10.7,
+        "end": 11.0
+      },
+      {
+        "text": "civil.",
+        "start": 11.0,
+        "end": 11.26
+      },
+      {
+        "text": "A",
+        "start": 11.86,
+        "end": 12.02
+      },
+      {
+        "text": "cover",
+        "start": 12.02,
+        "end": 12.3
+      },
+      {
+        "text": "letter",
+        "start": 12.3,
+        "end": 12.62
+      },
+      {
+        "text": "explica",
+        "start": 12.62,
+        "end": 13.22
+      },
+      {
+        "text": "porque",
+        "start": 13.22,
+        "end": 13.52
+      },
+      {
+        "text": "é",
+        "start": 13.52,
+        "end": 13.82
+      },
+      {
+        "text": "ex",
+        "start": 13.82,
+        "end": 13.94
+      },
+      {
+        "text": "adequado",
+        "start": 13.94,
+        "end": 14.38
+      },
+      {
+        "text": "ao",
+        "start": 14.38,
+        "end": 14.54
+      },
+      {
+        "text": "cargo.",
+        "start": 14.54,
+        "end": 14.86
+      }
+    ],
+    "ratio": 0.9677
+  },
+  {
+    "id": "sulafat-c8-c16-02605",
+    "text": "Résumé significa Currículo. Documento curto para candidaturas nos EUA. Resume, sem acento, também é uma grafia americana válida.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Résumé significa Currículo. Documento curto para candidaturas nos EUA. Resume, sem acento, também é uma grafia americana válida.\",\"pt-PT\"]]",
+      "[[\"Résumé significa Currículo. Documento curto para candidaturas nos EUA. Resume, sem acento, também é uma grafia americana válida.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 85.15,
+    "end": 94.81,
+    "words": [
+      {
+        "text": "Resumei",
+        "start": 0.33,
+        "end": 0.97
+      },
+      {
+        "text": "significa",
+        "start": 0.97,
+        "end": 1.51
+      },
+      {
+        "text": "currículo,",
+        "start": 1.51,
+        "end": 2.27
+      },
+      {
+        "text": "documento",
+        "start": 2.71,
+        "end": 3.33
+      },
+      {
+        "text": "curto",
+        "start": 3.33,
+        "end": 3.71
+      },
+      {
+        "text": "para",
+        "start": 3.71,
+        "end": 3.93
+      },
+      {
+        "text": "candidaturas",
+        "start": 3.93,
+        "end": 4.57
+      },
+      {
+        "text": "nos",
+        "start": 4.57,
+        "end": 4.79
+      },
+      {
+        "text": "Estados",
+        "start": 4.79,
+        "end": 5.13
+      },
+      {
+        "text": "Unidos.",
+        "start": 5.13,
+        "end": 5.51
+      },
+      {
+        "text": "Resume,",
+        "start": 6.05,
+        "end": 6.47
+      },
+      {
+        "text": "sem",
+        "start": 6.77,
+        "end": 6.87
+      },
+      {
+        "text": "assento,",
+        "start": 6.87,
+        "end": 7.23
+      },
+      {
+        "text": "também",
+        "start": 7.47,
+        "end": 7.71
+      },
+      {
+        "text": "é",
+        "start": 7.71,
+        "end": 7.87
+      },
+      {
+        "text": "uma",
+        "start": 7.87,
+        "end": 7.95
+      },
+      {
+        "text": "grafia",
+        "start": 7.95,
+        "end": 8.25
+      },
+      {
+        "text": "americana",
+        "start": 8.25,
+        "end": 8.75
+      },
+      {
+        "text": "válida.",
+        "start": 8.75,
+        "end": 9.25
+      }
+    ],
+    "ratio": 0.9444
+  },
+  {
+    "id": "sulafat-c8-c16-02607",
+    "text": "Cover letter significa Carta de apresentação. Acompanha o currículo e explica a candidatura.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cover letter significa Carta de apresentação. Acompanha o currículo e explica a candidatura.\",\"pt-PT\"]]",
+      "[[\"Cover letter significa Carta de apresentação. Acompanha o currículo e explica a candidatura.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 94.81,
+    "end": 101.35,
+    "words": [
+      {
+        "text": "Coverletter",
+        "start": 0.41,
+        "end": 0.91
+      },
+      {
+        "text": "significa",
+        "start": 0.91,
+        "end": 1.53
+      },
+      {
+        "text": "carta",
+        "start": 1.53,
+        "end": 2.13
+      },
+      {
+        "text": "de",
+        "start": 2.13,
+        "end": 2.35
+      },
+      {
+        "text": "apresentação.",
+        "start": 2.35,
+        "end": 3.01
+      },
+      {
+        "text": "Acompanha",
+        "start": 3.73,
+        "end": 4.29
+      },
+      {
+        "text": "o",
+        "start": 4.29,
+        "end": 4.39
+      },
+      {
+        "text": "currículo",
+        "start": 4.39,
+        "end": 4.79
+      },
+      {
+        "text": "e",
+        "start": 4.79,
+        "end": 5.05
+      },
+      {
+        "text": "explica",
+        "start": 5.05,
+        "end": 5.49
+      },
+      {
+        "text": "a",
+        "start": 5.49,
+        "end": 5.61
+      },
+      {
+        "text": "candidatura.",
+        "start": 5.61,
+        "end": 6.09
+      }
+    ],
+    "ratio": 0.9231
+  },
+  {
+    "id": "sulafat-c8-c16-02608",
+    "text": "Skills significa Competências, habilidades. Capacidades relevantes para o cargo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Skills significa Competências, habilidades. Capacidades relevantes para o cargo.\",\"pt-PT\"]]",
+      "[[\"Skills significa Competências, habilidades. Capacidades relevantes para o cargo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 101.35,
+    "end": 107.18,
+    "words": [
+      {
+        "text": "Skills",
+        "start": 0.45,
+        "end": 0.73
+      },
+      {
+        "text": "significa",
+        "start": 0.73,
+        "end": 1.61
+      },
+      {
+        "text": "competências,",
+        "start": 1.61,
+        "end": 2.35
+      },
+      {
+        "text": "habilidades,",
+        "start": 2.75,
+        "end": 3.31
+      },
+      {
+        "text": "capacidades",
+        "start": 4.01,
+        "end": 4.59
+      },
+      {
+        "text": "relevantes",
+        "start": 4.59,
+        "end": 5.33
+      },
+      {
+        "text": "para",
+        "start": 5.33,
+        "end": 5.49
+      },
+      {
+        "text": "o",
+        "start": 5.49,
+        "end": 5.57
+      },
+      {
+        "text": "cargo.",
+        "start": 5.57,
+        "end": 5.83
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02610",
+    "text": "References significa Referências profissionais. Pessoas que podem confirmar o teu trabalho, com autorização delas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"References significa Referências profissionais. Pessoas que podem confirmar o teu trabalho, com autorização delas.\",\"pt-PT\"]]",
+      "[[\"References significa Referências profissionais. Pessoas que podem confirmar o teu trabalho, com autorização delas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 107.18,
+    "end": 115.18,
+    "words": [
+      {
+        "text": "References",
+        "start": 0.0,
+        "end": 1.38
+      },
+      {
+        "text": "significa",
+        "start": 1.38,
+        "end": 2.26
+      },
+      {
+        "text": "referências",
+        "start": 2.26,
+        "end": 2.98
+      },
+      {
+        "text": "profissionais,",
+        "start": 2.98,
+        "end": 3.74
+      },
+      {
+        "text": "pessoas",
+        "start": 4.2,
+        "end": 4.78
+      },
+      {
+        "text": "que",
+        "start": 4.78,
+        "end": 5.02
+      },
+      {
+        "text": "podem",
+        "start": 5.02,
+        "end": 5.26
+      },
+      {
+        "text": "confirmar",
+        "start": 5.26,
+        "end": 5.82
+      },
+      {
+        "text": "o",
+        "start": 5.82,
+        "end": 5.94
+      },
+      {
+        "text": "teu",
+        "start": 5.94,
+        "end": 6.02
+      },
+      {
+        "text": "trabalho,",
+        "start": 6.02,
+        "end": 6.42
+      },
+      {
+        "text": "com",
+        "start": 6.66,
+        "end": 6.84
+      },
+      {
+        "text": "autorização",
+        "start": 6.84,
+        "end": 7.32
+      },
+      {
+        "text": "delas.",
+        "start": 7.32,
+        "end": 7.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02612",
+    "text": "Segue em anexo o meu currículo e a minha carta de apresentação",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Segue em anexo o meu currículo e a minha carta de apresentação\",\"pt-PT\"]]",
+      "[[\"Segue em anexo o meu currículo e a minha carta de apresentação\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 115.18,
+    "end": 119.635,
+    "words": [
+      {
+        "text": "Segue",
+        "start": 0.16,
+        "end": 0.58
+      },
+      {
+        "text": "em",
+        "start": 0.58,
+        "end": 0.74
+      },
+      {
+        "text": "anexo",
+        "start": 0.74,
+        "end": 1.3
+      },
+      {
+        "text": "o",
+        "start": 1.3,
+        "end": 1.42
+      },
+      {
+        "text": "meu",
+        "start": 1.42,
+        "end": 1.48
+      },
+      {
+        "text": "currículo",
+        "start": 1.48,
+        "end": 2.06
+      },
+      {
+        "text": "e",
+        "start": 2.06,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.42
+      },
+      {
+        "text": "minha",
+        "start": 2.42,
+        "end": 2.54
+      },
+      {
+        "text": "carta",
+        "start": 2.54,
+        "end": 2.92
+      },
+      {
+        "text": "de",
+        "start": 2.92,
+        "end": 3.12
+      },
+      {
+        "text": "apresentação.",
+        "start": 3.12,
+        "end": 3.8
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02614",
+    "text": "As minhas competências correspondem aos requisitos do cargo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As minhas competências correspondem aos requisitos do cargo\",\"pt-PT\"]]",
+      "[[\"As minhas competências correspondem aos requisitos do cargo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 119.635,
+    "end": 124.37,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.655,
+        "end": 1.125
+      },
+      {
+        "text": "minhas",
+        "start": 1.125,
+        "end": 1.345
+      },
+      {
+        "text": "competências",
+        "start": 1.345,
+        "end": 1.965
+      },
+      {
+        "text": "correspondem",
+        "start": 1.965,
+        "end": 2.665
+      },
+      {
+        "text": "aos",
+        "start": 2.665,
+        "end": 2.805
+      },
+      {
+        "text": "requisitos",
+        "start": 2.805,
+        "end": 3.385
+      },
+      {
+        "text": "do",
+        "start": 3.385,
+        "end": 3.605
+      },
+      {
+        "text": "cargo.",
+        "start": 3.605,
+        "end": 3.925
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02615",
+    "text": "Carta de apresentação",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Carta de apresentação\",\"pt-PT\"]]",
+      "[[\"Carta de apresentação\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 124.37,
+    "end": 126.74,
+    "words": [
+      {
+        "text": "Carta",
+        "start": 0.81,
+        "end": 1.21
+      },
+      {
+        "text": "de",
+        "start": 1.21,
+        "end": 1.41
+      },
+      {
+        "text": "apresentação,",
+        "start": 1.41,
+        "end": 2.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02616",
+    "text": "Competências, habilidades",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Competências, habilidades\",\"pt-PT\"]]",
+      "[[\"Competências, habilidades\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 126.74,
+    "end": 130.38,
+    "words": [
+      {
+        "text": "competências,",
+        "start": 0.24,
+        "end": 1.98
+      },
+      {
+        "text": "habilidades,",
+        "start": 2.34,
+        "end": 2.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02617",
+    "text": "Referências profissionais",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Referências profissionais\",\"pt-PT\"]]",
+      "[[\"Referências profissionais\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.4"
+    ],
+    "batch": "29",
+    "start": 130.38,
+    "end": 133.07,
+    "words": [
+      {
+        "text": "referências",
+        "start": 0.7,
+        "end": 1.36
+      },
+      {
+        "text": "profissionais.",
+        "start": 1.36,
+        "end": 2.12
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02618",
+    "text": "Tema 5. Procurar emprego nos EUA: entrevista. Numa entrevista responde com exemplos concretos, não só adjetivos. Explica a tua experiência, pontos fortes, uma melhoria e expectativas salariais.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 5. Procurar emprego nos EUA: entrevista. Numa entrevista responde com exemplos concretos, não só adjetivos. Explica a tua experiência, pontos fortes, uma melhoria e expectativas salariais.\",\"pt-PT\"]]",
+      "[[\"Tema 5. Procurar emprego nos EUA: entrevista. Numa entrevista responde com exemplos concretos, não só adjetivos. Explica a tua experiência, pontos fortes, uma melhoria e expectativas salariais.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 133.07,
+    "end": 149.61,
+    "words": [
+      {
+        "text": "Temas",
+        "start": 0.57,
+        "end": 1.47
+      },
+      {
+        "text": "5.",
+        "start": 1.47,
+        "end": 1.75
+      },
+      {
+        "text": "Procurar",
+        "start": 2.2,
+        "end": 2.65
+      },
+      {
+        "text": "emprego",
+        "start": 2.65,
+        "end": 3.11
+      },
+      {
+        "text": "nos",
+        "start": 3.11,
+        "end": 3.29
+      },
+      {
+        "text": "Estados",
+        "start": 3.29,
+        "end": 3.59
+      },
+      {
+        "text": "Unidos.",
+        "start": 3.59,
+        "end": 4.01
+      },
+      {
+        "text": "Entrevista.",
+        "start": 4.52,
+        "end": 4.97
+      },
+      {
+        "text": "Numa",
+        "start": 6.17,
+        "end": 6.51
+      },
+      {
+        "text": "entrevista,",
+        "start": 6.51,
+        "end": 7.05
+      },
+      {
+        "text": "responde",
+        "start": 7.15,
+        "end": 7.61
+      },
+      {
+        "text": "com",
+        "start": 7.61,
+        "end": 7.77
+      },
+      {
+        "text": "exemplos",
+        "start": 7.77,
+        "end": 8.23
+      },
+      {
+        "text": "concretos,",
+        "start": 8.23,
+        "end": 9.05
+      },
+      {
+        "text": "não",
+        "start": 9.19,
+        "end": 9.31
+      },
+      {
+        "text": "só",
+        "start": 9.31,
+        "end": 9.57
+      },
+      {
+        "text": "adjetivos.",
+        "start": 9.57,
+        "end": 10.15
+      },
+      {
+        "text": "Explica",
+        "start": 10.61,
+        "end": 11.03
+      },
+      {
+        "text": "a",
+        "start": 11.03,
+        "end": 11.21
+      },
+      {
+        "text": "tua",
+        "start": 11.21,
+        "end": 11.21
+      },
+      {
+        "text": "experiência",
+        "start": 11.21,
+        "end": 11.69
+      },
+      {
+        "text": "pontos",
+        "start": 11.69,
+        "end": 12.35
+      },
+      {
+        "text": "fortes,",
+        "start": 12.35,
+        "end": 13.11
+      },
+      {
+        "text": "uma",
+        "start": 13.35,
+        "end": 13.47
+      },
+      {
+        "text": "melhoria",
+        "start": 13.47,
+        "end": 14.09
+      },
+      {
+        "text": "e",
+        "start": 14.09,
+        "end": 14.67
+      },
+      {
+        "text": "expectativas",
+        "start": 14.67,
+        "end": 15.35
+      },
+      {
+        "text": "salariais.",
+        "start": 15.35,
+        "end": 16.05
+      }
+    ],
+    "ratio": 0.963
+  },
+  {
+    "id": "sulafat-c8-c16-02620",
+    "text": "Tell me about yourself significa Fale-me de si. Pedido para apresentar experiência relevante, não toda a vida pessoal.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tell me about yourself significa Fale-me de si. Pedido para apresentar experiência relevante, não toda a vida pessoal.\",\"pt-PT\"]]",
+      "[[\"Tell me about yourself significa Fale-me de si. Pedido para apresentar experiência relevante, não toda a vida pessoal.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 149.61,
+    "end": 158.61,
+    "words": [
+      {
+        "text": "Tell",
+        "start": 0.49,
+        "end": 0.75
+      },
+      {
+        "text": "me",
+        "start": 0.75,
+        "end": 0.95
+      },
+      {
+        "text": "about",
+        "start": 0.95,
+        "end": 1.15
+      },
+      {
+        "text": "yourself",
+        "start": 1.15,
+        "end": 1.65
+      },
+      {
+        "text": "significa",
+        "start": 1.65,
+        "end": 2.25
+      },
+      {
+        "text": "falhe",
+        "start": 2.25,
+        "end": 3.25
+      },
+      {
+        "text": "-me",
+        "start": 3.25,
+        "end": 3.35
+      },
+      {
+        "text": "de",
+        "start": 3.35,
+        "end": 3.47
+      },
+      {
+        "text": "si.",
+        "start": 3.47,
+        "end": 3.73
+      },
+      {
+        "text": "Pedido",
+        "start": 4.41,
+        "end": 4.85
+      },
+      {
+        "text": "para",
+        "start": 4.85,
+        "end": 5.03
+      },
+      {
+        "text": "apresentar",
+        "start": 5.03,
+        "end": 5.51
+      },
+      {
+        "text": "experiência",
+        "start": 5.51,
+        "end": 6.03
+      },
+      {
+        "text": "relevante,",
+        "start": 6.03,
+        "end": 6.85
+      },
+      {
+        "text": "não",
+        "start": 7.15,
+        "end": 7.33
+      },
+      {
+        "text": "toda",
+        "start": 7.33,
+        "end": 7.69
+      },
+      {
+        "text": "a",
+        "start": 7.69,
+        "end": 7.91
+      },
+      {
+        "text": "vida",
+        "start": 7.91,
+        "end": 8.07
+      },
+      {
+        "text": "pessoal.",
+        "start": 8.07,
+        "end": 8.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02622",
+    "text": "Strengths significa Pontos fortes. Competências que demonstras com exemplos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Strengths significa Pontos fortes. Competências que demonstras com exemplos.\",\"pt-PT\"]]",
+      "[[\"Strengths significa Pontos fortes. Competências que demonstras com exemplos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 158.61,
+    "end": 164.86,
+    "words": [
+      {
+        "text": "Strengths",
+        "start": 0.53,
+        "end": 1.33
+      },
+      {
+        "text": "significa",
+        "start": 1.33,
+        "end": 1.83
+      },
+      {
+        "text": "pontos",
+        "start": 1.83,
+        "end": 2.45
+      },
+      {
+        "text": "fortes.",
+        "start": 2.45,
+        "end": 3.13
+      },
+      {
+        "text": "competências",
+        "start": 3.13,
+        "end": 4.05
+      },
+      {
+        "text": "que",
+        "start": 4.05,
+        "end": 4.23
+      },
+      {
+        "text": "demonstras",
+        "start": 4.23,
+        "end": 4.73
+      },
+      {
+        "text": "com",
+        "start": 4.73,
+        "end": 4.91
+      },
+      {
+        "text": "exemplos.",
+        "start": 4.91,
+        "end": 5.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02624",
+    "text": "Weaknesses significa Pontos fracos. Diz também o que fazes para melhorar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Weaknesses significa Pontos fracos. Diz também o que fazes para melhorar.\",\"pt-PT\"]]",
+      "[[\"Weaknesses significa Pontos fracos. Diz também o que fazes para melhorar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 164.86,
+    "end": 171.11,
+    "words": [
+      {
+        "text": "Weaknesses",
+        "start": 0.68,
+        "end": 1.5
+      },
+      {
+        "text": "significa",
+        "start": 1.5,
+        "end": 1.84
+      },
+      {
+        "text": "pontos",
+        "start": 1.84,
+        "end": 2.64
+      },
+      {
+        "text": "fracos.",
+        "start": 2.64,
+        "end": 3.34
+      },
+      {
+        "text": "Diz",
+        "start": 3.72,
+        "end": 4.06
+      },
+      {
+        "text": "também",
+        "start": 4.06,
+        "end": 4.34
+      },
+      {
+        "text": "o",
+        "start": 4.34,
+        "end": 4.48
+      },
+      {
+        "text": "que",
+        "start": 4.48,
+        "end": 4.58
+      },
+      {
+        "text": "fazes",
+        "start": 4.58,
+        "end": 5.0
+      },
+      {
+        "text": "para",
+        "start": 5.0,
+        "end": 5.12
+      },
+      {
+        "text": "melhorar.",
+        "start": 5.12,
+        "end": 5.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02626",
+    "text": "Salary expectations significa Expectativas salariais. Valor ou intervalo que esperas receber.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Salary expectations significa Expectativas salariais. Valor ou intervalo que esperas receber.\",\"pt-PT\"]]",
+      "[[\"Salary expectations significa Expectativas salariais. Valor ou intervalo que esperas receber.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 171.11,
+    "end": 178.36,
+    "words": [
+      {
+        "text": "Salary",
+        "start": 0.67,
+        "end": 1.09
+      },
+      {
+        "text": "Expectations",
+        "start": 1.09,
+        "end": 1.91
+      },
+      {
+        "text": "significa",
+        "start": 1.91,
+        "end": 2.67
+      },
+      {
+        "text": "expectativas",
+        "start": 2.67,
+        "end": 3.61
+      },
+      {
+        "text": "salariais,",
+        "start": 3.61,
+        "end": 4.33
+      },
+      {
+        "text": "valor",
+        "start": 4.65,
+        "end": 5.09
+      },
+      {
+        "text": "ou",
+        "start": 5.09,
+        "end": 5.41
+      },
+      {
+        "text": "intervalo",
+        "start": 5.41,
+        "end": 5.89
+      },
+      {
+        "text": "que",
+        "start": 5.89,
+        "end": 6.03
+      },
+      {
+        "text": "esperas",
+        "start": 6.03,
+        "end": 6.33
+      },
+      {
+        "text": "receber.",
+        "start": 6.33,
+        "end": 6.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02628",
+    "text": "Um dos meus pontos fortes é o trabalho em equipa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Um dos meus pontos fortes é o trabalho em equipa\",\"pt-PT\"]]",
+      "[[\"Um dos meus pontos fortes é o trabalho em equipa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 178.36,
+    "end": 182.31,
+    "words": [
+      {
+        "text": "Um",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "text": "dos",
+        "start": 0.78,
+        "end": 0.9
+      },
+      {
+        "text": "meus",
+        "start": 0.9,
+        "end": 1.04
+      },
+      {
+        "text": "pontos",
+        "start": 1.04,
+        "end": 1.34
+      },
+      {
+        "text": "fortes",
+        "start": 1.34,
+        "end": 1.96
+      },
+      {
+        "text": "é",
+        "start": 1.96,
+        "end": 2.18
+      },
+      {
+        "text": "o",
+        "start": 2.18,
+        "end": 2.26
+      },
+      {
+        "text": "trabalho",
+        "start": 2.26,
+        "end": 2.66
+      },
+      {
+        "text": "em",
+        "start": 2.66,
+        "end": 2.9
+      },
+      {
+        "text": "equipa.",
+        "start": 2.9,
+        "end": 3.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02630",
+    "text": "As minhas expectativas salariais são flexíveis",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As minhas expectativas salariais são flexíveis\",\"pt-PT\"]]",
+      "[[\"As minhas expectativas salariais são flexíveis\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 182.31,
+    "end": 185.42,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.57,
+        "end": 0.81
+      },
+      {
+        "text": "minhas",
+        "start": 0.81,
+        "end": 1.03
+      },
+      {
+        "text": "expectativas",
+        "start": 1.03,
+        "end": 1.67
+      },
+      {
+        "text": "salariais",
+        "start": 1.67,
+        "end": 2.37
+      },
+      {
+        "text": "são",
+        "start": 2.37,
+        "end": 2.53
+      },
+      {
+        "text": "flexíveis.",
+        "start": 2.53,
+        "end": 3.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02631",
+    "text": "Fale-me de si",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fale-me de si\",\"pt-PT\"]]",
+      "[[\"Fale-me de si\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 187.16,
+    "end": 188.17,
+    "words": [
+      {
+        "text": "-me",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "text": "de",
+        "start": 0.16,
+        "end": 0.3
+      },
+      {
+        "text": "si.",
+        "start": 0.3,
+        "end": 0.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02632",
+    "text": "Pontos fortes",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Pontos fortes\",\"pt-PT\"]]",
+      "[[\"Pontos fortes\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 188.17,
+    "end": 190.36,
+    "words": [
+      {
+        "text": "Pontos",
+        "start": 0.43,
+        "end": 1.27
+      },
+      {
+        "text": "fortes.",
+        "start": 1.27,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02633",
+    "text": "Pontos fracos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Pontos fracos\",\"pt-PT\"]]",
+      "[[\"Pontos fracos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 190.36,
+    "end": 192.55,
+    "words": [
+      {
+        "text": "Pontos",
+        "start": 0.3,
+        "end": 1.22
+      },
+      {
+        "text": "fracos.",
+        "start": 1.22,
+        "end": 1.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02634",
+    "text": "Expectativas salariais",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Expectativas salariais\",\"pt-PT\"]]",
+      "[[\"Expectativas salariais\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.5"
+    ],
+    "batch": "29",
+    "start": 192.55,
+    "end": 195.07,
+    "words": [
+      {
+        "text": "Expectativas",
+        "start": 0.49,
+        "end": 1.29
+      },
+      {
+        "text": "salariais.",
+        "start": 1.29,
+        "end": 2.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02635",
+    "text": "Tema 6. Números e dados: percentagens, frações e decimais. Em inglês americano o separador decimal lê-se point. Depois dele, lê os algarismos individualmente. Percentagens usam percent; frações têm formas próprias.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 6. Números e dados: percentagens, frações e decimais. Em inglês americano o separador decimal lê-se point. Depois dele, lê os algarismos individualmente. Percentagens usam percent; frações têm formas próprias.\",\"pt-PT\"]]",
+      "[[\"Tema 6. Números e dados: percentagens, frações e decimais. Em inglês americano o separador decimal lê-se point. Depois dele, lê os algarismos individualmente. Percentagens usam percent; frações têm formas próprias.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 195.07,
+    "end": 213.09,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.49,
+        "end": 1.03
+      },
+      {
+        "text": "6.",
+        "start": 1.03,
+        "end": 1.31
+      },
+      {
+        "text": "Números",
+        "start": 2.03,
+        "end": 2.43
+      },
+      {
+        "text": "e",
+        "start": 2.43,
+        "end": 2.61
+      },
+      {
+        "text": "dados.",
+        "start": 2.61,
+        "end": 2.91
+      },
+      {
+        "text": "Percentagens,",
+        "start": 3.53,
+        "end": 4.29
+      },
+      {
+        "text": "frações",
+        "start": 4.55,
+        "end": 4.99
+      },
+      {
+        "text": "e",
+        "start": 4.99,
+        "end": 5.37
+      },
+      {
+        "text": "decimais.",
+        "start": 5.37,
+        "end": 5.85
+      },
+      {
+        "text": "Em",
+        "start": 6.53,
+        "end": 6.73
+      },
+      {
+        "text": "inglês",
+        "start": 6.73,
+        "end": 7.05
+      },
+      {
+        "text": "americano,",
+        "start": 7.05,
+        "end": 7.61
+      },
+      {
+        "text": "o",
+        "start": 7.79,
+        "end": 7.85
+      },
+      {
+        "text": "separador",
+        "start": 7.85,
+        "end": 8.27
+      },
+      {
+        "text": "decimal",
+        "start": 8.27,
+        "end": 8.77
+      },
+      {
+        "text": "lê",
+        "start": 8.77,
+        "end": 9.05
+      },
+      {
+        "text": "-se",
+        "start": 9.05,
+        "end": 9.21
+      },
+      {
+        "text": "point.",
+        "start": 9.21,
+        "end": 9.71
+      },
+      {
+        "text": "Depois",
+        "start": 10.35,
+        "end": 10.77
+      },
+      {
+        "text": "dele,",
+        "start": 10.77,
+        "end": 11.07
+      },
+      {
+        "text": "lê",
+        "start": 11.35,
+        "end": 11.57
+      },
+      {
+        "text": "os",
+        "start": 11.57,
+        "end": 11.69
+      },
+      {
+        "text": "os",
+        "start": 11.69,
+        "end": 11.69
+      },
+      {
+        "text": "algarismos",
+        "start": 11.69,
+        "end": 12.27
+      },
+      {
+        "text": "individualmente.",
+        "start": 12.27,
+        "end": 12.97
+      },
+      {
+        "text": "Percentagens",
+        "start": 13.59,
+        "end": 14.47
+      },
+      {
+        "text": "usam",
+        "start": 14.47,
+        "end": 14.81
+      },
+      {
+        "text": "percent,",
+        "start": 14.81,
+        "end": 15.23
+      },
+      {
+        "text": "frações",
+        "start": 15.85,
+        "end": 16.41
+      },
+      {
+        "text": "têm",
+        "start": 16.41,
+        "end": 16.65
+      },
+      {
+        "text": "formas",
+        "start": 16.65,
+        "end": 16.93
+      },
+      {
+        "text": "próprias.",
+        "start": 16.93,
+        "end": 17.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02637",
+    "text": "Twenty percent significa Vinte por cento. 20%: percent não vai para o plural depois do número.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Twenty percent significa Vinte por cento. 20%: percent não vai para o plural depois do número.\",\"pt-PT\"]]",
+      "[[\"Twenty percent significa Vinte por cento. 20%: percent não vai para o plural depois do número.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 213.09,
+    "end": 220.8,
+    "words": [
+      {
+        "text": "20",
+        "start": 0.55,
+        "end": 0.83
+      },
+      {
+        "text": "%",
+        "start": 0.83,
+        "end": 1.39
+      },
+      {
+        "text": "significa",
+        "start": 1.39,
+        "end": 2.07
+      },
+      {
+        "text": "20%.",
+        "start": 2.07,
+        "end": 3.49
+      },
+      {
+        "text": "20",
+        "start": 3.49,
+        "end": 3.93
+      },
+      {
+        "text": "%",
+        "start": 3.93,
+        "end": 4.61
+      },
+      {
+        "text": "não",
+        "start": 4.61,
+        "end": 5.65
+      },
+      {
+        "text": "vai",
+        "start": 5.65,
+        "end": 5.87
+      },
+      {
+        "text": "para",
+        "start": 5.87,
+        "end": 6.05
+      },
+      {
+        "text": "o",
+        "start": 6.05,
+        "end": 6.13
+      },
+      {
+        "text": "plural",
+        "start": 6.13,
+        "end": 6.39
+      },
+      {
+        "text": "depois",
+        "start": 6.39,
+        "end": 6.73
+      },
+      {
+        "text": "do",
+        "start": 6.73,
+        "end": 6.93
+      },
+      {
+        "text": "número.",
+        "start": 6.93,
+        "end": 7.19
+      }
+    ],
+    "ratio": 0.625
+  },
+  {
+    "id": "sulafat-c8-c16-02639",
+    "text": "One half significa Um meio, metade. 1/2; também a half.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"One half significa Um meio, metade. 1/2; também a half.\",\"pt-PT\"]]",
+      "[[\"One half significa Um meio, metade. 1/2; também a half.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 220.8,
+    "end": 227.68,
+    "words": [
+      {
+        "text": "1",
+        "start": 0.52,
+        "end": 0.82
+      },
+      {
+        "text": "½",
+        "start": 0.82,
+        "end": 1.22
+      },
+      {
+        "text": "significa",
+        "start": 1.22,
+        "end": 2.02
+      },
+      {
+        "text": "1",
+        "start": 2.02,
+        "end": 2.66
+      },
+      {
+        "text": "meio,",
+        "start": 2.66,
+        "end": 2.92
+      },
+      {
+        "text": "metade.",
+        "start": 3.3,
+        "end": 3.76
+      },
+      {
+        "text": "1",
+        "start": 4.6,
+        "end": 4.78
+      },
+      {
+        "text": "sobre",
+        "start": 4.78,
+        "end": 5.02
+      },
+      {
+        "text": "2,",
+        "start": 5.02,
+        "end": 5.32
+      },
+      {
+        "text": "também",
+        "start": 5.82,
+        "end": 6.16
+      },
+      {
+        "text": "1",
+        "start": 6.16,
+        "end": 6.62
+      },
+      {
+        "text": "½.",
+        "start": 6.62,
+        "end": 6.88
+      }
+    ],
+    "ratio": 0.5
+  },
+  {
+    "id": "sulafat-c8-c16-02641",
+    "text": "One third significa Um terço. 1/3.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"One third significa Um terço. 1/3.\",\"pt-PT\"]]",
+      "[[\"One third significa Um terço. 1/3.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 227.68,
+    "end": 233.74,
+    "words": [
+      {
+        "text": "1",
+        "start": 0.0,
+        "end": 1.54
+      },
+      {
+        "text": "3rd",
+        "start": 1.54,
+        "end": 3.22
+      },
+      {
+        "text": "significa",
+        "start": 3.22,
+        "end": 3.22
+      },
+      {
+        "text": "1",
+        "start": 3.22,
+        "end": 3.7
+      },
+      {
+        "text": "terço,",
+        "start": 3.7,
+        "end": 4.16
+      },
+      {
+        "text": "1",
+        "start": 4.64,
+        "end": 5.0
+      },
+      {
+        "text": "sobre",
+        "start": 5.0,
+        "end": 5.2
+      },
+      {
+        "text": "3.",
+        "start": 5.2,
+        "end": 5.66
+      }
+    ],
+    "ratio": 0.6667
+  },
+  {
+    "id": "sulafat-c8-c16-02643",
+    "text": "Two thirds significa Dois terços. 2/3: thirds no plural.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Two thirds significa Dois terços. 2/3: thirds no plural.\",\"pt-PT\"]]",
+      "[[\"Two thirds significa Dois terços. 2/3: thirds no plural.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 233.74,
+    "end": 240.68,
+    "words": [
+      {
+        "text": "2",
+        "start": 0.4,
+        "end": 0.84
+      },
+      {
+        "text": "3rds",
+        "start": 0.84,
+        "end": 1.82
+      },
+      {
+        "text": "significa",
+        "start": 1.82,
+        "end": 2.18
+      },
+      {
+        "text": "2",
+        "start": 2.18,
+        "end": 2.7
+      },
+      {
+        "text": "terços,",
+        "start": 2.7,
+        "end": 3.22
+      },
+      {
+        "text": "2",
+        "start": 3.88,
+        "end": 4.2
+      },
+      {
+        "text": "sobre",
+        "start": 4.2,
+        "end": 4.5
+      },
+      {
+        "text": "3.",
+        "start": 4.5,
+        "end": 4.88
+      },
+      {
+        "text": "3rds",
+        "start": 5.42,
+        "end": 6.02
+      },
+      {
+        "text": "no",
+        "start": 6.02,
+        "end": 6.18
+      },
+      {
+        "text": "plural.",
+        "start": 6.18,
+        "end": 6.48
+      }
+    ],
+    "ratio": 0.7778
+  },
+  {
+    "id": "sulafat-c8-c16-02644",
+    "text": "Two point five significa Dois vírgula cinco. 2.5; nunca two comma five.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Two point five significa Dois vírgula cinco. 2.5; nunca two comma five.\",\"pt-PT\"]]",
+      "[[\"Two point five significa Dois vírgula cinco. 2.5; nunca two comma five.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 240.68,
+    "end": 246.58,
+    "words": [
+      {
+        "text": "2",
+        "start": 0.46,
+        "end": 0.76
+      },
+      {
+        "text": ".5",
+        "start": 0.76,
+        "end": 1.5
+      },
+      {
+        "text": "significa",
+        "start": 1.5,
+        "end": 2.34
+      },
+      {
+        "text": "2",
+        "start": 2.34,
+        "end": 2.82
+      },
+      {
+        "text": ",5.",
+        "start": 2.82,
+        "end": 3.6
+      },
+      {
+        "text": "2",
+        "start": 4.26,
+        "end": 4.62
+      },
+      {
+        "text": ".5",
+        "start": 4.62,
+        "end": 5.2
+      },
+      {
+        "text": "nunca",
+        "start": 5.2,
+        "end": 5.9
+      }
+    ],
+    "ratio": 0.25
+  },
+  {
+    "id": "sulafat-c8-c16-02646",
+    "text": "Zero point two five significa Zero vírgula vinte e cinco. 0.25: lê two five, algarismo a algarismo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Zero point two five significa Zero vírgula vinte e cinco. 0.25: lê two five, algarismo a algarismo.\",\"pt-PT\"]]",
+      "[[\"Zero point two five significa Zero vírgula vinte e cinco. 0.25: lê two five, algarismo a algarismo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 246.58,
+    "end": 257.57,
+    "words": [
+      {
+        "text": "2",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "text": ",5.",
+        "start": 0.5,
+        "end": 1.26
+      },
+      {
+        "text": "0",
+        "start": 2.2,
+        "end": 2.54
+      },
+      {
+        "text": ".25",
+        "start": 2.54,
+        "end": 3.28
+      },
+      {
+        "text": "significa",
+        "start": 3.28,
+        "end": 4.44
+      },
+      {
+        "text": "0",
+        "start": 4.44,
+        "end": 4.9
+      },
+      {
+        "text": ",25.",
+        "start": 4.9,
+        "end": 5.72
+      },
+      {
+        "text": "0",
+        "start": 6.42,
+        "end": 6.78
+      },
+      {
+        "text": ".25",
+        "start": 6.78,
+        "end": 7.48
+      },
+      {
+        "text": "lê",
+        "start": 7.48,
+        "end": 8.48
+      },
+      {
+        "text": "2",
+        "start": 8.48,
+        "end": 8.86
+      },
+      {
+        "text": ",5.",
+        "start": 8.86,
+        "end": 9.32
+      },
+      {
+        "text": "Algarismo",
+        "start": 9.54,
+        "end": 10.16
+      },
+      {
+        "text": "ao",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "text": "algarismo.",
+        "start": 10.32,
+        "end": 10.76
+      }
+    ],
+    "ratio": 0.3529
+  },
+  {
+    "id": "sulafat-c8-c16-02648",
+    "text": "A taxa é de dois vírgula cinco por cento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A taxa é de dois vírgula cinco por cento\",\"pt-PT\"]]",
+      "[[\"A taxa é de dois vírgula cinco por cento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 257.57,
+    "end": 260.7,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.23,
+        "end": 0.51
+      },
+      {
+        "text": "taxa",
+        "start": 0.51,
+        "end": 1.05
+      },
+      {
+        "text": "é",
+        "start": 1.05,
+        "end": 1.17
+      },
+      {
+        "text": "de",
+        "start": 1.17,
+        "end": 1.31
+      },
+      {
+        "text": "2",
+        "start": 1.31,
+        "end": 1.73
+      },
+      {
+        "text": ",5%.",
+        "start": 1.73,
+        "end": 3.13
+      }
+    ],
+    "ratio": 0.4444
+  },
+  {
+    "id": "sulafat-c8-c16-02650",
+    "text": "Um terço dos alunos trabalha",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Um terço dos alunos trabalha\",\"pt-PT\"]]",
+      "[[\"Um terço dos alunos trabalha\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 260.7,
+    "end": 263.45,
+    "words": [
+      {
+        "text": "Um",
+        "start": 0.0,
+        "end": 0.86
+      },
+      {
+        "text": "terço",
+        "start": 0.86,
+        "end": 1.26
+      },
+      {
+        "text": "dos",
+        "start": 1.26,
+        "end": 1.42
+      },
+      {
+        "text": "alunos",
+        "start": 1.42,
+        "end": 1.82
+      },
+      {
+        "text": "trabalha.",
+        "start": 1.82,
+        "end": 2.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02651",
+    "text": "Vinte por cento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vinte por cento\",\"pt-PT\"]]",
+      "[[\"Vinte por cento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 263.45,
+    "end": 265.47,
+    "words": [
+      {
+        "text": "Vinte",
+        "start": 0.45,
+        "end": 0.79
+      },
+      {
+        "text": "por",
+        "start": 0.79,
+        "end": 1.03
+      },
+      {
+        "text": "cento.",
+        "start": 1.03,
+        "end": 1.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02652",
+    "text": "Um meio, metade",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Um meio, metade\",\"pt-PT\"]]",
+      "[[\"Um meio, metade\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 265.47,
+    "end": 267.76,
+    "words": [
+      {
+        "text": "Um",
+        "start": 0.23,
+        "end": 0.69
+      },
+      {
+        "text": "meio,",
+        "start": 0.69,
+        "end": 1.01
+      },
+      {
+        "text": "metade.",
+        "start": 1.41,
+        "end": 1.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02653",
+    "text": "Um terço",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Um terço\",\"pt-PT\"]]",
+      "[[\"Um terço\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 267.76,
+    "end": 269.35,
+    "words": [
+      {
+        "text": "Um",
+        "start": 0.42,
+        "end": 0.68
+      },
+      {
+        "text": "terço.",
+        "start": 0.68,
+        "end": 1.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02654",
+    "text": "Dois terços",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Dois terços\",\"pt-PT\"]]",
+      "[[\"Dois terços\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 269.35,
+    "end": 270.95,
+    "words": [
+      {
+        "text": "Dois",
+        "start": 0.45,
+        "end": 0.73
+      },
+      {
+        "text": "terços.",
+        "start": 0.73,
+        "end": 1.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02655",
+    "text": "Zero vírgula vinte e cinco",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Zero vírgula vinte e cinco\",\"pt-PT\"]]",
+      "[[\"Zero vírgula vinte e cinco\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.6"
+    ],
+    "batch": "29",
+    "start": 270.95,
+    "end": 273.28,
+    "words": [
+      {
+        "text": "Zero",
+        "start": 0.49,
+        "end": 0.83
+      },
+      {
+        "text": "vírgula",
+        "start": 0.83,
+        "end": 1.25
+      },
+      {
+        "text": "vinte",
+        "start": 1.25,
+        "end": 1.55
+      },
+      {
+        "text": "e",
+        "start": 1.55,
+        "end": 1.69
+      },
+      {
+        "text": "cinco.",
+        "start": 1.69,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02656",
+    "text": "Tema 7. Números e dados: gráficos. Ao descrever um gráfico identifica a tendência e usa números para apoiá-la. Aproximadamente não é um valor exato.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 7. Números e dados: gráficos. Ao descrever um gráfico identifica a tendência e usa números para apoiá-la. Aproximadamente não é um valor exato.\",\"pt-PT\"]]",
+      "[[\"Tema 7. Números e dados: gráficos. Ao descrever um gráfico identifica a tendência e usa números para apoiá-la. Aproximadamente não é um valor exato.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "29",
+    "start": 273.28,
+    "end": 285.2,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "sete.",
+        "start": 0.88,
+        "end": 1.6
+      },
+      {
+        "text": "Números",
+        "start": 1.9,
+        "end": 2.36
+      },
+      {
+        "text": "e",
+        "start": 2.36,
+        "end": 2.52
+      },
+      {
+        "text": "dados",
+        "start": 2.52,
+        "end": 2.82
+      },
+      {
+        "text": "gráficos.",
+        "start": 2.82,
+        "end": 3.82
+      },
+      {
+        "text": "Ao",
+        "start": 4.46,
+        "end": 4.88
+      },
+      {
+        "text": "descrever",
+        "start": 4.88,
+        "end": 5.3
+      },
+      {
+        "text": "um",
+        "start": 5.3,
+        "end": 5.42
+      },
+      {
+        "text": "gráfico,",
+        "start": 5.42,
+        "end": 5.94
+      },
+      {
+        "text": "identifica",
+        "start": 6.1,
+        "end": 6.6
+      },
+      {
+        "text": "a",
+        "start": 6.6,
+        "end": 6.74
+      },
+      {
+        "text": "tendência",
+        "start": 6.74,
+        "end": 7.3
+      },
+      {
+        "text": "e",
+        "start": 7.3,
+        "end": 7.62
+      },
+      {
+        "text": "usa",
+        "start": 7.62,
+        "end": 7.82
+      },
+      {
+        "text": "números",
+        "start": 7.82,
+        "end": 8.24
+      },
+      {
+        "text": "para",
+        "start": 8.24,
+        "end": 8.46
+      },
+      {
+        "text": "apoiá",
+        "start": 8.46,
+        "end": 8.84
+      },
+      {
+        "text": "-la.",
+        "start": 8.84,
+        "end": 8.94
+      },
+      {
+        "text": "aproximadamente",
+        "start": 8.94,
+        "end": 9.92
+      },
+      {
+        "text": "não",
+        "start": 9.92,
+        "end": 10.58
+      },
+      {
+        "text": "é",
+        "start": 10.58,
+        "end": 10.72
+      },
+      {
+        "text": "um",
+        "start": 10.72,
+        "end": 10.8
+      },
+      {
+        "text": "valor",
+        "start": 10.8,
+        "end": 10.98
+      },
+      {
+        "text": "exato.",
+        "start": 10.98,
+        "end": 11.48
+      }
+    ],
+    "ratio": 0.9583
+  },
+  {
+    "id": "sulafat-c8-c16-02658",
+    "text": "Increase significa Aumentar, aumento. Subir em valor ou quantidade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Increase significa Aumentar, aumento. Subir em valor ou quantidade.\",\"pt-PT\"]]",
+      "[[\"Increase significa Aumentar, aumento. Subir em valor ou quantidade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "29",
+    "start": 285.2,
+    "end": 291.03,
+    "words": [
+      {
+        "text": "Increase",
+        "start": 0.44,
+        "end": 1.04
+      },
+      {
+        "text": "significa",
+        "start": 1.04,
+        "end": 1.38
+      },
+      {
+        "text": "aumentar,",
+        "start": 1.38,
+        "end": 2.24
+      },
+      {
+        "text": "aumento,",
+        "start": 2.82,
+        "end": 3.12
+      },
+      {
+        "text": "subir",
+        "start": 3.56,
+        "end": 4.12
+      },
+      {
+        "text": "em",
+        "start": 4.12,
+        "end": 4.32
+      },
+      {
+        "text": "valor",
+        "start": 4.32,
+        "end": 4.58
+      },
+      {
+        "text": "ou",
+        "start": 4.58,
+        "end": 4.88
+      },
+      {
+        "text": "quantidade.",
+        "start": 4.88,
+        "end": 5.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02660",
+    "text": "Decrease significa Diminuir, diminuição. Descer em valor ou quantidade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Decrease significa Diminuir, diminuição. Descer em valor ou quantidade.\",\"pt-PT\"]]",
+      "[[\"Decrease significa Diminuir, diminuição. Descer em valor ou quantidade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "29",
+    "start": 291.03,
+    "end": 297.02,
+    "words": [
+      {
+        "text": "Decrease",
+        "start": 0.55,
+        "end": 1.17
+      },
+      {
+        "text": "significa",
+        "start": 1.17,
+        "end": 1.69
+      },
+      {
+        "text": "diminuir,",
+        "start": 1.69,
+        "end": 2.47
+      },
+      {
+        "text": "diminuição,",
+        "start": 2.87,
+        "end": 3.45
+      },
+      {
+        "text": "descer",
+        "start": 4.13,
+        "end": 4.49
+      },
+      {
+        "text": "em",
+        "start": 4.49,
+        "end": 4.65
+      },
+      {
+        "text": "valor",
+        "start": 4.65,
+        "end": 4.85
+      },
+      {
+        "text": "ou",
+        "start": 4.85,
+        "end": 5.05
+      },
+      {
+        "text": "quantidade.",
+        "start": 5.05,
+        "end": 5.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02662",
+    "text": "Remain stable significa Manter-se estável. Não mudar de forma significativa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Remain stable significa Manter-se estável. Não mudar de forma significativa.\",\"pt-PT\"]]",
+      "[[\"Remain stable significa Manter-se estável. Não mudar de forma significativa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "29",
+    "start": 297.02,
+    "end": 303.48,
+    "words": [
+      {
+        "text": "Remain",
+        "start": 0.52,
+        "end": 0.82
+      },
+      {
+        "text": "stable",
+        "start": 0.82,
+        "end": 1.3
+      },
+      {
+        "text": "significa",
+        "start": 1.3,
+        "end": 2.3
+      },
+      {
+        "text": "manter",
+        "start": 2.3,
+        "end": 2.92
+      },
+      {
+        "text": "-se",
+        "start": 2.92,
+        "end": 3.14
+      },
+      {
+        "text": "estável,",
+        "start": 3.14,
+        "end": 3.68
+      },
+      {
+        "text": "não",
+        "start": 4.14,
+        "end": 4.34
+      },
+      {
+        "text": "mudar",
+        "start": 4.34,
+        "end": 4.7
+      },
+      {
+        "text": "de",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "text": "forma",
+        "start": 4.88,
+        "end": 5.1
+      },
+      {
+        "text": "significativa.",
+        "start": 5.1,
+        "end": 5.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02664",
+    "text": "Peak significa Atingir o máximo, pico. O ponto mais alto da série.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Peak significa Atingir o máximo, pico. O ponto mais alto da série.\",\"pt-PT\"]]",
+      "[[\"Peak significa Atingir o máximo, pico. O ponto mais alto da série.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "29",
+    "start": 303.48,
+    "end": 309.06,
+    "words": [
+      {
+        "text": "Peak",
+        "start": 0.52,
+        "end": 0.68
+      },
+      {
+        "text": "significa",
+        "start": 0.68,
+        "end": 1.66
+      },
+      {
+        "text": "atingir",
+        "start": 1.66,
+        "end": 2.38
+      },
+      {
+        "text": "o",
+        "start": 2.38,
+        "end": 2.48
+      },
+      {
+        "text": "máximo,",
+        "start": 2.48,
+        "end": 2.82
+      },
+      {
+        "text": "pico,",
+        "start": 3.26,
+        "end": 3.68
+      },
+      {
+        "text": "o",
+        "start": 4.2,
+        "end": 4.28
+      },
+      {
+        "text": "ponto",
+        "start": 4.28,
+        "end": 4.52
+      },
+      {
+        "text": "mais",
+        "start": 4.52,
+        "end": 4.84
+      },
+      {
+        "text": "alto",
+        "start": 4.84,
+        "end": 5.1
+      },
+      {
+        "text": "da",
+        "start": 5.1,
+        "end": 5.3
+      },
+      {
+        "text": "série.",
+        "start": 5.3,
+        "end": 5.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02666",
+    "text": "Drop significa Cair, queda. Descida, frequentemente mais rápida.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Drop significa Cair, queda. Descida, frequentemente mais rápida.\",\"pt-PT\"]]",
+      "[[\"Drop significa Cair, queda. Descida, frequentemente mais rápida.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "29",
+    "start": 309.06,
+    "end": 314.96,
+    "words": [
+      {
+        "text": "Drop",
+        "start": 0.0,
+        "end": 1.14
+      },
+      {
+        "text": "significa",
+        "start": 1.14,
+        "end": 1.82
+      },
+      {
+        "text": "cair,",
+        "start": 1.82,
+        "end": 2.64
+      },
+      {
+        "text": "queda.",
+        "start": 3.02,
+        "end": 3.24
+      },
+      {
+        "text": "Decida",
+        "start": 3.92,
+        "end": 4.36
+      },
+      {
+        "text": "frequentemente",
+        "start": 4.36,
+        "end": 5.06
+      },
+      {
+        "text": "mais",
+        "start": 5.06,
+        "end": 5.24
+      },
+      {
+        "text": "rápida.",
+        "start": 5.24,
+        "end": 5.64
+      }
+    ],
+    "ratio": 1.0
+  }
+]

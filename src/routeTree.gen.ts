@@ -10,33 +10,526 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
+import { Route as AmostraGoodMorningRouteImport } from './routes/amostra-good-morning'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as AuthenticatedAdministracaoRouteImport } from './routes/_authenticated/administracao'
+import { Route as AuthenticatedAquecimentoRouteImport } from './routes/_authenticated/aquecimento'
+import { Route as AuthenticatedBoasVindasRouteImport } from './routes/_authenticated/boas-vindas'
+import { Route as AuthenticatedCoisasRouteImport } from './routes/_authenticated/coisas'
+import { Route as AuthenticatedConvidarRouteImport } from './routes/_authenticated/convidar'
+import { Route as AuthenticatedDefinicoesRouteImport } from './routes/_authenticated/definicoes'
+import { Route as AuthenticatedDialogosRouteImport } from './routes/_authenticated/dialogos'
+import { Route as AuthenticatedEntrevistaDeNivelRouteImport } from './routes/_authenticated/entrevista-de-nivel'
+import { Route as AuthenticatedJogosRouteImport } from './routes/_authenticated/jogos'
+import { Route as AuthenticatedLilasRouteImport } from './routes/_authenticated/lilas'
+import { Route as AuthenticatedMissaoRouteImport } from './routes/_authenticated/missao'
+import { Route as AuthenticatedParceirosRouteImport } from './routes/_authenticated/parceiros'
+import { Route as AuthenticatedPlanosRouteImport } from './routes/_authenticated/planos'
+import { Route as AuthenticatedRevisaoRouteImport } from './routes/_authenticated/revisao'
+import { Route as AuthenticatedTeacherNanoRouteImport } from './routes/_authenticated/teacher-nano'
+import { Route as AuthenticatedTesteDeNivelRouteImport } from './routes/_authenticated/teste-de-nivel'
+import { Route as AuthenticatedVozRouteImport } from './routes/_authenticated/voz'
+import { Route as CertificadoCodeRouteImport } from './routes/certificado.$code'
+import { Route as Char91__l5eChar93AssetsV1SplatRouteImport } from './routes/[__l5e].assets-v1.$'
+import { Route as AuthenticatedAdministracaoLilasRouteImport } from './routes/_authenticated/administracao_.lilas'
+import { Route as AuthenticatedAdministracaoOrigensRouteImport } from './routes/_authenticated/administracao_.origens'
+import { Route as AuthenticatedAdministracaoPagamentosRouteImport } from './routes/_authenticated/administracao_.pagamentos'
+import { Route as AuthenticatedAdministracaoParceirosRouteImport } from './routes/_authenticated/administracao_.parceiros'
+import { Route as AuthenticatedAdministracaoSolicitacoesRouteImport } from './routes/_authenticated/administracao_.solicitacoes'
+import { Route as AuthenticatedDefesaLevelRouteImport } from './routes/_authenticated/defesa.$level'
+import { Route as AuthenticatedDialogoIdRouteImport } from './routes/_authenticated/dialogo.$id'
+import { Route as AuthenticatedExameVozLevelRouteImport } from './routes/_authenticated/exame-voz.$level'
+import { Route as AuthenticatedExameLevelRouteImport } from './routes/_authenticated/exame.$level'
+import { Route as AuthenticatedHabilidadesClassRouteImport } from './routes/_authenticated/habilidades.$class'
+import { Route as AuthenticatedLicaoIdRouteImport } from './routes/_authenticated/licao.$id'
+import { Route as AuthenticatedProfessorLevelRouteImport } from './routes/_authenticated/professor.$level'
+import { Route as AuthenticatedResumoLevelRouteImport } from './routes/_authenticated/resumo.$level'
+import { Route as AuthenticatedAvaliacaoLevelPartRouteImport } from './routes/_authenticated/avaliacao.$level.$part'
+import { Route as ApiPublicCloudSplatRouteImport } from './routes/api/public/cloud/$'
+import { Route as ApiPublicJobsNotificationsRouteImport } from './routes/api/public/jobs/notifications'
+import { Route as ApiPublicPushClickedRouteImport } from './routes/api/public/push/clicked'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AmostraGoodMorningRoute = AmostraGoodMorningRouteImport.update({
+  id: '/amostra-good-morning',
+  path: '/amostra-good-morning',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedAdministracaoRoute =
+  AuthenticatedAdministracaoRouteImport.update({
+    id: '/administracao',
+    path: '/administracao',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedAquecimentoRoute =
+  AuthenticatedAquecimentoRouteImport.update({
+    id: '/aquecimento',
+    path: '/aquecimento',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedBoasVindasRoute = AuthenticatedBoasVindasRouteImport.update({
+  id: '/boas-vindas',
+  path: '/boas-vindas',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedCoisasRoute = AuthenticatedCoisasRouteImport.update({
+  id: '/coisas',
+  path: '/coisas',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedConvidarRoute = AuthenticatedConvidarRouteImport.update({
+  id: '/convidar',
+  path: '/convidar',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedDefinicoesRoute = AuthenticatedDefinicoesRouteImport.update({
+  id: '/definicoes',
+  path: '/definicoes',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedDialogosRoute = AuthenticatedDialogosRouteImport.update({
+  id: '/dialogos',
+  path: '/dialogos',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedEntrevistaDeNivelRoute =
+  AuthenticatedEntrevistaDeNivelRouteImport.update({
+    id: '/entrevista-de-nivel',
+    path: '/entrevista-de-nivel',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedJogosRoute = AuthenticatedJogosRouteImport.update({
+  id: '/jogos',
+  path: '/jogos',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedLilasRoute = AuthenticatedLilasRouteImport.update({
+  id: '/lilas',
+  path: '/lilas',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedMissaoRoute = AuthenticatedMissaoRouteImport.update({
+  id: '/missao',
+  path: '/missao',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedParceirosRoute = AuthenticatedParceirosRouteImport.update({
+  id: '/parceiros',
+  path: '/parceiros',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedPlanosRoute = AuthenticatedPlanosRouteImport.update({
+  id: '/planos',
+  path: '/planos',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedRevisaoRoute = AuthenticatedRevisaoRouteImport.update({
+  id: '/revisao',
+  path: '/revisao',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedTeacherNanoRoute =
+  AuthenticatedTeacherNanoRouteImport.update({
+    id: '/teacher-nano',
+    path: '/teacher-nano',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTesteDeNivelRoute =
+  AuthenticatedTesteDeNivelRouteImport.update({
+    id: '/teste-de-nivel',
+    path: '/teste-de-nivel',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedVozRoute = AuthenticatedVozRouteImport.update({
+  id: '/voz',
+  path: '/voz',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const CertificadoCodeRoute = CertificadoCodeRouteImport.update({
+  id: '/certificado/$code',
+  path: '/certificado/$code',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char91__l5eChar93AssetsV1SplatRoute =
+  Char91__l5eChar93AssetsV1SplatRouteImport.update({
+    id: '/__l5e/assets-v1/$',
+    path: '/__l5e/assets-v1/$',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AuthenticatedAdministracaoLilasRoute =
+  AuthenticatedAdministracaoLilasRouteImport.update({
+    id: '/administracao_/lilas',
+    path: '/administracao/lilas',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedAdministracaoOrigensRoute =
+  AuthenticatedAdministracaoOrigensRouteImport.update({
+    id: '/administracao_/origens',
+    path: '/administracao/origens',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedAdministracaoPagamentosRoute =
+  AuthenticatedAdministracaoPagamentosRouteImport.update({
+    id: '/administracao_/pagamentos',
+    path: '/administracao/pagamentos',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedAdministracaoParceirosRoute =
+  AuthenticatedAdministracaoParceirosRouteImport.update({
+    id: '/administracao_/parceiros',
+    path: '/administracao/parceiros',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedAdministracaoSolicitacoesRoute =
+  AuthenticatedAdministracaoSolicitacoesRouteImport.update({
+    id: '/administracao_/solicitacoes',
+    path: '/administracao/solicitacoes',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedDefesaLevelRoute =
+  AuthenticatedDefesaLevelRouteImport.update({
+    id: '/defesa/$level',
+    path: '/defesa/$level',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedDialogoIdRoute = AuthenticatedDialogoIdRouteImport.update({
+  id: '/dialogo/$id',
+  path: '/dialogo/$id',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedExameVozLevelRoute =
+  AuthenticatedExameVozLevelRouteImport.update({
+    id: '/exame-voz/$level',
+    path: '/exame-voz/$level',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedExameLevelRoute = AuthenticatedExameLevelRouteImport.update({
+  id: '/exame/$level',
+  path: '/exame/$level',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedHabilidadesClassRoute =
+  AuthenticatedHabilidadesClassRouteImport.update({
+    id: '/habilidades/$class',
+    path: '/habilidades/$class',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedLicaoIdRoute = AuthenticatedLicaoIdRouteImport.update({
+  id: '/licao/$id',
+  path: '/licao/$id',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedProfessorLevelRoute =
+  AuthenticatedProfessorLevelRouteImport.update({
+    id: '/professor/$level',
+    path: '/professor/$level',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedResumoLevelRoute =
+  AuthenticatedResumoLevelRouteImport.update({
+    id: '/resumo/$level',
+    path: '/resumo/$level',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedAvaliacaoLevelPartRoute =
+  AuthenticatedAvaliacaoLevelPartRouteImport.update({
+    id: '/avaliacao/$level/$part',
+    path: '/avaliacao/$level/$part',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const ApiPublicCloudSplatRoute = ApiPublicCloudSplatRouteImport.update({
+  id: '/api/public/cloud/$',
+  path: '/api/public/cloud/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicJobsNotificationsRoute =
+  ApiPublicJobsNotificationsRouteImport.update({
+    id: '/api/public/jobs/notifications',
+    path: '/api/public/jobs/notifications',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicPushClickedRoute = ApiPublicPushClickedRouteImport.update({
+  id: '/api/public/push/clicked',
+  path: '/api/public/push/clicked',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/amostra-good-morning': typeof AmostraGoodMorningRoute
+  '/auth': typeof AuthRoute
+  '/administracao': typeof AuthenticatedAdministracaoRoute
+  '/aquecimento': typeof AuthenticatedAquecimentoRoute
+  '/boas-vindas': typeof AuthenticatedBoasVindasRoute
+  '/coisas': typeof AuthenticatedCoisasRoute
+  '/convidar': typeof AuthenticatedConvidarRoute
+  '/definicoes': typeof AuthenticatedDefinicoesRoute
+  '/dialogos': typeof AuthenticatedDialogosRoute
+  '/entrevista-de-nivel': typeof AuthenticatedEntrevistaDeNivelRoute
+  '/jogos': typeof AuthenticatedJogosRoute
+  '/lilas': typeof AuthenticatedLilasRoute
+  '/missao': typeof AuthenticatedMissaoRoute
+  '/parceiros': typeof AuthenticatedParceirosRoute
+  '/planos': typeof AuthenticatedPlanosRoute
+  '/revisao': typeof AuthenticatedRevisaoRoute
+  '/teacher-nano': typeof AuthenticatedTeacherNanoRoute
+  '/teste-de-nivel': typeof AuthenticatedTesteDeNivelRoute
+  '/voz': typeof AuthenticatedVozRoute
+  '/certificado/$code': typeof CertificadoCodeRoute
+  '/__l5e/assets-v1/$': typeof Char91__l5eChar93AssetsV1SplatRoute
+  '/administracao/lilas': typeof AuthenticatedAdministracaoLilasRoute
+  '/administracao/origens': typeof AuthenticatedAdministracaoOrigensRoute
+  '/administracao/pagamentos': typeof AuthenticatedAdministracaoPagamentosRoute
+  '/administracao/parceiros': typeof AuthenticatedAdministracaoParceirosRoute
+  '/administracao/solicitacoes': typeof AuthenticatedAdministracaoSolicitacoesRoute
+  '/defesa/$level': typeof AuthenticatedDefesaLevelRoute
+  '/dialogo/$id': typeof AuthenticatedDialogoIdRoute
+  '/exame-voz/$level': typeof AuthenticatedExameVozLevelRoute
+  '/exame/$level': typeof AuthenticatedExameLevelRoute
+  '/habilidades/$class': typeof AuthenticatedHabilidadesClassRoute
+  '/licao/$id': typeof AuthenticatedLicaoIdRoute
+  '/professor/$level': typeof AuthenticatedProfessorLevelRoute
+  '/resumo/$level': typeof AuthenticatedResumoLevelRoute
+  '/avaliacao/$level/$part': typeof AuthenticatedAvaliacaoLevelPartRoute
+  '/api/public/cloud/$': typeof ApiPublicCloudSplatRoute
+  '/api/public/jobs/notifications': typeof ApiPublicJobsNotificationsRoute
+  '/api/public/push/clicked': typeof ApiPublicPushClickedRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/amostra-good-morning': typeof AmostraGoodMorningRoute
+  '/auth': typeof AuthRoute
+  '/administracao': typeof AuthenticatedAdministracaoRoute
+  '/aquecimento': typeof AuthenticatedAquecimentoRoute
+  '/boas-vindas': typeof AuthenticatedBoasVindasRoute
+  '/coisas': typeof AuthenticatedCoisasRoute
+  '/convidar': typeof AuthenticatedConvidarRoute
+  '/definicoes': typeof AuthenticatedDefinicoesRoute
+  '/dialogos': typeof AuthenticatedDialogosRoute
+  '/entrevista-de-nivel': typeof AuthenticatedEntrevistaDeNivelRoute
+  '/jogos': typeof AuthenticatedJogosRoute
+  '/lilas': typeof AuthenticatedLilasRoute
+  '/missao': typeof AuthenticatedMissaoRoute
+  '/parceiros': typeof AuthenticatedParceirosRoute
+  '/planos': typeof AuthenticatedPlanosRoute
+  '/revisao': typeof AuthenticatedRevisaoRoute
+  '/teacher-nano': typeof AuthenticatedTeacherNanoRoute
+  '/teste-de-nivel': typeof AuthenticatedTesteDeNivelRoute
+  '/voz': typeof AuthenticatedVozRoute
+  '/certificado/$code': typeof CertificadoCodeRoute
+  '/__l5e/assets-v1/$': typeof Char91__l5eChar93AssetsV1SplatRoute
+  '/administracao/lilas': typeof AuthenticatedAdministracaoLilasRoute
+  '/administracao/origens': typeof AuthenticatedAdministracaoOrigensRoute
+  '/administracao/pagamentos': typeof AuthenticatedAdministracaoPagamentosRoute
+  '/administracao/parceiros': typeof AuthenticatedAdministracaoParceirosRoute
+  '/administracao/solicitacoes': typeof AuthenticatedAdministracaoSolicitacoesRoute
+  '/defesa/$level': typeof AuthenticatedDefesaLevelRoute
+  '/dialogo/$id': typeof AuthenticatedDialogoIdRoute
+  '/exame-voz/$level': typeof AuthenticatedExameVozLevelRoute
+  '/exame/$level': typeof AuthenticatedExameLevelRoute
+  '/habilidades/$class': typeof AuthenticatedHabilidadesClassRoute
+  '/licao/$id': typeof AuthenticatedLicaoIdRoute
+  '/professor/$level': typeof AuthenticatedProfessorLevelRoute
+  '/resumo/$level': typeof AuthenticatedResumoLevelRoute
+  '/avaliacao/$level/$part': typeof AuthenticatedAvaliacaoLevelPartRoute
+  '/api/public/cloud/$': typeof ApiPublicCloudSplatRoute
+  '/api/public/jobs/notifications': typeof ApiPublicJobsNotificationsRoute
+  '/api/public/push/clicked': typeof ApiPublicPushClickedRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
+  '/amostra-good-morning': typeof AmostraGoodMorningRoute
+  '/auth': typeof AuthRoute
+  '/_authenticated/administracao': typeof AuthenticatedAdministracaoRoute
+  '/_authenticated/aquecimento': typeof AuthenticatedAquecimentoRoute
+  '/_authenticated/boas-vindas': typeof AuthenticatedBoasVindasRoute
+  '/_authenticated/coisas': typeof AuthenticatedCoisasRoute
+  '/_authenticated/convidar': typeof AuthenticatedConvidarRoute
+  '/_authenticated/definicoes': typeof AuthenticatedDefinicoesRoute
+  '/_authenticated/dialogos': typeof AuthenticatedDialogosRoute
+  '/_authenticated/entrevista-de-nivel': typeof AuthenticatedEntrevistaDeNivelRoute
+  '/_authenticated/jogos': typeof AuthenticatedJogosRoute
+  '/_authenticated/lilas': typeof AuthenticatedLilasRoute
+  '/_authenticated/missao': typeof AuthenticatedMissaoRoute
+  '/_authenticated/parceiros': typeof AuthenticatedParceirosRoute
+  '/_authenticated/planos': typeof AuthenticatedPlanosRoute
+  '/_authenticated/revisao': typeof AuthenticatedRevisaoRoute
+  '/_authenticated/teacher-nano': typeof AuthenticatedTeacherNanoRoute
+  '/_authenticated/teste-de-nivel': typeof AuthenticatedTesteDeNivelRoute
+  '/_authenticated/voz': typeof AuthenticatedVozRoute
+  '/certificado/$code': typeof CertificadoCodeRoute
+  '/__l5e/assets-v1/$': typeof Char91__l5eChar93AssetsV1SplatRoute
+  '/_authenticated/administracao_/lilas': typeof AuthenticatedAdministracaoLilasRoute
+  '/_authenticated/administracao_/origens': typeof AuthenticatedAdministracaoOrigensRoute
+  '/_authenticated/administracao_/pagamentos': typeof AuthenticatedAdministracaoPagamentosRoute
+  '/_authenticated/administracao_/parceiros': typeof AuthenticatedAdministracaoParceirosRoute
+  '/_authenticated/administracao_/solicitacoes': typeof AuthenticatedAdministracaoSolicitacoesRoute
+  '/_authenticated/defesa/$level': typeof AuthenticatedDefesaLevelRoute
+  '/_authenticated/dialogo/$id': typeof AuthenticatedDialogoIdRoute
+  '/_authenticated/exame-voz/$level': typeof AuthenticatedExameVozLevelRoute
+  '/_authenticated/exame/$level': typeof AuthenticatedExameLevelRoute
+  '/_authenticated/habilidades/$class': typeof AuthenticatedHabilidadesClassRoute
+  '/_authenticated/licao/$id': typeof AuthenticatedLicaoIdRoute
+  '/_authenticated/professor/$level': typeof AuthenticatedProfessorLevelRoute
+  '/_authenticated/resumo/$level': typeof AuthenticatedResumoLevelRoute
+  '/_authenticated/avaliacao/$level/$part': typeof AuthenticatedAvaliacaoLevelPartRoute
+  '/api/public/cloud/$': typeof ApiPublicCloudSplatRoute
+  '/api/public/jobs/notifications': typeof ApiPublicJobsNotificationsRoute
+  '/api/public/push/clicked': typeof ApiPublicPushClickedRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/amostra-good-morning'
+    | '/auth'
+    | '/administracao'
+    | '/aquecimento'
+    | '/boas-vindas'
+    | '/coisas'
+    | '/convidar'
+    | '/definicoes'
+    | '/dialogos'
+    | '/entrevista-de-nivel'
+    | '/jogos'
+    | '/lilas'
+    | '/missao'
+    | '/parceiros'
+    | '/planos'
+    | '/revisao'
+    | '/teacher-nano'
+    | '/teste-de-nivel'
+    | '/voz'
+    | '/certificado/$code'
+    | '/__l5e/assets-v1/$'
+    | '/administracao/lilas'
+    | '/administracao/origens'
+    | '/administracao/pagamentos'
+    | '/administracao/parceiros'
+    | '/administracao/solicitacoes'
+    | '/defesa/$level'
+    | '/dialogo/$id'
+    | '/exame-voz/$level'
+    | '/exame/$level'
+    | '/habilidades/$class'
+    | '/licao/$id'
+    | '/professor/$level'
+    | '/resumo/$level'
+    | '/avaliacao/$level/$part'
+    | '/api/public/cloud/$'
+    | '/api/public/jobs/notifications'
+    | '/api/public/push/clicked'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/amostra-good-morning'
+    | '/auth'
+    | '/administracao'
+    | '/aquecimento'
+    | '/boas-vindas'
+    | '/coisas'
+    | '/convidar'
+    | '/definicoes'
+    | '/dialogos'
+    | '/entrevista-de-nivel'
+    | '/jogos'
+    | '/lilas'
+    | '/missao'
+    | '/parceiros'
+    | '/planos'
+    | '/revisao'
+    | '/teacher-nano'
+    | '/teste-de-nivel'
+    | '/voz'
+    | '/certificado/$code'
+    | '/__l5e/assets-v1/$'
+    | '/administracao/lilas'
+    | '/administracao/origens'
+    | '/administracao/pagamentos'
+    | '/administracao/parceiros'
+    | '/administracao/solicitacoes'
+    | '/defesa/$level'
+    | '/dialogo/$id'
+    | '/exame-voz/$level'
+    | '/exame/$level'
+    | '/habilidades/$class'
+    | '/licao/$id'
+    | '/professor/$level'
+    | '/resumo/$level'
+    | '/avaliacao/$level/$part'
+    | '/api/public/cloud/$'
+    | '/api/public/jobs/notifications'
+    | '/api/public/push/clicked'
+  id:
+    | '__root__'
+    | '/'
+    | '/_authenticated'
+    | '/amostra-good-morning'
+    | '/auth'
+    | '/_authenticated/administracao'
+    | '/_authenticated/aquecimento'
+    | '/_authenticated/boas-vindas'
+    | '/_authenticated/coisas'
+    | '/_authenticated/convidar'
+    | '/_authenticated/definicoes'
+    | '/_authenticated/dialogos'
+    | '/_authenticated/entrevista-de-nivel'
+    | '/_authenticated/jogos'
+    | '/_authenticated/lilas'
+    | '/_authenticated/missao'
+    | '/_authenticated/parceiros'
+    | '/_authenticated/planos'
+    | '/_authenticated/revisao'
+    | '/_authenticated/teacher-nano'
+    | '/_authenticated/teste-de-nivel'
+    | '/_authenticated/voz'
+    | '/certificado/$code'
+    | '/__l5e/assets-v1/$'
+    | '/_authenticated/administracao_/lilas'
+    | '/_authenticated/administracao_/origens'
+    | '/_authenticated/administracao_/pagamentos'
+    | '/_authenticated/administracao_/parceiros'
+    | '/_authenticated/administracao_/solicitacoes'
+    | '/_authenticated/defesa/$level'
+    | '/_authenticated/dialogo/$id'
+    | '/_authenticated/exame-voz/$level'
+    | '/_authenticated/exame/$level'
+    | '/_authenticated/habilidades/$class'
+    | '/_authenticated/licao/$id'
+    | '/_authenticated/professor/$level'
+    | '/_authenticated/resumo/$level'
+    | '/_authenticated/avaliacao/$level/$part'
+    | '/api/public/cloud/$'
+    | '/api/public/jobs/notifications'
+    | '/api/public/push/clicked'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
+  AmostraGoodMorningRoute: typeof AmostraGoodMorningRoute
+  AuthRoute: typeof AuthRoute
+  CertificadoCodeRoute: typeof CertificadoCodeRoute
+  Char91__l5eChar93AssetsV1SplatRoute: typeof Char91__l5eChar93AssetsV1SplatRoute
+  ApiPublicCloudSplatRoute: typeof ApiPublicCloudSplatRoute
+  ApiPublicJobsNotificationsRoute: typeof ApiPublicJobsNotificationsRoute
+  ApiPublicPushClickedRoute: typeof ApiPublicPushClickedRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +541,367 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/amostra-good-morning': {
+      id: '/amostra-good-morning'
+      path: '/amostra-good-morning'
+      fullPath: '/amostra-good-morning'
+      preLoaderRoute: typeof AmostraGoodMorningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/administracao': {
+      id: '/_authenticated/administracao'
+      path: '/administracao'
+      fullPath: '/administracao'
+      preLoaderRoute: typeof AuthenticatedAdministracaoRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/aquecimento': {
+      id: '/_authenticated/aquecimento'
+      path: '/aquecimento'
+      fullPath: '/aquecimento'
+      preLoaderRoute: typeof AuthenticatedAquecimentoRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/boas-vindas': {
+      id: '/_authenticated/boas-vindas'
+      path: '/boas-vindas'
+      fullPath: '/boas-vindas'
+      preLoaderRoute: typeof AuthenticatedBoasVindasRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/coisas': {
+      id: '/_authenticated/coisas'
+      path: '/coisas'
+      fullPath: '/coisas'
+      preLoaderRoute: typeof AuthenticatedCoisasRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/convidar': {
+      id: '/_authenticated/convidar'
+      path: '/convidar'
+      fullPath: '/convidar'
+      preLoaderRoute: typeof AuthenticatedConvidarRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/definicoes': {
+      id: '/_authenticated/definicoes'
+      path: '/definicoes'
+      fullPath: '/definicoes'
+      preLoaderRoute: typeof AuthenticatedDefinicoesRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/dialogos': {
+      id: '/_authenticated/dialogos'
+      path: '/dialogos'
+      fullPath: '/dialogos'
+      preLoaderRoute: typeof AuthenticatedDialogosRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/entrevista-de-nivel': {
+      id: '/_authenticated/entrevista-de-nivel'
+      path: '/entrevista-de-nivel'
+      fullPath: '/entrevista-de-nivel'
+      preLoaderRoute: typeof AuthenticatedEntrevistaDeNivelRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/jogos': {
+      id: '/_authenticated/jogos'
+      path: '/jogos'
+      fullPath: '/jogos'
+      preLoaderRoute: typeof AuthenticatedJogosRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/lilas': {
+      id: '/_authenticated/lilas'
+      path: '/lilas'
+      fullPath: '/lilas'
+      preLoaderRoute: typeof AuthenticatedLilasRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/missao': {
+      id: '/_authenticated/missao'
+      path: '/missao'
+      fullPath: '/missao'
+      preLoaderRoute: typeof AuthenticatedMissaoRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/parceiros': {
+      id: '/_authenticated/parceiros'
+      path: '/parceiros'
+      fullPath: '/parceiros'
+      preLoaderRoute: typeof AuthenticatedParceirosRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/planos': {
+      id: '/_authenticated/planos'
+      path: '/planos'
+      fullPath: '/planos'
+      preLoaderRoute: typeof AuthenticatedPlanosRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/revisao': {
+      id: '/_authenticated/revisao'
+      path: '/revisao'
+      fullPath: '/revisao'
+      preLoaderRoute: typeof AuthenticatedRevisaoRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/teacher-nano': {
+      id: '/_authenticated/teacher-nano'
+      path: '/teacher-nano'
+      fullPath: '/teacher-nano'
+      preLoaderRoute: typeof AuthenticatedTeacherNanoRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/teste-de-nivel': {
+      id: '/_authenticated/teste-de-nivel'
+      path: '/teste-de-nivel'
+      fullPath: '/teste-de-nivel'
+      preLoaderRoute: typeof AuthenticatedTesteDeNivelRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/voz': {
+      id: '/_authenticated/voz'
+      path: '/voz'
+      fullPath: '/voz'
+      preLoaderRoute: typeof AuthenticatedVozRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/certificado/$code': {
+      id: '/certificado/$code'
+      path: '/certificado/$code'
+      fullPath: '/certificado/$code'
+      preLoaderRoute: typeof CertificadoCodeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/__l5e/assets-v1/$': {
+      id: '/__l5e/assets-v1/$'
+      path: '/__l5e/assets-v1/$'
+      fullPath: '/__l5e/assets-v1/$'
+      preLoaderRoute: typeof Char91__l5eChar93AssetsV1SplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/administracao_/lilas': {
+      id: '/_authenticated/administracao_/lilas'
+      path: '/administracao/lilas'
+      fullPath: '/administracao/lilas'
+      preLoaderRoute: typeof AuthenticatedAdministracaoLilasRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/administracao_/origens': {
+      id: '/_authenticated/administracao_/origens'
+      path: '/administracao/origens'
+      fullPath: '/administracao/origens'
+      preLoaderRoute: typeof AuthenticatedAdministracaoOrigensRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/administracao_/pagamentos': {
+      id: '/_authenticated/administracao_/pagamentos'
+      path: '/administracao/pagamentos'
+      fullPath: '/administracao/pagamentos'
+      preLoaderRoute: typeof AuthenticatedAdministracaoPagamentosRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/administracao_/parceiros': {
+      id: '/_authenticated/administracao_/parceiros'
+      path: '/administracao/parceiros'
+      fullPath: '/administracao/parceiros'
+      preLoaderRoute: typeof AuthenticatedAdministracaoParceirosRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/administracao_/solicitacoes': {
+      id: '/_authenticated/administracao_/solicitacoes'
+      path: '/administracao/solicitacoes'
+      fullPath: '/administracao/solicitacoes'
+      preLoaderRoute: typeof AuthenticatedAdministracaoSolicitacoesRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/defesa/$level': {
+      id: '/_authenticated/defesa/$level'
+      path: '/defesa/$level'
+      fullPath: '/defesa/$level'
+      preLoaderRoute: typeof AuthenticatedDefesaLevelRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/dialogo/$id': {
+      id: '/_authenticated/dialogo/$id'
+      path: '/dialogo/$id'
+      fullPath: '/dialogo/$id'
+      preLoaderRoute: typeof AuthenticatedDialogoIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/exame-voz/$level': {
+      id: '/_authenticated/exame-voz/$level'
+      path: '/exame-voz/$level'
+      fullPath: '/exame-voz/$level'
+      preLoaderRoute: typeof AuthenticatedExameVozLevelRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/exame/$level': {
+      id: '/_authenticated/exame/$level'
+      path: '/exame/$level'
+      fullPath: '/exame/$level'
+      preLoaderRoute: typeof AuthenticatedExameLevelRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/habilidades/$class': {
+      id: '/_authenticated/habilidades/$class'
+      path: '/habilidades/$class'
+      fullPath: '/habilidades/$class'
+      preLoaderRoute: typeof AuthenticatedHabilidadesClassRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/licao/$id': {
+      id: '/_authenticated/licao/$id'
+      path: '/licao/$id'
+      fullPath: '/licao/$id'
+      preLoaderRoute: typeof AuthenticatedLicaoIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/professor/$level': {
+      id: '/_authenticated/professor/$level'
+      path: '/professor/$level'
+      fullPath: '/professor/$level'
+      preLoaderRoute: typeof AuthenticatedProfessorLevelRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/resumo/$level': {
+      id: '/_authenticated/resumo/$level'
+      path: '/resumo/$level'
+      fullPath: '/resumo/$level'
+      preLoaderRoute: typeof AuthenticatedResumoLevelRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/avaliacao/$level/$part': {
+      id: '/_authenticated/avaliacao/$level/$part'
+      path: '/avaliacao/$level/$part'
+      fullPath: '/avaliacao/$level/$part'
+      preLoaderRoute: typeof AuthenticatedAvaliacaoLevelPartRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/api/public/cloud/$': {
+      id: '/api/public/cloud/$'
+      path: '/api/public/cloud/$'
+      fullPath: '/api/public/cloud/$'
+      preLoaderRoute: typeof ApiPublicCloudSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/jobs/notifications': {
+      id: '/api/public/jobs/notifications'
+      path: '/api/public/jobs/notifications'
+      fullPath: '/api/public/jobs/notifications'
+      preLoaderRoute: typeof ApiPublicJobsNotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/push/clicked': {
+      id: '/api/public/push/clicked'
+      path: '/api/public/push/clicked'
+      fullPath: '/api/public/push/clicked'
+      preLoaderRoute: typeof ApiPublicPushClickedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
+interface AuthenticatedRouteRouteChildren {
+  AuthenticatedAdministracaoRoute: typeof AuthenticatedAdministracaoRoute
+  AuthenticatedAquecimentoRoute: typeof AuthenticatedAquecimentoRoute
+  AuthenticatedBoasVindasRoute: typeof AuthenticatedBoasVindasRoute
+  AuthenticatedCoisasRoute: typeof AuthenticatedCoisasRoute
+  AuthenticatedConvidarRoute: typeof AuthenticatedConvidarRoute
+  AuthenticatedDefinicoesRoute: typeof AuthenticatedDefinicoesRoute
+  AuthenticatedDialogosRoute: typeof AuthenticatedDialogosRoute
+  AuthenticatedEntrevistaDeNivelRoute: typeof AuthenticatedEntrevistaDeNivelRoute
+  AuthenticatedJogosRoute: typeof AuthenticatedJogosRoute
+  AuthenticatedLilasRoute: typeof AuthenticatedLilasRoute
+  AuthenticatedMissaoRoute: typeof AuthenticatedMissaoRoute
+  AuthenticatedParceirosRoute: typeof AuthenticatedParceirosRoute
+  AuthenticatedPlanosRoute: typeof AuthenticatedPlanosRoute
+  AuthenticatedRevisaoRoute: typeof AuthenticatedRevisaoRoute
+  AuthenticatedTeacherNanoRoute: typeof AuthenticatedTeacherNanoRoute
+  AuthenticatedTesteDeNivelRoute: typeof AuthenticatedTesteDeNivelRoute
+  AuthenticatedVozRoute: typeof AuthenticatedVozRoute
+  AuthenticatedAdministracaoLilasRoute: typeof AuthenticatedAdministracaoLilasRoute
+  AuthenticatedAdministracaoOrigensRoute: typeof AuthenticatedAdministracaoOrigensRoute
+  AuthenticatedAdministracaoPagamentosRoute: typeof AuthenticatedAdministracaoPagamentosRoute
+  AuthenticatedAdministracaoParceirosRoute: typeof AuthenticatedAdministracaoParceirosRoute
+  AuthenticatedAdministracaoSolicitacoesRoute: typeof AuthenticatedAdministracaoSolicitacoesRoute
+  AuthenticatedDefesaLevelRoute: typeof AuthenticatedDefesaLevelRoute
+  AuthenticatedDialogoIdRoute: typeof AuthenticatedDialogoIdRoute
+  AuthenticatedExameVozLevelRoute: typeof AuthenticatedExameVozLevelRoute
+  AuthenticatedExameLevelRoute: typeof AuthenticatedExameLevelRoute
+  AuthenticatedHabilidadesClassRoute: typeof AuthenticatedHabilidadesClassRoute
+  AuthenticatedLicaoIdRoute: typeof AuthenticatedLicaoIdRoute
+  AuthenticatedProfessorLevelRoute: typeof AuthenticatedProfessorLevelRoute
+  AuthenticatedResumoLevelRoute: typeof AuthenticatedResumoLevelRoute
+  AuthenticatedAvaliacaoLevelPartRoute: typeof AuthenticatedAvaliacaoLevelPartRoute
+}
+
+const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedAdministracaoRoute: AuthenticatedAdministracaoRoute,
+  AuthenticatedAquecimentoRoute: AuthenticatedAquecimentoRoute,
+  AuthenticatedBoasVindasRoute: AuthenticatedBoasVindasRoute,
+  AuthenticatedCoisasRoute: AuthenticatedCoisasRoute,
+  AuthenticatedConvidarRoute: AuthenticatedConvidarRoute,
+  AuthenticatedDefinicoesRoute: AuthenticatedDefinicoesRoute,
+  AuthenticatedDialogosRoute: AuthenticatedDialogosRoute,
+  AuthenticatedEntrevistaDeNivelRoute: AuthenticatedEntrevistaDeNivelRoute,
+  AuthenticatedJogosRoute: AuthenticatedJogosRoute,
+  AuthenticatedLilasRoute: AuthenticatedLilasRoute,
+  AuthenticatedMissaoRoute: AuthenticatedMissaoRoute,
+  AuthenticatedParceirosRoute: AuthenticatedParceirosRoute,
+  AuthenticatedPlanosRoute: AuthenticatedPlanosRoute,
+  AuthenticatedRevisaoRoute: AuthenticatedRevisaoRoute,
+  AuthenticatedTeacherNanoRoute: AuthenticatedTeacherNanoRoute,
+  AuthenticatedTesteDeNivelRoute: AuthenticatedTesteDeNivelRoute,
+  AuthenticatedVozRoute: AuthenticatedVozRoute,
+  AuthenticatedAdministracaoLilasRoute: AuthenticatedAdministracaoLilasRoute,
+  AuthenticatedAdministracaoOrigensRoute:
+    AuthenticatedAdministracaoOrigensRoute,
+  AuthenticatedAdministracaoPagamentosRoute:
+    AuthenticatedAdministracaoPagamentosRoute,
+  AuthenticatedAdministracaoParceirosRoute:
+    AuthenticatedAdministracaoParceirosRoute,
+  AuthenticatedAdministracaoSolicitacoesRoute:
+    AuthenticatedAdministracaoSolicitacoesRoute,
+  AuthenticatedDefesaLevelRoute: AuthenticatedDefesaLevelRoute,
+  AuthenticatedDialogoIdRoute: AuthenticatedDialogoIdRoute,
+  AuthenticatedExameVozLevelRoute: AuthenticatedExameVozLevelRoute,
+  AuthenticatedExameLevelRoute: AuthenticatedExameLevelRoute,
+  AuthenticatedHabilidadesClassRoute: AuthenticatedHabilidadesClassRoute,
+  AuthenticatedLicaoIdRoute: AuthenticatedLicaoIdRoute,
+  AuthenticatedProfessorLevelRoute: AuthenticatedProfessorLevelRoute,
+  AuthenticatedResumoLevelRoute: AuthenticatedResumoLevelRoute,
+  AuthenticatedAvaliacaoLevelPartRoute: AuthenticatedAvaliacaoLevelPartRoute,
+}
+
+const AuthenticatedRouteRouteWithChildren =
+  AuthenticatedRouteRoute._addFileChildren(AuthenticatedRouteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
+  AmostraGoodMorningRoute: AmostraGoodMorningRoute,
+  AuthRoute: AuthRoute,
+  CertificadoCodeRoute: CertificadoCodeRoute,
+  Char91__l5eChar93AssetsV1SplatRoute: Char91__l5eChar93AssetsV1SplatRoute,
+  ApiPublicCloudSplatRoute: ApiPublicCloudSplatRoute,
+  ApiPublicJobsNotificationsRoute: ApiPublicJobsNotificationsRoute,
+  ApiPublicPushClickedRoute: ApiPublicPushClickedRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

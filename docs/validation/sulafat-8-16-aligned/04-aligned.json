@@ -1,0 +1,3675 @@
+[
+  {
+    "id": "sulafat-c8-c16-00300",
+    "text": "Across significa Para o outro lado de. Across quer dizer para o outro lado de.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Across significa Para o outro lado de. Across quer dizer para o outro lado de.\",\"pt-PT\"]]",
+      "[[\"Across significa Para o outro lado de. Across quer dizer para o outro lado de.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 0,
+    "end": 5.21,
+    "words": [
+      {
+        "text": "Across",
+        "start": 0.0,
+        "end": 0.76
+      },
+      {
+        "text": "significa",
+        "start": 0.76,
+        "end": 1.52
+      },
+      {
+        "text": "para",
+        "start": 1.52,
+        "end": 2.3
+      },
+      {
+        "text": "o",
+        "start": 2.3,
+        "end": 2.5
+      },
+      {
+        "text": "outro",
+        "start": 2.5,
+        "end": 2.72
+      },
+      {
+        "text": "lado",
+        "start": 2.72,
+        "end": 3.0
+      },
+      {
+        "text": "D.",
+        "start": 3.0,
+        "end": 3.38
+      }
+    ],
+    "ratio": 0.4667
+  },
+  {
+    "id": "sulafat-c8-c16-00302",
+    "text": "Along significa Ao longo de. Along quer dizer ao longo de.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Along significa Ao longo de. Along quer dizer ao longo de.\",\"pt-PT\"]]",
+      "[[\"Along significa Ao longo de. Along quer dizer ao longo de.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 5.21,
+    "end": 11.21,
+    "words": [
+      {
+        "text": "Along",
+        "start": 1.83,
+        "end": 2.37
+      },
+      {
+        "text": "significa",
+        "start": 2.37,
+        "end": 3.19
+      },
+      {
+        "text": "ao",
+        "start": 3.19,
+        "end": 3.71
+      },
+      {
+        "text": "longo",
+        "start": 3.71,
+        "end": 4.13
+      },
+      {
+        "text": "D.",
+        "start": 4.13,
+        "end": 4.45
+      }
+    ],
+    "ratio": 0.4545
+  },
+  {
+    "id": "sulafat-c8-c16-00304",
+    "text": "Past significa Para lá de. Past quer dizer para lá de.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Past significa Para lá de. Past quer dizer para lá de.\",\"pt-PT\"]]",
+      "[[\"Past significa Para lá de. Past quer dizer para lá de.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 11.21,
+    "end": 17.87,
+    "words": [
+      {
+        "text": "Past",
+        "start": 1.55,
+        "end": 1.85
+      },
+      {
+        "text": "significa",
+        "start": 1.85,
+        "end": 2.65
+      },
+      {
+        "text": "para",
+        "start": 2.65,
+        "end": 3.35
+      },
+      {
+        "text": "lá",
+        "start": 3.35,
+        "end": 3.57
+      },
+      {
+        "text": "D.",
+        "start": 3.57,
+        "end": 3.81
+      },
+      {
+        "text": "Past",
+        "start": 4.43,
+        "end": 4.79
+      },
+      {
+        "text": "quer",
+        "start": 4.79,
+        "end": 5.15
+      },
+      {
+        "text": "dizer",
+        "start": 5.15,
+        "end": 5.49
+      },
+      {
+        "text": "para",
+        "start": 5.49,
+        "end": 5.87
+      },
+      {
+        "text": "lá",
+        "start": 5.87,
+        "end": 6.09
+      },
+      {
+        "text": "D.",
+        "start": 6.09,
+        "end": 6.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00306",
+    "text": "Ela entrou na casa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela entrou na casa\",\"pt-PT\"]]",
+      "[[\"Ela entrou na casa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 17.87,
+    "end": 19.99,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.35,
+        "end": 0.69
+      },
+      {
+        "text": "entrou",
+        "start": 0.69,
+        "end": 1.01
+      },
+      {
+        "text": "na",
+        "start": 1.01,
+        "end": 1.15
+      },
+      {
+        "text": "casa.",
+        "start": 1.15,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00308",
+    "text": "Nós caminhámos ao longo do rio",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós caminhámos ao longo do rio\",\"pt-PT\"]]",
+      "[[\"Nós caminhámos ao longo do rio\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 19.99,
+    "end": 22.99,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.59,
+        "end": 0.77
+      },
+      {
+        "text": "caminhamos",
+        "start": 0.77,
+        "end": 1.41
+      },
+      {
+        "text": "ao",
+        "start": 1.41,
+        "end": 1.75
+      },
+      {
+        "text": "longo",
+        "start": 1.75,
+        "end": 1.99
+      },
+      {
+        "text": "do",
+        "start": 1.99,
+        "end": 2.15
+      },
+      {
+        "text": "rio.",
+        "start": 2.15,
+        "end": 2.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00309",
+    "text": "Para dentro de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para dentro de\",\"pt-PT\"]]",
+      "[[\"Para dentro de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 22.99,
+    "end": 24.96,
+    "words": [
+      {
+        "text": "Para",
+        "start": 0.61,
+        "end": 0.81
+      },
+      {
+        "text": "dentro",
+        "start": 0.81,
+        "end": 1.17
+      },
+      {
+        "text": "D.",
+        "start": 1.17,
+        "end": 1.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00310",
+    "text": "Para fora de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para fora de\",\"pt-PT\"]]",
+      "[[\"Para fora de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 24.96,
+    "end": 26.81,
+    "words": [
+      {
+        "text": "Para",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "text": "fora",
+        "start": 0.72,
+        "end": 1.1
+      },
+      {
+        "text": "D.",
+        "start": 1.1,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00311",
+    "text": "Através de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Através de\",\"pt-PT\"]]",
+      "[[\"Através de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 26.81,
+    "end": 28.06,
+    "words": [
+      {
+        "text": "Através",
+        "start": 0.43,
+        "end": 0.95
+      },
+      {
+        "text": "D.",
+        "start": 0.95,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00312",
+    "text": "Para o outro lado de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para o outro lado de\",\"pt-PT\"]]",
+      "[[\"Para o outro lado de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 28.06,
+    "end": 30.31,
+    "words": [
+      {
+        "text": "Para",
+        "start": 0.0,
+        "end": 0.86
+      },
+      {
+        "text": "o",
+        "start": 0.86,
+        "end": 1.06
+      },
+      {
+        "text": "outro",
+        "start": 1.06,
+        "end": 1.34
+      },
+      {
+        "text": "lado",
+        "start": 1.34,
+        "end": 1.6
+      },
+      {
+        "text": "D.",
+        "start": 1.6,
+        "end": 1.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00313",
+    "text": "Ao longo de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ao longo de\",\"pt-PT\"]]",
+      "[[\"Ao longo de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 30.31,
+    "end": 31.86,
+    "words": [
+      {
+        "text": "Ao",
+        "start": 0.35,
+        "end": 0.61
+      },
+      {
+        "text": "longo",
+        "start": 0.61,
+        "end": 0.91
+      },
+      {
+        "text": "D.",
+        "start": 0.91,
+        "end": 1.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00314",
+    "text": "Para lá de",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Para lá de\",\"pt-PT\"]]",
+      "[[\"Para lá de\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.13"
+    ],
+    "batch": "04",
+    "start": 31.86,
+    "end": 33.3,
+    "words": [
+      {
+        "text": "Para",
+        "start": 0.38,
+        "end": 0.58
+      },
+      {
+        "text": "lá",
+        "start": 0.58,
+        "end": 0.76
+      },
+      {
+        "text": "D.",
+        "start": 0.76,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00315",
+    "text": "Tema 14. Preencher um formulário americano. Vais aprender preencher um formulário americano. Nos Estados Unidos, a data de nascimento escreve-se mês, dia e ano. No Brasil, last name é sobrenome e address é endereço.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 14. Preencher um formulário americano. Vais aprender preencher um formulário americano. Nos Estados Unidos, a data de nascimento escreve-se mês, dia e ano. No Brasil, last name é sobrenome e address é endereço.\",\"pt-PT\"]]",
+      "[[\"Tema 14. Preencher um formulário americano. Vais aprender preencher um formulário americano. Nos Estados Unidos, a data de nascimento escreve-se mês, dia e ano. No Brasil, last name é sobrenome e address é endereço.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 33.3,
+    "end": 50.21,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 0.64
+      },
+      {
+        "text": "14.",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "Preencher",
+        "start": 1.58,
+        "end": 2.06
+      },
+      {
+        "text": "um",
+        "start": 2.06,
+        "end": 2.22
+      },
+      {
+        "text": "formulário",
+        "start": 2.22,
+        "end": 2.82
+      },
+      {
+        "text": "americano.",
+        "start": 2.82,
+        "end": 3.42
+      },
+      {
+        "text": "Vais",
+        "start": 3.98,
+        "end": 4.42
+      },
+      {
+        "text": "aprender",
+        "start": 4.42,
+        "end": 4.8
+      },
+      {
+        "text": "preencher",
+        "start": 4.8,
+        "end": 5.32
+      },
+      {
+        "text": "um",
+        "start": 5.32,
+        "end": 5.44
+      },
+      {
+        "text": "formulário",
+        "start": 5.44,
+        "end": 6.02
+      },
+      {
+        "text": "americano.",
+        "start": 6.02,
+        "end": 6.58
+      },
+      {
+        "text": "Nos",
+        "start": 7.08,
+        "end": 7.26
+      },
+      {
+        "text": "Estados",
+        "start": 7.26,
+        "end": 7.56
+      },
+      {
+        "text": "Unidos,",
+        "start": 7.56,
+        "end": 8.0
+      },
+      {
+        "text": "a",
+        "start": 8.28,
+        "end": 8.36
+      },
+      {
+        "text": "data",
+        "start": 8.36,
+        "end": 8.54
+      },
+      {
+        "text": "de",
+        "start": 8.54,
+        "end": 8.74
+      },
+      {
+        "text": "nascimento",
+        "start": 8.74,
+        "end": 9.22
+      },
+      {
+        "text": "escreve",
+        "start": 9.22,
+        "end": 9.64
+      },
+      {
+        "text": "-se",
+        "start": 9.64,
+        "end": 9.78
+      },
+      {
+        "text": "mês,",
+        "start": 9.78,
+        "end": 10.16
+      },
+      {
+        "text": "dia",
+        "start": 10.48,
+        "end": 10.88
+      },
+      {
+        "text": "e",
+        "start": 10.88,
+        "end": 11.32
+      },
+      {
+        "text": "ano.",
+        "start": 11.32,
+        "end": 11.6
+      },
+      {
+        "text": "No",
+        "start": 12.22,
+        "end": 12.38
+      },
+      {
+        "text": "Brasil,",
+        "start": 12.38,
+        "end": 12.68
+      },
+      {
+        "text": "last",
+        "start": 13.16,
+        "end": 13.36
+      },
+      {
+        "text": "name",
+        "start": 13.36,
+        "end": 13.7
+      },
+      {
+        "text": "é",
+        "start": 13.7,
+        "end": 13.94
+      },
+      {
+        "text": "sobrenome",
+        "start": 13.94,
+        "end": 14.48
+      },
+      {
+        "text": "e",
+        "start": 14.48,
+        "end": 15.0
+      },
+      {
+        "text": "address",
+        "start": 15.0,
+        "end": 15.52
+      },
+      {
+        "text": "é",
+        "start": 15.52,
+        "end": 15.92
+      },
+      {
+        "text": "endereço.",
+        "start": 15.92,
+        "end": 16.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00317",
+    "text": "First name significa Primeiro nome. First name quer dizer primeiro nome.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"First name significa Primeiro nome. First name quer dizer primeiro nome.\",\"pt-PT\"]]",
+      "[[\"First name significa Primeiro nome. First name quer dizer primeiro nome.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 50.21,
+    "end": 55.76,
+    "words": [
+      {
+        "text": "First",
+        "start": 0.43,
+        "end": 0.67
+      },
+      {
+        "text": "name",
+        "start": 0.67,
+        "end": 0.95
+      },
+      {
+        "text": "significa",
+        "start": 0.95,
+        "end": 1.55
+      },
+      {
+        "text": "primeiro",
+        "start": 1.55,
+        "end": 2.19
+      },
+      {
+        "text": "nome.",
+        "start": 2.19,
+        "end": 2.59
+      },
+      {
+        "text": "First",
+        "start": 3.23,
+        "end": 3.49
+      },
+      {
+        "text": "name",
+        "start": 3.49,
+        "end": 3.83
+      },
+      {
+        "text": "quer",
+        "start": 3.83,
+        "end": 4.15
+      },
+      {
+        "text": "dizer",
+        "start": 4.15,
+        "end": 4.49
+      },
+      {
+        "text": "primeiro",
+        "start": 4.49,
+        "end": 5.01
+      },
+      {
+        "text": "nome.",
+        "start": 5.01,
+        "end": 5.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00319",
+    "text": "Last name significa Apelido. Last name quer dizer apelido.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Last name significa Apelido. Last name quer dizer apelido.\",\"pt-PT\"]]",
+      "[[\"Last name significa Apelido. Last name quer dizer apelido.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 55.76,
+    "end": 61.84,
+    "words": [
+      {
+        "text": "Last",
+        "start": 0.0,
+        "end": 1.0
+      },
+      {
+        "text": "name",
+        "start": 1.0,
+        "end": 1.32
+      },
+      {
+        "text": "significa",
+        "start": 1.32,
+        "end": 1.7
+      },
+      {
+        "text": "apelido.",
+        "start": 1.7,
+        "end": 2.94
+      },
+      {
+        "text": "Last",
+        "start": 3.5,
+        "end": 3.88
+      },
+      {
+        "text": "name",
+        "start": 3.88,
+        "end": 4.26
+      },
+      {
+        "text": "quer",
+        "start": 4.26,
+        "end": 4.5
+      },
+      {
+        "text": "dizer",
+        "start": 4.5,
+        "end": 4.86
+      },
+      {
+        "text": "apelido.",
+        "start": 4.86,
+        "end": 5.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00321",
+    "text": "Date of birth significa Data de nascimento. Date of birth quer dizer data de nascimento.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Date of birth significa Data de nascimento. Date of birth quer dizer data de nascimento.\",\"pt-PT\"]]",
+      "[[\"Date of birth significa Data de nascimento. Date of birth quer dizer data de nascimento.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 61.84,
+    "end": 68.72,
+    "words": [
+      {
+        "text": "Date",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "of",
+        "start": 0.58,
+        "end": 0.74
+      },
+      {
+        "text": "birth",
+        "start": 0.74,
+        "end": 1.06
+      },
+      {
+        "text": "significa",
+        "start": 1.06,
+        "end": 1.56
+      },
+      {
+        "text": "data",
+        "start": 1.56,
+        "end": 2.34
+      },
+      {
+        "text": "de",
+        "start": 2.34,
+        "end": 2.54
+      },
+      {
+        "text": "nascimento.",
+        "start": 2.54,
+        "end": 3.14
+      },
+      {
+        "text": "Date",
+        "start": 3.96,
+        "end": 4.06
+      },
+      {
+        "text": "of",
+        "start": 4.06,
+        "end": 4.22
+      },
+      {
+        "text": "birth",
+        "start": 4.22,
+        "end": 4.56
+      },
+      {
+        "text": "quer",
+        "start": 4.56,
+        "end": 4.9
+      },
+      {
+        "text": "dizer",
+        "start": 4.9,
+        "end": 5.22
+      },
+      {
+        "text": "data",
+        "start": 5.22,
+        "end": 5.68
+      },
+      {
+        "text": "de",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "nascimento.",
+        "start": 5.92,
+        "end": 6.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00323",
+    "text": "Address significa Morada. Address quer dizer morada.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Address significa Morada. Address quer dizer morada.\",\"pt-PT\"]]",
+      "[[\"Address significa Morada. Address quer dizer morada.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 68.72,
+    "end": 74.15,
+    "words": [
+      {
+        "text": "Address",
+        "start": 0.4,
+        "end": 0.82
+      },
+      {
+        "text": "significa",
+        "start": 0.82,
+        "end": 1.5
+      },
+      {
+        "text": "morada.",
+        "start": 1.5,
+        "end": 2.42
+      },
+      {
+        "text": "Address",
+        "start": 3.14,
+        "end": 3.64
+      },
+      {
+        "text": "quer",
+        "start": 3.64,
+        "end": 3.98
+      },
+      {
+        "text": "dizer",
+        "start": 3.98,
+        "end": 4.26
+      },
+      {
+        "text": "morada.",
+        "start": 4.26,
+        "end": 5.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00325",
+    "text": "ZIP code significa Código postal. ZIP code quer dizer código postal.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"ZIP code significa Código postal. ZIP code quer dizer código postal.\",\"pt-PT\"]]",
+      "[[\"ZIP code significa Código postal. ZIP code quer dizer código postal.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 74.15,
+    "end": 80.26,
+    "words": [
+      {
+        "text": "Zipcode",
+        "start": 0.43,
+        "end": 0.91
+      },
+      {
+        "text": "significa",
+        "start": 0.91,
+        "end": 1.73
+      },
+      {
+        "text": "código",
+        "start": 1.73,
+        "end": 2.25
+      },
+      {
+        "text": "postal.",
+        "start": 2.25,
+        "end": 2.71
+      },
+      {
+        "text": "Zipcode",
+        "start": 3.49,
+        "end": 4.11
+      },
+      {
+        "text": "quer",
+        "start": 4.11,
+        "end": 4.39
+      },
+      {
+        "text": "dizer",
+        "start": 4.39,
+        "end": 4.67
+      },
+      {
+        "text": "código",
+        "start": 4.67,
+        "end": 5.23
+      },
+      {
+        "text": "postal.",
+        "start": 5.23,
+        "end": 5.69
+      }
+    ],
+    "ratio": 0.8182
+  },
+  {
+    "id": "sulafat-c8-c16-00327",
+    "text": "O meu apelido é Macuácua",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O meu apelido é Macuácua\",\"pt-PT\"]]",
+      "[[\"O meu apelido é Macuácua\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 80.26,
+    "end": 82.97,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.42,
+        "end": 0.62
+      },
+      {
+        "text": "meu",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "text": "apelido",
+        "start": 0.76,
+        "end": 1.32
+      },
+      {
+        "text": "É",
+        "start": 1.32,
+        "end": 1.54
+      },
+      {
+        "text": "macuacoa.",
+        "start": 1.54,
+        "end": 2.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00329",
+    "text": "Qual é a tua morada?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Qual é a tua morada?\",\"pt-PT\"]]",
+      "[[\"Qual é a tua morada?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 82.97,
+    "end": 84.61,
+    "words": [
+      {
+        "text": "Qual",
+        "start": 0.03,
+        "end": 0.43
+      },
+      {
+        "text": "é",
+        "start": 0.43,
+        "end": 0.65
+      },
+      {
+        "text": "a",
+        "start": 0.65,
+        "end": 0.71
+      },
+      {
+        "text": "tua",
+        "start": 0.71,
+        "end": 0.79
+      },
+      {
+        "text": "morada?",
+        "start": 0.79,
+        "end": 1.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00330",
+    "text": "Primeiro nome",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Primeiro nome\",\"pt-PT\"]]",
+      "[[\"Primeiro nome\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 84.61,
+    "end": 86.12,
+    "words": [
+      {
+        "text": "Primeiro",
+        "start": 0.39,
+        "end": 0.81
+      },
+      {
+        "text": "nome.",
+        "start": 0.81,
+        "end": 1.09
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00331",
+    "text": "Apelido",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Apelido\",\"pt-PT\"]]",
+      "[[\"Apelido\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 86.12,
+    "end": 87.56,
+    "words": [
+      {
+        "text": "Aperido.",
+        "start": 0.42,
+        "end": 1.1
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00332",
+    "text": "Data de nascimento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Data de nascimento\",\"pt-PT\"]]",
+      "[[\"Data de nascimento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 87.56,
+    "end": 89.44,
+    "words": [
+      {
+        "text": "Data",
+        "start": 0.34,
+        "end": 0.76
+      },
+      {
+        "text": "de",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "text": "nascimento.",
+        "start": 0.96,
+        "end": 1.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00333",
+    "text": "Morada",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Morada\",\"pt-PT\"]]",
+      "[[\"Morada\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 89.44,
+    "end": 90.85,
+    "words": [
+      {
+        "text": "Morada.",
+        "start": 0.4,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00334",
+    "text": "Código postal",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Código postal\",\"pt-PT\"]]",
+      "[[\"Código postal\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.14"
+    ],
+    "batch": "04",
+    "start": 90.85,
+    "end": 92.46,
+    "words": [
+      {
+        "text": "Código",
+        "start": 0.41,
+        "end": 0.79
+      },
+      {
+        "text": "postal.",
+        "start": 0.79,
+        "end": 1.15
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00335",
+    "text": "Tema 15. Conversa final: o que fizeste ontem?. Vais juntar tudo desta classe para contar o teu dia de ontem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 15. Conversa final: o que fizeste ontem?. Vais juntar tudo desta classe para contar o teu dia de ontem.\",\"pt-PT\"]]",
+      "[[\"Tema 15. Conversa final: o que fizeste ontem?. Vais juntar tudo desta classe para contar o teu dia de ontem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 92.46,
+    "end": 100.43,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "text": "15.",
+        "start": 0.68,
+        "end": 1.04
+      },
+      {
+        "text": "Conversa",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "final.",
+        "start": 1.92,
+        "end": 2.18
+      },
+      {
+        "text": "O",
+        "start": 2.74,
+        "end": 2.8
+      },
+      {
+        "text": "que",
+        "start": 2.8,
+        "end": 2.9
+      },
+      {
+        "text": "fizeste",
+        "start": 2.9,
+        "end": 3.34
+      },
+      {
+        "text": "ontem?",
+        "start": 3.34,
+        "end": 3.74
+      },
+      {
+        "text": "Vai",
+        "start": 4.52,
+        "end": 4.74
+      },
+      {
+        "text": "juntar",
+        "start": 4.74,
+        "end": 5.02
+      },
+      {
+        "text": "tudo",
+        "start": 5.02,
+        "end": 5.32
+      },
+      {
+        "text": "desta",
+        "start": 5.32,
+        "end": 5.62
+      },
+      {
+        "text": "classe",
+        "start": 5.62,
+        "end": 6.08
+      },
+      {
+        "text": "para",
+        "start": 6.08,
+        "end": 6.3
+      },
+      {
+        "text": "contar",
+        "start": 6.3,
+        "end": 6.48
+      },
+      {
+        "text": "o",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "teu",
+        "start": 6.72,
+        "end": 6.84
+      },
+      {
+        "text": "dia",
+        "start": 6.84,
+        "end": 7.06
+      },
+      {
+        "text": "de",
+        "start": 7.06,
+        "end": 7.22
+      },
+      {
+        "text": "ontem.",
+        "start": 7.22,
+        "end": 7.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00337",
+    "text": "What did you do yesterday? significa O que fizeste ontem?. A pergunta mais útil para começar uma conversa sobre o passado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What did you do yesterday? significa O que fizeste ontem?. A pergunta mais útil para começar uma conversa sobre o passado.\",\"pt-PT\"]]",
+      "[[\"What did you do yesterday? significa O que fizeste ontem?. A pergunta mais útil para começar uma conversa sobre o passado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 100.43,
+    "end": 107.72,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.37,
+        "end": 0.61
+      },
+      {
+        "text": "did",
+        "start": 0.61,
+        "end": 0.79
+      },
+      {
+        "text": "you",
+        "start": 0.79,
+        "end": 0.93
+      },
+      {
+        "text": "do",
+        "start": 0.93,
+        "end": 1.07
+      },
+      {
+        "text": "yesterday?",
+        "start": 1.07,
+        "end": 1.47
+      },
+      {
+        "text": "Significa",
+        "start": 1.87,
+        "end": 2.45
+      },
+      {
+        "text": "o",
+        "start": 2.45,
+        "end": 2.79
+      },
+      {
+        "text": "que",
+        "start": 2.79,
+        "end": 2.89
+      },
+      {
+        "text": "fizeste",
+        "start": 2.89,
+        "end": 3.35
+      },
+      {
+        "text": "ontem.",
+        "start": 3.35,
+        "end": 3.75
+      },
+      {
+        "text": "A",
+        "start": 4.31,
+        "end": 4.45
+      },
+      {
+        "text": "pergunta",
+        "start": 4.45,
+        "end": 4.71
+      },
+      {
+        "text": "mais",
+        "start": 4.71,
+        "end": 5.13
+      },
+      {
+        "text": "útil",
+        "start": 5.13,
+        "end": 5.47
+      },
+      {
+        "text": "para",
+        "start": 5.47,
+        "end": 5.67
+      },
+      {
+        "text": "começar",
+        "start": 5.67,
+        "end": 5.99
+      },
+      {
+        "text": "uma",
+        "start": 5.99,
+        "end": 6.17
+      },
+      {
+        "text": "conversa",
+        "start": 6.17,
+        "end": 6.73
+      },
+      {
+        "text": "sobre",
+        "start": 6.73,
+        "end": 6.93
+      },
+      {
+        "text": "o",
+        "start": 6.93,
+        "end": 6.99
+      },
+      {
+        "text": "passado.",
+        "start": 6.99,
+        "end": 7.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00339",
+    "text": "I woke up at six significa Eu acordei às seis. Woke up é o passado de wake up.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I woke up at six significa Eu acordei às seis. Woke up é o passado de wake up.\",\"pt-PT\"]]",
+      "[[\"I woke up at six significa Eu acordei às seis. Woke up é o passado de wake up.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 107.72,
+    "end": 115.11,
+    "words": [
+      {
+        "text": "eu",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "acordei",
+        "start": 1.1,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "seis.",
+        "start": 3.84,
+        "end": 4.1
+      },
+      {
+        "text": "Woke",
+        "start": 4.54,
+        "end": 5.16
+      },
+      {
+        "text": "up",
+        "start": 5.16,
+        "end": 5.42
+      },
+      {
+        "text": "é",
+        "start": 5.42,
+        "end": 5.7
+      },
+      {
+        "text": "o",
+        "start": 5.7,
+        "end": 5.76
+      },
+      {
+        "text": "passado",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "de",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "wake",
+        "start": 6.4,
+        "end": 6.78
+      },
+      {
+        "text": "up.",
+        "start": 6.78,
+        "end": 7.08
+      }
+    ],
+    "ratio": 0.6667
+  },
+  {
+    "id": "sulafat-c8-c16-00341",
+    "text": "Then I went to work significa Depois fui trabalhar. Then liga o que veio a seguir. Go to work, sem the.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Then I went to work significa Depois fui trabalhar. Then liga o que veio a seguir. Go to work, sem the.\",\"pt-PT\"]]",
+      "[[\"Then I went to work significa Depois fui trabalhar. Then liga o que veio a seguir. Go to work, sem the.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 115.11,
+    "end": 124.28,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0.31,
+        "end": 0.59
+      },
+      {
+        "text": "I",
+        "start": 0.59,
+        "end": 0.97
+      },
+      {
+        "text": "went",
+        "start": 0.97,
+        "end": 1.11
+      },
+      {
+        "text": "to",
+        "start": 1.11,
+        "end": 1.27
+      },
+      {
+        "text": "work.",
+        "start": 1.27,
+        "end": 1.55
+      },
+      {
+        "text": "Significa",
+        "start": 1.97,
+        "end": 2.49
+      },
+      {
+        "text": "depois",
+        "start": 2.49,
+        "end": 3.07
+      },
+      {
+        "text": "fui",
+        "start": 3.07,
+        "end": 3.55
+      },
+      {
+        "text": "trabalhar.",
+        "start": 3.55,
+        "end": 3.99
+      },
+      {
+        "text": "Then",
+        "start": 4.79,
+        "end": 5.05
+      },
+      {
+        "text": "liga",
+        "start": 5.05,
+        "end": 5.65
+      },
+      {
+        "text": "o",
+        "start": 5.65,
+        "end": 5.75
+      },
+      {
+        "text": "que",
+        "start": 5.75,
+        "end": 5.85
+      },
+      {
+        "text": "veio",
+        "start": 5.85,
+        "end": 6.05
+      },
+      {
+        "text": "a",
+        "start": 6.05,
+        "end": 6.19
+      },
+      {
+        "text": "seguir.",
+        "start": 6.19,
+        "end": 6.39
+      },
+      {
+        "text": "Go",
+        "start": 7.05,
+        "end": 7.39
+      },
+      {
+        "text": "to",
+        "start": 7.39,
+        "end": 7.55
+      },
+      {
+        "text": "work,",
+        "start": 7.55,
+        "end": 7.85
+      },
+      {
+        "text": "sem",
+        "start": 8.21,
+        "end": 8.49
+      },
+      {
+        "text": "dar.",
+        "start": 8.49,
+        "end": 8.79
+      }
+    ],
+    "ratio": 0.9524
+  },
+  {
+    "id": "sulafat-c8-c16-00343",
+    "text": "I didn't watch television significa Eu não assisti à televisão. Didn't mais o verbo na forma normal.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I didn't watch television significa Eu não assisti à televisão. Didn't mais o verbo na forma normal.\",\"pt-PT\"]]",
+      "[[\"I didn't watch television significa Eu não assisti à televisão. Didn't mais o verbo na forma normal.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 124.28,
+    "end": 131.48,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.38,
+        "end": 0.54
+      },
+      {
+        "text": "didn't",
+        "start": 0.54,
+        "end": 0.82
+      },
+      {
+        "text": "watch",
+        "start": 0.82,
+        "end": 1.06
+      },
+      {
+        "text": "television.",
+        "start": 1.06,
+        "end": 1.52
+      },
+      {
+        "text": "Significa",
+        "start": 2.0,
+        "end": 2.56
+      },
+      {
+        "text": "eu",
+        "start": 2.56,
+        "end": 2.9
+      },
+      {
+        "text": "não",
+        "start": 2.9,
+        "end": 3.1
+      },
+      {
+        "text": "assistia",
+        "start": 3.1,
+        "end": 3.56
+      },
+      {
+        "text": "a",
+        "start": 3.56,
+        "end": 3.64
+      },
+      {
+        "text": "televisão.",
+        "start": 3.64,
+        "end": 4.08
+      },
+      {
+        "text": "Didn't,",
+        "start": 4.76,
+        "end": 5.38
+      },
+      {
+        "text": "mas",
+        "start": 5.5,
+        "end": 5.72
+      },
+      {
+        "text": "o",
+        "start": 5.72,
+        "end": 5.88
+      },
+      {
+        "text": "verbo",
+        "start": 5.88,
+        "end": 6.16
+      },
+      {
+        "text": "na",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "forma",
+        "start": 6.32,
+        "end": 6.58
+      },
+      {
+        "text": "normal.",
+        "start": 6.58,
+        "end": 6.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00345",
+    "text": "I was tired, so I slept significa Eu estava cansado, por isso dormi. So liga a causa ao resultado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I was tired, so I slept significa Eu estava cansado, por isso dormi. So liga a causa ao resultado.\",\"pt-PT\"]]",
+      "[[\"I was tired, so I slept significa Eu estava cansado, por isso dormi. So liga a causa ao resultado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 131.48,
+    "end": 141.49,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.26,
+        "end": 0.46
+      },
+      {
+        "text": "was",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "text": "tired,",
+        "start": 0.68,
+        "end": 1.24
+      },
+      {
+        "text": "so",
+        "start": 1.72,
+        "end": 1.92
+      },
+      {
+        "text": "I",
+        "start": 1.92,
+        "end": 2.42
+      },
+      {
+        "text": "slept.",
+        "start": 2.42,
+        "end": 2.7
+      },
+      {
+        "text": "Significa",
+        "start": 3.22,
+        "end": 3.8
+      },
+      {
+        "text": "Eu",
+        "start": 3.8,
+        "end": 4.42
+      },
+      {
+        "text": "estava",
+        "start": 4.42,
+        "end": 4.68
+      },
+      {
+        "text": "cansado,",
+        "start": 4.68,
+        "end": 5.5
+      },
+      {
+        "text": "por",
+        "start": 5.66,
+        "end": 5.88
+      },
+      {
+        "text": "isso",
+        "start": 5.88,
+        "end": 6.18
+      },
+      {
+        "text": "dormir.",
+        "start": 6.18,
+        "end": 6.54
+      },
+      {
+        "text": "So,",
+        "start": 7.0,
+        "end": 7.52
+      },
+      {
+        "text": "liga",
+        "start": 7.78,
+        "end": 8.16
+      },
+      {
+        "text": "a",
+        "start": 8.16,
+        "end": 8.34
+      },
+      {
+        "text": "causa",
+        "start": 8.34,
+        "end": 8.68
+      },
+      {
+        "text": "ao",
+        "start": 8.68,
+        "end": 9.08
+      },
+      {
+        "text": "resultado.",
+        "start": 9.08,
+        "end": 9.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00347",
+    "text": "O que fizeste ontem? Eu fui trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que fizeste ontem? Eu fui trabalhar\",\"pt-PT\"]]",
+      "[[\"O que fizeste ontem? Eu fui trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 141.49,
+    "end": 145.46,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.45,
+        "end": 0.49
+      },
+      {
+        "text": "que",
+        "start": 0.49,
+        "end": 0.59
+      },
+      {
+        "text": "fizeste",
+        "start": 0.59,
+        "end": 1.01
+      },
+      {
+        "text": "ontem?",
+        "start": 1.01,
+        "end": 1.41
+      },
+      {
+        "text": "Eu",
+        "start": 2.41,
+        "end": 2.59
+      },
+      {
+        "text": "fui",
+        "start": 2.59,
+        "end": 2.79
+      },
+      {
+        "text": "trabalhar.",
+        "start": 2.79,
+        "end": 3.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00349",
+    "text": "Primeiro eu acordei, depois comi",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Primeiro eu acordei, depois comi\",\"pt-PT\"]]",
+      "[[\"Primeiro eu acordei, depois comi\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 145.46,
+    "end": 150.31,
+    "words": [
+      {
+        "text": "Primeiro,",
+        "start": 0.68,
+        "end": 1.26
+      },
+      {
+        "text": "eu",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "acordei.",
+        "start": 1.68,
+        "end": 2.42
+      },
+      {
+        "text": "Depois,",
+        "start": 3.14,
+        "end": 3.52
+      },
+      {
+        "text": "comi.",
+        "start": 3.98,
+        "end": 4.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00350",
+    "text": "O que fizeste ontem?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que fizeste ontem?\",\"pt-PT\"]]",
+      "[[\"O que fizeste ontem?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 150.31,
+    "end": 152.5,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.57,
+        "end": 0.67
+      },
+      {
+        "text": "que",
+        "start": 0.67,
+        "end": 0.77
+      },
+      {
+        "text": "fizeste",
+        "start": 0.77,
+        "end": 1.21
+      },
+      {
+        "text": "ontem?",
+        "start": 1.21,
+        "end": 1.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00351",
+    "text": "Eu acordei às seis",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu acordei às seis\",\"pt-PT\"]]",
+      "[[\"Eu acordei às seis\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 152.5,
+    "end": 154.74,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "text": "acordei",
+        "start": 0.78,
+        "end": 1.3
+      },
+      {
+        "text": "às",
+        "start": 1.3,
+        "end": 1.5
+      },
+      {
+        "text": "seis.",
+        "start": 1.5,
+        "end": 1.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00352",
+    "text": "Depois fui trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Depois fui trabalhar\",\"pt-PT\"]]",
+      "[[\"Depois fui trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 154.74,
+    "end": 157.11,
+    "words": [
+      {
+        "text": "Depois",
+        "start": 0.56,
+        "end": 1.08
+      },
+      {
+        "text": "fui",
+        "start": 1.08,
+        "end": 1.36
+      },
+      {
+        "text": "trabalhar.",
+        "start": 1.36,
+        "end": 1.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00353",
+    "text": "Eu não assisti à televisão",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu não assisti à televisão\",\"pt-PT\"]]",
+      "[[\"Eu não assisti à televisão\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 157.11,
+    "end": 159.57,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.53,
+        "end": 0.69
+      },
+      {
+        "text": "não",
+        "start": 0.69,
+        "end": 0.87
+      },
+      {
+        "text": "assisti",
+        "start": 0.87,
+        "end": 1.37
+      },
+      {
+        "text": "a",
+        "start": 1.37,
+        "end": 1.47
+      },
+      {
+        "text": "televisão.",
+        "start": 1.47,
+        "end": 1.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00354",
+    "text": "Eu estava cansado, por isso dormi",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estava cansado, por isso dormi\",\"pt-PT\"]]",
+      "[[\"Eu estava cansado, por isso dormi\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "8.15"
+    ],
+    "batch": "04",
+    "start": 159.57,
+    "end": 162.26,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.47,
+        "end": 0.71
+      },
+      {
+        "text": "estava",
+        "start": 0.71,
+        "end": 0.99
+      },
+      {
+        "text": "cansado,",
+        "start": 0.99,
+        "end": 1.65
+      },
+      {
+        "text": "por",
+        "start": 2.03,
+        "end": 2.13
+      },
+      {
+        "text": "isso",
+        "start": 2.13,
+        "end": 2.37
+      },
+      {
+        "text": "dormir.",
+        "start": 2.37,
+        "end": 2.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00355",
+    "text": "Tema 1. Going to: planos. Para falar de um plano já decidido, usa am, is ou are, mais going to, mais o verbo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 1. Going to: planos. Para falar de um plano já decidido, usa am, is ou are, mais going to, mais o verbo.\",\"pt-PT\"]]",
+      "[[\"Tema 1. Going to: planos. Para falar de um plano já decidido, usa am, is ou are, mais going to, mais o verbo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 162.26,
+    "end": 174.0,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 1.16
+      },
+      {
+        "text": "1.",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "Go",
+        "start": 1.74,
+        "end": 2.02
+      },
+      {
+        "text": "into.",
+        "start": 2.02,
+        "end": 2.34
+      },
+      {
+        "text": "Planos.",
+        "start": 2.86,
+        "end": 3.36
+      },
+      {
+        "text": "Para",
+        "start": 3.9,
+        "end": 4.16
+      },
+      {
+        "text": "falar",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "de",
+        "start": 4.4,
+        "end": 4.58
+      },
+      {
+        "text": "um",
+        "start": 4.58,
+        "end": 4.68
+      },
+      {
+        "text": "plano",
+        "start": 4.68,
+        "end": 4.94
+      },
+      {
+        "text": "já",
+        "start": 4.94,
+        "end": 5.18
+      },
+      {
+        "text": "decidido,",
+        "start": 5.18,
+        "end": 5.86
+      },
+      {
+        "text": "usa",
+        "start": 6.0,
+        "end": 6.38
+      },
+      {
+        "text": "am,",
+        "start": 6.38,
+        "end": 6.94
+      },
+      {
+        "text": "is",
+        "start": 7.22,
+        "end": 7.62
+      },
+      {
+        "text": "ou",
+        "start": 7.62,
+        "end": 8.06
+      },
+      {
+        "text": "are,",
+        "start": 8.06,
+        "end": 8.54
+      },
+      {
+        "text": "mais",
+        "start": 8.84,
+        "end": 9.18
+      },
+      {
+        "text": "going",
+        "start": 9.18,
+        "end": 9.66
+      },
+      {
+        "text": "to,",
+        "start": 9.66,
+        "end": 10.06
+      },
+      {
+        "text": "mais",
+        "start": 10.34,
+        "end": 10.66
+      },
+      {
+        "text": "o",
+        "start": 10.66,
+        "end": 10.92
+      },
+      {
+        "text": "verbo.",
+        "start": 10.92,
+        "end": 11.28
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00357",
+    "text": "I am going to travel significa Eu vou viajar. O plano já está decidido. Na fala rápida ouve-se gonna, mas escreve-se going to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I am going to travel significa Eu vou viajar. O plano já está decidido. Na fala rápida ouve-se gonna, mas escreve-se going to.\",\"pt-PT\"]]",
+      "[[\"I am going to travel significa Eu vou viajar. O plano já está decidido. Na fala rápida ouve-se gonna, mas escreve-se going to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 174.0,
+    "end": 184.32,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.66
+      },
+      {
+        "text": "am",
+        "start": 0.66,
+        "end": 0.8
+      },
+      {
+        "text": "going",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "to",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "text": "travel.",
+        "start": 1.22,
+        "end": 1.58
+      },
+      {
+        "text": "Significa",
+        "start": 2.08,
+        "end": 2.64
+      },
+      {
+        "text": "eu",
+        "start": 2.64,
+        "end": 2.94
+      },
+      {
+        "text": "vou",
+        "start": 2.94,
+        "end": 3.12
+      },
+      {
+        "text": "viajar.",
+        "start": 3.12,
+        "end": 3.56
+      },
+      {
+        "text": "O",
+        "start": 4.12,
+        "end": 4.22
+      },
+      {
+        "text": "plano",
+        "start": 4.22,
+        "end": 4.46
+      },
+      {
+        "text": "já",
+        "start": 4.46,
+        "end": 4.7
+      },
+      {
+        "text": "está",
+        "start": 4.7,
+        "end": 4.92
+      },
+      {
+        "text": "decidido.",
+        "start": 4.92,
+        "end": 5.48
+      },
+      {
+        "text": "Na",
+        "start": 6.02,
+        "end": 6.2
+      },
+      {
+        "text": "fala",
+        "start": 6.2,
+        "end": 6.38
+      },
+      {
+        "text": "rápida",
+        "start": 6.38,
+        "end": 6.86
+      },
+      {
+        "text": "ouve",
+        "start": 6.86,
+        "end": 7.14
+      },
+      {
+        "text": "-se",
+        "start": 7.14,
+        "end": 7.28
+      },
+      {
+        "text": "gana,",
+        "start": 7.28,
+        "end": 7.8
+      },
+      {
+        "text": "mas",
+        "start": 8.1,
+        "end": 8.4
+      },
+      {
+        "text": "escreve",
+        "start": 8.4,
+        "end": 9.0
+      },
+      {
+        "text": "-se",
+        "start": 9.0,
+        "end": 9.16
+      },
+      {
+        "text": "going",
+        "start": 9.16,
+        "end": 9.58
+      },
+      {
+        "text": "to.",
+        "start": 9.58,
+        "end": 9.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00359",
+    "text": "She is going to study significa Ela vai estudar. Com he, she e it usa-se is.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She is going to study significa Ela vai estudar. Com he, she e it usa-se is.\",\"pt-PT\"]]",
+      "[[\"She is going to study significa Ela vai estudar. Com he, she e it usa-se is.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 184.32,
+    "end": 192.27,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.42,
+        "end": 0.62
+      },
+      {
+        "text": "is",
+        "start": 0.62,
+        "end": 0.8
+      },
+      {
+        "text": "going",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "to",
+        "start": 1.02,
+        "end": 1.24
+      },
+      {
+        "text": "study.",
+        "start": 1.24,
+        "end": 1.6
+      },
+      {
+        "text": "Significa",
+        "start": 1.6,
+        "end": 2.74
+      },
+      {
+        "text": "ela",
+        "start": 2.74,
+        "end": 3.18
+      },
+      {
+        "text": "vai",
+        "start": 3.18,
+        "end": 3.42
+      },
+      {
+        "text": "estudar.",
+        "start": 3.42,
+        "end": 4.4
+      },
+      {
+        "text": "Com",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "he,",
+        "start": 4.72,
+        "end": 5.02
+      },
+      {
+        "text": "she",
+        "start": 5.26,
+        "end": 5.56
+      },
+      {
+        "text": "e",
+        "start": 5.56,
+        "end": 5.98
+      },
+      {
+        "text": "it",
+        "start": 5.98,
+        "end": 6.38
+      },
+      {
+        "text": "usa",
+        "start": 6.38,
+        "end": 6.84
+      },
+      {
+        "text": "-se",
+        "start": 6.84,
+        "end": 7.04
+      },
+      {
+        "text": "is.",
+        "start": 7.04,
+        "end": 7.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00361",
+    "text": "We are not going to work significa Nós não vamos trabalhar. A negativa põe not depois de am, is ou are.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"We are not going to work significa Nós não vamos trabalhar. A negativa põe not depois de am, is ou are.\",\"pt-PT\"]]",
+      "[[\"We are not going to work significa Nós não vamos trabalhar. A negativa põe not depois de am, is ou are.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 192.27,
+    "end": 201.62,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.45,
+        "end": 0.63
+      },
+      {
+        "text": "are",
+        "start": 0.63,
+        "end": 0.77
+      },
+      {
+        "text": "not",
+        "start": 0.77,
+        "end": 1.07
+      },
+      {
+        "text": "going",
+        "start": 1.07,
+        "end": 1.43
+      },
+      {
+        "text": "to",
+        "start": 1.43,
+        "end": 1.61
+      },
+      {
+        "text": "work.",
+        "start": 1.61,
+        "end": 1.87
+      },
+      {
+        "text": "Significa",
+        "start": 2.35,
+        "end": 2.97
+      },
+      {
+        "text": "nós",
+        "start": 2.97,
+        "end": 3.27
+      },
+      {
+        "text": "não",
+        "start": 3.27,
+        "end": 3.53
+      },
+      {
+        "text": "vamos",
+        "start": 3.53,
+        "end": 3.85
+      },
+      {
+        "text": "trabalhar.",
+        "start": 3.85,
+        "end": 4.31
+      },
+      {
+        "text": "A",
+        "start": 4.91,
+        "end": 5.11
+      },
+      {
+        "text": "negativa",
+        "start": 5.11,
+        "end": 5.55
+      },
+      {
+        "text": "põe",
+        "start": 5.55,
+        "end": 5.93
+      },
+      {
+        "text": "not",
+        "start": 5.93,
+        "end": 6.35
+      },
+      {
+        "text": "depois",
+        "start": 6.35,
+        "end": 6.91
+      },
+      {
+        "text": "de",
+        "start": 6.91,
+        "end": 7.09
+      },
+      {
+        "text": "am,",
+        "start": 7.09,
+        "end": 7.53
+      },
+      {
+        "text": "is",
+        "start": 7.77,
+        "end": 8.17
+      },
+      {
+        "text": "ou",
+        "start": 8.17,
+        "end": 8.53
+      },
+      {
+        "text": "are.",
+        "start": 8.53,
+        "end": 8.95
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00363",
+    "text": "Are you going to come? significa Tu vais vir?. Na pergunta, are vem antes da pessoa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Are you going to come? significa Tu vais vir?. Na pergunta, are vem antes da pessoa.\",\"pt-PT\"]]",
+      "[[\"Are you going to come? significa Tu vais vir?. Na pergunta, are vem antes da pessoa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 201.62,
+    "end": 208.93,
+    "words": [
+      {
+        "text": "Are",
+        "start": 0.4,
+        "end": 0.54
+      },
+      {
+        "text": "you",
+        "start": 0.54,
+        "end": 0.7
+      },
+      {
+        "text": "going",
+        "start": 0.7,
+        "end": 0.9
+      },
+      {
+        "text": "to",
+        "start": 0.9,
+        "end": 1.06
+      },
+      {
+        "text": "come?",
+        "start": 1.06,
+        "end": 1.36
+      },
+      {
+        "text": "Significa",
+        "start": 2.06,
+        "end": 2.62
+      },
+      {
+        "text": "tu",
+        "start": 2.62,
+        "end": 3.08
+      },
+      {
+        "text": "vais",
+        "start": 3.08,
+        "end": 3.28
+      },
+      {
+        "text": "vir?",
+        "start": 3.28,
+        "end": 3.5
+      },
+      {
+        "text": "Na",
+        "start": 4.4,
+        "end": 4.52
+      },
+      {
+        "text": "pergunta",
+        "start": 4.52,
+        "end": 4.88
+      },
+      {
+        "text": "are",
+        "start": 4.88,
+        "end": 5.6
+      },
+      {
+        "text": "vem",
+        "start": 5.6,
+        "end": 5.94
+      },
+      {
+        "text": "antes",
+        "start": 5.94,
+        "end": 6.38
+      },
+      {
+        "text": "da",
+        "start": 6.38,
+        "end": 6.54
+      },
+      {
+        "text": "pessoa.",
+        "start": 6.54,
+        "end": 6.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00365",
+    "text": "What are you going to do? significa O que vais fazer?. Pergunta pelos planos de alguém.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"What are you going to do? significa O que vais fazer?. Pergunta pelos planos de alguém.\",\"pt-PT\"]]",
+      "[[\"What are you going to do? significa O que vais fazer?. Pergunta pelos planos de alguém.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 208.93,
+    "end": 214.84,
+    "words": [
+      {
+        "text": "What",
+        "start": 0.41,
+        "end": 0.55
+      },
+      {
+        "text": "are",
+        "start": 0.55,
+        "end": 0.69
+      },
+      {
+        "text": "you",
+        "start": 0.69,
+        "end": 0.83
+      },
+      {
+        "text": "going",
+        "start": 0.83,
+        "end": 1.05
+      },
+      {
+        "text": "to",
+        "start": 1.05,
+        "end": 1.21
+      },
+      {
+        "text": "do?",
+        "start": 1.21,
+        "end": 1.43
+      },
+      {
+        "text": "Significa",
+        "start": 2.09,
+        "end": 2.69
+      },
+      {
+        "text": "o",
+        "start": 2.69,
+        "end": 3.19
+      },
+      {
+        "text": "que",
+        "start": 3.19,
+        "end": 3.29
+      },
+      {
+        "text": "vais",
+        "start": 3.29,
+        "end": 3.49
+      },
+      {
+        "text": "fazer?",
+        "start": 3.49,
+        "end": 3.83
+      },
+      {
+        "text": "Pergunta",
+        "start": 4.53,
+        "end": 4.97
+      },
+      {
+        "text": "pelos",
+        "start": 4.97,
+        "end": 5.27
+      },
+      {
+        "text": "planos",
+        "start": 5.27,
+        "end": 5.65
+      },
+      {
+        "text": "de",
+        "start": 5.65,
+        "end": 5.75
+      },
+      {
+        "text": "alguém.",
+        "start": 5.75,
+        "end": 5.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00366",
+    "text": "Lê o exemplo e tenta adivinhar a palavra sublinhada. Toca para confirmar o significado e ouvir inglês americano.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Lê o exemplo e tenta adivinhar a palavra sublinhada. Toca para confirmar o significado e ouvir inglês americano.\",\"pt-PT\"]]",
+      "[[\"Lê o exemplo e tenta adivinhar a palavra sublinhada. Toca para confirmar o significado e ouvir inglês americano.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1",
+      "9.3",
+      "9.4",
+      "9.5",
+      "9.6",
+      "9.7",
+      "9.9",
+      "9.10",
+      "9.11",
+      "9.12",
+      "10.1",
+      "10.2",
+      "10.4",
+      "10.5",
+      "10.6",
+      "10.7",
+      "10.8",
+      "10.9",
+      "10.12",
+      "10.14",
+      "10.15",
+      "10.16",
+      "10.17",
+      "11.2",
+      "11.3",
+      "11.5",
+      "11.6",
+      "11.7",
+      "11.8",
+      "11.10",
+      "11.11",
+      "11.12",
+      "12.1",
+      "12.2",
+      "12.3",
+      "12.4",
+      "12.5",
+      "12.7",
+      "12.8",
+      "12.10",
+      "12.11",
+      "12.12"
+    ],
+    "batch": "04",
+    "start": 214.84,
+    "end": 221.95,
+    "words": [
+      {
+        "text": "Lê",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "text": "o",
+        "start": 0.9,
+        "end": 0.98
+      },
+      {
+        "text": "exemplo",
+        "start": 0.98,
+        "end": 1.36
+      },
+      {
+        "text": "e",
+        "start": 1.36,
+        "end": 1.62
+      },
+      {
+        "text": "tenta",
+        "start": 1.62,
+        "end": 1.88
+      },
+      {
+        "text": "adivinhar",
+        "start": 1.88,
+        "end": 2.3
+      },
+      {
+        "text": "a",
+        "start": 2.3,
+        "end": 2.44
+      },
+      {
+        "text": "palavra",
+        "start": 2.44,
+        "end": 2.64
+      },
+      {
+        "text": "sublinhada.",
+        "start": 2.64,
+        "end": 3.32
+      },
+      {
+        "text": "Toca",
+        "start": 3.66,
+        "end": 4.08
+      },
+      {
+        "text": "para",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "confirmar",
+        "start": 4.24,
+        "end": 4.68
+      },
+      {
+        "text": "o",
+        "start": 4.68,
+        "end": 4.74
+      },
+      {
+        "text": "significado",
+        "start": 4.74,
+        "end": 5.4
+      },
+      {
+        "text": "e",
+        "start": 5.4,
+        "end": 5.62
+      },
+      {
+        "text": "ouvi",
+        "start": 5.62,
+        "end": 5.84
+      },
+      {
+        "text": "inglês",
+        "start": 5.84,
+        "end": 6.28
+      },
+      {
+        "text": "americano.",
+        "start": 6.28,
+        "end": 6.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00368",
+    "text": "Eu vou visitar a minha família",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou visitar a minha família\",\"pt-PT\"]]",
+      "[[\"Eu vou visitar a minha família\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 221.95,
+    "end": 224.17,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.29,
+        "end": 0.43
+      },
+      {
+        "text": "vou",
+        "start": 0.43,
+        "end": 0.65
+      },
+      {
+        "text": "visitar",
+        "start": 0.65,
+        "end": 1.09
+      },
+      {
+        "text": "a",
+        "start": 1.09,
+        "end": 1.19
+      },
+      {
+        "text": "minha",
+        "start": 1.19,
+        "end": 1.29
+      },
+      {
+        "text": "família.",
+        "start": 1.29,
+        "end": 1.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00370",
+    "text": "O que vais fazer amanhã?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que vais fazer amanhã?\",\"pt-PT\"]]",
+      "[[\"O que vais fazer amanhã?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 224.17,
+    "end": 226.05,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.47,
+        "end": 0.47
+      },
+      {
+        "text": "que",
+        "start": 0.47,
+        "end": 0.61
+      },
+      {
+        "text": "vais",
+        "start": 0.61,
+        "end": 0.77
+      },
+      {
+        "text": "fazer",
+        "start": 0.77,
+        "end": 1.03
+      },
+      {
+        "text": "amanhã?",
+        "start": 1.03,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00371",
+    "text": "Eu vou viajar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou viajar\",\"pt-PT\"]]",
+      "[[\"Eu vou viajar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 226.05,
+    "end": 227.95,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.45,
+        "end": 0.65
+      },
+      {
+        "text": "vou",
+        "start": 0.65,
+        "end": 0.85
+      },
+      {
+        "text": "viajar.",
+        "start": 0.85,
+        "end": 1.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00372",
+    "text": "Ela vai estudar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela vai estudar\",\"pt-PT\"]]",
+      "[[\"Ela vai estudar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 227.95,
+    "end": 229.86,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.53,
+        "end": 0.77
+      },
+      {
+        "text": "vai",
+        "start": 0.77,
+        "end": 1.01
+      },
+      {
+        "text": "estudar.",
+        "start": 1.01,
+        "end": 1.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00373",
+    "text": "Nós não vamos trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós não vamos trabalhar\",\"pt-PT\"]]",
+      "[[\"Nós não vamos trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 229.86,
+    "end": 231.96,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "não",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "vamos",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "trabalhar.",
+        "start": 1.28,
+        "end": 1.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00374",
+    "text": "Tu vais vir?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tu vais vir?\",\"pt-PT\"]]",
+      "[[\"Tu vais vir?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 231.96,
+    "end": 233.57,
+    "words": [
+      {
+        "text": "Tu",
+        "start": 0.38,
+        "end": 0.78
+      },
+      {
+        "text": "vais",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "text": "vir?",
+        "start": 0.96,
+        "end": 1.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00375",
+    "text": "O que vais fazer?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O que vais fazer?\",\"pt-PT\"]]",
+      "[[\"O que vais fazer?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.1"
+    ],
+    "batch": "04",
+    "start": 233.57,
+    "end": 235.09,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.45,
+        "end": 0.59
+      },
+      {
+        "text": "que",
+        "start": 0.59,
+        "end": 0.69
+      },
+      {
+        "text": "vais",
+        "start": 0.69,
+        "end": 0.83
+      },
+      {
+        "text": "fazer?",
+        "start": 0.83,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00376",
+    "text": "Tema 2. Will: decisões e promessas. Já viste will na 6ª Classe. Usa-se para uma decisão tomada no momento, uma promessa ou uma previsão. Para planos já feitos, prefere going to.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 2. Will: decisões e promessas. Já viste will na 6ª Classe. Usa-se para uma decisão tomada no momento, uma promessa ou uma previsão. Para planos já feitos, prefere going to.\",\"pt-PT\"]]",
+      "[[\"Tema 2. Will: decisões e promessas. Já viste will na 6ª Classe. Usa-se para uma decisão tomada no momento, uma promessa ou uma previsão. Para planos já feitos, prefere going to.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "04",
+    "start": 235.09,
+    "end": 249.55,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.33,
+        "end": 0.57
+      },
+      {
+        "text": "2.",
+        "start": 0.57,
+        "end": 0.83
+      },
+      {
+        "text": "Will.",
+        "start": 1.29,
+        "end": 1.63
+      },
+      {
+        "text": "Decisões",
+        "start": 2.05,
+        "end": 2.57
+      },
+      {
+        "text": "e",
+        "start": 2.57,
+        "end": 2.83
+      },
+      {
+        "text": "promessas.",
+        "start": 2.83,
+        "end": 3.33
+      },
+      {
+        "text": "Já",
+        "start": 3.93,
+        "end": 4.27
+      },
+      {
+        "text": "viste",
+        "start": 4.27,
+        "end": 4.57
+      },
+      {
+        "text": "Will",
+        "start": 4.57,
+        "end": 5.17
+      },
+      {
+        "text": "na",
+        "start": 5.17,
+        "end": 5.51
+      },
+      {
+        "text": "sexta",
+        "start": 5.51,
+        "end": 5.85
+      },
+      {
+        "text": "classe.",
+        "start": 5.85,
+        "end": 6.17
+      },
+      {
+        "text": "Usa",
+        "start": 6.17,
+        "end": 7.03
+      },
+      {
+        "text": "-se",
+        "start": 7.03,
+        "end": 7.09
+      },
+      {
+        "text": "para",
+        "start": 7.09,
+        "end": 7.23
+      },
+      {
+        "text": "uma",
+        "start": 7.23,
+        "end": 7.37
+      },
+      {
+        "text": "decisão",
+        "start": 7.37,
+        "end": 7.79
+      },
+      {
+        "text": "tomada",
+        "start": 7.79,
+        "end": 8.17
+      },
+      {
+        "text": "no",
+        "start": 8.17,
+        "end": 8.29
+      },
+      {
+        "text": "momento,",
+        "start": 8.29,
+        "end": 8.71
+      },
+      {
+        "text": "uma",
+        "start": 9.03,
+        "end": 9.23
+      },
+      {
+        "text": "promessa",
+        "start": 9.23,
+        "end": 9.77
+      },
+      {
+        "text": "ou",
+        "start": 9.77,
+        "end": 10.19
+      },
+      {
+        "text": "uma",
+        "start": 10.19,
+        "end": 10.43
+      },
+      {
+        "text": "previsão.",
+        "start": 10.43,
+        "end": 11.01
+      },
+      {
+        "text": "Para",
+        "start": 11.57,
+        "end": 11.73
+      },
+      {
+        "text": "planos",
+        "start": 11.73,
+        "end": 12.15
+      },
+      {
+        "text": "já",
+        "start": 12.15,
+        "end": 12.29
+      },
+      {
+        "text": "feitos,",
+        "start": 12.29,
+        "end": 12.73
+      },
+      {
+        "text": "prefere",
+        "start": 12.91,
+        "end": 13.39
+      },
+      {
+        "text": "going",
+        "start": 13.39,
+        "end": 13.77
+      },
+      {
+        "text": "to.",
+        "start": 13.77,
+        "end": 14.05
+      }
+    ],
+    "ratio": 0.9677
+  },
+  {
+    "id": "sulafat-c8-c16-00378",
+    "text": "I will help you significa Eu vou ajudar-te. Decisão tomada agora, ao ouvir que alguém precisa de ajuda.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I will help you significa Eu vou ajudar-te. Decisão tomada agora, ao ouvir que alguém precisa de ajuda.\",\"pt-PT\"]]",
+      "[[\"I will help you significa Eu vou ajudar-te. Decisão tomada agora, ao ouvir que alguém precisa de ajuda.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "04",
+    "start": 249.55,
+    "end": 257.21,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.57
+      },
+      {
+        "text": "will",
+        "start": 0.57,
+        "end": 0.71
+      },
+      {
+        "text": "help",
+        "start": 0.71,
+        "end": 0.99
+      },
+      {
+        "text": "you.",
+        "start": 0.99,
+        "end": 1.19
+      },
+      {
+        "text": "Significa,",
+        "start": 1.51,
+        "end": 2.13
+      },
+      {
+        "text": "eu",
+        "start": 2.49,
+        "end": 2.65
+      },
+      {
+        "text": "vou",
+        "start": 2.65,
+        "end": 2.81
+      },
+      {
+        "text": "ajudarte.",
+        "start": 2.81,
+        "end": 3.37
+      },
+      {
+        "text": "Decisão",
+        "start": 4.01,
+        "end": 4.45
+      },
+      {
+        "text": "tomada",
+        "start": 4.45,
+        "end": 4.87
+      },
+      {
+        "text": "agora,",
+        "start": 4.87,
+        "end": 5.25
+      },
+      {
+        "text": "ao",
+        "start": 5.67,
+        "end": 5.79
+      },
+      {
+        "text": "ouvir",
+        "start": 5.79,
+        "end": 6.11
+      },
+      {
+        "text": "que",
+        "start": 6.11,
+        "end": 6.19
+      },
+      {
+        "text": "alguém",
+        "start": 6.19,
+        "end": 6.37
+      },
+      {
+        "text": "precisa",
+        "start": 6.37,
+        "end": 6.75
+      },
+      {
+        "text": "de",
+        "start": 6.75,
+        "end": 6.95
+      },
+      {
+        "text": "ajuda.",
+        "start": 6.95,
+        "end": 7.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00380",
+    "text": "I'll call you significa Eu ligo-te. I'll é a forma curta de I will. Diz áil.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'll call you significa Eu ligo-te. I'll é a forma curta de I will. Diz áil.\",\"pt-PT\"]]",
+      "[[\"I'll call you significa Eu ligo-te. I'll é a forma curta de I will. Diz áil.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "9.2"
+    ],
+    "batch": "04",
+    "start": 257.21,
+    "end": 264.8,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.41,
+        "end": 0.61
+      },
+      {
+        "text": "call",
+        "start": 0.61,
+        "end": 0.79
+      },
+      {
+        "text": "you.",
+        "start": 0.79,
+        "end": 1.05
+      },
+      {
+        "text": "Significa,",
+        "start": 1.45,
+        "end": 2.07
+      },
+      {
+        "text": "eu",
+        "start": 2.45,
+        "end": 2.59
+      },
+      {
+        "text": "ligo",
+        "start": 2.59,
+        "end": 2.87
+      },
+      {
+        "text": "-te.",
+        "start": 2.87,
+        "end": 3.03
+      },
+      {
+        "text": "All",
+        "start": 3.65,
+        "end": 3.91
+      },
+      {
+        "text": "é",
+        "start": 3.91,
+        "end": 4.33
+      },
+      {
+        "text": "a",
+        "start": 4.33,
+        "end": 4.43
+      },
+      {
+        "text": "forma",
+        "start": 4.43,
+        "end": 4.65
+      },
+      {
+        "text": "curta",
+        "start": 4.65,
+        "end": 5.09
+      },
+      {
+        "text": "de",
+        "start": 5.09,
+        "end": 5.23
+      },
+      {
+        "text": "I",
+        "start": 5.23,
+        "end": 5.59
+      },
+      {
+        "text": "will,",
+        "start": 5.59,
+        "end": 5.83
+      },
+      {
+        "text": "diz",
+        "start": 6.33,
+        "end": 6.65
+      },
+      {
+        "text": "I'll.",
+        "start": 6.65,
+        "end": 7.27
+      }
+    ],
+    "ratio": 1.0
+  }
+]

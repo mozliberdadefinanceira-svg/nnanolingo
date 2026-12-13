@@ -1,0 +1,868 @@
+{
+ "note": "Revisão (11/12/2026) dos 37 lotes medidos com Whisper small; números ditos por extenso passaram a ser comparados com os algarismos da transcrição. Aceites: diferenças de transcrição (números, grafias fonéticas, palavras inglesas transcritas como portuguesas). Excluídas: sem fala medida ou limites duvidosos; continuam com a voz do aparelho. As 62 falas excluídas foram regravadas em Sulafat (retake-01..62) em 11/12/2026, ouvidas por transcrição (diferenças só de números, letras soltas e palavras inglesas) e ligadas.",
+ "measuredBatches": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37"
+ ],
+ "accepted": [
+  "sulafat-c2-c7-00636",
+  "sulafat-c2-c7-00674",
+  "sulafat-c2-c7-00703",
+  "sulafat-c2-c7-00730",
+  "sulafat-c2-c7-00731",
+  "sulafat-c2-c7-00852",
+  "sulafat-c2-c7-01107",
+  "sulafat-c2-c7-01175",
+  "sulafat-c2-c7-01180",
+  "sulafat-c2-c7-01304",
+  "sulafat-c2-c7-01310",
+  "sulafat-c2-c7-01357",
+  "sulafat-c2-c7-01359",
+  "sulafat-c2-c7-01537",
+  "sulafat-c2-c7-01555",
+  "sulafat-c2-c7-01559",
+  "sulafat-c2-c7-01561",
+  "sulafat-c2-c7-01562",
+  "sulafat-c2-c7-01563",
+  "sulafat-c2-c7-01564",
+  "sulafat-c2-c7-01565",
+  "sulafat-c2-c7-01572",
+  "sulafat-c2-c7-01574",
+  "sulafat-c2-c7-01576",
+  "sulafat-c2-c7-01585",
+  "sulafat-c2-c7-01587",
+  "sulafat-c2-c7-01589",
+  "sulafat-c2-c7-01599",
+  "sulafat-c2-c7-01686",
+  "sulafat-c2-c7-01698",
+  "sulafat-c2-c7-01708",
+  "sulafat-c2-c7-01739",
+  "sulafat-c2-c7-01754",
+  "sulafat-c2-c7-02035",
+  "sulafat-c2-c7-02039",
+  "sulafat-c2-c7-02041",
+  "sulafat-c2-c7-02137",
+  "sulafat-c2-c7-02504",
+  "sulafat-c2-c7-02567",
+  "sulafat-c2-c7-02569",
+  "sulafat-c2-c7-02631",
+  "sulafat-c2-c7-02703",
+  "sulafat-c2-c7-02705",
+  "sulafat-c2-c7-02706",
+  "sulafat-c2-c7-02719",
+  "sulafat-c2-c7-02727",
+  "sulafat-c2-c7-02732",
+  "sulafat-c2-c7-02746",
+  "sulafat-c2-c7-02763",
+  "sulafat-c2-c7-02771",
+  "sulafat-c2-c7-02836",
+  "sulafat-c2-c7-02868",
+  "sulafat-c2-c7-03015",
+  "sulafat-c2-c7-03019",
+  "sulafat-c2-c7-03316",
+  "sulafat-c2-c7-03376",
+  "sulafat-c2-c7-01567",
+  "sulafat-c2-c7-01569",
+  "sulafat-c2-c7-01573",
+  "sulafat-c2-c7-01575",
+  "sulafat-c2-c7-01584",
+  "sulafat-c2-c7-01586",
+  "sulafat-c2-c7-01588",
+  "sulafat-c2-c7-01590",
+  "sulafat-c2-c7-01594",
+  "sulafat-c2-c7-01601",
+  "sulafat-c2-c7-01607",
+  "sulafat-c2-c7-01685",
+  "sulafat-c2-c7-01742",
+  "sulafat-c2-c7-01748",
+  "sulafat-c2-c7-01750",
+  "sulafat-c2-c7-01752",
+  "sulafat-c2-c7-02363",
+  "sulafat-c2-c7-02568",
+  "sulafat-c2-c7-02718",
+  "sulafat-c2-c7-02731"
+ ],
+ "excluded": [
+  {
+   "id": "sulafat-c2-c7-00197",
+   "batch": "02",
+   "text": "Vocês",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-01048",
+   "batch": "10",
+   "text": "Is there a hospital near here? significa Há um hospital perto daqui?. Is there… near here? pergunta se há um lugar perto.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01124",
+   "batch": "11",
+   "text": "Yes, I do significa Sim. Respondes sim a uma pergunta com do you.",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-01177",
+   "batch": "12",
+   "text": "Why significa Porquê, por que. Why pergunta a razão.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01179",
+   "batch": "12",
+   "text": "Porque estás aqui?",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01570",
+   "batch": "15",
+   "text": "Two hundred significa Duzentos. Two hundred, nunca two hundreds.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01581",
+   "batch": "15",
+   "text": "Cento e um",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-01582",
+   "batch": "15",
+   "text": "Cento e cinquenta",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01595",
+   "batch": "15",
+   "text": "Mil e quinhentos",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01613",
+   "batch": "15",
+   "text": "Mil milhões",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01667",
+   "batch": "16",
+   "text": "Onion significa Cebola. Onion quer dizer cebola.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01710",
+   "batch": "16",
+   "text": "I usually eat rice and fish significa Eu normalmente como arroz e peixe. Usually antes do verbo.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01745",
+   "batch": "17",
+   "text": "Three thirty significa Três e meia. 3:30: three thirty.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01749",
+   "batch": "17",
+   "text": "Seven oh five significa Sete e cinco. 7:05: o zero lê-se oh.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02173",
+   "batch": "20",
+   "text": "Below significa Abaixo de. Below quer dizer abaixo de.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02673",
+   "batch": "25",
+   "text": "Third significa Terceiro. Third quer dizer terceiro.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02675",
+   "batch": "25",
+   "text": "Fourth significa Quarto. Fourth quer dizer quarto.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02677",
+   "batch": "25",
+   "text": "Fifth significa Quinto. Fifth quer dizer quinto.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02679",
+   "batch": "25",
+   "text": "Sixth significa Sexto. Sixth quer dizer sexto.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02707",
+   "batch": "25",
+   "text": "Vigésimo",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02708",
+   "batch": "25",
+   "text": "Vigésimo primeiro",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02709",
+   "batch": "25",
+   "text": "Trigésimo",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02710",
+   "batch": "25",
+   "text": "Trigésimo primeiro",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02745",
+   "batch": "25",
+   "text": "Em dois mil e vinte e seis",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-03227",
+   "batch": "28",
+   "text": "Político",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-03228",
+   "batch": "28",
+   "text": "Tema 29. Escola e trabalho (1). Vais aprender escola e trabalho (1). ",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-03271",
+   "batch": "29",
+   "text": "Grandmother significa Avó. Grandmother quer dizer avó.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-03295",
+   "batch": "29",
+   "text": "Niece significa Sobrinha. Niece quer dizer sobrinha.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-03297",
+   "batch": "29",
+   "text": "Husband significa Marido. Husband quer dizer marido.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-03332",
+   "batch": "29",
+   "text": "Father-in-law significa Sogro. Father-in-law quer dizer sogro.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-03334",
+   "batch": "29",
+   "text": "Mother-in-law significa Sogra. Mother-in-law quer dizer sogra.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-00610",
+   "batch": "32",
+   "text": "How do you spell your name? A, N, A",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-00615",
+   "batch": "32",
+   "text": "B",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-00618",
+   "batch": "32",
+   "text": "C",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-00621",
+   "batch": "32",
+   "text": "D",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-00624",
+   "batch": "32",
+   "text": "E",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-00627",
+   "batch": "32",
+   "text": "G",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-00630",
+   "batch": "32",
+   "text": "P",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-00658",
+   "batch": "32",
+   "text": "Y",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-00850",
+   "batch": "32",
+   "text": "I am twenty years old.",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-00853",
+   "batch": "32",
+   "text": "Years",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-00855",
+   "batch": "32",
+   "text": "Old",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-01301",
+   "batch": "33",
+   "text": "Go",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-01571",
+   "batch": "34",
+   "text": "One hundred one",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01603",
+   "batch": "34",
+   "text": "Two million",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01605",
+   "batch": "34",
+   "text": "One billion",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-01744",
+   "batch": "34",
+   "text": "Three thirty",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-01746",
+   "batch": "34",
+   "text": "Three forty-five",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02712",
+   "batch": "36",
+   "text": "December ninth",
+   "reason": "fala cortada ou limites com a linha vizinha"
+  },
+  {
+   "id": "sulafat-c2-c7-02806",
+   "batch": "36",
+   "text": "Sky",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02809",
+   "batch": "36",
+   "text": "Moon",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02811",
+   "batch": "36",
+   "text": "Star",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02813",
+   "batch": "36",
+   "text": "Cloud",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02815",
+   "batch": "36",
+   "text": "Rain",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02817",
+   "batch": "36",
+   "text": "There are clouds in the sky",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02825",
+   "batch": "36",
+   "text": "Ground",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02827",
+   "batch": "36",
+   "text": "Sand",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02829",
+   "batch": "36",
+   "text": "Mountain",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02831",
+   "batch": "36",
+   "text": "Hill",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02833",
+   "batch": "36",
+   "text": "River",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02835",
+   "batch": "36",
+   "text": "Sea",
+   "reason": "sem fala medida"
+  },
+  {
+   "id": "sulafat-c2-c7-02837",
+   "batch": "36",
+   "text": "There is a river near my house",
+   "reason": "sem fala medida"
+  }
+ ],
+ "retaken": [
+  {
+   "id": "sulafat-c2-c7-00197",
+   "file": "sulafat-classes-2-7-retake-01.mp3",
+   "ratio": 0.0,
+   "transcript": "Você e S .A."
+  },
+  {
+   "id": "sulafat-c2-c7-01048",
+   "file": "sulafat-classes-2-7-retake-02.mp3",
+   "ratio": 1.0,
+   "transcript": "Is there a hospital near here? Significa há um hospital perto daqui. Is there near here? Pergunta -se há um lugar perto."
+  },
+  {
+   "id": "sulafat-c2-c7-01124",
+   "file": "sulafat-classes-2-7-retake-03.mp3",
+   "ratio": 0.889,
+   "transcript": "E yes, I do significa sim. Responde sim a uma pergunta com do you."
+  },
+  {
+   "id": "sulafat-c2-c7-01177",
+   "file": "sulafat-classes-2-7-retake-04.mp3",
+   "ratio": 0.824,
+   "transcript": "Why significa porquê? Porquê? Why pergunta a razão?"
+  },
+  {
+   "id": "sulafat-c2-c7-01179",
+   "file": "sulafat-classes-2-7-retake-05.mp3",
+   "ratio": 0.571,
+   "transcript": "Por que estás aqui?"
+  },
+  {
+   "id": "sulafat-c2-c7-01570",
+   "file": "sulafat-classes-2-7-retake-06.mp3",
+   "ratio": 0.267,
+   "transcript": "200 significa 200. 200. Nunca 200."
+  },
+  {
+   "id": "sulafat-c2-c7-01581",
+   "file": "sulafat-classes-2-7-retake-07.mp3",
+   "ratio": 1.0,
+   "transcript": "Cento e um."
+  },
+  {
+   "id": "sulafat-c2-c7-01582",
+   "file": "sulafat-classes-2-7-retake-08.mp3",
+   "ratio": 0.0,
+   "transcript": "150."
+  },
+  {
+   "id": "sulafat-c2-c7-01595",
+   "file": "sulafat-classes-2-7-retake-09.mp3",
+   "ratio": 1.0,
+   "transcript": "Mil e quinhentos."
+  },
+  {
+   "id": "sulafat-c2-c7-01613",
+   "file": "sulafat-classes-2-7-retake-10.mp3",
+   "ratio": 1.0,
+   "transcript": "Mil milhões."
+  },
+  {
+   "id": "sulafat-c2-c7-01667",
+   "file": "sulafat-classes-2-7-retake-11.mp3",
+   "ratio": 0.714,
+   "transcript": "Ânion significa cebola. Ânion quer dizer cebola."
+  },
+  {
+   "id": "sulafat-c2-c7-01710",
+   "file": "sulafat-classes-2-7-retake-12.mp3",
+   "ratio": 0.941,
+   "transcript": "A usually eat rice and fish significa, eu normalmente como arroz e peixe, usually, antes do verbo."
+  },
+  {
+   "id": "sulafat-c2-c7-01745",
+   "file": "sulafat-classes-2-7-retake-13.mp3",
+   "ratio": 0.316,
+   "transcript": "3 .30 significa 3 e meia. 3 .30? 3 .30."
+  },
+  {
+   "id": "sulafat-c2-c7-01749",
+   "file": "sulafat-classes-2-7-retake-14.mp3",
+   "ratio": 0.167,
+   "transcript": "7 .0 .5 significa 7 .5. 7 .5 .0 lê -se O."
+  },
+  {
+   "id": "sulafat-c2-c7-02173",
+   "file": "sulafat-classes-2-7-retake-15.mp3",
+   "ratio": 1.0,
+   "transcript": "Below significa abaixo de. Below quer dizer abaixo de."
+  },
+  {
+   "id": "sulafat-c2-c7-02673",
+   "file": "sulafat-classes-2-7-retake-16.mp3",
+   "ratio": 1.0,
+   "transcript": "Third significa terceiro. Third quer dizer terceiro."
+  },
+  {
+   "id": "sulafat-c2-c7-02675",
+   "file": "sulafat-classes-2-7-retake-17.mp3",
+   "ratio": 0.714,
+   "transcript": "Forth significa quarto. Forth quer dizer quarto."
+  },
+  {
+   "id": "sulafat-c2-c7-02677",
+   "file": "sulafat-classes-2-7-retake-18.mp3",
+   "ratio": 0.714,
+   "transcript": "5ª significa quinto, 5ª quer dizer quinto."
+  },
+  {
+   "id": "sulafat-c2-c7-02679",
+   "file": "sulafat-classes-2-7-retake-19.mp3",
+   "ratio": 0.714,
+   "transcript": "Sext significa sexto. Sext quer dizer sexto."
+  },
+  {
+   "id": "sulafat-c2-c7-02707",
+   "file": "sulafat-classes-2-7-retake-20.mp3",
+   "ratio": 1.0,
+   "transcript": "Vigésimo!"
+  },
+  {
+   "id": "sulafat-c2-c7-02708",
+   "file": "sulafat-classes-2-7-retake-21.mp3",
+   "ratio": 0.5,
+   "transcript": "VIGÉZIMO PRIMEIRO"
+  },
+  {
+   "id": "sulafat-c2-c7-02709",
+   "file": "sulafat-classes-2-7-retake-22.mp3",
+   "ratio": 0.0,
+   "transcript": "3. Jésimo"
+  },
+  {
+   "id": "sulafat-c2-c7-02710",
+   "file": "sulafat-classes-2-7-retake-23.mp3",
+   "ratio": 1.0,
+   "transcript": "Trigésimo Primeiro"
+  },
+  {
+   "id": "sulafat-c2-c7-02745",
+   "file": "sulafat-classes-2-7-retake-24.mp3",
+   "ratio": 0.222,
+   "transcript": "Em 2026"
+  },
+  {
+   "id": "sulafat-c2-c7-03227",
+   "file": "sulafat-classes-2-7-retake-25.mp3",
+   "ratio": 1.0,
+   "transcript": "Político"
+  },
+  {
+   "id": "sulafat-c2-c7-03228",
+   "file": "sulafat-classes-2-7-retake-26.mp3",
+   "ratio": 1.0,
+   "transcript": "Tema 29. Escola e Trabalho 1. Vais aprender Escola e Trabalho 1?"
+  },
+  {
+   "id": "sulafat-c2-c7-03271",
+   "file": "sulafat-classes-2-7-retake-27.mp3",
+   "ratio": 0.625,
+   "transcript": "Grand -mother significa avó. Grand -mother quer dizer avó."
+  },
+  {
+   "id": "sulafat-c2-c7-03295",
+   "file": "sulafat-classes-2-7-retake-28.mp3",
+   "ratio": 0.714,
+   "transcript": "MIS significa sobrinha. MIS quer dizer sobrinha."
+  },
+  {
+   "id": "sulafat-c2-c7-03297",
+   "file": "sulafat-classes-2-7-retake-29.mp3",
+   "ratio": 1.0,
+   "transcript": "Husband significa marido. Husband quer dizer marido."
+  },
+  {
+   "id": "sulafat-c2-c7-03332",
+   "file": "sulafat-classes-2-7-retake-30.mp3",
+   "ratio": 0.556,
+   "transcript": "Father -in -law significa sogro. Father -in -law quer dizer sogro."
+  },
+  {
+   "id": "sulafat-c2-c7-03334",
+   "file": "sulafat-classes-2-7-retake-31.mp3",
+   "ratio": 0.556,
+   "transcript": "Mother -in -law significa sogra. Mother -in -law quer dizer sogra."
+  },
+  {
+   "id": "sulafat-c2-c7-00610",
+   "file": "sulafat-classes-2-7-retake-32.mp3",
+   "ratio": 1.0,
+   "transcript": "How do you spell your name? A -N -A?"
+  },
+  {
+   "id": "sulafat-c2-c7-00615",
+   "file": "sulafat-classes-2-7-retake-33.mp3",
+   "ratio": 0.0,
+   "transcript": "P."
+  },
+  {
+   "id": "sulafat-c2-c7-00618",
+   "file": "sulafat-classes-2-7-retake-34.mp3",
+   "ratio": 1.0,
+   "transcript": "C."
+  },
+  {
+   "id": "sulafat-c2-c7-00621",
+   "file": "sulafat-classes-2-7-retake-35.mp3",
+   "ratio": 1.0,
+   "transcript": "D."
+  },
+  {
+   "id": "sulafat-c2-c7-00624",
+   "file": "sulafat-classes-2-7-retake-36.mp3",
+   "ratio": 1.0,
+   "transcript": "E"
+  },
+  {
+   "id": "sulafat-c2-c7-00627",
+   "file": "sulafat-classes-2-7-retake-37.mp3",
+   "ratio": 1.0,
+   "transcript": "G."
+  },
+  {
+   "id": "sulafat-c2-c7-00630",
+   "file": "sulafat-classes-2-7-retake-38.mp3",
+   "ratio": 1.0,
+   "transcript": "P."
+  },
+  {
+   "id": "sulafat-c2-c7-00658",
+   "file": "sulafat-classes-2-7-retake-39.mp3",
+   "ratio": 0.0,
+   "transcript": "You."
+  },
+  {
+   "id": "sulafat-c2-c7-00850",
+   "file": "sulafat-classes-2-7-retake-40.mp3",
+   "ratio": 0.8,
+   "transcript": "I am 20 years old."
+  },
+  {
+   "id": "sulafat-c2-c7-00853",
+   "file": "sulafat-classes-2-7-retake-41.mp3",
+   "ratio": 1.0,
+   "transcript": "Years."
+  },
+  {
+   "id": "sulafat-c2-c7-00855",
+   "file": "sulafat-classes-2-7-retake-42.mp3",
+   "ratio": 1.0,
+   "transcript": "old"
+  },
+  {
+   "id": "sulafat-c2-c7-01301",
+   "file": "sulafat-classes-2-7-retake-43.mp3",
+   "ratio": 1.0,
+   "transcript": "Go!"
+  },
+  {
+   "id": "sulafat-c2-c7-01571",
+   "file": "sulafat-classes-2-7-retake-44.mp3",
+   "ratio": 0.0,
+   "transcript": "101"
+  },
+  {
+   "id": "sulafat-c2-c7-01603",
+   "file": "sulafat-classes-2-7-retake-45.mp3",
+   "ratio": 0.5,
+   "transcript": "2 million."
+  },
+  {
+   "id": "sulafat-c2-c7-01605",
+   "file": "sulafat-classes-2-7-retake-46.mp3",
+   "ratio": 1.0,
+   "transcript": "One billion"
+  },
+  {
+   "id": "sulafat-c2-c7-01744",
+   "file": "sulafat-classes-2-7-retake-47.mp3",
+   "ratio": 0.0,
+   "transcript": "3 .30"
+  },
+  {
+   "id": "sulafat-c2-c7-01746",
+   "file": "sulafat-classes-2-7-retake-48.mp3",
+   "ratio": 0.0,
+   "transcript": "345."
+  },
+  {
+   "id": "sulafat-c2-c7-02712",
+   "file": "sulafat-classes-2-7-retake-49.mp3",
+   "ratio": 0.5,
+   "transcript": "December 9th?"
+  },
+  {
+   "id": "sulafat-c2-c7-02806",
+   "file": "sulafat-classes-2-7-retake-50.mp3",
+   "ratio": 0.0,
+   "transcript": "Skye."
+  },
+  {
+   "id": "sulafat-c2-c7-02809",
+   "file": "sulafat-classes-2-7-retake-51.mp3",
+   "ratio": 1.0,
+   "transcript": "Moon."
+  },
+  {
+   "id": "sulafat-c2-c7-02811",
+   "file": "sulafat-classes-2-7-retake-52.mp3",
+   "ratio": 1.0,
+   "transcript": "Star"
+  },
+  {
+   "id": "sulafat-c2-c7-02813",
+   "file": "sulafat-classes-2-7-retake-53.mp3",
+   "ratio": 1.0,
+   "transcript": "Cloud."
+  },
+  {
+   "id": "sulafat-c2-c7-02815",
+   "file": "sulafat-classes-2-7-retake-54.mp3",
+   "ratio": 1.0,
+   "transcript": "RAIN"
+  },
+  {
+   "id": "sulafat-c2-c7-02817",
+   "file": "sulafat-classes-2-7-retake-55.mp3",
+   "ratio": 1.0,
+   "transcript": "There are clouds in the sky."
+  },
+  {
+   "id": "sulafat-c2-c7-02825",
+   "file": "sulafat-classes-2-7-retake-56.mp3",
+   "ratio": 1.0,
+   "transcript": "Ground."
+  },
+  {
+   "id": "sulafat-c2-c7-02827",
+   "file": "sulafat-classes-2-7-retake-57.mp3",
+   "ratio": 1.0,
+   "transcript": "Sand."
+  },
+  {
+   "id": "sulafat-c2-c7-02829",
+   "file": "sulafat-classes-2-7-retake-58.mp3",
+   "ratio": 1.0,
+   "transcript": "Mountain"
+  },
+  {
+   "id": "sulafat-c2-c7-02831",
+   "file": "sulafat-classes-2-7-retake-59.mp3",
+   "ratio": 1.0,
+   "transcript": "Hill."
+  },
+  {
+   "id": "sulafat-c2-c7-02833",
+   "file": "sulafat-classes-2-7-retake-60.mp3",
+   "ratio": 1.0,
+   "transcript": "River."
+  },
+  {
+   "id": "sulafat-c2-c7-02835",
+   "file": "sulafat-classes-2-7-retake-61.mp3",
+   "ratio": 0.0,
+   "transcript": "C"
+  },
+  {
+   "id": "sulafat-c2-c7-02837",
+   "file": "sulafat-classes-2-7-retake-62.mp3",
+   "ratio": 1.0,
+   "transcript": "There is a river near my house."
+  }
+ ]
+}

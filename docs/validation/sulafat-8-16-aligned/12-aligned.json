@@ -1,0 +1,3503 @@
+[
+  {
+    "id": "sulafat-c8-c16-01131",
+    "text": "If I have time, I will call you significa Se eu tiver tempo, eu ligo-te. Condição real.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"If I have time, I will call you significa Se eu tiver tempo, eu ligo-te. Condição real.\",\"pt-PT\"]]",
+      "[[\"If I have time, I will call you significa Se eu tiver tempo, eu ligo-te. Condição real.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 0,
+    "end": 7.29,
+    "words": [
+      {
+        "text": "If",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "text": "I",
+        "start": 0.44,
+        "end": 0.62
+      },
+      {
+        "text": "have",
+        "start": 0.62,
+        "end": 0.82
+      },
+      {
+        "text": "time,",
+        "start": 0.82,
+        "end": 1.22
+      },
+      {
+        "text": "I",
+        "start": 1.56,
+        "end": 1.66
+      },
+      {
+        "text": "will",
+        "start": 1.66,
+        "end": 1.82
+      },
+      {
+        "text": "call",
+        "start": 1.82,
+        "end": 2.12
+      },
+      {
+        "text": "you.",
+        "start": 2.12,
+        "end": 2.38
+      },
+      {
+        "text": "Significa,",
+        "start": 2.74,
+        "end": 3.26
+      },
+      {
+        "text": "se",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "eu",
+        "start": 3.84,
+        "end": 3.94
+      },
+      {
+        "text": "tiver",
+        "start": 3.94,
+        "end": 4.14
+      },
+      {
+        "text": "tempo,",
+        "start": 4.14,
+        "end": 4.6
+      },
+      {
+        "text": "eu",
+        "start": 4.9,
+        "end": 4.98
+      },
+      {
+        "text": "ligue",
+        "start": 4.98,
+        "end": 5.24
+      },
+      {
+        "text": "-te.",
+        "start": 5.24,
+        "end": 5.46
+      },
+      {
+        "text": "Condição",
+        "start": 5.92,
+        "end": 6.3
+      },
+      {
+        "text": "real.",
+        "start": 6.3,
+        "end": 6.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01133",
+    "text": "Já alguma vez foste aos Estados Unidos?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Já alguma vez foste aos Estados Unidos?\",\"pt-PT\"]]",
+      "[[\"Já alguma vez foste aos Estados Unidos?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 7.29,
+    "end": 10.29,
+    "words": [
+      {
+        "text": "Já",
+        "start": 0.59,
+        "end": 0.79
+      },
+      {
+        "text": "alguma",
+        "start": 0.79,
+        "end": 0.97
+      },
+      {
+        "text": "vez",
+        "start": 0.97,
+        "end": 1.25
+      },
+      {
+        "text": "foste",
+        "start": 1.25,
+        "end": 1.57
+      },
+      {
+        "text": "aos",
+        "start": 1.57,
+        "end": 1.67
+      },
+      {
+        "text": "Estados",
+        "start": 1.67,
+        "end": 1.93
+      },
+      {
+        "text": "Unidos?",
+        "start": 1.93,
+        "end": 2.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01135",
+    "text": "Eu tenho de ir agora. Eu ligo-te",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho de ir agora. Eu ligo-te\",\"pt-PT\"]]",
+      "[[\"Eu tenho de ir agora. Eu ligo-te\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 10.29,
+    "end": 13.15,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.65,
+        "end": 0.83
+      },
+      {
+        "text": "tenho",
+        "start": 0.83,
+        "end": 1.01
+      },
+      {
+        "text": "de",
+        "start": 1.01,
+        "end": 1.17
+      },
+      {
+        "text": "ir",
+        "start": 1.17,
+        "end": 1.23
+      },
+      {
+        "text": "agora.",
+        "start": 1.23,
+        "end": 1.51
+      },
+      {
+        "text": "Eu",
+        "start": 1.99,
+        "end": 2.09
+      },
+      {
+        "text": "ligue",
+        "start": 2.09,
+        "end": 2.27
+      },
+      {
+        "text": "-te.",
+        "start": 2.27,
+        "end": 2.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01136",
+    "text": "Já alguma vez viajaste de avião?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Já alguma vez viajaste de avião?\",\"pt-PT\"]]",
+      "[[\"Já alguma vez viajaste de avião?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 13.15,
+    "end": 16.05,
+    "words": [
+      {
+        "text": "Já",
+        "start": 0.37,
+        "end": 0.89
+      },
+      {
+        "text": "alguma",
+        "start": 0.89,
+        "end": 1.09
+      },
+      {
+        "text": "vez",
+        "start": 1.09,
+        "end": 1.39
+      },
+      {
+        "text": "viajaste",
+        "start": 1.39,
+        "end": 1.89
+      },
+      {
+        "text": "de",
+        "start": 1.89,
+        "end": 2.05
+      },
+      {
+        "text": "avião?",
+        "start": 2.05,
+        "end": 2.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01137",
+    "text": "Eu acho que devias experimentar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu acho que devias experimentar\",\"pt-PT\"]]",
+      "[[\"Eu acho que devias experimentar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 16.05,
+    "end": 18.55,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.55,
+        "end": 0.71
+      },
+      {
+        "text": "acho",
+        "start": 0.71,
+        "end": 0.89
+      },
+      {
+        "text": "que",
+        "start": 0.89,
+        "end": 0.99
+      },
+      {
+        "text": "devias",
+        "start": 0.99,
+        "end": 1.33
+      },
+      {
+        "text": "experimentar.",
+        "start": 1.33,
+        "end": 1.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01138",
+    "text": "Eu tenho de ir agora",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho de ir agora\",\"pt-PT\"]]",
+      "[[\"Eu tenho de ir agora\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 18.55,
+    "end": 20.38,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.51,
+        "end": 0.73
+      },
+      {
+        "text": "tenho",
+        "start": 0.73,
+        "end": 0.91
+      },
+      {
+        "text": "de",
+        "start": 0.91,
+        "end": 1.07
+      },
+      {
+        "text": "ir",
+        "start": 1.07,
+        "end": 1.13
+      },
+      {
+        "text": "agora.",
+        "start": 1.13,
+        "end": 1.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01139",
+    "text": "Podia contar-me mais?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Podia contar-me mais?\",\"pt-PT\"]]",
+      "[[\"Podia contar-me mais?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 20.38,
+    "end": 22.44,
+    "words": [
+      {
+        "text": "Podia",
+        "start": 0.4,
+        "end": 0.86
+      },
+      {
+        "text": "contar",
+        "start": 0.86,
+        "end": 1.08
+      },
+      {
+        "text": "-me",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "text": "mais.",
+        "start": 1.28,
+        "end": 1.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01140",
+    "text": "Se eu tiver tempo, eu ligo-te",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Se eu tiver tempo, eu ligo-te\",\"pt-PT\"]]",
+      "[[\"Se eu tiver tempo, eu ligo-te\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "12",
+    "start": 22.44,
+    "end": 24.58,
+    "words": [
+      {
+        "text": "Se",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "text": "eu",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "tiver",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "tempo,",
+        "start": 0.88,
+        "end": 1.3
+      },
+      {
+        "text": "eu",
+        "start": 1.6,
+        "end": 1.72
+      },
+      {
+        "text": "ligue",
+        "start": 1.72,
+        "end": 1.94
+      },
+      {
+        "text": "-te.",
+        "start": 1.94,
+        "end": 2.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01141",
+    "text": "Tema 1. For, since, just e recently. O present perfect liga o passado ao agora. For diz a duração. Since diz o ponto de partida. Just é agora mesmo. Recently é há pouco tempo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 1. For, since, just e recently. O present perfect liga o passado ao agora. For diz a duração. Since diz o ponto de partida. Just é agora mesmo. Recently é há pouco tempo.\",\"pt-PT\"]]",
+      "[[\"Tema 1. For, since, just e recently. O present perfect liga o passado ao agora. For diz a duração. Since diz o ponto de partida. Just é agora mesmo. Recently é há pouco tempo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 24.58,
+    "end": 42.5,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 1.28
+      },
+      {
+        "text": "1.",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "For,",
+        "start": 2.16,
+        "end": 2.44
+      },
+      {
+        "text": "since,",
+        "start": 2.78,
+        "end": 3.22
+      },
+      {
+        "text": "just",
+        "start": 3.64,
+        "end": 4.1
+      },
+      {
+        "text": "e",
+        "start": 4.1,
+        "end": 4.5
+      },
+      {
+        "text": "recently.",
+        "start": 4.5,
+        "end": 4.96
+      },
+      {
+        "text": "O",
+        "start": 5.62,
+        "end": 5.88
+      },
+      {
+        "text": "present",
+        "start": 5.88,
+        "end": 6.16
+      },
+      {
+        "text": "perfect",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "liga",
+        "start": 6.64,
+        "end": 7.18
+      },
+      {
+        "text": "o",
+        "start": 7.18,
+        "end": 7.3
+      },
+      {
+        "text": "passado",
+        "start": 7.3,
+        "end": 7.76
+      },
+      {
+        "text": "ao",
+        "start": 7.76,
+        "end": 8.18
+      },
+      {
+        "text": "agora.",
+        "start": 8.18,
+        "end": 8.52
+      },
+      {
+        "text": "For",
+        "start": 9.18,
+        "end": 9.48
+      },
+      {
+        "text": "diz",
+        "start": 9.48,
+        "end": 9.88
+      },
+      {
+        "text": "a",
+        "start": 9.88,
+        "end": 10.02
+      },
+      {
+        "text": "duração.",
+        "start": 10.02,
+        "end": 10.42
+      },
+      {
+        "text": "Since",
+        "start": 10.98,
+        "end": 11.42
+      },
+      {
+        "text": "diz",
+        "start": 11.42,
+        "end": 11.96
+      },
+      {
+        "text": "o",
+        "start": 11.96,
+        "end": 12.04
+      },
+      {
+        "text": "ponto",
+        "start": 12.04,
+        "end": 12.3
+      },
+      {
+        "text": "de",
+        "start": 12.3,
+        "end": 12.46
+      },
+      {
+        "text": "partida.",
+        "start": 12.46,
+        "end": 12.92
+      },
+      {
+        "text": "Just",
+        "start": 13.6,
+        "end": 13.94
+      },
+      {
+        "text": "é",
+        "start": 13.94,
+        "end": 14.52
+      },
+      {
+        "text": "agora",
+        "start": 14.52,
+        "end": 14.84
+      },
+      {
+        "text": "mesmo.",
+        "start": 14.84,
+        "end": 15.16
+      },
+      {
+        "text": "Recently",
+        "start": 15.78,
+        "end": 16.2
+      },
+      {
+        "text": "é",
+        "start": 16.2,
+        "end": 16.8
+      },
+      {
+        "text": "a",
+        "start": 16.8,
+        "end": 16.86
+      },
+      {
+        "text": "pouco",
+        "start": 16.86,
+        "end": 17.1
+      },
+      {
+        "text": "tempo.",
+        "start": 17.1,
+        "end": 17.38
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01143",
+    "text": "I have lived here for five years significa Eu moro aqui há cinco anos. For mais a duração: for five years. Em português usa-se o presente; em inglês, have lived.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have lived here for five years significa Eu moro aqui há cinco anos. For mais a duração: for five years. Em português usa-se o presente; em inglês, have lived.\",\"pt-PT\"]]",
+      "[[\"I have lived here for five years significa Eu moro aqui há cinco anos. For mais a duração: for five years. Em português usa-se o presente; em inglês, have lived.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 42.5,
+    "end": 55.17,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.54,
+        "end": 0.72
+      },
+      {
+        "text": "have",
+        "start": 0.72,
+        "end": 0.9
+      },
+      {
+        "text": "lived",
+        "start": 0.9,
+        "end": 1.14
+      },
+      {
+        "text": "here",
+        "start": 1.14,
+        "end": 1.34
+      },
+      {
+        "text": "for",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "text": "5",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "years.",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "Significa,",
+        "start": 2.68,
+        "end": 3.26
+      },
+      {
+        "text": "eu",
+        "start": 3.62,
+        "end": 3.74
+      },
+      {
+        "text": "moro",
+        "start": 3.74,
+        "end": 3.98
+      },
+      {
+        "text": "aqui",
+        "start": 3.98,
+        "end": 4.22
+      },
+      {
+        "text": "há",
+        "start": 4.22,
+        "end": 4.4
+      },
+      {
+        "text": "5",
+        "start": 4.4,
+        "end": 4.74
+      },
+      {
+        "text": "anos.",
+        "start": 4.74,
+        "end": 5.02
+      },
+      {
+        "text": "For",
+        "start": 5.68,
+        "end": 6.0
+      },
+      {
+        "text": "mais",
+        "start": 6.0,
+        "end": 6.52
+      },
+      {
+        "text": "a",
+        "start": 6.52,
+        "end": 6.66
+      },
+      {
+        "text": "duração.",
+        "start": 6.66,
+        "end": 7.1
+      },
+      {
+        "text": "por",
+        "start": 7.1,
+        "end": 7.66
+      },
+      {
+        "text": "cinco",
+        "start": 7.66,
+        "end": 8.04
+      },
+      {
+        "text": "anos.",
+        "start": 8.04,
+        "end": 8.34
+      },
+      {
+        "text": "Em",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "português",
+        "start": 9.04,
+        "end": 9.58
+      },
+      {
+        "text": "usa",
+        "start": 9.58,
+        "end": 9.84
+      },
+      {
+        "text": "-se",
+        "start": 9.84,
+        "end": 10.0
+      },
+      {
+        "text": "o",
+        "start": 10.0,
+        "end": 10.04
+      },
+      {
+        "text": "presente.",
+        "start": 10.04,
+        "end": 10.32
+      },
+      {
+        "text": "Em",
+        "start": 10.82,
+        "end": 10.9
+      },
+      {
+        "text": "inglês,",
+        "start": 10.9,
+        "end": 11.28
+      },
+      {
+        "text": "have",
+        "start": 11.7,
+        "end": 11.88
+      },
+      {
+        "text": "lived.",
+        "start": 11.88,
+        "end": 12.22
+      }
+    ],
+    "ratio": 0.8667
+  },
+  {
+    "id": "sulafat-c8-c16-01145",
+    "text": "I have lived here since 2020 significa Eu moro aqui desde 2020. Since mais o momento em que começou.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have lived here since 2020 significa Eu moro aqui desde 2020. Since mais o momento em que começou.\",\"pt-PT\"]]",
+      "[[\"I have lived here since 2020 significa Eu moro aqui desde 2020. Since mais o momento em que começou.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 55.17,
+    "end": 63.63,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.45,
+        "end": 0.77
+      },
+      {
+        "text": "have",
+        "start": 0.77,
+        "end": 0.93
+      },
+      {
+        "text": "lived",
+        "start": 0.93,
+        "end": 1.15
+      },
+      {
+        "text": "here",
+        "start": 1.15,
+        "end": 1.39
+      },
+      {
+        "text": "since",
+        "start": 1.39,
+        "end": 1.59
+      },
+      {
+        "text": "2020.",
+        "start": 1.59,
+        "end": 2.23
+      },
+      {
+        "text": "Significa,",
+        "start": 2.83,
+        "end": 3.41
+      },
+      {
+        "text": "eu",
+        "start": 3.87,
+        "end": 3.97
+      },
+      {
+        "text": "moro",
+        "start": 3.97,
+        "end": 4.17
+      },
+      {
+        "text": "aqui",
+        "start": 4.17,
+        "end": 4.39
+      },
+      {
+        "text": "desde",
+        "start": 4.39,
+        "end": 4.65
+      },
+      {
+        "text": "2020.",
+        "start": 4.65,
+        "end": 5.21
+      },
+      {
+        "text": "Since,",
+        "start": 5.89,
+        "end": 6.33
+      },
+      {
+        "text": "mais",
+        "start": 6.69,
+        "end": 6.97
+      },
+      {
+        "text": "um",
+        "start": 6.97,
+        "end": 7.11
+      },
+      {
+        "text": "momento",
+        "start": 7.11,
+        "end": 7.43
+      },
+      {
+        "text": "em",
+        "start": 7.43,
+        "end": 7.59
+      },
+      {
+        "text": "que",
+        "start": 7.59,
+        "end": 7.63
+      },
+      {
+        "text": "começou.",
+        "start": 7.63,
+        "end": 7.91
+      }
+    ],
+    "ratio": 0.9474
+  },
+  {
+    "id": "sulafat-c8-c16-01147",
+    "text": "I have just arrived significa Eu acabei de chegar. Just vem entre have e o particípio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have just arrived significa Eu acabei de chegar. Just vem entre have e o particípio.\",\"pt-PT\"]]",
+      "[[\"I have just arrived significa Eu acabei de chegar. Just vem entre have e o particípio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 63.63,
+    "end": 71.02,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.55,
+        "end": 0.65
+      },
+      {
+        "text": "have",
+        "start": 0.65,
+        "end": 0.83
+      },
+      {
+        "text": "just",
+        "start": 0.83,
+        "end": 1.11
+      },
+      {
+        "text": "arrived.",
+        "start": 1.11,
+        "end": 1.55
+      },
+      {
+        "text": "Significa,",
+        "start": 2.13,
+        "end": 2.63
+      },
+      {
+        "text": "eu",
+        "start": 3.03,
+        "end": 3.13
+      },
+      {
+        "text": "acabei",
+        "start": 3.13,
+        "end": 3.49
+      },
+      {
+        "text": "de",
+        "start": 3.49,
+        "end": 3.65
+      },
+      {
+        "text": "chegar.",
+        "start": 3.65,
+        "end": 3.87
+      },
+      {
+        "text": "Just,",
+        "start": 4.59,
+        "end": 4.89
+      },
+      {
+        "text": "vem",
+        "start": 5.19,
+        "end": 5.35
+      },
+      {
+        "text": "entre",
+        "start": 5.35,
+        "end": 5.71
+      },
+      {
+        "text": "have",
+        "start": 5.71,
+        "end": 6.05
+      },
+      {
+        "text": "e",
+        "start": 6.05,
+        "end": 6.37
+      },
+      {
+        "text": "o",
+        "start": 6.37,
+        "end": 6.47
+      },
+      {
+        "text": "participio.",
+        "start": 6.47,
+        "end": 6.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01149",
+    "text": "I have seen her recently significa Eu vi-a há pouco tempo. Recently costuma vir no fim.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have seen her recently significa Eu vi-a há pouco tempo. Recently costuma vir no fim.\",\"pt-PT\"]]",
+      "[[\"I have seen her recently significa Eu vi-a há pouco tempo. Recently costuma vir no fim.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 71.02,
+    "end": 77.62,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "have",
+        "start": 0.56,
+        "end": 0.7
+      },
+      {
+        "text": "seen",
+        "start": 0.7,
+        "end": 0.96
+      },
+      {
+        "text": "her",
+        "start": 0.96,
+        "end": 1.16
+      },
+      {
+        "text": "recently.",
+        "start": 1.16,
+        "end": 1.56
+      },
+      {
+        "text": "Significa,",
+        "start": 2.22,
+        "end": 2.76
+      },
+      {
+        "text": "eu",
+        "start": 3.2,
+        "end": 3.32
+      },
+      {
+        "text": "via",
+        "start": 3.32,
+        "end": 3.56
+      },
+      {
+        "text": "há",
+        "start": 3.56,
+        "end": 3.78
+      },
+      {
+        "text": "pouco",
+        "start": 3.78,
+        "end": 3.94
+      },
+      {
+        "text": "tempo.",
+        "start": 3.94,
+        "end": 4.22
+      },
+      {
+        "text": "Recently,",
+        "start": 4.84,
+        "end": 5.18
+      },
+      {
+        "text": "costuma",
+        "start": 5.6,
+        "end": 5.88
+      },
+      {
+        "text": "vir",
+        "start": 5.88,
+        "end": 6.04
+      },
+      {
+        "text": "no",
+        "start": 6.04,
+        "end": 6.16
+      },
+      {
+        "text": "fim.",
+        "start": 6.16,
+        "end": 6.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01151",
+    "text": "How long have you lived here? significa Há quanto tempo moras aqui?. How long pergunta pela duração.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"How long have you lived here? significa Há quanto tempo moras aqui?. How long pergunta pela duração.\",\"pt-PT\"]]",
+      "[[\"How long have you lived here? significa Há quanto tempo moras aqui?. How long pergunta pela duração.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 77.62,
+    "end": 85.22,
+    "words": [
+      {
+        "text": "como",
+        "start": 0.28,
+        "end": 0.8
+      },
+      {
+        "text": "você",
+        "start": 0.8,
+        "end": 1.3
+      },
+      {
+        "text": "vive",
+        "start": 1.3,
+        "end": 1.5
+      },
+      {
+        "text": "aqui?",
+        "start": 1.5,
+        "end": 1.76
+      },
+      {
+        "text": "Significa,",
+        "start": 2.38,
+        "end": 2.9
+      },
+      {
+        "text": "a",
+        "start": 3.36,
+        "end": 3.4
+      },
+      {
+        "text": "quanto",
+        "start": 3.4,
+        "end": 3.62
+      },
+      {
+        "text": "tempo",
+        "start": 3.62,
+        "end": 3.94
+      },
+      {
+        "text": "moras",
+        "start": 3.94,
+        "end": 4.34
+      },
+      {
+        "text": "aqui?",
+        "start": 4.34,
+        "end": 4.58
+      },
+      {
+        "text": "How",
+        "start": 5.36,
+        "end": 5.54
+      },
+      {
+        "text": "long?",
+        "start": 5.54,
+        "end": 5.9
+      },
+      {
+        "text": "Pergunta",
+        "start": 6.14,
+        "end": 6.36
+      },
+      {
+        "text": "pela",
+        "start": 6.36,
+        "end": 6.6
+      },
+      {
+        "text": "duração.",
+        "start": 6.6,
+        "end": 7.12
+      }
+    ],
+    "ratio": 0.7647
+  },
+  {
+    "id": "sulafat-c8-c16-01153",
+    "text": "Há quanto tempo trabalhas aqui? Há dois anos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há quanto tempo trabalhas aqui? Há dois anos\",\"pt-PT\"]]",
+      "[[\"Há quanto tempo trabalhas aqui? Há dois anos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 85.22,
+    "end": 88.82,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.48,
+        "end": 0.5
+      },
+      {
+        "text": "quanto",
+        "start": 0.5,
+        "end": 0.7
+      },
+      {
+        "text": "tempo",
+        "start": 0.7,
+        "end": 0.98
+      },
+      {
+        "text": "trabalhas",
+        "start": 0.98,
+        "end": 1.44
+      },
+      {
+        "text": "aqui?",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "A",
+        "start": 2.5,
+        "end": 2.54
+      },
+      {
+        "text": "dois",
+        "start": 2.54,
+        "end": 2.76
+      },
+      {
+        "text": "anos.",
+        "start": 2.76,
+        "end": 3.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01155",
+    "text": "Eu acabei de comer",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu acabei de comer\",\"pt-PT\"]]",
+      "[[\"Eu acabei de comer\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 88.82,
+    "end": 90.77,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.56,
+        "end": 0.66
+      },
+      {
+        "text": "acabei",
+        "start": 0.66,
+        "end": 1.02
+      },
+      {
+        "text": "de",
+        "start": 1.02,
+        "end": 1.2
+      },
+      {
+        "text": "comer.",
+        "start": 1.2,
+        "end": 1.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01156",
+    "text": "Eu moro aqui há cinco anos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu moro aqui há cinco anos\",\"pt-PT\"]]",
+      "[[\"Eu moro aqui há cinco anos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 90.77,
+    "end": 93.08,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.51,
+        "end": 0.61
+      },
+      {
+        "text": "moro",
+        "start": 0.61,
+        "end": 0.81
+      },
+      {
+        "text": "aqui",
+        "start": 0.81,
+        "end": 1.05
+      },
+      {
+        "text": "há",
+        "start": 1.05,
+        "end": 1.23
+      },
+      {
+        "text": "cinco",
+        "start": 1.23,
+        "end": 1.55
+      },
+      {
+        "text": "anos.",
+        "start": 1.55,
+        "end": 1.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01157",
+    "text": "Eu moro aqui desde 2020",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu moro aqui desde 2020\",\"pt-PT\"]]",
+      "[[\"Eu moro aqui desde 2020\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 93.08,
+    "end": 95.84,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "moro",
+        "start": 0.72,
+        "end": 0.92
+      },
+      {
+        "text": "aqui",
+        "start": 0.92,
+        "end": 1.18
+      },
+      {
+        "text": "desde",
+        "start": 1.18,
+        "end": 1.54
+      },
+      {
+        "text": "2020.",
+        "start": 1.54,
+        "end": 2.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01158",
+    "text": "Eu acabei de chegar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu acabei de chegar\",\"pt-PT\"]]",
+      "[[\"Eu acabei de chegar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 95.84,
+    "end": 97.81,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.58,
+        "end": 0.78
+      },
+      {
+        "text": "acabei",
+        "start": 0.78,
+        "end": 1.08
+      },
+      {
+        "text": "de",
+        "start": 1.08,
+        "end": 1.24
+      },
+      {
+        "text": "chegar.",
+        "start": 1.24,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01159",
+    "text": "Eu vi-a há pouco tempo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vi-a há pouco tempo\",\"pt-PT\"]]",
+      "[[\"Eu vi-a há pouco tempo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 97.81,
+    "end": 99.38,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.51,
+        "end": 0.67
+      },
+      {
+        "text": "via",
+        "start": 0.67,
+        "end": 0.91
+      },
+      {
+        "text": "a",
+        "start": 0.91,
+        "end": 1.07
+      },
+      {
+        "text": "pouco",
+        "start": 1.07,
+        "end": 1.25
+      },
+      {
+        "text": "tempo.",
+        "start": 1.25,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01160",
+    "text": "Há quanto tempo moras aqui?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há quanto tempo moras aqui?\",\"pt-PT\"]]",
+      "[[\"Há quanto tempo moras aqui?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.1"
+    ],
+    "batch": "12",
+    "start": 99.38,
+    "end": 102.01,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "quanto",
+        "start": 1.04,
+        "end": 1.24
+      },
+      {
+        "text": "tempo",
+        "start": 1.24,
+        "end": 1.54
+      },
+      {
+        "text": "moras",
+        "start": 1.54,
+        "end": 1.94
+      },
+      {
+        "text": "aqui?",
+        "start": 1.94,
+        "end": 2.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01161",
+    "text": "Tema 2. Present perfect ou passado simples?. Se a ação acabou e dizes quando, usa o passado simples. Se continua até agora, ou não dizes quando, usa o present perfect.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 2. Present perfect ou passado simples?. Se a ação acabou e dizes quando, usa o passado simples. Se continua até agora, ou não dizes quando, usa o present perfect.\",\"pt-PT\"]]",
+      "[[\"Tema 2. Present perfect ou passado simples?. Se a ação acabou e dizes quando, usa o passado simples. Se continua até agora, ou não dizes quando, usa o present perfect.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 102.01,
+    "end": 114.95,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.47,
+        "end": 0.71
+      },
+      {
+        "text": "2.",
+        "start": 0.71,
+        "end": 1.01
+      },
+      {
+        "text": "Present",
+        "start": 1.53,
+        "end": 1.89
+      },
+      {
+        "text": "Perfect",
+        "start": 1.89,
+        "end": 2.29
+      },
+      {
+        "text": "ou",
+        "start": 2.29,
+        "end": 2.77
+      },
+      {
+        "text": "Passado",
+        "start": 2.77,
+        "end": 3.21
+      },
+      {
+        "text": "Simples?",
+        "start": 3.21,
+        "end": 3.63
+      },
+      {
+        "text": "Se",
+        "start": 4.69,
+        "end": 4.71
+      },
+      {
+        "text": "a",
+        "start": 4.71,
+        "end": 4.81
+      },
+      {
+        "text": "ação",
+        "start": 4.81,
+        "end": 5.01
+      },
+      {
+        "text": "acabou",
+        "start": 5.01,
+        "end": 5.39
+      },
+      {
+        "text": "e",
+        "start": 5.39,
+        "end": 5.75
+      },
+      {
+        "text": "dizes",
+        "start": 5.75,
+        "end": 6.09
+      },
+      {
+        "text": "quando,",
+        "start": 6.09,
+        "end": 6.47
+      },
+      {
+        "text": "usa",
+        "start": 6.95,
+        "end": 7.13
+      },
+      {
+        "text": "o",
+        "start": 7.13,
+        "end": 7.21
+      },
+      {
+        "text": "passado",
+        "start": 7.21,
+        "end": 7.57
+      },
+      {
+        "text": "simples.",
+        "start": 7.57,
+        "end": 8.03
+      },
+      {
+        "text": "Se",
+        "start": 8.55,
+        "end": 8.77
+      },
+      {
+        "text": "continua",
+        "start": 8.77,
+        "end": 9.19
+      },
+      {
+        "text": "até",
+        "start": 9.19,
+        "end": 9.53
+      },
+      {
+        "text": "agora",
+        "start": 9.53,
+        "end": 9.97
+      },
+      {
+        "text": "ou",
+        "start": 9.97,
+        "end": 10.35
+      },
+      {
+        "text": "não",
+        "start": 10.35,
+        "end": 10.55
+      },
+      {
+        "text": "dizes",
+        "start": 10.55,
+        "end": 10.85
+      },
+      {
+        "text": "quando,",
+        "start": 10.85,
+        "end": 11.13
+      },
+      {
+        "text": "usa",
+        "start": 11.45,
+        "end": 11.71
+      },
+      {
+        "text": "o",
+        "start": 11.71,
+        "end": 11.81
+      },
+      {
+        "text": "present",
+        "start": 11.81,
+        "end": 12.09
+      },
+      {
+        "text": "perfect.",
+        "start": 12.09,
+        "end": 12.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01163",
+    "text": "I lived there in 2019 significa Eu morei lá em 2019. Acabou e tem data: passado simples.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I lived there in 2019 significa Eu morei lá em 2019. Acabou e tem data: passado simples.\",\"pt-PT\"]]",
+      "[[\"I lived there in 2019 significa Eu morei lá em 2019. Acabou e tem data: passado simples.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 114.95,
+    "end": 124.3,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.67
+      },
+      {
+        "text": "lived",
+        "start": 0.67,
+        "end": 0.95
+      },
+      {
+        "text": "there",
+        "start": 0.95,
+        "end": 1.25
+      },
+      {
+        "text": "in",
+        "start": 1.25,
+        "end": 1.41
+      },
+      {
+        "text": "2019.",
+        "start": 1.41,
+        "end": 2.05
+      },
+      {
+        "text": "Significa,",
+        "start": 2.59,
+        "end": 3.19
+      },
+      {
+        "text": "eu",
+        "start": 3.63,
+        "end": 3.69
+      },
+      {
+        "text": "morei",
+        "start": 3.69,
+        "end": 4.03
+      },
+      {
+        "text": "lá",
+        "start": 4.03,
+        "end": 4.19
+      },
+      {
+        "text": "em",
+        "start": 4.19,
+        "end": 4.35
+      },
+      {
+        "text": "2019.",
+        "start": 4.35,
+        "end": 4.83
+      },
+      {
+        "text": "Acabou",
+        "start": 5.63,
+        "end": 6.15
+      },
+      {
+        "text": "e",
+        "start": 6.15,
+        "end": 6.43
+      },
+      {
+        "text": "tem",
+        "start": 6.43,
+        "end": 6.57
+      },
+      {
+        "text": "data.",
+        "start": 6.57,
+        "end": 6.77
+      },
+      {
+        "text": "Passado",
+        "start": 7.31,
+        "end": 7.73
+      },
+      {
+        "text": "simples.",
+        "start": 7.73,
+        "end": 8.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01165",
+    "text": "I have lived there significa Eu já morei lá. Experiência de vida, sem dizer quando: present perfect.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have lived there significa Eu já morei lá. Experiência de vida, sem dizer quando: present perfect.\",\"pt-PT\"]]",
+      "[[\"I have lived there significa Eu já morei lá. Experiência de vida, sem dizer quando: present perfect.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 124.3,
+    "end": 130.89,
+    "words": [
+      {
+        "text": "eu",
+        "start": 1.3,
+        "end": 1.94
+      },
+      {
+        "text": "já",
+        "start": 1.94,
+        "end": 2.06
+      },
+      {
+        "text": "morei",
+        "start": 2.06,
+        "end": 2.4
+      },
+      {
+        "text": "lá,",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "experiência",
+        "start": 2.98,
+        "end": 3.46
+      },
+      {
+        "text": "de",
+        "start": 3.46,
+        "end": 3.74
+      },
+      {
+        "text": "vida,",
+        "start": 3.74,
+        "end": 4.0
+      },
+      {
+        "text": "sem",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "dizer",
+        "start": 4.48,
+        "end": 4.68
+      },
+      {
+        "text": "quando,",
+        "start": 4.68,
+        "end": 5.0
+      },
+      {
+        "text": "present",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "perfect.",
+        "start": 5.76,
+        "end": 6.2
+      }
+    ],
+    "ratio": 0.7059
+  },
+  {
+    "id": "sulafat-c8-c16-01167",
+    "text": "I have lived here since May significa Eu moro aqui desde maio. Ainda moras: present perfect.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have lived here since May significa Eu moro aqui desde maio. Ainda moras: present perfect.\",\"pt-PT\"]]",
+      "[[\"I have lived here since May significa Eu moro aqui desde maio. Ainda moras: present perfect.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 130.89,
+    "end": 138.4,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.39,
+        "end": 0.59
+      },
+      {
+        "text": "have",
+        "start": 0.59,
+        "end": 0.75
+      },
+      {
+        "text": "lived",
+        "start": 0.75,
+        "end": 0.95
+      },
+      {
+        "text": "here",
+        "start": 0.95,
+        "end": 1.21
+      },
+      {
+        "text": "since",
+        "start": 1.21,
+        "end": 1.43
+      },
+      {
+        "text": "May,",
+        "start": 1.43,
+        "end": 1.81
+      },
+      {
+        "text": "significa",
+        "start": 2.25,
+        "end": 2.71
+      },
+      {
+        "text": "eu",
+        "start": 2.71,
+        "end": 3.37
+      },
+      {
+        "text": "moro",
+        "start": 3.37,
+        "end": 3.59
+      },
+      {
+        "text": "aqui",
+        "start": 3.59,
+        "end": 3.79
+      },
+      {
+        "text": "desde",
+        "start": 3.79,
+        "end": 4.01
+      },
+      {
+        "text": "maio.",
+        "start": 4.01,
+        "end": 4.45
+      },
+      {
+        "text": "Ainda",
+        "start": 4.95,
+        "end": 5.19
+      },
+      {
+        "text": "moras?",
+        "start": 5.19,
+        "end": 5.57
+      },
+      {
+        "text": "Present",
+        "start": 6.23,
+        "end": 6.47
+      },
+      {
+        "text": "perfect.",
+        "start": 6.47,
+        "end": 6.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01169",
+    "text": "When did you arrive? significa Quando chegaste?. Com when, pergunta-se com o passado simples.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"When did you arrive? significa Quando chegaste?. Com when, pergunta-se com o passado simples.\",\"pt-PT\"]]",
+      "[[\"When did you arrive? significa Quando chegaste?. Com when, pergunta-se com o passado simples.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 138.4,
+    "end": 147.23,
+    "words": [
+      {
+        "text": "When",
+        "start": 0.66,
+        "end": 0.88
+      },
+      {
+        "text": "did",
+        "start": 0.88,
+        "end": 1.08
+      },
+      {
+        "text": "you",
+        "start": 1.08,
+        "end": 1.3
+      },
+      {
+        "text": "arrive?",
+        "start": 1.3,
+        "end": 1.74
+      },
+      {
+        "text": "Significa",
+        "start": 2.32,
+        "end": 2.76
+      },
+      {
+        "text": "quando",
+        "start": 2.76,
+        "end": 3.34
+      },
+      {
+        "text": "chegaste.",
+        "start": 3.34,
+        "end": 3.94
+      },
+      {
+        "text": "Com",
+        "start": 4.5,
+        "end": 4.76
+      },
+      {
+        "text": "when,",
+        "start": 4.76,
+        "end": 5.32
+      },
+      {
+        "text": "pergunta",
+        "start": 5.64,
+        "end": 6.1
+      },
+      {
+        "text": "-se",
+        "start": 6.1,
+        "end": 6.3
+      },
+      {
+        "text": "com",
+        "start": 6.3,
+        "end": 6.5
+      },
+      {
+        "text": "o",
+        "start": 6.5,
+        "end": 6.58
+      },
+      {
+        "text": "passado",
+        "start": 6.58,
+        "end": 6.82
+      },
+      {
+        "text": "simples.",
+        "start": 6.82,
+        "end": 7.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01171",
+    "text": "I saw him yesterday significa Eu vi-o ontem. Com yesterday nunca se usa have seen.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I saw him yesterday significa Eu vi-o ontem. Com yesterday nunca se usa have seen.\",\"pt-PT\"]]",
+      "[[\"I saw him yesterday significa Eu vi-o ontem. Com yesterday nunca se usa have seen.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 147.23,
+    "end": 153.8,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 1.53,
+        "end": 2.15
+      },
+      {
+        "text": "vi",
+        "start": 2.15,
+        "end": 2.37
+      },
+      {
+        "text": "o",
+        "start": 2.37,
+        "end": 2.47
+      },
+      {
+        "text": "ontem.",
+        "start": 2.47,
+        "end": 2.89
+      },
+      {
+        "text": "Com",
+        "start": 3.19,
+        "end": 3.51
+      },
+      {
+        "text": "yesterday",
+        "start": 3.51,
+        "end": 3.99
+      },
+      {
+        "text": "nunca",
+        "start": 3.99,
+        "end": 4.67
+      },
+      {
+        "text": "se",
+        "start": 4.67,
+        "end": 4.99
+      },
+      {
+        "text": "usa",
+        "start": 4.99,
+        "end": 5.21
+      },
+      {
+        "text": "have",
+        "start": 5.21,
+        "end": 5.79
+      },
+      {
+        "text": "seen.",
+        "start": 5.79,
+        "end": 6.13
+      }
+    ],
+    "ratio": 0.6
+  },
+  {
+    "id": "sulafat-c8-c16-01173",
+    "text": "Eu já fui à Beira. Fui lá no ano passado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu já fui à Beira. Fui lá no ano passado\",\"pt-PT\"]]",
+      "[[\"Eu já fui à Beira. Fui lá no ano passado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 153.8,
+    "end": 157.01,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "já",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "text": "fui",
+        "start": 0.9,
+        "end": 1.08
+      },
+      {
+        "text": "a",
+        "start": 1.08,
+        "end": 1.22
+      },
+      {
+        "text": "beira,",
+        "start": 1.22,
+        "end": 1.5
+      },
+      {
+        "text": "fui",
+        "start": 1.78,
+        "end": 2.0
+      },
+      {
+        "text": "lá",
+        "start": 2.0,
+        "end": 2.18
+      },
+      {
+        "text": "no",
+        "start": 2.18,
+        "end": 2.3
+      },
+      {
+        "text": "ano",
+        "start": 2.3,
+        "end": 2.38
+      },
+      {
+        "text": "passado.",
+        "start": 2.38,
+        "end": 2.72
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01175",
+    "text": "Eu vi-a ontem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vi-a ontem\",\"pt-PT\"]]",
+      "[[\"Eu vi-a ontem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 157.01,
+    "end": 158.71,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.49,
+        "end": 0.61
+      },
+      {
+        "text": "vi",
+        "start": 0.61,
+        "end": 0.83
+      },
+      {
+        "text": "a",
+        "start": 0.83,
+        "end": 0.95
+      },
+      {
+        "text": "ontem.",
+        "start": 0.95,
+        "end": 1.33
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01176",
+    "text": "Eu morei lá em 2019",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu morei lá em 2019\",\"pt-PT\"]]",
+      "[[\"Eu morei lá em 2019\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 158.71,
+    "end": 161.17,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.37,
+        "end": 0.53
+      },
+      {
+        "text": "morei",
+        "start": 0.53,
+        "end": 0.91
+      },
+      {
+        "text": "lá",
+        "start": 0.91,
+        "end": 1.09
+      },
+      {
+        "text": "em",
+        "start": 1.09,
+        "end": 1.31
+      },
+      {
+        "text": "2019.",
+        "start": 1.31,
+        "end": 1.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01177",
+    "text": "Eu já morei lá",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu já morei lá\",\"pt-PT\"]]",
+      "[[\"Eu já morei lá\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 161.17,
+    "end": 162.95,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.59,
+        "end": 0.77
+      },
+      {
+        "text": "já",
+        "start": 0.77,
+        "end": 0.91
+      },
+      {
+        "text": "morei",
+        "start": 0.91,
+        "end": 1.23
+      },
+      {
+        "text": "lá.",
+        "start": 1.23,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01178",
+    "text": "Eu moro aqui desde maio",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu moro aqui desde maio\",\"pt-PT\"]]",
+      "[[\"Eu moro aqui desde maio\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 162.95,
+    "end": 165.31,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.37,
+        "end": 0.55
+      },
+      {
+        "text": "moro",
+        "start": 0.55,
+        "end": 0.81
+      },
+      {
+        "text": "aqui",
+        "start": 0.81,
+        "end": 1.01
+      },
+      {
+        "text": "desde",
+        "start": 1.01,
+        "end": 1.41
+      },
+      {
+        "text": "maio.",
+        "start": 1.41,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01179",
+    "text": "Quando chegaste?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quando chegaste?\",\"pt-PT\"]]",
+      "[[\"Quando chegaste?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 165.31,
+    "end": 166.97,
+    "words": [
+      {
+        "text": "Quando",
+        "start": 0.43,
+        "end": 0.61
+      },
+      {
+        "text": "chegaste?",
+        "start": 0.61,
+        "end": 1.19
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01180",
+    "text": "Eu vi-o ontem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vi-o ontem\",\"pt-PT\"]]",
+      "[[\"Eu vi-o ontem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.2"
+    ],
+    "batch": "12",
+    "start": 166.97,
+    "end": 168.66,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.47,
+        "end": 0.65
+      },
+      {
+        "text": "vi",
+        "start": 0.65,
+        "end": 0.83
+      },
+      {
+        "text": "o",
+        "start": 0.83,
+        "end": 0.95
+      },
+      {
+        "text": "ontem.",
+        "start": 0.95,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01182",
+    "text": "Tema 3. Present perfect continuous. Have been mais o verbo com ing mostra uma ação que começou antes e ainda está a acontecer, ou que acabou há instantes.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 3. Present perfect continuous. Have been mais o verbo com ing mostra uma ação que começou antes e ainda está a acontecer, ou que acabou há instantes.\",\"pt-PT\"]]",
+      "[[\"Tema 3. Present perfect continuous. Have been mais o verbo com ing mostra uma ação que começou antes e ainda está a acontecer, ou que acabou há instantes.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 168.66,
+    "end": 180.88,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.38,
+        "end": 0.6
+      },
+      {
+        "text": "3.",
+        "start": 0.6,
+        "end": 0.9
+      },
+      {
+        "text": "Present",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "perfect",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "continuous.",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "Have",
+        "start": 2.8,
+        "end": 3.88
+      },
+      {
+        "text": "been,",
+        "start": 3.88,
+        "end": 4.32
+      },
+      {
+        "text": "mais",
+        "start": 4.38,
+        "end": 4.86
+      },
+      {
+        "text": "o",
+        "start": 4.86,
+        "end": 5.04
+      },
+      {
+        "text": "verbo",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "com",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "i",
+        "start": 5.52,
+        "end": 5.78
+      },
+      {
+        "text": "-n",
+        "start": 5.78,
+        "end": 5.92
+      },
+      {
+        "text": "-g.",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "Mostra",
+        "start": 6.54,
+        "end": 7.04
+      },
+      {
+        "text": "uma",
+        "start": 7.04,
+        "end": 7.22
+      },
+      {
+        "text": "ação",
+        "start": 7.22,
+        "end": 7.48
+      },
+      {
+        "text": "que",
+        "start": 7.48,
+        "end": 7.62
+      },
+      {
+        "text": "começou",
+        "start": 7.62,
+        "end": 7.98
+      },
+      {
+        "text": "antes",
+        "start": 7.98,
+        "end": 8.5
+      },
+      {
+        "text": "e",
+        "start": 8.5,
+        "end": 8.96
+      },
+      {
+        "text": "ainda",
+        "start": 8.96,
+        "end": 9.22
+      },
+      {
+        "text": "está",
+        "start": 9.22,
+        "end": 9.5
+      },
+      {
+        "text": "a",
+        "start": 9.5,
+        "end": 9.58
+      },
+      {
+        "text": "acontecer,",
+        "start": 9.58,
+        "end": 9.92
+      },
+      {
+        "text": "ou",
+        "start": 10.38,
+        "end": 10.62
+      },
+      {
+        "text": "que",
+        "start": 10.62,
+        "end": 10.78
+      },
+      {
+        "text": "acabou",
+        "start": 10.78,
+        "end": 11.04
+      },
+      {
+        "text": "a",
+        "start": 11.04,
+        "end": 11.22
+      },
+      {
+        "text": "instantes.",
+        "start": 11.22,
+        "end": 11.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01184",
+    "text": "I have been studying significa Eu tenho estado a estudar. Have been mais studying: a ação continua.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have been studying significa Eu tenho estado a estudar. Have been mais studying: a ação continua.\",\"pt-PT\"]]",
+      "[[\"I have been studying significa Eu tenho estado a estudar. Have been mais studying: a ação continua.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 180.88,
+    "end": 189.07,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "text": "have",
+        "start": 0.58,
+        "end": 0.72
+      },
+      {
+        "text": "been",
+        "start": 0.72,
+        "end": 0.92
+      },
+      {
+        "text": "studying",
+        "start": 0.92,
+        "end": 1.38
+      },
+      {
+        "text": "significa",
+        "start": 1.38,
+        "end": 2.08
+      },
+      {
+        "text": "eu",
+        "start": 2.08,
+        "end": 2.94
+      },
+      {
+        "text": "tenho",
+        "start": 2.94,
+        "end": 3.14
+      },
+      {
+        "text": "estado",
+        "start": 3.14,
+        "end": 3.46
+      },
+      {
+        "text": "a",
+        "start": 3.46,
+        "end": 3.62
+      },
+      {
+        "text": "estudar.",
+        "start": 3.62,
+        "end": 4.06
+      },
+      {
+        "text": "Have",
+        "start": 4.76,
+        "end": 4.92
+      },
+      {
+        "text": "been,",
+        "start": 4.92,
+        "end": 5.22
+      },
+      {
+        "text": "mais",
+        "start": 5.7,
+        "end": 5.82
+      },
+      {
+        "text": "studying.",
+        "start": 5.82,
+        "end": 6.4
+      },
+      {
+        "text": "A",
+        "start": 7.06,
+        "end": 7.12
+      },
+      {
+        "text": "ação",
+        "start": 7.12,
+        "end": 7.32
+      },
+      {
+        "text": "continua.",
+        "start": 7.32,
+        "end": 7.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01186",
+    "text": "She has been working all day significa Ela tem estado a trabalhar o dia todo. Com he, she e it usa-se has been.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"She has been working all day significa Ela tem estado a trabalhar o dia todo. Com he, she e it usa-se has been.\",\"pt-PT\"]]",
+      "[[\"She has been working all day significa Ela tem estado a trabalhar o dia todo. Com he, she e it usa-se has been.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 189.07,
+    "end": 198.53,
+    "words": [
+      {
+        "text": "She",
+        "start": 0.41,
+        "end": 0.55
+      },
+      {
+        "text": "has",
+        "start": 0.55,
+        "end": 0.75
+      },
+      {
+        "text": "been",
+        "start": 0.75,
+        "end": 0.93
+      },
+      {
+        "text": "working",
+        "start": 0.93,
+        "end": 1.23
+      },
+      {
+        "text": "all",
+        "start": 1.23,
+        "end": 1.61
+      },
+      {
+        "text": "day,",
+        "start": 1.61,
+        "end": 1.89
+      },
+      {
+        "text": "significa",
+        "start": 2.23,
+        "end": 2.69
+      },
+      {
+        "text": "ela",
+        "start": 2.69,
+        "end": 3.45
+      },
+      {
+        "text": "tem",
+        "start": 3.45,
+        "end": 3.63
+      },
+      {
+        "text": "estado",
+        "start": 3.63,
+        "end": 3.91
+      },
+      {
+        "text": "a",
+        "start": 3.91,
+        "end": 4.09
+      },
+      {
+        "text": "Trabalhar",
+        "start": 4.09,
+        "end": 4.47
+      },
+      {
+        "text": "o",
+        "start": 4.47,
+        "end": 4.65
+      },
+      {
+        "text": "dia",
+        "start": 4.65,
+        "end": 4.87
+      },
+      {
+        "text": "todo,",
+        "start": 4.87,
+        "end": 5.19
+      },
+      {
+        "text": "com",
+        "start": 5.39,
+        "end": 5.99
+      },
+      {
+        "text": "he,",
+        "start": 5.99,
+        "end": 6.31
+      },
+      {
+        "text": "she",
+        "start": 6.55,
+        "end": 6.77
+      },
+      {
+        "text": "e",
+        "start": 6.77,
+        "end": 7.13
+      },
+      {
+        "text": "it,",
+        "start": 7.13,
+        "end": 7.51
+      },
+      {
+        "text": "usa",
+        "start": 7.81,
+        "end": 8.07
+      },
+      {
+        "text": "-se",
+        "start": 8.07,
+        "end": 8.25
+      },
+      {
+        "text": "has",
+        "start": 8.25,
+        "end": 8.71
+      },
+      {
+        "text": "been.",
+        "start": 8.71,
+        "end": 9.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01188",
+    "text": "How long have you been waiting? significa Há quanto tempo estás à espera?. Pergunta pela duração de algo que ainda decorre.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"How long have you been waiting? significa Há quanto tempo estás à espera?. Pergunta pela duração de algo que ainda decorre.\",\"pt-PT\"]]",
+      "[[\"How long have you been waiting? significa Há quanto tempo estás à espera?. Pergunta pela duração de algo que ainda decorre.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 198.53,
+    "end": 206.39,
+    "words": [
+      {
+        "text": "How",
+        "start": 0.43,
+        "end": 0.51
+      },
+      {
+        "text": "long",
+        "start": 0.51,
+        "end": 0.73
+      },
+      {
+        "text": "have",
+        "start": 0.73,
+        "end": 0.87
+      },
+      {
+        "text": "you",
+        "start": 0.87,
+        "end": 0.95
+      },
+      {
+        "text": "been",
+        "start": 0.95,
+        "end": 1.11
+      },
+      {
+        "text": "waiting?",
+        "start": 1.11,
+        "end": 1.43
+      },
+      {
+        "text": "Significa,",
+        "start": 1.97,
+        "end": 2.47
+      },
+      {
+        "text": "a",
+        "start": 2.97,
+        "end": 3.05
+      },
+      {
+        "text": "quanto",
+        "start": 3.05,
+        "end": 3.29
+      },
+      {
+        "text": "tempo",
+        "start": 3.29,
+        "end": 3.59
+      },
+      {
+        "text": "estás",
+        "start": 3.59,
+        "end": 3.83
+      },
+      {
+        "text": "à",
+        "start": 3.83,
+        "end": 3.99
+      },
+      {
+        "text": "espera?",
+        "start": 3.99,
+        "end": 4.23
+      },
+      {
+        "text": "Pergunta",
+        "start": 5.01,
+        "end": 5.35
+      },
+      {
+        "text": "pela",
+        "start": 5.35,
+        "end": 5.57
+      },
+      {
+        "text": "duração",
+        "start": 5.57,
+        "end": 6.05
+      },
+      {
+        "text": "de",
+        "start": 6.05,
+        "end": 6.23
+      },
+      {
+        "text": "algo",
+        "start": 6.23,
+        "end": 6.49
+      },
+      {
+        "text": "que",
+        "start": 6.49,
+        "end": 6.69
+      },
+      {
+        "text": "ainda",
+        "start": 6.69,
+        "end": 6.95
+      },
+      {
+        "text": "decorre.",
+        "start": 6.95,
+        "end": 7.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01190",
+    "text": "I've read the book significa Eu li o livro. I've read: o livro está terminado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I've read the book significa Eu li o livro. I've read: o livro está terminado.\",\"pt-PT\"]]",
+      "[[\"I've read the book significa Eu li o livro. I've read: o livro está terminado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 206.39,
+    "end": 212.66,
+    "words": [
+      {
+        "text": "I've",
+        "start": 0.37,
+        "end": 0.61
+      },
+      {
+        "text": "read",
+        "start": 0.61,
+        "end": 0.77
+      },
+      {
+        "text": "the",
+        "start": 0.77,
+        "end": 0.97
+      },
+      {
+        "text": "book.",
+        "start": 0.97,
+        "end": 1.15
+      },
+      {
+        "text": "Significa,",
+        "start": 1.61,
+        "end": 2.13
+      },
+      {
+        "text": "eu",
+        "start": 2.53,
+        "end": 2.69
+      },
+      {
+        "text": "li",
+        "start": 2.69,
+        "end": 2.83
+      },
+      {
+        "text": "o",
+        "start": 2.83,
+        "end": 2.93
+      },
+      {
+        "text": "livro.",
+        "start": 2.93,
+        "end": 3.17
+      },
+      {
+        "text": "I've",
+        "start": 3.75,
+        "end": 4.01
+      },
+      {
+        "text": "read.",
+        "start": 4.01,
+        "end": 4.23
+      },
+      {
+        "text": "O",
+        "start": 4.75,
+        "end": 4.85
+      },
+      {
+        "text": "livro",
+        "start": 4.85,
+        "end": 5.05
+      },
+      {
+        "text": "está",
+        "start": 5.05,
+        "end": 5.29
+      },
+      {
+        "text": "terminado.",
+        "start": 5.29,
+        "end": 5.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01192",
+    "text": "I've been reading the book significa Eu tenho estado a ler o livro. I've been reading: ainda não acabei.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I've been reading the book significa Eu tenho estado a ler o livro. I've been reading: ainda não acabei.\",\"pt-PT\"]]",
+      "[[\"I've been reading the book significa Eu tenho estado a ler o livro. I've been reading: ainda não acabei.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 212.66,
+    "end": 219.83,
+    "words": [
+      {
+        "text": "I've",
+        "start": 0.36,
+        "end": 0.56
+      },
+      {
+        "text": "been",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "reading",
+        "start": 0.72,
+        "end": 1.0
+      },
+      {
+        "text": "the",
+        "start": 1.0,
+        "end": 1.22
+      },
+      {
+        "text": "book.",
+        "start": 1.22,
+        "end": 1.48
+      },
+      {
+        "text": "Significa,",
+        "start": 1.92,
+        "end": 2.44
+      },
+      {
+        "text": "eu",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "text": "tenho",
+        "start": 3.04,
+        "end": 3.22
+      },
+      {
+        "text": "estado",
+        "start": 3.22,
+        "end": 3.48
+      },
+      {
+        "text": "a",
+        "start": 3.48,
+        "end": 3.72
+      },
+      {
+        "text": "ler",
+        "start": 3.72,
+        "end": 3.86
+      },
+      {
+        "text": "o",
+        "start": 3.86,
+        "end": 4.02
+      },
+      {
+        "text": "livro.",
+        "start": 4.02,
+        "end": 4.26
+      },
+      {
+        "text": "I've",
+        "start": 4.82,
+        "end": 5.12
+      },
+      {
+        "text": "been",
+        "start": 5.12,
+        "end": 5.26
+      },
+      {
+        "text": "reading.",
+        "start": 5.26,
+        "end": 5.54
+      },
+      {
+        "text": "Ainda",
+        "start": 6.06,
+        "end": 6.32
+      },
+      {
+        "text": "não",
+        "start": 6.32,
+        "end": 6.5
+      },
+      {
+        "text": "acabei.",
+        "start": 6.5,
+        "end": 6.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01194",
+    "text": "Eu estou à espera há uma hora",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu estou à espera há uma hora\",\"pt-PT\"]]",
+      "[[\"Eu estou à espera há uma hora\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 219.83,
+    "end": 221.8,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.39,
+        "end": 0.57
+      },
+      {
+        "text": "estou",
+        "start": 0.57,
+        "end": 0.75
+      },
+      {
+        "text": "à",
+        "start": 0.75,
+        "end": 0.91
+      },
+      {
+        "text": "espera",
+        "start": 0.91,
+        "end": 1.19
+      },
+      {
+        "text": "há",
+        "start": 1.19,
+        "end": 1.49
+      },
+      {
+        "text": "uma",
+        "start": 1.49,
+        "end": 1.65
+      },
+      {
+        "text": "hora.",
+        "start": 1.65,
+        "end": 1.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01196",
+    "text": "Há quanto tempo estudas inglês?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há quanto tempo estudas inglês?\",\"pt-PT\"]]",
+      "[[\"Há quanto tempo estudas inglês?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 221.8,
+    "end": 224.45,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.0,
+        "end": 0.88
+      },
+      {
+        "text": "quanto",
+        "start": 0.88,
+        "end": 1.08
+      },
+      {
+        "text": "tempo",
+        "start": 1.08,
+        "end": 1.38
+      },
+      {
+        "text": "estudas",
+        "start": 1.38,
+        "end": 1.82
+      },
+      {
+        "text": "inglês?",
+        "start": 1.82,
+        "end": 2.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01197",
+    "text": "Eu tenho estado a estudar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho estado a estudar\",\"pt-PT\"]]",
+      "[[\"Eu tenho estado a estudar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 224.45,
+    "end": 226.29,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.39,
+        "end": 0.53
+      },
+      {
+        "text": "tenho",
+        "start": 0.53,
+        "end": 0.73
+      },
+      {
+        "text": "estado",
+        "start": 0.73,
+        "end": 0.99
+      },
+      {
+        "text": "a",
+        "start": 0.99,
+        "end": 1.15
+      },
+      {
+        "text": "estudar.",
+        "start": 1.15,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01198",
+    "text": "Ela tem estado a trabalhar o dia todo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela tem estado a trabalhar o dia todo\",\"pt-PT\"]]",
+      "[[\"Ela tem estado a trabalhar o dia todo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 226.29,
+    "end": 228.92,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.27,
+        "end": 0.55
+      },
+      {
+        "text": "tem",
+        "start": 0.55,
+        "end": 0.77
+      },
+      {
+        "text": "estado",
+        "start": 0.77,
+        "end": 1.05
+      },
+      {
+        "text": "a",
+        "start": 1.05,
+        "end": 1.15
+      },
+      {
+        "text": "trabalhar",
+        "start": 1.15,
+        "end": 1.51
+      },
+      {
+        "text": "o",
+        "start": 1.51,
+        "end": 1.81
+      },
+      {
+        "text": "dia",
+        "start": 1.81,
+        "end": 1.99
+      },
+      {
+        "text": "todo.",
+        "start": 1.99,
+        "end": 2.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01199",
+    "text": "Há quanto tempo estás à espera?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há quanto tempo estás à espera?\",\"pt-PT\"]]",
+      "[[\"Há quanto tempo estás à espera?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 228.92,
+    "end": 230.9,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.38,
+        "end": 0.46
+      },
+      {
+        "text": "quanto",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "text": "tempo",
+        "start": 0.72,
+        "end": 1.0
+      },
+      {
+        "text": "estás",
+        "start": 1.0,
+        "end": 1.2
+      },
+      {
+        "text": "à",
+        "start": 1.2,
+        "end": 1.4
+      },
+      {
+        "text": "espera?",
+        "start": 1.4,
+        "end": 1.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01200",
+    "text": "Eu li o livro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu li o livro\",\"pt-PT\"]]",
+      "[[\"Eu li o livro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 230.9,
+    "end": 232.33,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.4,
+        "end": 0.58
+      },
+      {
+        "text": "li",
+        "start": 0.58,
+        "end": 0.74
+      },
+      {
+        "text": "o",
+        "start": 0.74,
+        "end": 0.84
+      },
+      {
+        "text": "livro.",
+        "start": 0.84,
+        "end": 1.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01201",
+    "text": "Eu tenho estado a ler o livro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho estado a ler o livro\",\"pt-PT\"]]",
+      "[[\"Eu tenho estado a ler o livro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "11.3"
+    ],
+    "batch": "12",
+    "start": 232.33,
+    "end": 234.2,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.35,
+        "end": 0.47
+      },
+      {
+        "text": "tenho",
+        "start": 0.47,
+        "end": 0.65
+      },
+      {
+        "text": "estado",
+        "start": 0.65,
+        "end": 0.89
+      },
+      {
+        "text": "a",
+        "start": 0.89,
+        "end": 1.09
+      },
+      {
+        "text": "ler",
+        "start": 1.09,
+        "end": 1.25
+      },
+      {
+        "text": "o",
+        "start": 1.25,
+        "end": 1.37
+      },
+      {
+        "text": "livro.",
+        "start": 1.37,
+        "end": 1.59
+      }
+    ],
+    "ratio": 1.0
+  }
+]

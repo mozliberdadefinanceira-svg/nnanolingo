@@ -1,0 +1,3315 @@
+[
+  {
+    "id": "sulafat-c8-c16-02671",
+    "text": "Prices remained stable before the drop",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Prices remained stable before the drop\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "39",
+    "start": 0,
+    "end": 3.16,
+    "words": [
+      {
+        "text": "Prices",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "text": "remained",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "text": "stable",
+        "start": 0.88,
+        "end": 1.38
+      },
+      {
+        "text": "before",
+        "start": 1.38,
+        "end": 1.66
+      },
+      {
+        "text": "the",
+        "start": 1.66,
+        "end": 1.86
+      },
+      {
+        "text": "drop.",
+        "start": 1.86,
+        "end": 2.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02680",
+    "text": "I'll be working",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'll be working\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 3.16,
+    "end": 5.57,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 1.0,
+        "end": 1.3
+      },
+      {
+        "text": "be",
+        "start": 1.3,
+        "end": 1.42
+      },
+      {
+        "text": "working.",
+        "start": 1.42,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02682",
+    "text": "At ten, I'll be working.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"At ten, I'll be working.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 5.57,
+    "end": 8.46,
+    "words": [
+      {
+        "text": "At",
+        "start": 0.63,
+        "end": 1.19
+      },
+      {
+        "text": "10,",
+        "start": 1.19,
+        "end": 1.45
+      },
+      {
+        "text": "I'll",
+        "start": 1.61,
+        "end": 1.81
+      },
+      {
+        "text": "be",
+        "start": 1.81,
+        "end": 1.91
+      },
+      {
+        "text": "working.",
+        "start": 1.91,
+        "end": 2.19
+      }
+    ],
+    "ratio": 0.8
+  },
+  {
+    "id": "sulafat-c8-c16-02684",
+    "text": "I'll have finished",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I'll have finished\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 8.46,
+    "end": 10.48,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.7,
+        "end": 1.04
+      },
+      {
+        "text": "have",
+        "start": 1.04,
+        "end": 1.16
+      },
+      {
+        "text": "finished.",
+        "start": 1.16,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02686",
+    "text": "By Friday, I'll have finished.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"By Friday, I'll have finished.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 10.48,
+    "end": 13.44,
+    "words": [
+      {
+        "text": "By",
+        "start": 0.6,
+        "end": 1.16
+      },
+      {
+        "text": "Friday,",
+        "start": 1.16,
+        "end": 1.46
+      },
+      {
+        "text": "I'll",
+        "start": 1.64,
+        "end": 1.82
+      },
+      {
+        "text": "have",
+        "start": 1.82,
+        "end": 1.92
+      },
+      {
+        "text": "finished.",
+        "start": 1.92,
+        "end": 2.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02688",
+    "text": "Be about to",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Be about to\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 13.44,
+    "end": 15.49,
+    "words": [
+      {
+        "text": "Be",
+        "start": 0.7,
+        "end": 0.88
+      },
+      {
+        "text": "about",
+        "start": 0.88,
+        "end": 1.16
+      },
+      {
+        "text": "to.",
+        "start": 1.16,
+        "end": 1.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02690",
+    "text": "The meeting is about to start.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"The meeting is about to start.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 15.49,
+    "end": 18.06,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.63,
+        "end": 0.93
+      },
+      {
+        "text": "meeting",
+        "start": 0.93,
+        "end": 1.15
+      },
+      {
+        "text": "is",
+        "start": 1.15,
+        "end": 1.35
+      },
+      {
+        "text": "about",
+        "start": 1.35,
+        "end": 1.53
+      },
+      {
+        "text": "to",
+        "start": 1.53,
+        "end": 1.69
+      },
+      {
+        "text": "start.",
+        "start": 1.69,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02692",
+    "text": "Be likely to",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Be likely to\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 18.06,
+    "end": 20.22,
+    "words": [
+      {
+        "text": "Be",
+        "start": 0.64,
+        "end": 0.92
+      },
+      {
+        "text": "likely",
+        "start": 0.92,
+        "end": 1.26
+      },
+      {
+        "text": "to.",
+        "start": 1.26,
+        "end": 1.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02694",
+    "text": "Prices are likely to increase.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Prices are likely to increase.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 20.22,
+    "end": 23.03,
+    "words": [
+      {
+        "text": "Prices",
+        "start": 0.62,
+        "end": 1.08
+      },
+      {
+        "text": "are",
+        "start": 1.08,
+        "end": 1.3
+      },
+      {
+        "text": "likely",
+        "start": 1.3,
+        "end": 1.56
+      },
+      {
+        "text": "to",
+        "start": 1.56,
+        "end": 1.78
+      },
+      {
+        "text": "increase.",
+        "start": 1.78,
+        "end": 2.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02696",
+    "text": "Tomorrow at this time, I'll be working",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Tomorrow at this time, I'll be working\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 23.03,
+    "end": 26.09,
+    "words": [
+      {
+        "text": "Tomorrow",
+        "start": 0.65,
+        "end": 1.17
+      },
+      {
+        "text": "at",
+        "start": 1.17,
+        "end": 1.41
+      },
+      {
+        "text": "this",
+        "start": 1.41,
+        "end": 1.57
+      },
+      {
+        "text": "time,",
+        "start": 1.57,
+        "end": 1.81
+      },
+      {
+        "text": "I'll",
+        "start": 1.93,
+        "end": 2.07
+      },
+      {
+        "text": "be",
+        "start": 2.07,
+        "end": 2.17
+      },
+      {
+        "text": "working.",
+        "start": 2.17,
+        "end": 2.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02698",
+    "text": "By Monday, I'll have finished the report",
+    "lang": "en-US",
+    "keys": [
+      "[[\"By Monday, I'll have finished the report\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "39",
+    "start": 26.09,
+    "end": 29.45,
+    "words": [
+      {
+        "text": "By",
+        "start": 0.61,
+        "end": 1.11
+      },
+      {
+        "text": "Monday,",
+        "start": 1.11,
+        "end": 1.39
+      },
+      {
+        "text": "I'll",
+        "start": 1.63,
+        "end": 1.79
+      },
+      {
+        "text": "have",
+        "start": 1.79,
+        "end": 1.91
+      },
+      {
+        "text": "finished",
+        "start": 1.91,
+        "end": 2.19
+      },
+      {
+        "text": "the",
+        "start": 2.19,
+        "end": 2.41
+      },
+      {
+        "text": "report.",
+        "start": 2.41,
+        "end": 2.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02705",
+    "text": "Set up a meeting",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Set up a meeting\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "39",
+    "start": 29.45,
+    "end": 31.39,
+    "words": [
+      {
+        "text": "set",
+        "start": 0.57,
+        "end": 1.09
+      },
+      {
+        "text": "up",
+        "start": 1.09,
+        "end": 1.23
+      },
+      {
+        "text": "a",
+        "start": 1.23,
+        "end": 1.33
+      },
+      {
+        "text": "meeting,",
+        "start": 1.33,
+        "end": 1.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02708",
+    "text": "Call off",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Call off\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "39",
+    "start": 31.39,
+    "end": 33.7,
+    "words": [
+      {
+        "text": "call",
+        "start": 0.37,
+        "end": 1.33
+      },
+      {
+        "text": "off,",
+        "start": 1.33,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02710",
+    "text": "Fill out",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Fill out\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "39",
+    "start": 33.7,
+    "end": 35.52,
+    "words": [
+      {
+        "text": "fill",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "text": "out,",
+        "start": 0.88,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02712",
+    "text": "Hand in",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Hand in\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "39",
+    "start": 35.52,
+    "end": 37.21,
+    "words": [
+      {
+        "text": "hand",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "in,",
+        "start": 0.96,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02714",
+    "text": "Run out of",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Run out of\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "39",
+    "start": 37.21,
+    "end": 39.15,
+    "words": [
+      {
+        "text": "run",
+        "start": 0.51,
+        "end": 1.07
+      },
+      {
+        "text": "out",
+        "start": 1.07,
+        "end": 1.29
+      },
+      {
+        "text": "of,",
+        "start": 1.29,
+        "end": 1.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02716",
+    "text": "Please fill out the form and hand it in",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Please fill out the form and hand it in\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "39",
+    "start": 39.15,
+    "end": 42.26,
+    "words": [
+      {
+        "text": "please",
+        "start": 0.45,
+        "end": 1.13
+      },
+      {
+        "text": "fill",
+        "start": 1.13,
+        "end": 1.39
+      },
+      {
+        "text": "out",
+        "start": 1.39,
+        "end": 1.51
+      },
+      {
+        "text": "the",
+        "start": 1.51,
+        "end": 1.63
+      },
+      {
+        "text": "form",
+        "start": 1.63,
+        "end": 1.91
+      },
+      {
+        "text": "and",
+        "start": 1.91,
+        "end": 2.05
+      },
+      {
+        "text": "hand",
+        "start": 2.05,
+        "end": 2.31
+      },
+      {
+        "text": "it",
+        "start": 2.31,
+        "end": 2.41
+      },
+      {
+        "text": "in.",
+        "start": 2.41,
+        "end": 2.57
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02718",
+    "text": "We need to set up a meeting",
+    "lang": "en-US",
+    "keys": [
+      "[[\"We need to set up a meeting\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "39",
+    "start": 42.26,
+    "end": 44.73,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.54,
+        "end": 1.04
+      },
+      {
+        "text": "need",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "to",
+        "start": 1.2,
+        "end": 1.32
+      },
+      {
+        "text": "set",
+        "start": 1.32,
+        "end": 1.46
+      },
+      {
+        "text": "up",
+        "start": 1.46,
+        "end": 1.6
+      },
+      {
+        "text": "a",
+        "start": 1.6,
+        "end": 1.7
+      },
+      {
+        "text": "meeting.",
+        "start": 1.7,
+        "end": 1.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02725",
+    "text": "I have experience in customer service",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I have experience in customer service\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "39",
+    "start": 44.73,
+    "end": 48.05,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.57,
+        "end": 1.09
+      },
+      {
+        "text": "have",
+        "start": 1.09,
+        "end": 1.27
+      },
+      {
+        "text": "experience",
+        "start": 1.27,
+        "end": 1.75
+      },
+      {
+        "text": "in",
+        "start": 1.75,
+        "end": 2.01
+      },
+      {
+        "text": "customer",
+        "start": 2.01,
+        "end": 2.27
+      },
+      {
+        "text": "service.",
+        "start": 2.27,
+        "end": 2.77
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02727",
+    "text": "I work well in a team",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I work well in a team\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "39",
+    "start": 48.05,
+    "end": 50.54,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.55,
+        "end": 1.07
+      },
+      {
+        "text": "work",
+        "start": 1.07,
+        "end": 1.25
+      },
+      {
+        "text": "well",
+        "start": 1.25,
+        "end": 1.47
+      },
+      {
+        "text": "in",
+        "start": 1.47,
+        "end": 1.65
+      },
+      {
+        "text": "a",
+        "start": 1.65,
+        "end": 1.77
+      },
+      {
+        "text": "team.",
+        "start": 1.77,
+        "end": 1.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02729",
+    "text": "I am improving my presentation skills",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I am improving my presentation skills\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "39",
+    "start": 50.54,
+    "end": 53.75,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.52,
+        "end": 1.04
+      },
+      {
+        "text": "am",
+        "start": 1.04,
+        "end": 1.14
+      },
+      {
+        "text": "improving",
+        "start": 1.14,
+        "end": 1.48
+      },
+      {
+        "text": "my",
+        "start": 1.48,
+        "end": 1.74
+      },
+      {
+        "text": "presentation",
+        "start": 1.74,
+        "end": 2.1
+      },
+      {
+        "text": "skills.",
+        "start": 2.1,
+        "end": 2.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02731",
+    "text": "I would like to learn more about the role",
+    "lang": "en-US",
+    "keys": [
+      "[[\"I would like to learn more about the role\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "39",
+    "start": 53.75,
+    "end": 56.78,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.53,
+        "end": 1.05
+      },
+      {
+        "text": "would",
+        "start": 1.05,
+        "end": 1.15
+      },
+      {
+        "text": "like",
+        "start": 1.15,
+        "end": 1.29
+      },
+      {
+        "text": "to",
+        "start": 1.29,
+        "end": 1.43
+      },
+      {
+        "text": "learn",
+        "start": 1.43,
+        "end": 1.61
+      },
+      {
+        "text": "more",
+        "start": 1.61,
+        "end": 1.85
+      },
+      {
+        "text": "about",
+        "start": 1.85,
+        "end": 2.07
+      },
+      {
+        "text": "the",
+        "start": 2.07,
+        "end": 2.25
+      },
+      {
+        "text": "role.",
+        "start": 2.25,
+        "end": 2.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02733",
+    "text": "Tell me about yourself. I work well in a team",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Tell me about yourself. I work well in a team\",\"en-US\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "39",
+    "start": 56.78,
+    "end": 61.61,
+    "words": [
+      {
+        "text": "Tell",
+        "start": 0.54,
+        "end": 0.98
+      },
+      {
+        "text": "me",
+        "start": 0.98,
+        "end": 1.12
+      },
+      {
+        "text": "about",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "yourself.",
+        "start": 1.28,
+        "end": 1.66
+      },
+      {
+        "text": "I",
+        "start": 2.84,
+        "end": 3.28
+      },
+      {
+        "text": "work",
+        "start": 3.28,
+        "end": 3.48
+      },
+      {
+        "text": "well",
+        "start": 3.48,
+        "end": 3.7
+      },
+      {
+        "text": "in",
+        "start": 3.7,
+        "end": 3.86
+      },
+      {
+        "text": "a",
+        "start": 3.86,
+        "end": 4.0
+      },
+      {
+        "text": "team.",
+        "start": 4.0,
+        "end": 4.2
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02739",
+    "text": "Agent: Good morning. May I see your passport, please?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Agent: Good morning. May I see your passport, please?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 61.61,
+    "end": 65.44,
+    "words": [
+      {
+        "text": "Agent,",
+        "start": 0.63,
+        "end": 1.07
+      },
+      {
+        "text": "good",
+        "start": 1.41,
+        "end": 1.53
+      },
+      {
+        "text": "morning.",
+        "start": 1.53,
+        "end": 1.81
+      },
+      {
+        "text": "May",
+        "start": 2.21,
+        "end": 2.31
+      },
+      {
+        "text": "I",
+        "start": 2.31,
+        "end": 2.43
+      },
+      {
+        "text": "see",
+        "start": 2.43,
+        "end": 2.57
+      },
+      {
+        "text": "your",
+        "start": 2.57,
+        "end": 2.69
+      },
+      {
+        "text": "passport",
+        "start": 2.69,
+        "end": 2.97
+      },
+      {
+        "text": "please?",
+        "start": 2.97,
+        "end": 3.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02740",
+    "text": "Traveler: Good morning. Here it is. I think something is wrong with my booking. The screen says my flight has been canceled.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Traveler: Good morning. Here it is. I think something is wrong with my booking. The screen says my flight has been canceled.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 65.44,
+    "end": 72.92,
+    "words": [
+      {
+        "text": "Traveler,",
+        "start": 0.56,
+        "end": 1.0
+      },
+      {
+        "text": "good",
+        "start": 1.22,
+        "end": 1.32
+      },
+      {
+        "text": "morning.",
+        "start": 1.32,
+        "end": 1.6
+      },
+      {
+        "text": "Here",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "it",
+        "start": 2.24,
+        "end": 2.34
+      },
+      {
+        "text": "is.",
+        "start": 2.34,
+        "end": 2.5
+      },
+      {
+        "text": "I",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "think",
+        "start": 3.12,
+        "end": 3.32
+      },
+      {
+        "text": "something",
+        "start": 3.32,
+        "end": 3.64
+      },
+      {
+        "text": "is",
+        "start": 3.64,
+        "end": 3.86
+      },
+      {
+        "text": "wrong",
+        "start": 3.86,
+        "end": 4.06
+      },
+      {
+        "text": "with",
+        "start": 4.06,
+        "end": 4.24
+      },
+      {
+        "text": "my",
+        "start": 4.24,
+        "end": 4.38
+      },
+      {
+        "text": "booking.",
+        "start": 4.38,
+        "end": 4.62
+      },
+      {
+        "text": "The",
+        "start": 5.14,
+        "end": 5.34
+      },
+      {
+        "text": "screen",
+        "start": 5.34,
+        "end": 5.64
+      },
+      {
+        "text": "says",
+        "start": 5.64,
+        "end": 5.9
+      },
+      {
+        "text": "my",
+        "start": 5.9,
+        "end": 6.08
+      },
+      {
+        "text": "flight",
+        "start": 6.08,
+        "end": 6.28
+      },
+      {
+        "text": "has",
+        "start": 6.28,
+        "end": 6.46
+      },
+      {
+        "text": "been",
+        "start": 6.46,
+        "end": 6.6
+      },
+      {
+        "text": "canceled.",
+        "start": 6.6,
+        "end": 6.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02741",
+    "text": "Agent: Let me check. Yes, the ten o'clock flight to Chicago was canceled because of the weather. Have you ever flown through Dallas?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Agent: Let me check. Yes, the ten o'clock flight to Chicago was canceled because of the weather. Have you ever flown through Dallas?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 72.92,
+    "end": 80.77,
+    "words": [
+      {
+        "text": "Let",
+        "start": 0.56,
+        "end": 0.76
+      },
+      {
+        "text": "me",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "text": "check.",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "Yes,",
+        "start": 2.14,
+        "end": 2.58
+      },
+      {
+        "text": "the",
+        "start": 2.76,
+        "end": 2.84
+      },
+      {
+        "text": "10",
+        "start": 2.84,
+        "end": 3.06
+      },
+      {
+        "text": "o",
+        "start": 3.06,
+        "end": 3.14
+      },
+      {
+        "text": "'clock",
+        "start": 3.14,
+        "end": 3.34
+      },
+      {
+        "text": "flight",
+        "start": 3.34,
+        "end": 3.62
+      },
+      {
+        "text": "to",
+        "start": 3.62,
+        "end": 3.78
+      },
+      {
+        "text": "Chicago",
+        "start": 3.78,
+        "end": 4.14
+      },
+      {
+        "text": "was",
+        "start": 4.14,
+        "end": 4.42
+      },
+      {
+        "text": "canceled",
+        "start": 4.42,
+        "end": 4.74
+      },
+      {
+        "text": "because",
+        "start": 4.74,
+        "end": 5.0
+      },
+      {
+        "text": "of",
+        "start": 5.0,
+        "end": 5.14
+      },
+      {
+        "text": "the",
+        "start": 5.14,
+        "end": 5.26
+      },
+      {
+        "text": "weather.",
+        "start": 5.26,
+        "end": 5.46
+      },
+      {
+        "text": "Have",
+        "start": 6.08,
+        "end": 6.3
+      },
+      {
+        "text": "you",
+        "start": 6.3,
+        "end": 6.4
+      },
+      {
+        "text": "ever",
+        "start": 6.4,
+        "end": 6.58
+      },
+      {
+        "text": "flown",
+        "start": 6.58,
+        "end": 6.86
+      },
+      {
+        "text": "through",
+        "start": 6.86,
+        "end": 7.08
+      },
+      {
+        "text": "Dallas?",
+        "start": 7.08,
+        "end": 7.34
+      }
+    ],
+    "ratio": 0.913
+  },
+  {
+    "id": "sulafat-c8-c16-02742",
+    "text": "Traveler: No, I haven't. Is there another way to get to Chicago today?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Traveler: No, I haven't. Is there another way to get to Chicago today?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 80.77,
+    "end": 84.95,
+    "words": [
+      {
+        "text": "No,",
+        "start": 0.51,
+        "end": 0.95
+      },
+      {
+        "text": "I",
+        "start": 1.05,
+        "end": 1.17
+      },
+      {
+        "text": "haven't.",
+        "start": 1.17,
+        "end": 1.47
+      },
+      {
+        "text": "Is",
+        "start": 1.91,
+        "end": 2.07
+      },
+      {
+        "text": "there",
+        "start": 2.07,
+        "end": 2.21
+      },
+      {
+        "text": "another",
+        "start": 2.21,
+        "end": 2.45
+      },
+      {
+        "text": "way",
+        "start": 2.45,
+        "end": 2.71
+      },
+      {
+        "text": "to",
+        "start": 2.71,
+        "end": 2.83
+      },
+      {
+        "text": "get",
+        "start": 2.83,
+        "end": 2.95
+      },
+      {
+        "text": "to",
+        "start": 2.95,
+        "end": 3.09
+      },
+      {
+        "text": "Chicago",
+        "start": 3.09,
+        "end": 3.41
+      },
+      {
+        "text": "today?",
+        "start": 3.41,
+        "end": 3.71
+      }
+    ],
+    "ratio": 0.9231
+  },
+  {
+    "id": "sulafat-c8-c16-02743",
+    "text": "Agent: Yes. I can put you on a flight to Dallas at eleven thirty, and then you can take a connecting flight at three fifteen. You will arrive at six forty.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Agent: Yes. I can put you on a flight to Dallas at eleven thirty, and then you can take a connecting flight at three fifteen. You will arrive at six forty.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 84.95,
+    "end": 92.52,
+    "words": [
+      {
+        "text": "Yes,",
+        "start": 0.47,
+        "end": 0.83
+      },
+      {
+        "text": "I",
+        "start": 1.31,
+        "end": 1.49
+      },
+      {
+        "text": "can",
+        "start": 1.49,
+        "end": 1.63
+      },
+      {
+        "text": "put",
+        "start": 1.63,
+        "end": 1.77
+      },
+      {
+        "text": "you",
+        "start": 1.77,
+        "end": 1.87
+      },
+      {
+        "text": "on",
+        "start": 1.87,
+        "end": 1.97
+      },
+      {
+        "text": "a",
+        "start": 1.97,
+        "end": 2.07
+      },
+      {
+        "text": "flight",
+        "start": 2.07,
+        "end": 2.25
+      },
+      {
+        "text": "to",
+        "start": 2.25,
+        "end": 2.41
+      },
+      {
+        "text": "Dallas",
+        "start": 2.41,
+        "end": 2.67
+      },
+      {
+        "text": "at",
+        "start": 2.67,
+        "end": 2.89
+      },
+      {
+        "text": "11",
+        "start": 2.89,
+        "end": 3.05
+      },
+      {
+        "text": ".30,",
+        "start": 3.05,
+        "end": 3.43
+      },
+      {
+        "text": "and",
+        "start": 3.71,
+        "end": 3.95
+      },
+      {
+        "text": "then",
+        "start": 3.95,
+        "end": 4.13
+      },
+      {
+        "text": "you",
+        "start": 4.13,
+        "end": 4.29
+      },
+      {
+        "text": "can",
+        "start": 4.29,
+        "end": 4.41
+      },
+      {
+        "text": "take",
+        "start": 4.41,
+        "end": 4.53
+      },
+      {
+        "text": "a",
+        "start": 4.53,
+        "end": 4.67
+      },
+      {
+        "text": "connecting",
+        "start": 4.67,
+        "end": 5.01
+      },
+      {
+        "text": "flight",
+        "start": 5.01,
+        "end": 5.37
+      },
+      {
+        "text": "at",
+        "start": 5.37,
+        "end": 5.53
+      },
+      {
+        "text": "3",
+        "start": 5.53,
+        "end": 5.71
+      },
+      {
+        "text": ".15.",
+        "start": 5.71,
+        "end": 6.01
+      },
+      {
+        "text": "You",
+        "start": 6.65,
+        "end": 6.85
+      },
+      {
+        "text": "will",
+        "start": 6.85,
+        "end": 6.97
+      },
+      {
+        "text": "arrive",
+        "start": 6.97,
+        "end": 7.23
+      },
+      {
+        "text": "at",
+        "start": 7.23,
+        "end": 7.37
+      },
+      {
+        "text": "6",
+        "start": 7.37,
+        "end": 7.57
+      }
+    ],
+    "ratio": 0.7742
+  },
+  {
+    "id": "sulafat-c8-c16-02744",
+    "text": "Traveler: That sounds good. Could you tell me if I have to collect my suitcase in Dallas?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Traveler: That sounds good. Could you tell me if I have to collect my suitcase in Dallas?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 92.52,
+    "end": 98.14,
+    "words": [
+      {
+        "text": ".40.",
+        "start": 0.0,
+        "end": 0.32
+      },
+      {
+        "text": "That",
+        "start": 1.2,
+        "end": 1.56
+      },
+      {
+        "text": "sounds",
+        "start": 1.56,
+        "end": 1.72
+      },
+      {
+        "text": "good.",
+        "start": 1.72,
+        "end": 1.96
+      },
+      {
+        "text": "Could",
+        "start": 2.66,
+        "end": 2.84
+      },
+      {
+        "text": "you",
+        "start": 2.84,
+        "end": 2.96
+      },
+      {
+        "text": "tell",
+        "start": 2.96,
+        "end": 3.16
+      },
+      {
+        "text": "me",
+        "start": 3.16,
+        "end": 3.28
+      },
+      {
+        "text": "if",
+        "start": 3.28,
+        "end": 3.42
+      },
+      {
+        "text": "I",
+        "start": 3.42,
+        "end": 3.54
+      },
+      {
+        "text": "have",
+        "start": 3.54,
+        "end": 3.66
+      },
+      {
+        "text": "to",
+        "start": 3.66,
+        "end": 3.78
+      },
+      {
+        "text": "collect",
+        "start": 3.78,
+        "end": 4.04
+      },
+      {
+        "text": "my",
+        "start": 4.04,
+        "end": 4.26
+      },
+      {
+        "text": "suitcase",
+        "start": 4.26,
+        "end": 4.5
+      },
+      {
+        "text": "in",
+        "start": 4.5,
+        "end": 4.82
+      },
+      {
+        "text": "Dallas?",
+        "start": 4.82,
+        "end": 5.08
+      }
+    ],
+    "ratio": 0.9412
+  },
+  {
+    "id": "sulafat-c8-c16-02745",
+    "text": "Agent: No, you don't have to do that. It will go directly to Chicago. But you should go to the new gate as soon as you arrive, because you won't have much time.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Agent: No, you don't have to do that. It will go directly to Chicago. But you should go to the new gate as soon as you arrive, because you won't have much time.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 98.14,
+    "end": 106.62,
+    "words": [
+      {
+        "text": "No,",
+        "start": 0.54,
+        "end": 0.9
+      },
+      {
+        "text": "you",
+        "start": 1.1,
+        "end": 1.22
+      },
+      {
+        "text": "don't",
+        "start": 1.22,
+        "end": 1.38
+      },
+      {
+        "text": "have",
+        "start": 1.38,
+        "end": 1.52
+      },
+      {
+        "text": "to",
+        "start": 1.52,
+        "end": 1.64
+      },
+      {
+        "text": "do",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "text": "that.",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "It",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "will",
+        "start": 2.48,
+        "end": 2.6
+      },
+      {
+        "text": "go",
+        "start": 2.6,
+        "end": 2.74
+      },
+      {
+        "text": "directly",
+        "start": 2.74,
+        "end": 3.1
+      },
+      {
+        "text": "to",
+        "start": 3.1,
+        "end": 3.32
+      },
+      {
+        "text": "Chicago.",
+        "start": 3.32,
+        "end": 3.64
+      },
+      {
+        "text": "But",
+        "start": 4.12,
+        "end": 4.42
+      },
+      {
+        "text": "you",
+        "start": 4.42,
+        "end": 4.58
+      },
+      {
+        "text": "should",
+        "start": 4.58,
+        "end": 4.76
+      },
+      {
+        "text": "go",
+        "start": 4.76,
+        "end": 4.96
+      },
+      {
+        "text": "to",
+        "start": 4.96,
+        "end": 5.1
+      },
+      {
+        "text": "the",
+        "start": 5.1,
+        "end": 5.22
+      },
+      {
+        "text": "new",
+        "start": 5.22,
+        "end": 5.38
+      },
+      {
+        "text": "gate",
+        "start": 5.38,
+        "end": 5.56
+      },
+      {
+        "text": "as",
+        "start": 5.56,
+        "end": 5.72
+      },
+      {
+        "text": "soon",
+        "start": 5.72,
+        "end": 5.94
+      },
+      {
+        "text": "as",
+        "start": 5.94,
+        "end": 6.06
+      },
+      {
+        "text": "you",
+        "start": 6.06,
+        "end": 6.16
+      },
+      {
+        "text": "arrive,",
+        "start": 6.16,
+        "end": 6.52
+      },
+      {
+        "text": "because",
+        "start": 6.84,
+        "end": 7.1
+      },
+      {
+        "text": "you",
+        "start": 7.1,
+        "end": 7.28
+      },
+      {
+        "text": "won't",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "have",
+        "start": 7.44,
+        "end": 7.56
+      },
+      {
+        "text": "much",
+        "start": 7.56,
+        "end": 7.74
+      },
+      {
+        "text": "time.",
+        "start": 7.74,
+        "end": 8.02
+      }
+    ],
+    "ratio": 0.9697
+  },
+  {
+    "id": "sulafat-c8-c16-02746",
+    "text": "Traveler: I see. Would you print the new boarding passes for me?",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Traveler: I see. Would you print the new boarding passes for me?\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 106.62,
+    "end": 110.33,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.46,
+        "end": 0.78
+      },
+      {
+        "text": "see.",
+        "start": 0.78,
+        "end": 0.94
+      },
+      {
+        "text": "Would",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "text": "you",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "print",
+        "start": 1.84,
+        "end": 2.1
+      },
+      {
+        "text": "the",
+        "start": 2.1,
+        "end": 2.26
+      },
+      {
+        "text": "new",
+        "start": 2.26,
+        "end": 2.38
+      },
+      {
+        "text": "boarding",
+        "start": 2.38,
+        "end": 2.6
+      },
+      {
+        "text": "passes",
+        "start": 2.6,
+        "end": 2.92
+      },
+      {
+        "text": "for",
+        "start": 2.92,
+        "end": 3.18
+      },
+      {
+        "text": "me?",
+        "start": 3.18,
+        "end": 3.3
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-02747",
+    "text": "Agent: Of course. Here they are. Your first flight leaves from Gate twelve. It is not working normally today, so please listen for announcements. We may change it to Gate fourteen.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Agent: Of course. Here they are. Your first flight leaves from Gate twelve. It is not working normally today, so please listen for announcements. We may change it to Gate fourteen.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 110.33,
+    "end": 122.32,
+    "words": [
+      {
+        "text": "Of",
+        "start": 0.41,
+        "end": 0.77
+      },
+      {
+        "text": "course.",
+        "start": 0.77,
+        "end": 0.99
+      },
+      {
+        "text": "Here",
+        "start": 1.47,
+        "end": 1.63
+      },
+      {
+        "text": "they",
+        "start": 1.63,
+        "end": 1.75
+      },
+      {
+        "text": "are.",
+        "start": 1.75,
+        "end": 1.95
+      },
+      {
+        "text": "Your",
+        "start": 1.95,
+        "end": 2.01
+      },
+      {
+        "text": "first",
+        "start": 2.01,
+        "end": 3.05
+      },
+      {
+        "text": "flight",
+        "start": 3.05,
+        "end": 3.27
+      },
+      {
+        "text": "leaves",
+        "start": 3.27,
+        "end": 3.55
+      },
+      {
+        "text": "from",
+        "start": 3.55,
+        "end": 3.77
+      },
+      {
+        "text": "gate",
+        "start": 3.77,
+        "end": 3.91
+      },
+      {
+        "text": "12.",
+        "start": 3.91,
+        "end": 4.21
+      },
+      {
+        "text": "It",
+        "start": 4.83,
+        "end": 5.07
+      },
+      {
+        "text": "is",
+        "start": 5.07,
+        "end": 5.23
+      },
+      {
+        "text": "not",
+        "start": 5.23,
+        "end": 5.39
+      },
+      {
+        "text": "working",
+        "start": 5.39,
+        "end": 5.73
+      },
+      {
+        "text": "normally",
+        "start": 5.73,
+        "end": 6.09
+      },
+      {
+        "text": "today,",
+        "start": 6.09,
+        "end": 6.47
+      },
+      {
+        "text": "so",
+        "start": 6.61,
+        "end": 6.79
+      },
+      {
+        "text": "please",
+        "start": 6.79,
+        "end": 7.11
+      },
+      {
+        "text": "listen",
+        "start": 7.11,
+        "end": 7.55
+      },
+      {
+        "text": "for",
+        "start": 7.55,
+        "end": 7.79
+      },
+      {
+        "text": "announcements.",
+        "start": 7.79,
+        "end": 8.21
+      },
+      {
+        "text": "We",
+        "start": 9.13,
+        "end": 9.31
+      },
+      {
+        "text": "may",
+        "start": 9.31,
+        "end": 9.51
+      },
+      {
+        "text": "change",
+        "start": 9.51,
+        "end": 9.77
+      },
+      {
+        "text": "it",
+        "start": 9.77,
+        "end": 9.93
+      },
+      {
+        "text": "to",
+        "start": 9.93,
+        "end": 10.07
+      },
+      {
+        "text": "gate",
+        "start": 10.07,
+        "end": 10.31
+      },
+      {
+        "text": "14.",
+        "start": 10.31,
+        "end": 10.77
+      }
+    ],
+    "ratio": 0.9032
+  },
+  {
+    "id": "sulafat-c8-c16-02748",
+    "text": "Traveler: Thank you. Can you help me with one more thing? I was going to meet my sister at noon. I should call her before I leave.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Traveler: Thank you. Can you help me with one more thing? I was going to meet my sister at noon. I should call her before I leave.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 122.32,
+    "end": 132.55,
+    "words": [
+      {
+        "text": "Traveler,",
+        "start": 1.22,
+        "end": 1.66
+      },
+      {
+        "text": "thank",
+        "start": 1.66,
+        "end": 2.1
+      },
+      {
+        "text": "you,",
+        "start": 2.1,
+        "end": 2.34
+      },
+      {
+        "text": "can",
+        "start": 2.74,
+        "end": 2.9
+      },
+      {
+        "text": "you",
+        "start": 2.9,
+        "end": 3.0
+      },
+      {
+        "text": "help",
+        "start": 3.0,
+        "end": 3.14
+      },
+      {
+        "text": "me",
+        "start": 3.14,
+        "end": 3.26
+      },
+      {
+        "text": "with",
+        "start": 3.26,
+        "end": 3.42
+      },
+      {
+        "text": "one",
+        "start": 3.42,
+        "end": 3.58
+      },
+      {
+        "text": "more",
+        "start": 3.58,
+        "end": 3.72
+      },
+      {
+        "text": "thing?",
+        "start": 3.72,
+        "end": 3.94
+      },
+      {
+        "text": "I",
+        "start": 5.44,
+        "end": 5.88
+      },
+      {
+        "text": "was",
+        "start": 5.88,
+        "end": 6.0
+      },
+      {
+        "text": "going",
+        "start": 6.0,
+        "end": 6.14
+      },
+      {
+        "text": "to",
+        "start": 6.14,
+        "end": 6.24
+      },
+      {
+        "text": "meet",
+        "start": 6.24,
+        "end": 6.36
+      },
+      {
+        "text": "my",
+        "start": 6.36,
+        "end": 6.5
+      },
+      {
+        "text": "sister",
+        "start": 6.5,
+        "end": 6.74
+      },
+      {
+        "text": "at",
+        "start": 6.74,
+        "end": 6.9
+      },
+      {
+        "text": "noon,",
+        "start": 6.9,
+        "end": 7.12
+      },
+      {
+        "text": "I",
+        "start": 7.7,
+        "end": 8.12
+      },
+      {
+        "text": "should",
+        "start": 8.12,
+        "end": 8.28
+      },
+      {
+        "text": "call",
+        "start": 8.28,
+        "end": 8.48
+      },
+      {
+        "text": "her",
+        "start": 8.48,
+        "end": 8.62
+      },
+      {
+        "text": "before",
+        "start": 8.62,
+        "end": 8.82
+      },
+      {
+        "text": "I",
+        "start": 8.82,
+        "end": 9.0
+      },
+      {
+        "text": "leave.",
+        "start": 9.0,
+        "end": 9.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02749",
+    "text": "Agent: Certainly. There is a quieter seating area behind the coffee shop. You can make your call there.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Agent: Certainly. There is a quieter seating area behind the coffee shop. You can make your call there.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 132.55,
+    "end": 139.22,
+    "words": [
+      {
+        "text": "Certainly,",
+        "start": 1.07,
+        "end": 1.51
+      },
+      {
+        "text": "there",
+        "start": 2.03,
+        "end": 2.23
+      },
+      {
+        "text": "is",
+        "start": 2.23,
+        "end": 2.41
+      },
+      {
+        "text": "a",
+        "start": 2.41,
+        "end": 2.53
+      },
+      {
+        "text": "quieter",
+        "start": 2.53,
+        "end": 2.79
+      },
+      {
+        "text": "seating",
+        "start": 2.79,
+        "end": 3.09
+      },
+      {
+        "text": "area",
+        "start": 3.09,
+        "end": 3.47
+      },
+      {
+        "text": "behind",
+        "start": 3.47,
+        "end": 3.71
+      },
+      {
+        "text": "the",
+        "start": 3.71,
+        "end": 3.89
+      },
+      {
+        "text": "coffee",
+        "start": 3.89,
+        "end": 4.09
+      },
+      {
+        "text": "shop.",
+        "start": 4.09,
+        "end": 4.37
+      },
+      {
+        "text": "You",
+        "start": 4.83,
+        "end": 4.97
+      },
+      {
+        "text": "can",
+        "start": 4.97,
+        "end": 5.09
+      },
+      {
+        "text": "make",
+        "start": 5.09,
+        "end": 5.23
+      },
+      {
+        "text": "your",
+        "start": 5.23,
+        "end": 5.33
+      },
+      {
+        "text": "call",
+        "start": 5.33,
+        "end": 5.55
+      },
+      {
+        "text": "there.",
+        "start": 5.55,
+        "end": 5.71
+      }
+    ],
+    "ratio": 0.9444
+  },
+  {
+    "id": "sulafat-c8-c16-02750",
+    "text": "Traveler: Great. I really appreciate your help.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Traveler: Great. I really appreciate your help.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 139.22,
+    "end": 142.94,
+    "words": [
+      {
+        "text": "Great,",
+        "start": 0.96,
+        "end": 1.4
+      },
+      {
+        "text": "I",
+        "start": 1.92,
+        "end": 2.06
+      },
+      {
+        "text": "really",
+        "start": 2.06,
+        "end": 2.26
+      },
+      {
+        "text": "appreciate",
+        "start": 2.26,
+        "end": 2.62
+      },
+      {
+        "text": "your",
+        "start": 2.62,
+        "end": 2.82
+      },
+      {
+        "text": "help.",
+        "start": 2.82,
+        "end": 3.06
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-02751",
+    "text": "Agent: You're welcome. If you need anything else, come back to this desk.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Agent: You're welcome. If you need anything else, come back to this desk.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-12"
+    ],
+    "batch": "39",
+    "start": 142.94,
+    "end": 147.95,
+    "words": [
+      {
+        "text": "You're",
+        "start": 0.66,
+        "end": 1.22
+      },
+      {
+        "text": "welcome.",
+        "start": 1.22,
+        "end": 1.44
+      },
+      {
+        "text": "If",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "you",
+        "start": 2.08,
+        "end": 2.2
+      },
+      {
+        "text": "need",
+        "start": 2.2,
+        "end": 2.38
+      },
+      {
+        "text": "anything",
+        "start": 2.38,
+        "end": 2.68
+      },
+      {
+        "text": "else,",
+        "start": 2.68,
+        "end": 3.02
+      },
+      {
+        "text": "come",
+        "start": 3.16,
+        "end": 3.24
+      },
+      {
+        "text": "back",
+        "start": 3.24,
+        "end": 3.4
+      },
+      {
+        "text": "to",
+        "start": 3.4,
+        "end": 3.54
+      },
+      {
+        "text": "this",
+        "start": 3.54,
+        "end": 3.7
+      },
+      {
+        "text": "desk.",
+        "start": 3.7,
+        "end": 3.94
+      }
+    ],
+    "ratio": 0.9231
+  },
+  {
+    "id": "sulafat-c8-c16-02752",
+    "text": "Reporter: In a small workshop behind the central market, broken phones, lamps, and kitchen machines are being given a second life. The workshop was opened two years ago by engineer Rosa Martins and three of her former students. Their goal is simple: repair products that would otherwise be thrown away, while teaching practical skills to young people.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Reporter: In a small workshop behind the central market, broken phones, lamps, and kitchen machines are being given a second life. The workshop was opened two years ago by engineer Rosa Martins and three of her former students. Their goal is simple: repair products that would otherwise be thrown away, while teaching practical skills to young people.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-16"
+    ],
+    "batch": "39",
+    "start": 147.95,
+    "end": 168.45,
+    "words": [
+      {
+        "text": "In",
+        "start": 1.07,
+        "end": 1.21
+      },
+      {
+        "text": "a",
+        "start": 1.21,
+        "end": 1.33
+      },
+      {
+        "text": "small",
+        "start": 1.33,
+        "end": 1.53
+      },
+      {
+        "text": "workshop",
+        "start": 1.53,
+        "end": 1.97
+      },
+      {
+        "text": "behind",
+        "start": 1.97,
+        "end": 2.25
+      },
+      {
+        "text": "the",
+        "start": 2.25,
+        "end": 2.47
+      },
+      {
+        "text": "central",
+        "start": 2.47,
+        "end": 2.69
+      },
+      {
+        "text": "market,",
+        "start": 2.69,
+        "end": 3.03
+      },
+      {
+        "text": "broken",
+        "start": 3.65,
+        "end": 3.91
+      },
+      {
+        "text": "phones,",
+        "start": 3.91,
+        "end": 4.39
+      },
+      {
+        "text": "lamps,",
+        "start": 4.75,
+        "end": 4.99
+      },
+      {
+        "text": "and",
+        "start": 5.33,
+        "end": 5.43
+      },
+      {
+        "text": "kitchen",
+        "start": 5.43,
+        "end": 5.65
+      },
+      {
+        "text": "machines",
+        "start": 5.65,
+        "end": 6.03
+      },
+      {
+        "text": "are",
+        "start": 6.03,
+        "end": 6.33
+      },
+      {
+        "text": "being",
+        "start": 6.33,
+        "end": 6.55
+      },
+      {
+        "text": "given",
+        "start": 6.55,
+        "end": 6.85
+      },
+      {
+        "text": "a",
+        "start": 6.85,
+        "end": 7.05
+      },
+      {
+        "text": "second",
+        "start": 7.05,
+        "end": 7.29
+      },
+      {
+        "text": "life.",
+        "start": 7.29,
+        "end": 7.57
+      },
+      {
+        "text": "The",
+        "start": 8.33,
+        "end": 8.45
+      },
+      {
+        "text": "workshop",
+        "start": 8.45,
+        "end": 8.73
+      },
+      {
+        "text": "was",
+        "start": 8.73,
+        "end": 8.99
+      },
+      {
+        "text": "opened",
+        "start": 8.99,
+        "end": 9.31
+      },
+      {
+        "text": "two",
+        "start": 9.31,
+        "end": 9.61
+      },
+      {
+        "text": "years",
+        "start": 9.61,
+        "end": 9.83
+      },
+      {
+        "text": "ago",
+        "start": 9.83,
+        "end": 10.09
+      },
+      {
+        "text": "by",
+        "start": 10.09,
+        "end": 10.27
+      },
+      {
+        "text": "engineer",
+        "start": 10.27,
+        "end": 10.63
+      },
+      {
+        "text": "Rosa",
+        "start": 10.63,
+        "end": 10.99
+      },
+      {
+        "text": "Martins",
+        "start": 10.99,
+        "end": 11.41
+      },
+      {
+        "text": "and",
+        "start": 11.41,
+        "end": 11.79
+      },
+      {
+        "text": "three",
+        "start": 11.79,
+        "end": 12.07
+      },
+      {
+        "text": "of",
+        "start": 12.07,
+        "end": 12.19
+      },
+      {
+        "text": "her",
+        "start": 12.19,
+        "end": 12.31
+      },
+      {
+        "text": "former",
+        "start": 12.31,
+        "end": 12.51
+      },
+      {
+        "text": "students.",
+        "start": 12.51,
+        "end": 12.87
+      },
+      {
+        "text": "Their",
+        "start": 13.89,
+        "end": 14.05
+      },
+      {
+        "text": "goal",
+        "start": 14.05,
+        "end": 14.27
+      },
+      {
+        "text": "is",
+        "start": 14.27,
+        "end": 14.53
+      },
+      {
+        "text": "simple,",
+        "start": 14.53,
+        "end": 14.81
+      },
+      {
+        "text": "repair",
+        "start": 15.39,
+        "end": 15.71
+      },
+      {
+        "text": "products",
+        "start": 15.71,
+        "end": 16.11
+      },
+      {
+        "text": "that",
+        "start": 16.11,
+        "end": 16.33
+      },
+      {
+        "text": "would",
+        "start": 16.33,
+        "end": 16.45
+      },
+      {
+        "text": "otherwise",
+        "start": 16.45,
+        "end": 16.83
+      },
+      {
+        "text": "be",
+        "start": 16.83,
+        "end": 17.07
+      },
+      {
+        "text": "thrown",
+        "start": 17.07,
+        "end": 17.31
+      },
+      {
+        "text": "away",
+        "start": 17.31,
+        "end": 17.63
+      },
+      {
+        "text": "while",
+        "start": 17.63,
+        "end": 18.25
+      },
+      {
+        "text": "teaching",
+        "start": 18.25,
+        "end": 18.53
+      },
+      {
+        "text": "practical",
+        "start": 18.53,
+        "end": 18.91
+      },
+      {
+        "text": "skills",
+        "start": 18.91,
+        "end": 19.39
+      },
+      {
+        "text": "to",
+        "start": 19.39,
+        "end": 19.57
+      },
+      {
+        "text": "young",
+        "start": 19.57,
+        "end": 19.73
+      },
+      {
+        "text": "people.",
+        "start": 19.73,
+        "end": 20.01
+      }
+    ],
+    "ratio": 0.9825
+  },
+  {
+    "id": "sulafat-c8-c16-02753",
+    "text": "Rosa Martins: Many devices are replaced when only one inexpensive part has failed. A screen may be cracked, a battery may be old, or a cable may have stopped working. If the right information and tools are available, the product can often be repaired. But some modern products are designed in a way that makes even a simple repair difficult.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Rosa Martins: Many devices are replaced when only one inexpensive part has failed. A screen may be cracked, a battery may be old, or a cable may have stopped working. If the right information and tools are available, the product can often be repaired. But some modern products are designed in a way that makes even a simple repair difficult.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-16"
+    ],
+    "batch": "39",
+    "start": 168.45,
+    "end": 189.5,
+    "words": [
+      {
+        "text": "Rosa",
+        "start": 0.49,
+        "end": 0.75
+      },
+      {
+        "text": "Martins,",
+        "start": 0.75,
+        "end": 1.19
+      },
+      {
+        "text": "many",
+        "start": 2.03,
+        "end": 2.77
+      },
+      {
+        "text": "devices",
+        "start": 2.77,
+        "end": 3.17
+      },
+      {
+        "text": "are",
+        "start": 3.17,
+        "end": 3.39
+      },
+      {
+        "text": "replaced",
+        "start": 3.39,
+        "end": 3.71
+      },
+      {
+        "text": "when",
+        "start": 3.71,
+        "end": 3.95
+      },
+      {
+        "text": "only",
+        "start": 3.95,
+        "end": 4.25
+      },
+      {
+        "text": "one",
+        "start": 4.25,
+        "end": 4.61
+      },
+      {
+        "text": "inexpensive",
+        "start": 4.61,
+        "end": 5.13
+      },
+      {
+        "text": "part",
+        "start": 5.13,
+        "end": 5.65
+      },
+      {
+        "text": "has",
+        "start": 5.65,
+        "end": 5.91
+      },
+      {
+        "text": "failed.",
+        "start": 5.91,
+        "end": 6.21
+      },
+      {
+        "text": "A",
+        "start": 6.99,
+        "end": 7.15
+      },
+      {
+        "text": "screen",
+        "start": 7.15,
+        "end": 7.35
+      },
+      {
+        "text": "may",
+        "start": 7.35,
+        "end": 7.57
+      },
+      {
+        "text": "be",
+        "start": 7.57,
+        "end": 7.65
+      },
+      {
+        "text": "cracked,",
+        "start": 7.65,
+        "end": 7.95
+      },
+      {
+        "text": "a",
+        "start": 8.31,
+        "end": 8.41
+      },
+      {
+        "text": "battery",
+        "start": 8.41,
+        "end": 8.67
+      },
+      {
+        "text": "may",
+        "start": 8.67,
+        "end": 8.89
+      },
+      {
+        "text": "be",
+        "start": 8.89,
+        "end": 8.99
+      },
+      {
+        "text": "old,",
+        "start": 8.99,
+        "end": 9.35
+      },
+      {
+        "text": "or",
+        "start": 9.71,
+        "end": 9.97
+      },
+      {
+        "text": "a",
+        "start": 9.97,
+        "end": 10.13
+      },
+      {
+        "text": "cable",
+        "start": 10.13,
+        "end": 10.37
+      },
+      {
+        "text": "may",
+        "start": 10.37,
+        "end": 10.57
+      },
+      {
+        "text": "have",
+        "start": 10.57,
+        "end": 10.67
+      },
+      {
+        "text": "stopped",
+        "start": 10.67,
+        "end": 10.85
+      },
+      {
+        "text": "working.",
+        "start": 10.85,
+        "end": 11.19
+      },
+      {
+        "text": "If",
+        "start": 11.87,
+        "end": 12.05
+      },
+      {
+        "text": "the",
+        "start": 12.05,
+        "end": 12.19
+      },
+      {
+        "text": "right",
+        "start": 12.19,
+        "end": 12.37
+      },
+      {
+        "text": "information",
+        "start": 12.37,
+        "end": 12.75
+      },
+      {
+        "text": "and",
+        "start": 12.75,
+        "end": 13.15
+      },
+      {
+        "text": "tools",
+        "start": 13.15,
+        "end": 13.35
+      },
+      {
+        "text": "are",
+        "start": 13.35,
+        "end": 13.59
+      },
+      {
+        "text": "available,",
+        "start": 13.59,
+        "end": 13.95
+      },
+      {
+        "text": "the",
+        "start": 14.21,
+        "end": 14.27
+      },
+      {
+        "text": "product",
+        "start": 14.27,
+        "end": 14.59
+      },
+      {
+        "text": "can",
+        "start": 14.59,
+        "end": 14.81
+      },
+      {
+        "text": "often",
+        "start": 14.81,
+        "end": 15.15
+      },
+      {
+        "text": "be",
+        "start": 15.15,
+        "end": 15.31
+      },
+      {
+        "text": "repaired.",
+        "start": 15.31,
+        "end": 15.65
+      },
+      {
+        "text": "But",
+        "start": 16.31,
+        "end": 16.61
+      },
+      {
+        "text": "some",
+        "start": 16.61,
+        "end": 16.89
+      },
+      {
+        "text": "modern",
+        "start": 16.89,
+        "end": 17.21
+      },
+      {
+        "text": "products",
+        "start": 17.21,
+        "end": 17.55
+      },
+      {
+        "text": "are",
+        "start": 17.55,
+        "end": 17.73
+      },
+      {
+        "text": "designed",
+        "start": 17.73,
+        "end": 18.01
+      },
+      {
+        "text": "in",
+        "start": 18.01,
+        "end": 18.17
+      },
+      {
+        "text": "a",
+        "start": 18.17,
+        "end": 18.27
+      },
+      {
+        "text": "way",
+        "start": 18.27,
+        "end": 18.41
+      },
+      {
+        "text": "that",
+        "start": 18.41,
+        "end": 18.57
+      },
+      {
+        "text": "makes",
+        "start": 18.57,
+        "end": 18.89
+      },
+      {
+        "text": "even",
+        "start": 18.89,
+        "end": 19.21
+      },
+      {
+        "text": "a",
+        "start": 19.21,
+        "end": 19.39
+      },
+      {
+        "text": "simple",
+        "start": 19.39,
+        "end": 19.71
+      },
+      {
+        "text": "repair",
+        "start": 19.71,
+        "end": 20.01
+      },
+      {
+        "text": "difficult.",
+        "start": 20.01,
+        "end": 20.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02754",
+    "text": "Reporter: The workshop receives around forty objects every week. Each object is examined before a price is agreed. If a repair cannot be completed, the customer is not charged for the work. Useful parts are removed and sorted, and the remaining material is sent to an approved recycling center.",
+    "lang": "en-US",
+    "keys": [
+      "[[\"Reporter: The workshop receives around forty objects every week. Each object is examined before a price is agreed. If a repair cannot be completed, the customer is not charged for the work. Useful parts are removed and sorted, and the remaining material is sent to an approved recycling center.\",\"en-US\"]]"
+    ],
+    "topics": [
+      "exam-16"
+    ],
+    "batch": "39",
+    "start": 189.5,
+    "end": 205.92,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.58,
+        "end": 0.88
+      },
+      {
+        "text": "workshop",
+        "start": 0.88,
+        "end": 1.14
+      },
+      {
+        "text": "receives",
+        "start": 1.14,
+        "end": 1.64
+      },
+      {
+        "text": "around",
+        "start": 1.64,
+        "end": 1.98
+      },
+      {
+        "text": "40",
+        "start": 1.98,
+        "end": 2.38
+      },
+      {
+        "text": "objects",
+        "start": 2.38,
+        "end": 2.78
+      },
+      {
+        "text": "every",
+        "start": 2.78,
+        "end": 3.14
+      },
+      {
+        "text": "week.",
+        "start": 3.14,
+        "end": 3.42
+      },
+      {
+        "text": "Each",
+        "start": 3.94,
+        "end": 4.14
+      },
+      {
+        "text": "object",
+        "start": 4.14,
+        "end": 4.5
+      },
+      {
+        "text": "is",
+        "start": 4.5,
+        "end": 4.72
+      },
+      {
+        "text": "examined",
+        "start": 4.72,
+        "end": 5.06
+      },
+      {
+        "text": "before",
+        "start": 5.06,
+        "end": 5.44
+      },
+      {
+        "text": "a",
+        "start": 5.44,
+        "end": 5.7
+      },
+      {
+        "text": "price",
+        "start": 5.7,
+        "end": 5.8
+      },
+      {
+        "text": "is",
+        "start": 5.8,
+        "end": 5.98
+      },
+      {
+        "text": "agreed.",
+        "start": 5.98,
+        "end": 6.22
+      },
+      {
+        "text": "If",
+        "start": 6.86,
+        "end": 7.04
+      },
+      {
+        "text": "a",
+        "start": 7.04,
+        "end": 7.16
+      },
+      {
+        "text": "repair",
+        "start": 7.16,
+        "end": 7.38
+      },
+      {
+        "text": "cannot",
+        "start": 7.38,
+        "end": 7.6
+      },
+      {
+        "text": "be",
+        "start": 7.6,
+        "end": 7.8
+      },
+      {
+        "text": "completed,",
+        "start": 7.8,
+        "end": 8.2
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.52
+      },
+      {
+        "text": "customer",
+        "start": 8.52,
+        "end": 8.86
+      },
+      {
+        "text": "is",
+        "start": 8.86,
+        "end": 9.08
+      },
+      {
+        "text": "not",
+        "start": 9.08,
+        "end": 9.28
+      },
+      {
+        "text": "charged",
+        "start": 9.28,
+        "end": 9.62
+      },
+      {
+        "text": "for",
+        "start": 9.62,
+        "end": 9.82
+      },
+      {
+        "text": "the",
+        "start": 9.82,
+        "end": 9.9
+      },
+      {
+        "text": "work.",
+        "start": 9.9,
+        "end": 10.14
+      },
+      {
+        "text": "Useful",
+        "start": 10.84,
+        "end": 11.24
+      },
+      {
+        "text": "parts",
+        "start": 11.24,
+        "end": 11.5
+      },
+      {
+        "text": "are",
+        "start": 11.5,
+        "end": 11.74
+      },
+      {
+        "text": "removed",
+        "start": 11.74,
+        "end": 12.08
+      },
+      {
+        "text": "and",
+        "start": 12.08,
+        "end": 12.38
+      },
+      {
+        "text": "sorted,",
+        "start": 12.38,
+        "end": 12.68
+      },
+      {
+        "text": "and",
+        "start": 13.18,
+        "end": 13.3
+      },
+      {
+        "text": "the",
+        "start": 13.3,
+        "end": 13.4
+      },
+      {
+        "text": "remaining",
+        "start": 13.4,
+        "end": 13.64
+      },
+      {
+        "text": "material",
+        "start": 13.64,
+        "end": 14.1
+      },
+      {
+        "text": "is",
+        "start": 14.1,
+        "end": 14.38
+      },
+      {
+        "text": "sent",
+        "start": 14.38,
+        "end": 14.52
+      },
+      {
+        "text": "to",
+        "start": 14.52,
+        "end": 14.68
+      },
+      {
+        "text": "an",
+        "start": 14.68,
+        "end": 14.78
+      },
+      {
+        "text": "approved",
+        "start": 14.78,
+        "end": 15.06
+      },
+      {
+        "text": "recycling",
+        "start": 15.06,
+        "end": 15.52
+      },
+      {
+        "text": "center.",
+        "start": 15.52,
+        "end": 15.9
+      }
+    ],
+    "ratio": 0.9592
+  }
+]

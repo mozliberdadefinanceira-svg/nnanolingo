@@ -1,0 +1,2873 @@
+[
+  {
+    "id": "sulafat-c8-c16-02668",
+    "text": "Approximately significa Aproximadamente. Um número arredondado, não exato.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Approximately significa Aproximadamente. Um número arredondado, não exato.\",\"pt-PT\"]]",
+      "[[\"Approximately significa Aproximadamente. Um número arredondado, não exato.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 0,
+    "end": 6.34,
+    "words": [
+      {
+        "text": "Approximately",
+        "start": 0.0,
+        "end": 1.1
+      },
+      {
+        "text": "significa",
+        "start": 1.1,
+        "end": 2.2
+      },
+      {
+        "text": "aproximadamente",
+        "start": 2.2,
+        "end": 3.32
+      },
+      {
+        "text": "um",
+        "start": 3.32,
+        "end": 4.1
+      },
+      {
+        "text": "número",
+        "start": 4.1,
+        "end": 4.46
+      },
+      {
+        "text": "arredondado,",
+        "start": 4.46,
+        "end": 5.1
+      },
+      {
+        "text": "não",
+        "start": 5.28,
+        "end": 5.56
+      },
+      {
+        "text": "exato.",
+        "start": 5.56,
+        "end": 6.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02670",
+    "text": "As vendas aumentaram aproximadamente vinte por cento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"As vendas aumentaram aproximadamente vinte por cento\",\"pt-PT\"]]",
+      "[[\"As vendas aumentaram aproximadamente vinte por cento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 6.34,
+    "end": 10.0,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.34,
+        "end": 0.66
+      },
+      {
+        "text": "vendas",
+        "start": 0.66,
+        "end": 1.0
+      },
+      {
+        "text": "aumentaram",
+        "start": 1.0,
+        "end": 1.56
+      },
+      {
+        "text": "aproximadamente",
+        "start": 1.56,
+        "end": 2.26
+      },
+      {
+        "text": "20%.",
+        "start": 2.26,
+        "end": 3.66
+      }
+    ],
+    "ratio": 0.5714
+  },
+  {
+    "id": "sulafat-c8-c16-02672",
+    "text": "Os preços mantiveram-se estáveis antes da queda",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Os preços mantiveram-se estáveis antes da queda\",\"pt-PT\"]]",
+      "[[\"Os preços mantiveram-se estáveis antes da queda\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 10.0,
+    "end": 13.48,
+    "words": [
+      {
+        "text": "Os",
+        "start": 0.0,
+        "end": 0.64
+      },
+      {
+        "text": "preços",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "mantiveram",
+        "start": 0.96,
+        "end": 1.56
+      },
+      {
+        "text": "-se",
+        "start": 1.56,
+        "end": 1.7
+      },
+      {
+        "text": "estáveis",
+        "start": 1.7,
+        "end": 2.12
+      },
+      {
+        "text": "antes",
+        "start": 2.12,
+        "end": 2.52
+      },
+      {
+        "text": "da",
+        "start": 2.52,
+        "end": 2.74
+      },
+      {
+        "text": "queda.",
+        "start": 2.74,
+        "end": 2.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02673",
+    "text": "Aumentar, aumento",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Aumentar, aumento\",\"pt-PT\"]]",
+      "[[\"Aumentar, aumento\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 13.48,
+    "end": 15.6,
+    "words": [
+      {
+        "text": "Aumentar,",
+        "start": 0.52,
+        "end": 1.06
+      },
+      {
+        "text": "aumento,",
+        "start": 1.38,
+        "end": 1.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02674",
+    "text": "Diminuir, diminuição",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Diminuir, diminuição\",\"pt-PT\"]]",
+      "[[\"Diminuir, diminuição\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 15.6,
+    "end": 17.78,
+    "words": [
+      {
+        "text": "diminuir,",
+        "start": 0.44,
+        "end": 0.92
+      },
+      {
+        "text": "diminuição,",
+        "start": 1.26,
+        "end": 1.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02675",
+    "text": "Manter-se estável",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Manter-se estável\",\"pt-PT\"]]",
+      "[[\"Manter-se estável\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 17.78,
+    "end": 19.76,
+    "words": [
+      {
+        "text": "manter",
+        "start": 0.42,
+        "end": 0.74
+      },
+      {
+        "text": "-se",
+        "start": 0.74,
+        "end": 1.0
+      },
+      {
+        "text": "estável,",
+        "start": 1.0,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02676",
+    "text": "Atingir o máximo, pico",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Atingir o máximo, pico\",\"pt-PT\"]]",
+      "[[\"Atingir o máximo, pico\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 19.76,
+    "end": 22.15,
+    "words": [
+      {
+        "text": "atingir",
+        "start": 0.36,
+        "end": 0.8
+      },
+      {
+        "text": "o",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "text": "máximo,",
+        "start": 0.92,
+        "end": 1.24
+      },
+      {
+        "text": "pico,",
+        "start": 1.72,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02677",
+    "text": "Cair, queda",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cair, queda\",\"pt-PT\"]]",
+      "[[\"Cair, queda\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 22.15,
+    "end": 23.95,
+    "words": [
+      {
+        "text": "cair,",
+        "start": 0.39,
+        "end": 0.63
+      },
+      {
+        "text": "queda,",
+        "start": 1.17,
+        "end": 1.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02678",
+    "text": "Aproximadamente",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Aproximadamente\",\"pt-PT\"]]",
+      "[[\"Aproximadamente\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.7"
+    ],
+    "batch": "30",
+    "start": 23.95,
+    "end": 24.98,
+    "words": [
+      {
+        "text": "aproximadamente.",
+        "start": 0.31,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02679",
+    "text": "Tema 8. Futuro avançado. Will be mais ing descreve uma ação em curso num momento futuro. Will have mais particípio descreve algo concluído até uma data futura.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 8. Futuro avançado. Will be mais ing descreve uma ação em curso num momento futuro. Will have mais particípio descreve algo concluído até uma data futura.\",\"pt-PT\"]]",
+      "[[\"Tema 8. Futuro avançado. Will be mais ing descreve uma ação em curso num momento futuro. Will have mais particípio descreve algo concluído até uma data futura.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 24.98,
+    "end": 38.49,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.0,
+        "end": 1.38
+      },
+      {
+        "text": "8.",
+        "start": 1.38,
+        "end": 1.66
+      },
+      {
+        "text": "Futuro",
+        "start": 1.94,
+        "end": 2.48
+      },
+      {
+        "text": "avançado.",
+        "start": 2.48,
+        "end": 3.16
+      },
+      {
+        "text": "Will",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "be",
+        "start": 3.92,
+        "end": 4.2
+      },
+      {
+        "text": "mais",
+        "start": 4.2,
+        "end": 4.76
+      },
+      {
+        "text": "ING",
+        "start": 4.76,
+        "end": 5.56
+      },
+      {
+        "text": "descreve",
+        "start": 5.56,
+        "end": 6.28
+      },
+      {
+        "text": "uma",
+        "start": 6.28,
+        "end": 6.46
+      },
+      {
+        "text": "ação",
+        "start": 6.46,
+        "end": 6.72
+      },
+      {
+        "text": "em",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "curso",
+        "start": 6.88,
+        "end": 7.08
+      },
+      {
+        "text": "no",
+        "start": 7.08,
+        "end": 7.3
+      },
+      {
+        "text": "momento",
+        "start": 7.3,
+        "end": 7.6
+      },
+      {
+        "text": "futuro.",
+        "start": 7.6,
+        "end": 8.12
+      },
+      {
+        "text": "Will",
+        "start": 8.7,
+        "end": 8.88
+      },
+      {
+        "text": "have",
+        "start": 8.88,
+        "end": 9.32
+      },
+      {
+        "text": "mais",
+        "start": 9.32,
+        "end": 9.8
+      },
+      {
+        "text": "participio",
+        "start": 9.8,
+        "end": 10.58
+      },
+      {
+        "text": "descreve",
+        "start": 10.58,
+        "end": 11.22
+      },
+      {
+        "text": "algo",
+        "start": 11.22,
+        "end": 11.42
+      },
+      {
+        "text": "concluído",
+        "start": 11.42,
+        "end": 12.0
+      },
+      {
+        "text": "até",
+        "start": 12.0,
+        "end": 12.3
+      },
+      {
+        "text": "uma",
+        "start": 12.3,
+        "end": 12.48
+      },
+      {
+        "text": "data",
+        "start": 12.48,
+        "end": 12.68
+      },
+      {
+        "text": "futura.",
+        "start": 12.68,
+        "end": 13.16
+      }
+    ],
+    "ratio": 0.963
+  },
+  {
+    "id": "sulafat-c8-c16-02681",
+    "text": "I'll be working significa Estarei a trabalhar. Future continuous: ação em curso.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'll be working significa Estarei a trabalhar. Future continuous: ação em curso.\",\"pt-PT\"]]",
+      "[[\"I'll be working significa Estarei a trabalhar. Future continuous: ação em curso.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 38.49,
+    "end": 44.47,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.35,
+        "end": 0.51
+      },
+      {
+        "text": "be",
+        "start": 0.51,
+        "end": 0.63
+      },
+      {
+        "text": "working.",
+        "start": 0.63,
+        "end": 1.13
+      },
+      {
+        "text": "Significa",
+        "start": 1.45,
+        "end": 2.07
+      },
+      {
+        "text": "estarei",
+        "start": 2.07,
+        "end": 2.69
+      },
+      {
+        "text": "a",
+        "start": 2.69,
+        "end": 2.73
+      },
+      {
+        "text": "trabalhar.",
+        "start": 2.73,
+        "end": 3.03
+      },
+      {
+        "text": "Future",
+        "start": 3.45,
+        "end": 3.85
+      },
+      {
+        "text": "continuous.",
+        "start": 3.85,
+        "end": 4.33
+      },
+      {
+        "text": "Ação",
+        "start": 4.91,
+        "end": 5.15
+      },
+      {
+        "text": "em",
+        "start": 5.15,
+        "end": 5.31
+      },
+      {
+        "text": "curso.",
+        "start": 5.31,
+        "end": 5.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02683",
+    "text": "Às dez, estarei a trabalhar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Às dez, estarei a trabalhar.\",\"pt-PT\"]]",
+      "[[\"Às dez, estarei a trabalhar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 44.47,
+    "end": 46.64,
+    "words": [
+      {
+        "text": "As",
+        "start": 0.35,
+        "end": 0.57
+      },
+      {
+        "text": "10",
+        "start": 0.57,
+        "end": 0.79
+      },
+      {
+        "text": "estarei",
+        "start": 0.79,
+        "end": 1.45
+      },
+      {
+        "text": "a",
+        "start": 1.45,
+        "end": 1.45
+      },
+      {
+        "text": "trabalhar.",
+        "start": 1.45,
+        "end": 1.73
+      }
+    ],
+    "ratio": 0.8
+  },
+  {
+    "id": "sulafat-c8-c16-02685",
+    "text": "I'll have finished significa Terei terminado. Future perfect: concluído até ao momento indicado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I'll have finished significa Terei terminado. Future perfect: concluído até ao momento indicado.\",\"pt-PT\"]]",
+      "[[\"I'll have finished significa Terei terminado. Future perfect: concluído até ao momento indicado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 46.64,
+    "end": 53.35,
+    "words": [
+      {
+        "text": "I'll",
+        "start": 0.44,
+        "end": 0.68
+      },
+      {
+        "text": "have",
+        "start": 0.68,
+        "end": 0.86
+      },
+      {
+        "text": "finished.",
+        "start": 0.86,
+        "end": 1.2
+      },
+      {
+        "text": "Significa",
+        "start": 1.66,
+        "end": 2.16
+      },
+      {
+        "text": "terei",
+        "start": 2.16,
+        "end": 2.58
+      },
+      {
+        "text": "terminado.",
+        "start": 2.58,
+        "end": 3.18
+      },
+      {
+        "text": "Future",
+        "start": 3.52,
+        "end": 3.82
+      },
+      {
+        "text": "perfect.",
+        "start": 3.82,
+        "end": 4.22
+      },
+      {
+        "text": "concluído",
+        "start": 4.22,
+        "end": 5.24
+      },
+      {
+        "text": "até",
+        "start": 5.24,
+        "end": 5.46
+      },
+      {
+        "text": "o",
+        "start": 5.46,
+        "end": 5.58
+      },
+      {
+        "text": "momento",
+        "start": 5.58,
+        "end": 5.86
+      },
+      {
+        "text": "indicado.",
+        "start": 5.86,
+        "end": 6.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02687",
+    "text": "Até sexta-feira, terei terminado.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Até sexta-feira, terei terminado.\",\"pt-PT\"]]",
+      "[[\"Até sexta-feira, terei terminado.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 53.35,
+    "end": 55.87,
+    "words": [
+      {
+        "text": "Até",
+        "start": 0.29,
+        "end": 0.57
+      },
+      {
+        "text": "sexta",
+        "start": 0.57,
+        "end": 0.89
+      },
+      {
+        "text": "-feira,",
+        "start": 0.89,
+        "end": 1.15
+      },
+      {
+        "text": "terei",
+        "start": 1.37,
+        "end": 1.59
+      },
+      {
+        "text": "terminado.",
+        "start": 1.59,
+        "end": 2.15
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02689",
+    "text": "Be about to significa Estar prestes a. Algo que vai acontecer já.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Be about to significa Estar prestes a. Algo que vai acontecer já.\",\"pt-PT\"]]",
+      "[[\"Be about to significa Estar prestes a. Algo que vai acontecer já.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 55.87,
+    "end": 61.54,
+    "words": [
+      {
+        "text": "Be",
+        "start": 0.37,
+        "end": 0.45
+      },
+      {
+        "text": "about",
+        "start": 0.45,
+        "end": 0.77
+      },
+      {
+        "text": "to.",
+        "start": 0.77,
+        "end": 1.03
+      },
+      {
+        "text": "Significa",
+        "start": 1.39,
+        "end": 2.01
+      },
+      {
+        "text": "estar",
+        "start": 2.01,
+        "end": 2.43
+      },
+      {
+        "text": "prestes",
+        "start": 2.43,
+        "end": 3.15
+      },
+      {
+        "text": "à.",
+        "start": 3.15,
+        "end": 3.27
+      },
+      {
+        "text": "Algo",
+        "start": 3.81,
+        "end": 4.09
+      },
+      {
+        "text": "que",
+        "start": 4.09,
+        "end": 4.25
+      },
+      {
+        "text": "vai",
+        "start": 4.25,
+        "end": 4.41
+      },
+      {
+        "text": "acontecer",
+        "start": 4.41,
+        "end": 4.81
+      },
+      {
+        "text": "já.",
+        "start": 4.81,
+        "end": 5.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02691",
+    "text": "A reunião está prestes a começar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A reunião está prestes a começar.\",\"pt-PT\"]]",
+      "[[\"A reunião está prestes a começar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 61.54,
+    "end": 63.88,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.38,
+        "end": 0.52
+      },
+      {
+        "text": "reunião",
+        "start": 0.52,
+        "end": 0.82
+      },
+      {
+        "text": "está",
+        "start": 0.82,
+        "end": 1.06
+      },
+      {
+        "text": "prestes",
+        "start": 1.06,
+        "end": 1.54
+      },
+      {
+        "text": "a",
+        "start": 1.54,
+        "end": 1.62
+      },
+      {
+        "text": "começar.",
+        "start": 1.62,
+        "end": 1.88
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02693",
+    "text": "Be likely to significa Ser provável que. Probabilidade, não certeza.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Be likely to significa Ser provável que. Probabilidade, não certeza.\",\"pt-PT\"]]",
+      "[[\"Be likely to significa Ser provável que. Probabilidade, não certeza.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 63.88,
+    "end": 69.98,
+    "words": [
+      {
+        "text": "Be",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "text": "likely",
+        "start": 0.58,
+        "end": 0.94
+      },
+      {
+        "text": "to.",
+        "start": 0.94,
+        "end": 1.28
+      },
+      {
+        "text": "Significa",
+        "start": 1.64,
+        "end": 2.26
+      },
+      {
+        "text": "ser",
+        "start": 2.26,
+        "end": 2.58
+      },
+      {
+        "text": "provável",
+        "start": 2.58,
+        "end": 3.14
+      },
+      {
+        "text": "que.",
+        "start": 3.14,
+        "end": 3.4
+      },
+      {
+        "text": "Probabilidade,",
+        "start": 4.1,
+        "end": 4.72
+      },
+      {
+        "text": "não",
+        "start": 5.1,
+        "end": 5.34
+      },
+      {
+        "text": "certeza.",
+        "start": 5.34,
+        "end": 5.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02695",
+    "text": "É provável que os preços aumentem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"É provável que os preços aumentem.\",\"pt-PT\"]]",
+      "[[\"É provável que os preços aumentem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 69.98,
+    "end": 72.21,
+    "words": [
+      {
+        "text": "É",
+        "start": 0.4,
+        "end": 0.54
+      },
+      {
+        "text": "provável",
+        "start": 0.54,
+        "end": 0.96
+      },
+      {
+        "text": "que",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "os",
+        "start": 1.12,
+        "end": 1.26
+      },
+      {
+        "text": "preços",
+        "start": 1.26,
+        "end": 1.5
+      },
+      {
+        "text": "aumentem.",
+        "start": 1.5,
+        "end": 1.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02697",
+    "text": "Amanhã a esta hora, estarei a trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Amanhã a esta hora, estarei a trabalhar\",\"pt-PT\"]]",
+      "[[\"Amanhã a esta hora, estarei a trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 72.21,
+    "end": 74.77,
+    "words": [
+      {
+        "text": "Amanhã,",
+        "start": 0.29,
+        "end": 0.75
+      },
+      {
+        "text": "a",
+        "start": 0.97,
+        "end": 1.07
+      },
+      {
+        "text": "esta",
+        "start": 1.07,
+        "end": 1.25
+      },
+      {
+        "text": "hora,",
+        "start": 1.25,
+        "end": 1.53
+      },
+      {
+        "text": "estaria",
+        "start": 1.65,
+        "end": 1.87
+      },
+      {
+        "text": "a",
+        "start": 1.87,
+        "end": 1.93
+      },
+      {
+        "text": "trabalhar.",
+        "start": 1.93,
+        "end": 2.21
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02699",
+    "text": "Até segunda-feira, terei terminado o relatório",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Até segunda-feira, terei terminado o relatório\",\"pt-PT\"]]",
+      "[[\"Até segunda-feira, terei terminado o relatório\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 74.77,
+    "end": 77.7,
+    "words": [
+      {
+        "text": "Até",
+        "start": 0.35,
+        "end": 0.59
+      },
+      {
+        "text": "segunda",
+        "start": 0.59,
+        "end": 0.83
+      },
+      {
+        "text": "-feira,",
+        "start": 0.83,
+        "end": 1.21
+      },
+      {
+        "text": "terei",
+        "start": 1.33,
+        "end": 1.47
+      },
+      {
+        "text": "terminado",
+        "start": 1.47,
+        "end": 2.05
+      },
+      {
+        "text": "o",
+        "start": 2.05,
+        "end": 2.15
+      },
+      {
+        "text": "relatório.",
+        "start": 2.15,
+        "end": 2.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02700",
+    "text": "Estarei a trabalhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Estarei a trabalhar\",\"pt-PT\"]]",
+      "[[\"Estarei a trabalhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 77.7,
+    "end": 79.15,
+    "words": [
+      {
+        "text": "Estaria",
+        "start": 0.3,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "trabalhar.",
+        "start": 0.78,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02701",
+    "text": "Terei terminado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Terei terminado\",\"pt-PT\"]]",
+      "[[\"Terei terminado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 79.15,
+    "end": 80.46,
+    "words": [
+      {
+        "text": "Terei",
+        "start": 0.39,
+        "end": 0.65
+      },
+      {
+        "text": "terminado.",
+        "start": 0.65,
+        "end": 1.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02702",
+    "text": "Estar prestes a",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Estar prestes a\",\"pt-PT\"]]",
+      "[[\"Estar prestes a\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 80.46,
+    "end": 82.16,
+    "words": [
+      {
+        "text": "Estar",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "prestes",
+        "start": 1.04,
+        "end": 1.56
+      },
+      {
+        "text": "a",
+        "start": 1.56,
+        "end": 1.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02703",
+    "text": "Ser provável que",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ser provável que\",\"pt-PT\"]]",
+      "[[\"Ser provável que\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.8"
+    ],
+    "batch": "30",
+    "start": 82.16,
+    "end": 84.16,
+    "words": [
+      {
+        "text": "Ser",
+        "start": 0.0,
+        "end": 0.94
+      },
+      {
+        "text": "provável",
+        "start": 0.94,
+        "end": 1.5
+      },
+      {
+        "text": "que?",
+        "start": 1.5,
+        "end": 1.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02704",
+    "text": "Tema 9. Complementar: phrasal verbs de trabalho. Reconhece estes verbos no contexto profissional. Follow up já foi usado no e-mail; aqui recorda o sentido.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 9. Complementar: phrasal verbs de trabalho. Reconhece estes verbos no contexto profissional. Follow up já foi usado no e-mail; aqui recorda o sentido.\",\"pt-PT\"]]",
+      "[[\"Tema 9. Complementar: phrasal verbs de trabalho. Reconhece estes verbos no contexto profissional. Follow up já foi usado no e-mail; aqui recorda o sentido.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 84.16,
+    "end": 95.33,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "9.",
+        "start": 0.72,
+        "end": 1.02
+      },
+      {
+        "text": "Complementar",
+        "start": 1.54,
+        "end": 2.2
+      },
+      {
+        "text": "–",
+        "start": 2.2,
+        "end": 2.58
+      },
+      {
+        "text": "phrasal",
+        "start": 2.58,
+        "end": 2.88
+      },
+      {
+        "text": "verbs",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "de",
+        "start": 3.12,
+        "end": 3.3
+      },
+      {
+        "text": "trabalho.",
+        "start": 3.3,
+        "end": 3.64
+      },
+      {
+        "text": "Reconhece",
+        "start": 4.32,
+        "end": 5.0
+      },
+      {
+        "text": "estes",
+        "start": 5.0,
+        "end": 5.24
+      },
+      {
+        "text": "verbos",
+        "start": 5.24,
+        "end": 5.62
+      },
+      {
+        "text": "no",
+        "start": 5.62,
+        "end": 5.74
+      },
+      {
+        "text": "contexto",
+        "start": 5.74,
+        "end": 6.06
+      },
+      {
+        "text": "profissional.",
+        "start": 6.06,
+        "end": 6.62
+      },
+      {
+        "text": "Follow",
+        "start": 7.26,
+        "end": 7.48
+      },
+      {
+        "text": "-up",
+        "start": 7.48,
+        "end": 7.8
+      },
+      {
+        "text": "já",
+        "start": 7.8,
+        "end": 8.14
+      },
+      {
+        "text": "foi",
+        "start": 8.14,
+        "end": 8.28
+      },
+      {
+        "text": "usado",
+        "start": 8.28,
+        "end": 8.62
+      },
+      {
+        "text": "no",
+        "start": 8.62,
+        "end": 8.74
+      },
+      {
+        "text": "e",
+        "start": 8.74,
+        "end": 8.88
+      },
+      {
+        "text": "-mail.",
+        "start": 8.88,
+        "end": 9.08
+      },
+      {
+        "text": "Aqui,",
+        "start": 9.38,
+        "end": 9.66
+      },
+      {
+        "text": "recorda",
+        "start": 9.88,
+        "end": 10.32
+      },
+      {
+        "text": "o",
+        "start": 10.32,
+        "end": 10.38
+      },
+      {
+        "text": "sentido.",
+        "start": 10.38,
+        "end": 10.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02706",
+    "text": "Set up a meeting significa Marcar uma reunião. Organizar a reunião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Set up a meeting significa Marcar uma reunião. Organizar a reunião.\",\"pt-PT\"]]",
+      "[[\"Set up a meeting significa Marcar uma reunião. Organizar a reunião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 95.33,
+    "end": 100.28,
+    "words": [
+      {
+        "text": "Set",
+        "start": 0.47,
+        "end": 0.63
+      },
+      {
+        "text": "up",
+        "start": 0.63,
+        "end": 0.77
+      },
+      {
+        "text": "a",
+        "start": 0.77,
+        "end": 0.85
+      },
+      {
+        "text": "meeting",
+        "start": 0.85,
+        "end": 1.09
+      },
+      {
+        "text": "significa",
+        "start": 1.09,
+        "end": 1.71
+      },
+      {
+        "text": "marcar",
+        "start": 1.71,
+        "end": 2.49
+      },
+      {
+        "text": "uma",
+        "start": 2.49,
+        "end": 2.69
+      },
+      {
+        "text": "reunião,",
+        "start": 2.69,
+        "end": 3.05
+      },
+      {
+        "text": "organizar",
+        "start": 3.47,
+        "end": 4.11
+      },
+      {
+        "text": "a",
+        "start": 4.11,
+        "end": 4.21
+      },
+      {
+        "text": "reunião.",
+        "start": 4.21,
+        "end": 4.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02707",
+    "text": "Follow up significa Dar seguimento. Acompanhar o assunto depois do primeiro contacto.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Follow up significa Dar seguimento. Acompanhar o assunto depois do primeiro contacto.\",\"pt-PT\"]]",
+      "[[\"Follow up significa Dar seguimento. Acompanhar o assunto depois do primeiro contacto.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 100.28,
+    "end": 105.8,
+    "words": [
+      {
+        "text": "Follow",
+        "start": 0.42,
+        "end": 0.64
+      },
+      {
+        "text": "-up",
+        "start": 0.64,
+        "end": 1.02
+      },
+      {
+        "text": "significa",
+        "start": 1.02,
+        "end": 1.8
+      },
+      {
+        "text": "dar",
+        "start": 1.8,
+        "end": 2.3
+      },
+      {
+        "text": "segmento,",
+        "start": 2.3,
+        "end": 2.96
+      },
+      {
+        "text": "acompanhar",
+        "start": 3.38,
+        "end": 3.9
+      },
+      {
+        "text": "o",
+        "start": 3.9,
+        "end": 4.02
+      },
+      {
+        "text": "assunto",
+        "start": 4.02,
+        "end": 4.26
+      },
+      {
+        "text": "depois",
+        "start": 4.26,
+        "end": 4.7
+      },
+      {
+        "text": "do",
+        "start": 4.7,
+        "end": 4.84
+      },
+      {
+        "text": "primeiro",
+        "start": 4.84,
+        "end": 5.1
+      },
+      {
+        "text": "contato.",
+        "start": 5.1,
+        "end": 5.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02709",
+    "text": "Call off significa Cancelar. Decidir que algo não vai acontecer.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Call off significa Cancelar. Decidir que algo não vai acontecer.\",\"pt-PT\"]]",
+      "[[\"Call off significa Cancelar. Decidir que algo não vai acontecer.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 105.8,
+    "end": 111.19,
+    "words": [
+      {
+        "text": "Call",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "off",
+        "start": 1.04,
+        "end": 1.42
+      },
+      {
+        "text": "significa",
+        "start": 1.42,
+        "end": 1.82
+      },
+      {
+        "text": "cancelar,",
+        "start": 1.82,
+        "end": 2.88
+      },
+      {
+        "text": "decidir",
+        "start": 3.3,
+        "end": 3.72
+      },
+      {
+        "text": "que",
+        "start": 3.72,
+        "end": 3.88
+      },
+      {
+        "text": "algo",
+        "start": 3.88,
+        "end": 4.08
+      },
+      {
+        "text": "não",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "vai",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "acontecer.",
+        "start": 4.56,
+        "end": 4.96
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02711",
+    "text": "Fill out significa Preencher. Completar um formulário, em inglês americano.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fill out significa Preencher. Completar um formulário, em inglês americano.\",\"pt-PT\"]]",
+      "[[\"Fill out significa Preencher. Completar um formulário, em inglês americano.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 111.19,
+    "end": 116.58,
+    "words": [
+      {
+        "text": "Fill",
+        "start": 0.43,
+        "end": 0.59
+      },
+      {
+        "text": "out",
+        "start": 0.59,
+        "end": 0.85
+      },
+      {
+        "text": "significa",
+        "start": 0.85,
+        "end": 1.67
+      },
+      {
+        "text": "preencher,",
+        "start": 1.67,
+        "end": 2.35
+      },
+      {
+        "text": "completar",
+        "start": 2.79,
+        "end": 3.27
+      },
+      {
+        "text": "um",
+        "start": 3.27,
+        "end": 3.39
+      },
+      {
+        "text": "formulário,",
+        "start": 3.39,
+        "end": 3.89
+      },
+      {
+        "text": "em",
+        "start": 4.09,
+        "end": 4.25
+      },
+      {
+        "text": "inglês",
+        "start": 4.25,
+        "end": 4.49
+      },
+      {
+        "text": "americano.",
+        "start": 4.49,
+        "end": 4.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02713",
+    "text": "Hand in significa Entregar. Submeter um trabalho ou documento.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Hand in significa Entregar. Submeter um trabalho ou documento.\",\"pt-PT\"]]",
+      "[[\"Hand in significa Entregar. Submeter um trabalho ou documento.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 116.58,
+    "end": 122.09,
+    "words": [
+      {
+        "text": "Hand",
+        "start": 0.42,
+        "end": 0.62
+      },
+      {
+        "text": "in",
+        "start": 0.62,
+        "end": 0.8
+      },
+      {
+        "text": "significa",
+        "start": 0.8,
+        "end": 1.62
+      },
+      {
+        "text": "entregar,",
+        "start": 1.62,
+        "end": 2.36
+      },
+      {
+        "text": "submeter",
+        "start": 2.86,
+        "end": 3.3
+      },
+      {
+        "text": "um",
+        "start": 3.3,
+        "end": 3.52
+      },
+      {
+        "text": "trabalho",
+        "start": 3.52,
+        "end": 3.9
+      },
+      {
+        "text": "ou",
+        "start": 3.9,
+        "end": 4.28
+      },
+      {
+        "text": "documento.",
+        "start": 4.28,
+        "end": 5.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02715",
+    "text": "Run out of significa Ficar sem. Esgotar algo, como tempo ou papel.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Run out of significa Ficar sem. Esgotar algo, como tempo ou papel.\",\"pt-PT\"]]",
+      "[[\"Run out of significa Ficar sem. Esgotar algo, como tempo ou papel.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 122.09,
+    "end": 128.14,
+    "words": [
+      {
+        "text": "Run",
+        "start": 0.37,
+        "end": 0.55
+      },
+      {
+        "text": "out",
+        "start": 0.55,
+        "end": 0.87
+      },
+      {
+        "text": "of",
+        "start": 0.87,
+        "end": 1.21
+      },
+      {
+        "text": "significa",
+        "start": 1.21,
+        "end": 1.61
+      },
+      {
+        "text": "ficar",
+        "start": 1.61,
+        "end": 2.67
+      },
+      {
+        "text": "sem,",
+        "start": 2.67,
+        "end": 3.13
+      },
+      {
+        "text": "esgotar",
+        "start": 3.57,
+        "end": 4.01
+      },
+      {
+        "text": "algo,",
+        "start": 4.01,
+        "end": 4.31
+      },
+      {
+        "text": "como",
+        "start": 4.63,
+        "end": 4.81
+      },
+      {
+        "text": "tempo",
+        "start": 4.81,
+        "end": 5.13
+      },
+      {
+        "text": "ou",
+        "start": 5.13,
+        "end": 5.47
+      },
+      {
+        "text": "papel.",
+        "start": 5.47,
+        "end": 5.77
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02717",
+    "text": "Por favor, preencha o formulário e entregue-o",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Por favor, preencha o formulário e entregue-o\",\"pt-PT\"]]",
+      "[[\"Por favor, preencha o formulário e entregue-o\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 128.14,
+    "end": 131.1,
+    "words": [
+      {
+        "text": "Por",
+        "start": 0.28,
+        "end": 0.5
+      },
+      {
+        "text": "favor,",
+        "start": 0.5,
+        "end": 0.86
+      },
+      {
+        "text": "preenche",
+        "start": 1.1,
+        "end": 1.44
+      },
+      {
+        "text": "o",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "formulário",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "e",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "entregui.",
+        "start": 2.24,
+        "end": 2.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02719",
+    "text": "Precisamos de marcar uma reunião",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Precisamos de marcar uma reunião\",\"pt-PT\"]]",
+      "[[\"Precisamos de marcar uma reunião\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 131.1,
+    "end": 133.1,
+    "words": [
+      {
+        "text": "Precisamos",
+        "start": 0.26,
+        "end": 0.96
+      },
+      {
+        "text": "de",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "marcar",
+        "start": 1.12,
+        "end": 1.42
+      },
+      {
+        "text": "uma",
+        "start": 1.42,
+        "end": 1.58
+      },
+      {
+        "text": "reunião.",
+        "start": 1.58,
+        "end": 2.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02720",
+    "text": "Marcar uma reunião",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Marcar uma reunião\",\"pt-PT\"]]",
+      "[[\"Marcar uma reunião\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 133.1,
+    "end": 135.22,
+    "words": [
+      {
+        "text": "marcar",
+        "start": 0.0,
+        "end": 1.22
+      },
+      {
+        "text": "uma",
+        "start": 1.22,
+        "end": 1.42
+      },
+      {
+        "text": "reunião,",
+        "start": 1.42,
+        "end": 1.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02721",
+    "text": "Preencher",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Preencher\",\"pt-PT\"]]",
+      "[[\"Preencher\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 135.22,
+    "end": 136.35,
+    "words": [
+      {
+        "text": "preencher,",
+        "start": 0.28,
+        "end": 0.84
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02722",
+    "text": "Entregar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Entregar\",\"pt-PT\"]]",
+      "[[\"Entregar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 136.35,
+    "end": 137.73,
+    "words": [
+      {
+        "text": "entregar,",
+        "start": 0.29,
+        "end": 0.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02723",
+    "text": "Ficar sem",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ficar sem\",\"pt-PT\"]]",
+      "[[\"Ficar sem\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.9"
+    ],
+    "batch": "30",
+    "start": 137.73,
+    "end": 139.18,
+    "words": [
+      {
+        "text": "ficar",
+        "start": 0.41,
+        "end": 0.67
+      },
+      {
+        "text": "sem.",
+        "start": 0.67,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02724",
+    "text": "Tema 10. Conversa final: entrevista de emprego. O NanoLingo representa o recrutador. Revê as perguntas da entrevista e constrói respostas com a tua experiência. Esta prática guiada não substitui o exame B2.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 10. Conversa final: entrevista de emprego. O NanoLingo representa o recrutador. Revê as perguntas da entrevista e constrói respostas com a tua experiência. Esta prática guiada não substitui o exame B2.\",\"pt-PT\"]]",
+      "[[\"Tema 10. Conversa final: entrevista de emprego. O NanoLingo representa o recrutador. Revê as perguntas da entrevista e constrói respostas com a tua experiência. Esta prática guiada não substitui o exame B2.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 139.18,
+    "end": 153.4,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.42,
+        "end": 0.66
+      },
+      {
+        "text": "10",
+        "start": 0.66,
+        "end": 0.94
+      },
+      {
+        "text": "–",
+        "start": 0.94,
+        "end": 1.34
+      },
+      {
+        "text": "conversa",
+        "start": 1.34,
+        "end": 1.82
+      },
+      {
+        "text": "final,",
+        "start": 1.82,
+        "end": 2.08
+      },
+      {
+        "text": "entrevista",
+        "start": 2.48,
+        "end": 2.9
+      },
+      {
+        "text": "de",
+        "start": 2.9,
+        "end": 3.06
+      },
+      {
+        "text": "emprego.",
+        "start": 3.06,
+        "end": 3.48
+      },
+      {
+        "text": "O",
+        "start": 4.0,
+        "end": 4.2
+      },
+      {
+        "text": "nanolingo",
+        "start": 4.2,
+        "end": 4.78
+      },
+      {
+        "text": "representa",
+        "start": 4.78,
+        "end": 5.28
+      },
+      {
+        "text": "o",
+        "start": 5.28,
+        "end": 5.5
+      },
+      {
+        "text": "recrutador.",
+        "start": 5.5,
+        "end": 6.04
+      },
+      {
+        "text": "Reve",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "as",
+        "start": 6.96,
+        "end": 7.14
+      },
+      {
+        "text": "perguntas",
+        "start": 7.14,
+        "end": 7.62
+      },
+      {
+        "text": "da",
+        "start": 7.62,
+        "end": 7.72
+      },
+      {
+        "text": "entrevista",
+        "start": 7.72,
+        "end": 8.26
+      },
+      {
+        "text": "e",
+        "start": 8.26,
+        "end": 8.36
+      },
+      {
+        "text": "constrói",
+        "start": 8.36,
+        "end": 8.86
+      },
+      {
+        "text": "respostas",
+        "start": 8.86,
+        "end": 9.46
+      },
+      {
+        "text": "com",
+        "start": 9.46,
+        "end": 9.62
+      },
+      {
+        "text": "a",
+        "start": 9.62,
+        "end": 9.72
+      },
+      {
+        "text": "tua",
+        "start": 9.72,
+        "end": 9.82
+      },
+      {
+        "text": "experiência.",
+        "start": 9.82,
+        "end": 10.22
+      },
+      {
+        "text": "Esta",
+        "start": 11.06,
+        "end": 11.38
+      },
+      {
+        "text": "prática",
+        "start": 11.38,
+        "end": 11.72
+      },
+      {
+        "text": "guiada",
+        "start": 11.72,
+        "end": 12.06
+      },
+      {
+        "text": "não",
+        "start": 12.06,
+        "end": 12.4
+      },
+      {
+        "text": "substitui",
+        "start": 12.4,
+        "end": 12.98
+      },
+      {
+        "text": "o",
+        "start": 12.98,
+        "end": 13.08
+      },
+      {
+        "text": "Exame",
+        "start": 13.08,
+        "end": 13.3
+      },
+      {
+        "text": "B2.",
+        "start": 13.3,
+        "end": 13.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02726",
+    "text": "I have experience in customer service significa Tenho experiência em atendimento ao cliente. Apresenta experiência relevante.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have experience in customer service significa Tenho experiência em atendimento ao cliente. Apresenta experiência relevante.\",\"pt-PT\"]]",
+      "[[\"I have experience in customer service significa Tenho experiência em atendimento ao cliente. Apresenta experiência relevante.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 153.4,
+    "end": 161.7,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "text": "have",
+        "start": 0.64,
+        "end": 0.86
+      },
+      {
+        "text": "experience",
+        "start": 0.86,
+        "end": 1.4
+      },
+      {
+        "text": "in",
+        "start": 1.4,
+        "end": 1.72
+      },
+      {
+        "text": "customer",
+        "start": 1.72,
+        "end": 2.04
+      },
+      {
+        "text": "service.",
+        "start": 2.04,
+        "end": 2.7
+      },
+      {
+        "text": "Significa?",
+        "start": 3.04,
+        "end": 3.68
+      },
+      {
+        "text": "Tenho",
+        "start": 4.18,
+        "end": 4.44
+      },
+      {
+        "text": "experiência",
+        "start": 4.44,
+        "end": 4.86
+      },
+      {
+        "text": "em",
+        "start": 4.86,
+        "end": 5.18
+      },
+      {
+        "text": "atendimento",
+        "start": 5.18,
+        "end": 5.62
+      },
+      {
+        "text": "ao",
+        "start": 5.62,
+        "end": 5.82
+      },
+      {
+        "text": "cliente.",
+        "start": 5.82,
+        "end": 6.3
+      },
+      {
+        "text": "Apresenta",
+        "start": 6.8,
+        "end": 7.22
+      },
+      {
+        "text": "experiência",
+        "start": 7.22,
+        "end": 7.6
+      },
+      {
+        "text": "relevante.",
+        "start": 7.6,
+        "end": 8.3
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02728",
+    "text": "I work well in a team significa Trabalho bem em equipa. Dá um exemplo a seguir.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I work well in a team significa Trabalho bem em equipa. Dá um exemplo a seguir.\",\"pt-PT\"]]",
+      "[[\"I work well in a team significa Trabalho bem em equipa. Dá um exemplo a seguir.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 161.7,
+    "end": 168.38,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 0.98
+      },
+      {
+        "text": "work",
+        "start": 0.98,
+        "end": 1.22
+      },
+      {
+        "text": "well",
+        "start": 1.22,
+        "end": 1.52
+      },
+      {
+        "text": "in",
+        "start": 1.52,
+        "end": 1.74
+      },
+      {
+        "text": "a",
+        "start": 1.74,
+        "end": 1.84
+      },
+      {
+        "text": "team.",
+        "start": 1.84,
+        "end": 2.14
+      },
+      {
+        "text": "Significa,",
+        "start": 2.7,
+        "end": 3.22
+      },
+      {
+        "text": "trabalho",
+        "start": 3.52,
+        "end": 3.9
+      },
+      {
+        "text": "bem",
+        "start": 3.9,
+        "end": 4.24
+      },
+      {
+        "text": "em",
+        "start": 4.24,
+        "end": 4.38
+      },
+      {
+        "text": "equipa.",
+        "start": 4.38,
+        "end": 4.84
+      },
+      {
+        "text": "Dá",
+        "start": 5.34,
+        "end": 5.5
+      },
+      {
+        "text": "um",
+        "start": 5.5,
+        "end": 5.62
+      },
+      {
+        "text": "exemplo",
+        "start": 5.62,
+        "end": 5.9
+      },
+      {
+        "text": "a",
+        "start": 5.9,
+        "end": 6.06
+      },
+      {
+        "text": "seguir.",
+        "start": 6.06,
+        "end": 6.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02730",
+    "text": "I am improving my presentation skills significa Estou a melhorar as minhas competências de apresentação. Mostra como trabalhas uma dificuldade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I am improving my presentation skills significa Estou a melhorar as minhas competências de apresentação. Mostra como trabalhas uma dificuldade.\",\"pt-PT\"]]",
+      "[[\"I am improving my presentation skills significa Estou a melhorar as minhas competências de apresentação. Mostra como trabalhas uma dificuldade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 168.38,
+    "end": 177.53,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "text": "am",
+        "start": 0.6,
+        "end": 0.76
+      },
+      {
+        "text": "improving",
+        "start": 0.76,
+        "end": 1.14
+      },
+      {
+        "text": "my",
+        "start": 1.14,
+        "end": 1.4
+      },
+      {
+        "text": "presentation",
+        "start": 1.4,
+        "end": 1.78
+      },
+      {
+        "text": "skills.",
+        "start": 1.78,
+        "end": 2.44
+      },
+      {
+        "text": "Significa,",
+        "start": 3.02,
+        "end": 3.54
+      },
+      {
+        "text": "estou",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "a",
+        "start": 4.16,
+        "end": 4.24
+      },
+      {
+        "text": "melhorar",
+        "start": 4.24,
+        "end": 4.68
+      },
+      {
+        "text": "as",
+        "start": 4.68,
+        "end": 4.86
+      },
+      {
+        "text": "minhas",
+        "start": 4.86,
+        "end": 5.06
+      },
+      {
+        "text": "competências",
+        "start": 5.06,
+        "end": 5.56
+      },
+      {
+        "text": "de",
+        "start": 5.56,
+        "end": 5.72
+      },
+      {
+        "text": "apresentação.",
+        "start": 5.72,
+        "end": 6.36
+      },
+      {
+        "text": "Mostra",
+        "start": 7.04,
+        "end": 7.38
+      },
+      {
+        "text": "como",
+        "start": 7.38,
+        "end": 7.56
+      },
+      {
+        "text": "trabalhas",
+        "start": 7.56,
+        "end": 8.04
+      },
+      {
+        "text": "uma",
+        "start": 8.04,
+        "end": 8.18
+      },
+      {
+        "text": "dificuldade.",
+        "start": 8.18,
+        "end": 8.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02732",
+    "text": "I would like to learn more about the role significa Gostaria de saber mais sobre o cargo. Também podes fazer perguntas ao recrutador.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I would like to learn more about the role significa Gostaria de saber mais sobre o cargo. Também podes fazer perguntas ao recrutador.\",\"pt-PT\"]]",
+      "[[\"I would like to learn more about the role significa Gostaria de saber mais sobre o cargo. Também podes fazer perguntas ao recrutador.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 177.53,
+    "end": 185.49,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.41,
+        "end": 0.51
+      },
+      {
+        "text": "would",
+        "start": 0.51,
+        "end": 0.67
+      },
+      {
+        "text": "like",
+        "start": 0.67,
+        "end": 0.85
+      },
+      {
+        "text": "to",
+        "start": 0.85,
+        "end": 1.03
+      },
+      {
+        "text": "learn",
+        "start": 1.03,
+        "end": 1.25
+      },
+      {
+        "text": "more",
+        "start": 1.25,
+        "end": 1.47
+      },
+      {
+        "text": "about",
+        "start": 1.47,
+        "end": 1.71
+      },
+      {
+        "text": "the",
+        "start": 1.71,
+        "end": 1.93
+      },
+      {
+        "text": "role.",
+        "start": 1.93,
+        "end": 2.13
+      },
+      {
+        "text": "Significa,",
+        "start": 2.71,
+        "end": 3.23
+      },
+      {
+        "text": "gostaria",
+        "start": 3.73,
+        "end": 4.03
+      },
+      {
+        "text": "de",
+        "start": 4.03,
+        "end": 4.15
+      },
+      {
+        "text": "saber",
+        "start": 4.15,
+        "end": 4.35
+      },
+      {
+        "text": "mais",
+        "start": 4.35,
+        "end": 4.63
+      },
+      {
+        "text": "sobre",
+        "start": 4.63,
+        "end": 4.81
+      },
+      {
+        "text": "o",
+        "start": 4.81,
+        "end": 4.91
+      },
+      {
+        "text": "cargo.",
+        "start": 4.91,
+        "end": 5.13
+      },
+      {
+        "text": "Também",
+        "start": 5.81,
+        "end": 6.07
+      },
+      {
+        "text": "pode",
+        "start": 6.07,
+        "end": 6.25
+      },
+      {
+        "text": "fazer",
+        "start": 6.25,
+        "end": 6.51
+      },
+      {
+        "text": "perguntas",
+        "start": 6.51,
+        "end": 7.03
+      },
+      {
+        "text": "ao",
+        "start": 7.03,
+        "end": 7.15
+      },
+      {
+        "text": "recrutador.",
+        "start": 7.15,
+        "end": 7.61
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02734",
+    "text": "Fale-me de si. Trabalho bem em equipa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fale-me de si. Trabalho bem em equipa\",\"pt-PT\"]]",
+      "[[\"Fale-me de si. Trabalho bem em equipa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 186.08,
+    "end": 188.5,
+    "words": [
+      {
+        "text": "-me",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "text": "de",
+        "start": 0.16,
+        "end": 0.3
+      },
+      {
+        "text": "si.",
+        "start": 0.3,
+        "end": 0.52
+      },
+      {
+        "text": "Trabalho",
+        "start": 1.16,
+        "end": 1.56
+      },
+      {
+        "text": "bem",
+        "start": 1.56,
+        "end": 1.8
+      },
+      {
+        "text": "em",
+        "start": 1.8,
+        "end": 1.96
+      },
+      {
+        "text": "equipa.",
+        "start": 1.96,
+        "end": 2.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02735",
+    "text": "Tenho experiência em atendimento ao cliente",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tenho experiência em atendimento ao cliente\",\"pt-PT\"]]",
+      "[[\"Tenho experiência em atendimento ao cliente\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 188.5,
+    "end": 191.32,
+    "words": [
+      {
+        "text": "Tenho",
+        "start": 0.0,
+        "end": 0.78
+      },
+      {
+        "text": "experiência",
+        "start": 0.78,
+        "end": 1.22
+      },
+      {
+        "text": "em",
+        "start": 1.22,
+        "end": 1.48
+      },
+      {
+        "text": "atendimento",
+        "start": 1.48,
+        "end": 1.92
+      },
+      {
+        "text": "ao",
+        "start": 1.92,
+        "end": 2.04
+      },
+      {
+        "text": "cliente,",
+        "start": 2.04,
+        "end": 2.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02736",
+    "text": "Trabalho bem em equipa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Trabalho bem em equipa\",\"pt-PT\"]]",
+      "[[\"Trabalho bem em equipa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 191.32,
+    "end": 193.06,
+    "words": [
+      {
+        "text": "trabalho",
+        "start": 0.04,
+        "end": 0.46
+      },
+      {
+        "text": "bem",
+        "start": 0.46,
+        "end": 0.76
+      },
+      {
+        "text": "em",
+        "start": 0.76,
+        "end": 0.94
+      },
+      {
+        "text": "equipa,",
+        "start": 0.94,
+        "end": 1.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02737",
+    "text": "Estou a melhorar as minhas competências de apresentação",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Estou a melhorar as minhas competências de apresentação\",\"pt-PT\"]]",
+      "[[\"Estou a melhorar as minhas competências de apresentação\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 193.06,
+    "end": 196.05,
+    "words": [
+      {
+        "text": "estou",
+        "start": 0.28,
+        "end": 0.46
+      },
+      {
+        "text": "a",
+        "start": 0.46,
+        "end": 0.56
+      },
+      {
+        "text": "melhorar",
+        "start": 0.56,
+        "end": 1.06
+      },
+      {
+        "text": "as",
+        "start": 1.06,
+        "end": 1.16
+      },
+      {
+        "text": "minhas",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "text": "competências",
+        "start": 1.4,
+        "end": 1.94
+      },
+      {
+        "text": "de",
+        "start": 1.94,
+        "end": 2.08
+      },
+      {
+        "text": "apresentação.",
+        "start": 2.08,
+        "end": 2.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02738",
+    "text": "Gostaria de saber mais sobre o cargo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Gostaria de saber mais sobre o cargo\",\"pt-PT\"]]",
+      "[[\"Gostaria de saber mais sobre o cargo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "16.10"
+    ],
+    "batch": "30",
+    "start": 196.05,
+    "end": 198.2,
+    "words": [
+      {
+        "text": "Gostaria",
+        "start": 0.25,
+        "end": 0.73
+      },
+      {
+        "text": "de",
+        "start": 0.73,
+        "end": 0.87
+      },
+      {
+        "text": "saber",
+        "start": 0.87,
+        "end": 1.09
+      },
+      {
+        "text": "mais",
+        "start": 1.09,
+        "end": 1.37
+      },
+      {
+        "text": "sobre",
+        "start": 1.37,
+        "end": 1.53
+      },
+      {
+        "text": "o",
+        "start": 1.53,
+        "end": 1.63
+      },
+      {
+        "text": "cargo.",
+        "start": 1.63,
+        "end": 1.81
+      }
+    ],
+    "ratio": 1.0
+  }
+]

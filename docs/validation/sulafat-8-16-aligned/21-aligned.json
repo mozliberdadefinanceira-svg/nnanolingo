@@ -1,0 +1,3721 @@
+[
+  {
+    "id": "sulafat-c8-c16-01906",
+    "text": "Fahrenheit significa Fahrenheit. Para a temperatura. Setenta graus Fahrenheit é um dia agradável; trinta e dois é o ponto em que a água gela.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fahrenheit significa Fahrenheit. Para a temperatura. Setenta graus Fahrenheit é um dia agradável; trinta e dois é o ponto em que a água gela.\",\"pt-PT\"]]",
+      "[[\"Fahrenheit significa Fahrenheit. Para a temperatura. Setenta graus Fahrenheit é um dia agradável; trinta e dois é o ponto em que a água gela.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 0,
+    "end": 10.53,
+    "words": [
+      {
+        "text": "Fahrenheit",
+        "start": 0.0,
+        "end": 0.74
+      },
+      {
+        "text": "significa",
+        "start": 0.74,
+        "end": 1.36
+      },
+      {
+        "text": "Fahrenheit,",
+        "start": 1.36,
+        "end": 2.46
+      },
+      {
+        "text": "para",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "a",
+        "start": 3.2,
+        "end": 3.34
+      },
+      {
+        "text": "temperatura.",
+        "start": 3.34,
+        "end": 3.76
+      },
+      {
+        "text": "70",
+        "start": 4.26,
+        "end": 4.76
+      },
+      {
+        "text": "graus",
+        "start": 4.76,
+        "end": 5.2
+      },
+      {
+        "text": "Fahrenheit",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "é",
+        "start": 5.68,
+        "end": 6.06
+      },
+      {
+        "text": "um",
+        "start": 6.06,
+        "end": 6.18
+      },
+      {
+        "text": "dia",
+        "start": 6.18,
+        "end": 6.34
+      },
+      {
+        "text": "agradável.",
+        "start": 6.34,
+        "end": 7.18
+      },
+      {
+        "text": "32",
+        "start": 7.52,
+        "end": 8.1
+      },
+      {
+        "text": "é",
+        "start": 8.1,
+        "end": 8.72
+      },
+      {
+        "text": "o",
+        "start": 8.72,
+        "end": 8.8
+      },
+      {
+        "text": "ponto",
+        "start": 8.8,
+        "end": 8.98
+      },
+      {
+        "text": "em",
+        "start": 8.98,
+        "end": 9.18
+      },
+      {
+        "text": "que",
+        "start": 9.18,
+        "end": 9.26
+      },
+      {
+        "text": "a",
+        "start": 9.26,
+        "end": 9.38
+      },
+      {
+        "text": "água",
+        "start": 9.38,
+        "end": 9.56
+      },
+      {
+        "text": "gela.",
+        "start": 9.56,
+        "end": 10.02
+      }
+    ],
+    "ratio": 0.8333
+  },
+  {
+    "id": "sulafat-c8-c16-01908",
+    "text": "Estão setenta graus Fahrenheit.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Estão setenta graus Fahrenheit.\",\"pt-PT\"]]",
+      "[[\"Estão setenta graus Fahrenheit.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 10.53,
+    "end": 13.5,
+    "words": [
+      {
+        "text": "Estão",
+        "start": 0.51,
+        "end": 1.01
+      },
+      {
+        "text": "70",
+        "start": 1.01,
+        "end": 1.51
+      },
+      {
+        "text": "graus",
+        "start": 1.51,
+        "end": 1.91
+      },
+      {
+        "text": "Fahrenheit.",
+        "start": 1.91,
+        "end": 2.41
+      }
+    ],
+    "ratio": 0.75
+  },
+  {
+    "id": "sulafat-c8-c16-01910",
+    "text": "A praia fica a cinco milhas",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A praia fica a cinco milhas\",\"pt-PT\"]]",
+      "[[\"A praia fica a cinco milhas\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 13.5,
+    "end": 16.55,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.56,
+        "end": 0.92
+      },
+      {
+        "text": "praia",
+        "start": 0.92,
+        "end": 1.28
+      },
+      {
+        "text": "fica",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "5",
+        "start": 1.76,
+        "end": 1.94
+      },
+      {
+        "text": "milhas.",
+        "start": 1.94,
+        "end": 2.38
+      }
+    ],
+    "ratio": 0.8333
+  },
+  {
+    "id": "sulafat-c8-c16-01912",
+    "text": "Ele tem seis pés de altura",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ele tem seis pés de altura\",\"pt-PT\"]]",
+      "[[\"Ele tem seis pés de altura\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 16.55,
+    "end": 19.31,
+    "words": [
+      {
+        "text": "Ele",
+        "start": 0.67,
+        "end": 0.89
+      },
+      {
+        "text": "tem",
+        "start": 0.89,
+        "end": 1.07
+      },
+      {
+        "text": "6",
+        "start": 1.07,
+        "end": 1.39
+      },
+      {
+        "text": "pés",
+        "start": 1.39,
+        "end": 1.67
+      },
+      {
+        "text": "de",
+        "start": 1.67,
+        "end": 1.75
+      },
+      {
+        "text": "altura.",
+        "start": 1.75,
+        "end": 2.07
+      }
+    ],
+    "ratio": 0.8333
+  },
+  {
+    "id": "sulafat-c8-c16-01913",
+    "text": "Milhas",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Milhas\",\"pt-PT\"]]",
+      "[[\"Milhas\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 19.31,
+    "end": 21.31,
+    "words": [
+      {
+        "text": "Milhas.",
+        "start": 0.69,
+        "end": 1.41
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01914",
+    "text": "Polegadas",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Polegadas\",\"pt-PT\"]]",
+      "[[\"Polegadas\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 21.31,
+    "end": 23.19,
+    "words": [
+      {
+        "text": "Polegadas.",
+        "start": 0.59,
+        "end": 1.29
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01915",
+    "text": "Libras",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Libras\",\"pt-PT\"]]",
+      "[[\"Libras\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 23.19,
+    "end": 25.04,
+    "words": [
+      {
+        "text": "Libras.",
+        "start": 0.59,
+        "end": 1.27
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01916",
+    "text": "Galões",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Galões\",\"pt-PT\"]]",
+      "[[\"Galões\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 25.04,
+    "end": 26.79,
+    "words": [
+      {
+        "text": "Galões.",
+        "start": 0.58,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01917",
+    "text": "Fahrenheit",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fahrenheit\",\"pt-PT\"]]",
+      "[[\"Fahrenheit\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.8"
+    ],
+    "batch": "21",
+    "start": 26.79,
+    "end": 28.54,
+    "words": [
+      {
+        "text": "Fahrenheit.",
+        "start": 0.57,
+        "end": 1.23
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01918",
+    "text": "Tema 9. O jeito americano: datas, moedas e telefone. Nos Estados Unidos, a data escreve-se com o mês primeiro, cada moeda tem um nome próprio e os telefones começam por um código de área.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 9. O jeito americano: datas, moedas e telefone. Nos Estados Unidos, a data escreve-se com o mês primeiro, cada moeda tem um nome próprio e os telefones começam por um código de área.\",\"pt-PT\"]]",
+      "[[\"Tema 9. O jeito americano: datas, moedas e telefone. Nos Estados Unidos, a data escreve-se com o mês primeiro, cada moeda tem um nome próprio e os telefones começam por um código de área.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 28.54,
+    "end": 42.93,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.52,
+        "end": 1.2
+      },
+      {
+        "text": "9.",
+        "start": 1.2,
+        "end": 1.5
+      },
+      {
+        "text": "O",
+        "start": 1.9,
+        "end": 2.12
+      },
+      {
+        "text": "jeito",
+        "start": 2.12,
+        "end": 2.36
+      },
+      {
+        "text": "americano,",
+        "start": 2.36,
+        "end": 3.08
+      },
+      {
+        "text": "datas,",
+        "start": 3.38,
+        "end": 3.8
+      },
+      {
+        "text": "moedas",
+        "start": 4.14,
+        "end": 4.56
+      },
+      {
+        "text": "e",
+        "start": 4.56,
+        "end": 4.76
+      },
+      {
+        "text": "telefone.",
+        "start": 4.76,
+        "end": 5.24
+      },
+      {
+        "text": "Nos",
+        "start": 5.8,
+        "end": 6.14
+      },
+      {
+        "text": "Estados",
+        "start": 6.14,
+        "end": 6.5
+      },
+      {
+        "text": "Unidos,",
+        "start": 6.5,
+        "end": 6.88
+      },
+      {
+        "text": "a",
+        "start": 7.38,
+        "end": 7.46
+      },
+      {
+        "text": "data",
+        "start": 7.46,
+        "end": 7.56
+      },
+      {
+        "text": "escreve",
+        "start": 7.56,
+        "end": 8.04
+      },
+      {
+        "text": "-se",
+        "start": 8.04,
+        "end": 8.16
+      },
+      {
+        "text": "com",
+        "start": 8.16,
+        "end": 8.34
+      },
+      {
+        "text": "o",
+        "start": 8.34,
+        "end": 8.48
+      },
+      {
+        "text": "mês",
+        "start": 8.48,
+        "end": 8.62
+      },
+      {
+        "text": "primeiro.",
+        "start": 8.62,
+        "end": 9.08
+      },
+      {
+        "text": "Cada",
+        "start": 9.52,
+        "end": 9.72
+      },
+      {
+        "text": "moeda",
+        "start": 9.72,
+        "end": 10.1
+      },
+      {
+        "text": "tem",
+        "start": 10.1,
+        "end": 10.34
+      },
+      {
+        "text": "um",
+        "start": 10.34,
+        "end": 10.44
+      },
+      {
+        "text": "nome",
+        "start": 10.44,
+        "end": 10.6
+      },
+      {
+        "text": "próprio",
+        "start": 10.6,
+        "end": 11.04
+      },
+      {
+        "text": "e",
+        "start": 11.04,
+        "end": 11.52
+      },
+      {
+        "text": "os",
+        "start": 11.52,
+        "end": 11.66
+      },
+      {
+        "text": "telefones",
+        "start": 11.66,
+        "end": 12.08
+      },
+      {
+        "text": "começam",
+        "start": 12.08,
+        "end": 12.6
+      },
+      {
+        "text": "por",
+        "start": 12.6,
+        "end": 12.78
+      },
+      {
+        "text": "um",
+        "start": 12.78,
+        "end": 12.88
+      },
+      {
+        "text": "código",
+        "start": 12.88,
+        "end": 13.22
+      },
+      {
+        "text": "diário.",
+        "start": 13.22,
+        "end": 13.62
+      }
+    ],
+    "ratio": 0.9412
+  },
+  {
+    "id": "sulafat-c8-c16-01920",
+    "text": "The month comes first significa O mês vem primeiro. A data americana é mês, dia, ano. Três barra quatro é quatro de março, e não três de abril.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"The month comes first significa O mês vem primeiro. A data americana é mês, dia, ano. Três barra quatro é quatro de março, e não três de abril.\",\"pt-PT\"]]",
+      "[[\"The month comes first significa O mês vem primeiro. A data americana é mês, dia, ano. Três barra quatro é quatro de março, e não três de abril.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 42.93,
+    "end": 54.58,
+    "words": [
+      {
+        "text": "The",
+        "start": 0.77,
+        "end": 1.09
+      },
+      {
+        "text": "month",
+        "start": 1.09,
+        "end": 1.35
+      },
+      {
+        "text": "comes",
+        "start": 1.35,
+        "end": 1.63
+      },
+      {
+        "text": "first",
+        "start": 1.63,
+        "end": 2.07
+      },
+      {
+        "text": "significa",
+        "start": 2.07,
+        "end": 2.53
+      },
+      {
+        "text": "o",
+        "start": 2.53,
+        "end": 3.25
+      },
+      {
+        "text": "mês",
+        "start": 3.25,
+        "end": 3.51
+      },
+      {
+        "text": "vem",
+        "start": 3.51,
+        "end": 3.65
+      },
+      {
+        "text": "primeiro.",
+        "start": 3.65,
+        "end": 4.09
+      },
+      {
+        "text": "A",
+        "start": 4.63,
+        "end": 4.83
+      },
+      {
+        "text": "data",
+        "start": 4.83,
+        "end": 4.97
+      },
+      {
+        "text": "americana",
+        "start": 4.97,
+        "end": 5.53
+      },
+      {
+        "text": "é",
+        "start": 5.53,
+        "end": 5.85
+      },
+      {
+        "text": "mês",
+        "start": 5.85,
+        "end": 6.21
+      },
+      {
+        "text": "-dia",
+        "start": 6.21,
+        "end": 6.83
+      },
+      {
+        "text": "-ano.",
+        "start": 6.83,
+        "end": 7.27
+      },
+      {
+        "text": "3",
+        "start": 8.01,
+        "end": 8.19
+      },
+      {
+        "text": "barra",
+        "start": 8.19,
+        "end": 8.45
+      },
+      {
+        "text": "4",
+        "start": 8.45,
+        "end": 8.79
+      },
+      {
+        "text": "é",
+        "start": 8.79,
+        "end": 9.15
+      },
+      {
+        "text": "4",
+        "start": 9.15,
+        "end": 9.43
+      },
+      {
+        "text": "de",
+        "start": 9.43,
+        "end": 9.61
+      },
+      {
+        "text": "março",
+        "start": 9.61,
+        "end": 10.11
+      },
+      {
+        "text": "e",
+        "start": 10.11,
+        "end": 10.37
+      },
+      {
+        "text": "não",
+        "start": 10.37,
+        "end": 10.49
+      },
+      {
+        "text": "3",
+        "start": 10.49,
+        "end": 10.77
+      },
+      {
+        "text": "de",
+        "start": 10.77,
+        "end": 10.89
+      },
+      {
+        "text": "abril.",
+        "start": 10.89,
+        "end": 11.11
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-01922",
+    "text": "Cent significa Cêntimo, centavo. Um dólar tem cem cents.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cent significa Cêntimo, centavo. Um dólar tem cem cents.\",\"pt-PT\"]]",
+      "[[\"Cent significa Cêntimo, centavo. Um dólar tem cem cents.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 54.58,
+    "end": 60.7,
+    "words": [
+      {
+        "text": "Cent",
+        "start": 0.54,
+        "end": 1.18
+      },
+      {
+        "text": "significa",
+        "start": 1.18,
+        "end": 1.82
+      },
+      {
+        "text": "centimo,",
+        "start": 1.82,
+        "end": 2.62
+      },
+      {
+        "text": "centavo,",
+        "start": 2.82,
+        "end": 3.3
+      },
+      {
+        "text": "um",
+        "start": 3.62,
+        "end": 3.94
+      },
+      {
+        "text": "dólar",
+        "start": 3.94,
+        "end": 4.32
+      },
+      {
+        "text": "tem",
+        "start": 4.32,
+        "end": 4.54
+      },
+      {
+        "text": "100",
+        "start": 4.54,
+        "end": 4.86
+      },
+      {
+        "text": "centes,",
+        "start": 4.86,
+        "end": 6.12
+      }
+    ],
+    "ratio": 0.8889
+  },
+  {
+    "id": "sulafat-c8-c16-01924",
+    "text": "Custa cinquenta cêntimos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Custa cinquenta cêntimos.\",\"pt-PT\"]]",
+      "[[\"Custa cinquenta cêntimos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 60.7,
+    "end": 62.95,
+    "words": [
+      {
+        "text": "custa",
+        "start": 0.0,
+        "end": 0.64
+      },
+      {
+        "text": "50",
+        "start": 0.64,
+        "end": 1.1
+      },
+      {
+        "text": "centimos.",
+        "start": 1.1,
+        "end": 1.72
+      }
+    ],
+    "ratio": 0.6667
+  },
+  {
+    "id": "sulafat-c8-c16-01926",
+    "text": "Nickel significa Moeda de cinco cêntimos, moeda de cinco centavos. A moeda de cinco cents.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nickel significa Moeda de cinco cêntimos, moeda de cinco centavos. A moeda de cinco cents.\",\"pt-PT\"]]",
+      "[[\"Nickel significa Moeda de cinco cêntimos, moeda de cinco centavos. A moeda de cinco cents.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 62.95,
+    "end": 69.9,
+    "words": [
+      {
+        "text": "Nickel",
+        "start": 0.53,
+        "end": 1.17
+      },
+      {
+        "text": "significa",
+        "start": 1.17,
+        "end": 1.81
+      },
+      {
+        "text": "moeda",
+        "start": 1.81,
+        "end": 2.47
+      },
+      {
+        "text": "de",
+        "start": 2.47,
+        "end": 2.65
+      },
+      {
+        "text": "5",
+        "start": 2.65,
+        "end": 2.93
+      },
+      {
+        "text": "centimos,",
+        "start": 2.93,
+        "end": 3.39
+      },
+      {
+        "text": "moeda",
+        "start": 3.69,
+        "end": 3.93
+      },
+      {
+        "text": "de",
+        "start": 3.93,
+        "end": 4.13
+      },
+      {
+        "text": "5",
+        "start": 4.13,
+        "end": 4.31
+      },
+      {
+        "text": "centavos,",
+        "start": 4.31,
+        "end": 4.87
+      },
+      {
+        "text": "a",
+        "start": 5.31,
+        "end": 5.39
+      },
+      {
+        "text": "moeda",
+        "start": 5.39,
+        "end": 5.67
+      },
+      {
+        "text": "de",
+        "start": 5.67,
+        "end": 5.85
+      },
+      {
+        "text": "5",
+        "start": 5.85,
+        "end": 6.07
+      },
+      {
+        "text": "centes.",
+        "start": 6.07,
+        "end": 6.51
+      }
+    ],
+    "ratio": 0.8
+  },
+  {
+    "id": "sulafat-c8-c16-01928",
+    "text": "Dime significa Moeda de dez cêntimos, moeda de dez centavos. A moeda de dez cents. É a mais pequena.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Dime significa Moeda de dez cêntimos, moeda de dez centavos. A moeda de dez cents. É a mais pequena.\",\"pt-PT\"]]",
+      "[[\"Dime significa Moeda de dez cêntimos, moeda de dez centavos. A moeda de dez cents. É a mais pequena.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 69.9,
+    "end": 77.1,
+    "words": [
+      {
+        "text": "Dime",
+        "start": 0.44,
+        "end": 0.86
+      },
+      {
+        "text": "significa",
+        "start": 0.86,
+        "end": 1.58
+      },
+      {
+        "text": "moeda",
+        "start": 1.58,
+        "end": 2.06
+      },
+      {
+        "text": "de",
+        "start": 2.06,
+        "end": 2.24
+      },
+      {
+        "text": "10",
+        "start": 2.24,
+        "end": 2.54
+      },
+      {
+        "text": "centimos,",
+        "start": 2.54,
+        "end": 3.02
+      },
+      {
+        "text": "moeda",
+        "start": 3.34,
+        "end": 3.58
+      },
+      {
+        "text": "de",
+        "start": 3.58,
+        "end": 3.76
+      },
+      {
+        "text": "10",
+        "start": 3.76,
+        "end": 3.9
+      },
+      {
+        "text": "centavos,",
+        "start": 3.9,
+        "end": 4.42
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 4.94
+      },
+      {
+        "text": "moeda",
+        "start": 4.94,
+        "end": 5.26
+      },
+      {
+        "text": "de",
+        "start": 5.26,
+        "end": 5.44
+      },
+      {
+        "text": "10",
+        "start": 5.44,
+        "end": 5.7
+      },
+      {
+        "text": "centes,",
+        "start": 5.7,
+        "end": 6.18
+      },
+      {
+        "text": "é",
+        "start": 6.38,
+        "end": 6.5
+      },
+      {
+        "text": "a",
+        "start": 6.5,
+        "end": 6.58
+      },
+      {
+        "text": "mais",
+        "start": 6.58,
+        "end": 6.8
+      },
+      {
+        "text": "pequena.",
+        "start": 6.8,
+        "end": 7.2
+      }
+    ],
+    "ratio": 0.8421
+  },
+  {
+    "id": "sulafat-c8-c16-01930",
+    "text": "Quarter significa Moeda de vinte e cinco cêntimos, moeda de vinte e cinco centavos. A moeda de vinte e cinco cents: um quarto de dólar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quarter significa Moeda de vinte e cinco cêntimos, moeda de vinte e cinco centavos. A moeda de vinte e cinco cents: um quarto de dólar.\",\"pt-PT\"]]",
+      "[[\"Quarter significa Moeda de vinte e cinco cêntimos, moeda de vinte e cinco centavos. A moeda de vinte e cinco cents: um quarto de dólar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 77.1,
+    "end": 86.04,
+    "words": [
+      {
+        "text": "Quater",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "text": "significa",
+        "start": 1.2,
+        "end": 1.9
+      },
+      {
+        "text": "moeda",
+        "start": 1.9,
+        "end": 2.36
+      },
+      {
+        "text": "de",
+        "start": 2.36,
+        "end": 2.56
+      },
+      {
+        "text": "25",
+        "start": 2.56,
+        "end": 3.1
+      },
+      {
+        "text": "céntimos,",
+        "start": 3.1,
+        "end": 3.56
+      },
+      {
+        "text": "moeda",
+        "start": 3.7,
+        "end": 4.24
+      },
+      {
+        "text": "de",
+        "start": 4.24,
+        "end": 4.44
+      },
+      {
+        "text": "25",
+        "start": 4.44,
+        "end": 4.96
+      },
+      {
+        "text": "centavos,",
+        "start": 4.96,
+        "end": 5.54
+      },
+      {
+        "text": "a",
+        "start": 5.98,
+        "end": 6.0
+      },
+      {
+        "text": "moeda",
+        "start": 6.0,
+        "end": 6.24
+      },
+      {
+        "text": "de",
+        "start": 6.24,
+        "end": 6.44
+      },
+      {
+        "text": "25",
+        "start": 6.44,
+        "end": 6.76
+      },
+      {
+        "text": "centes,",
+        "start": 6.76,
+        "end": 7.28
+      },
+      {
+        "text": "um",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "quarto",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "de",
+        "start": 7.92,
+        "end": 8.1
+      },
+      {
+        "text": "dólar.",
+        "start": 8.1,
+        "end": 8.44
+      }
+    ],
+    "ratio": 0.64
+  },
+  {
+    "id": "sulafat-c8-c16-01932",
+    "text": "Area code significa Código de área, indicativo. Os três primeiros números de um telefone americano. Dizem a região.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Area code significa Código de área, indicativo. Os três primeiros números de um telefone americano. Dizem a região.\",\"pt-PT\"]]",
+      "[[\"Area code significa Código de área, indicativo. Os três primeiros números de um telefone americano. Dizem a região.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 86.04,
+    "end": 94.33,
+    "words": [
+      {
+        "text": "Area",
+        "start": 0.5,
+        "end": 0.8
+      },
+      {
+        "text": "Code",
+        "start": 0.8,
+        "end": 1.16
+      },
+      {
+        "text": "significa",
+        "start": 1.16,
+        "end": 1.88
+      },
+      {
+        "text": "código",
+        "start": 1.88,
+        "end": 2.4
+      },
+      {
+        "text": "diária,",
+        "start": 2.4,
+        "end": 2.86
+      },
+      {
+        "text": "indicativo.",
+        "start": 3.14,
+        "end": 3.74
+      },
+      {
+        "text": "Os",
+        "start": 4.28,
+        "end": 4.48
+      },
+      {
+        "text": "três",
+        "start": 4.48,
+        "end": 4.66
+      },
+      {
+        "text": "primeiros",
+        "start": 4.66,
+        "end": 5.14
+      },
+      {
+        "text": "números",
+        "start": 5.14,
+        "end": 5.54
+      },
+      {
+        "text": "de",
+        "start": 5.54,
+        "end": 5.74
+      },
+      {
+        "text": "um",
+        "start": 5.74,
+        "end": 5.8
+      },
+      {
+        "text": "telefone",
+        "start": 5.8,
+        "end": 6.14
+      },
+      {
+        "text": "americano",
+        "start": 6.14,
+        "end": 6.68
+      },
+      {
+        "text": "dizem",
+        "start": 6.68,
+        "end": 7.34
+      },
+      {
+        "text": "a",
+        "start": 7.34,
+        "end": 7.4
+      },
+      {
+        "text": "região.",
+        "start": 7.4,
+        "end": 7.72
+      }
+    ],
+    "ratio": 0.9444
+  },
+  {
+    "id": "sulafat-c8-c16-01934",
+    "text": "Qual é o teu código de área?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Qual é o teu código de área?\",\"pt-PT\"]]",
+      "[[\"Qual é o teu código de área?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 94.33,
+    "end": 97.07,
+    "words": [
+      {
+        "text": "Qual",
+        "start": 0.57,
+        "end": 1.09
+      },
+      {
+        "text": "é",
+        "start": 1.09,
+        "end": 1.25
+      },
+      {
+        "text": "o",
+        "start": 1.25,
+        "end": 1.35
+      },
+      {
+        "text": "teu",
+        "start": 1.35,
+        "end": 1.43
+      },
+      {
+        "text": "código",
+        "start": 1.43,
+        "end": 1.71
+      },
+      {
+        "text": "diária?",
+        "start": 1.71,
+        "end": 2.15
+      }
+    ],
+    "ratio": 0.8571
+  },
+  {
+    "id": "sulafat-c8-c16-01936",
+    "text": "Tens uma moeda de vinte e cinco cêntimos?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tens uma moeda de vinte e cinco cêntimos?\",\"pt-PT\"]]",
+      "[[\"Tens uma moeda de vinte e cinco cêntimos?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 97.07,
+    "end": 99.88,
+    "words": [
+      {
+        "text": "Tem",
+        "start": 0.59,
+        "end": 0.89
+      },
+      {
+        "text": "uma",
+        "start": 0.89,
+        "end": 1.11
+      },
+      {
+        "text": "moeda",
+        "start": 1.11,
+        "end": 1.41
+      },
+      {
+        "text": "de",
+        "start": 1.41,
+        "end": 1.61
+      },
+      {
+        "text": "25",
+        "start": 1.61,
+        "end": 1.97
+      },
+      {
+        "text": "céntimos?",
+        "start": 1.97,
+        "end": 2.41
+      }
+    ],
+    "ratio": 0.625
+  },
+  {
+    "id": "sulafat-c8-c16-01938",
+    "text": "Custa cinquenta cêntimos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Custa cinquenta cêntimos\",\"pt-PT\"]]",
+      "[[\"Custa cinquenta cêntimos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 99.88,
+    "end": 102.42,
+    "words": [
+      {
+        "text": "Custa",
+        "start": 0.4,
+        "end": 1.0
+      },
+      {
+        "text": "50",
+        "start": 1.0,
+        "end": 1.44
+      },
+      {
+        "text": "céntimos.",
+        "start": 1.44,
+        "end": 1.98
+      }
+    ],
+    "ratio": 0.6667
+  },
+  {
+    "id": "sulafat-c8-c16-01939",
+    "text": "O mês vem primeiro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O mês vem primeiro\",\"pt-PT\"]]",
+      "[[\"O mês vem primeiro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 102.42,
+    "end": 104.55,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.56,
+        "end": 0.76
+      },
+      {
+        "text": "mês",
+        "start": 0.76,
+        "end": 1.0
+      },
+      {
+        "text": "vem",
+        "start": 1.0,
+        "end": 1.2
+      },
+      {
+        "text": "primeiro.",
+        "start": 1.2,
+        "end": 1.7
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01940",
+    "text": "Cêntimo, centavo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cêntimo, centavo\",\"pt-PT\"]]",
+      "[[\"Cêntimo, centavo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 104.55,
+    "end": 106.94,
+    "words": [
+      {
+        "text": "Sêntimo,",
+        "start": 0.43,
+        "end": 1.09
+      },
+      {
+        "text": "centavo.",
+        "start": 1.31,
+        "end": 1.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01941",
+    "text": "Moeda de cinco cêntimos, moeda de cinco centavos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Moeda de cinco cêntimos, moeda de cinco centavos\",\"pt-PT\"]]",
+      "[[\"Moeda de cinco cêntimos, moeda de cinco centavos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 106.94,
+    "end": 110.81,
+    "words": [
+      {
+        "text": "Moeda",
+        "start": 0.5,
+        "end": 0.94
+      },
+      {
+        "text": "de",
+        "start": 0.94,
+        "end": 1.14
+      },
+      {
+        "text": "cinco",
+        "start": 1.14,
+        "end": 1.34
+      },
+      {
+        "text": "céntimos.",
+        "start": 1.34,
+        "end": 1.76
+      },
+      {
+        "text": "Moeda",
+        "start": 2.22,
+        "end": 2.58
+      },
+      {
+        "text": "de",
+        "start": 2.58,
+        "end": 2.74
+      },
+      {
+        "text": "cinco",
+        "start": 2.74,
+        "end": 2.94
+      },
+      {
+        "text": "centavos.",
+        "start": 2.94,
+        "end": 3.5
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01942",
+    "text": "Moeda de dez cêntimos, moeda de dez centavos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Moeda de dez cêntimos, moeda de dez centavos\",\"pt-PT\"]]",
+      "[[\"Moeda de dez cêntimos, moeda de dez centavos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 110.81,
+    "end": 114.77,
+    "words": [
+      {
+        "text": "Moeda",
+        "start": 0.37,
+        "end": 0.83
+      },
+      {
+        "text": "de",
+        "start": 0.83,
+        "end": 1.01
+      },
+      {
+        "text": "dez",
+        "start": 1.01,
+        "end": 1.29
+      },
+      {
+        "text": "céntimos.",
+        "start": 1.29,
+        "end": 1.73
+      },
+      {
+        "text": "Moeda",
+        "start": 2.15,
+        "end": 2.57
+      },
+      {
+        "text": "de",
+        "start": 2.57,
+        "end": 2.75
+      },
+      {
+        "text": "dez",
+        "start": 2.75,
+        "end": 2.97
+      },
+      {
+        "text": "centavos.",
+        "start": 2.97,
+        "end": 3.53
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01943",
+    "text": "Moeda de vinte e cinco cêntimos, moeda de vinte e cinco centavos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Moeda de vinte e cinco cêntimos, moeda de vinte e cinco centavos\",\"pt-PT\"]]",
+      "[[\"Moeda de vinte e cinco cêntimos, moeda de vinte e cinco centavos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 114.77,
+    "end": 119.01,
+    "words": [
+      {
+        "text": "Moeda",
+        "start": 0.43,
+        "end": 0.85
+      },
+      {
+        "text": "de",
+        "start": 0.85,
+        "end": 1.05
+      },
+      {
+        "text": "vinte",
+        "start": 1.05,
+        "end": 1.29
+      },
+      {
+        "text": "e",
+        "start": 1.29,
+        "end": 1.45
+      },
+      {
+        "text": "cinco",
+        "start": 1.45,
+        "end": 1.57
+      },
+      {
+        "text": "céntimos.",
+        "start": 1.57,
+        "end": 1.95
+      },
+      {
+        "text": "Moeda",
+        "start": 2.45,
+        "end": 2.71
+      },
+      {
+        "text": "de",
+        "start": 2.71,
+        "end": 2.89
+      },
+      {
+        "text": "vinte",
+        "start": 2.89,
+        "end": 3.05
+      },
+      {
+        "text": "e",
+        "start": 3.05,
+        "end": 3.21
+      },
+      {
+        "text": "cinco",
+        "start": 3.21,
+        "end": 3.35
+      },
+      {
+        "text": "centavos.",
+        "start": 3.35,
+        "end": 3.89
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01944",
+    "text": "Código de área, indicativo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Código de área, indicativo\",\"pt-PT\"]]",
+      "[[\"Código de área, indicativo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.9"
+    ],
+    "batch": "21",
+    "start": 119.01,
+    "end": 121.9,
+    "words": [
+      {
+        "text": "Código",
+        "start": 0.35,
+        "end": 0.93
+      },
+      {
+        "text": "de",
+        "start": 0.93,
+        "end": 1.07
+      },
+      {
+        "text": "área.",
+        "start": 1.07,
+        "end": 1.33
+      },
+      {
+        "text": "Indicativo.",
+        "start": 1.79,
+        "end": 2.45
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01945",
+    "text": "Tema 10. Ortografia americana e britânica. No NanoLingo escreves sempre à americana. Mas vais encontrar a escrita britânica em livros e sites. Esta aula é só para a reconheceres: a palavra e o significado são os mesmos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 10. Ortografia americana e britânica. No NanoLingo escreves sempre à americana. Mas vais encontrar a escrita britânica em livros e sites. Esta aula é só para a reconheceres: a palavra e o significado são os mesmos.\",\"pt-PT\"]]",
+      "[[\"Tema 10. Ortografia americana e britânica. No NanoLingo escreves sempre à americana. Mas vais encontrar a escrita britânica em livros e sites. Esta aula é só para a reconheceres: a palavra e o significado são os mesmos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 121.9,
+    "end": 137.6,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.44,
+        "end": 0.76
+      },
+      {
+        "text": "10.",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "text": "Ortografia",
+        "start": 1.48,
+        "end": 2.0
+      },
+      {
+        "text": "americana",
+        "start": 2.0,
+        "end": 2.52
+      },
+      {
+        "text": "e",
+        "start": 2.52,
+        "end": 2.72
+      },
+      {
+        "text": "britânica.",
+        "start": 2.72,
+        "end": 3.24
+      },
+      {
+        "text": "No",
+        "start": 3.7,
+        "end": 3.92
+      },
+      {
+        "text": "nanolínguos,",
+        "start": 3.92,
+        "end": 4.58
+      },
+      {
+        "text": "creves",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "sempre",
+        "start": 4.88,
+        "end": 5.4
+      },
+      {
+        "text": "a",
+        "start": 5.4,
+        "end": 5.56
+      },
+      {
+        "text": "americana,",
+        "start": 5.56,
+        "end": 6.04
+      },
+      {
+        "text": "mas",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "vai",
+        "start": 6.8,
+        "end": 6.98
+      },
+      {
+        "text": "encontrar",
+        "start": 6.98,
+        "end": 7.48
+      },
+      {
+        "text": "a",
+        "start": 7.48,
+        "end": 7.66
+      },
+      {
+        "text": "escrita",
+        "start": 7.66,
+        "end": 8.0
+      },
+      {
+        "text": "britânica",
+        "start": 8.0,
+        "end": 8.64
+      },
+      {
+        "text": "em",
+        "start": 8.64,
+        "end": 8.84
+      },
+      {
+        "text": "livros",
+        "start": 8.84,
+        "end": 9.38
+      },
+      {
+        "text": "e",
+        "start": 9.38,
+        "end": 9.62
+      },
+      {
+        "text": "sites.",
+        "start": 9.62,
+        "end": 9.84
+      },
+      {
+        "text": "Esta",
+        "start": 10.46,
+        "end": 10.76
+      },
+      {
+        "text": "aula",
+        "start": 10.76,
+        "end": 11.04
+      },
+      {
+        "text": "é",
+        "start": 11.04,
+        "end": 11.24
+      },
+      {
+        "text": "só",
+        "start": 11.24,
+        "end": 11.44
+      },
+      {
+        "text": "para",
+        "start": 11.44,
+        "end": 11.6
+      },
+      {
+        "text": "reconheceres.",
+        "start": 11.6,
+        "end": 12.48
+      },
+      {
+        "text": "A",
+        "start": 12.64,
+        "end": 12.9
+      },
+      {
+        "text": "palavra",
+        "start": 12.9,
+        "end": 13.24
+      },
+      {
+        "text": "e",
+        "start": 13.24,
+        "end": 13.5
+      },
+      {
+        "text": "o",
+        "start": 13.5,
+        "end": 13.58
+      },
+      {
+        "text": "significado",
+        "start": 13.58,
+        "end": 14.18
+      },
+      {
+        "text": "são",
+        "start": 14.18,
+        "end": 14.44
+      },
+      {
+        "text": "os",
+        "start": 14.44,
+        "end": 14.56
+      },
+      {
+        "text": "mesmos.",
+        "start": 14.56,
+        "end": 14.86
+      }
+    ],
+    "ratio": 0.973
+  },
+  {
+    "id": "sulafat-c8-c16-01947",
+    "text": "Color significa Cor. Os americanos escrevem color. Os britânicos acrescentam um u antes do r.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Color significa Cor. Os americanos escrevem color. Os britânicos acrescentam um u antes do r.\",\"pt-PT\"]]",
+      "[[\"Color significa Cor. Os americanos escrevem color. Os britânicos acrescentam um u antes do r.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 137.6,
+    "end": 146.56,
+    "words": [
+      {
+        "text": "Color",
+        "start": 0.84,
+        "end": 1.42
+      },
+      {
+        "text": "significa",
+        "start": 1.42,
+        "end": 2.36
+      },
+      {
+        "text": "cor.",
+        "start": 2.36,
+        "end": 2.84
+      },
+      {
+        "text": "Os",
+        "start": 3.46,
+        "end": 3.56
+      },
+      {
+        "text": "americanos",
+        "start": 3.56,
+        "end": 4.16
+      },
+      {
+        "text": "escrevem",
+        "start": 4.16,
+        "end": 4.62
+      },
+      {
+        "text": "color.",
+        "start": 4.62,
+        "end": 5.04
+      },
+      {
+        "text": "Os",
+        "start": 5.58,
+        "end": 5.66
+      },
+      {
+        "text": "britânicos",
+        "start": 5.66,
+        "end": 6.18
+      },
+      {
+        "text": "acrescentam",
+        "start": 6.18,
+        "end": 6.88
+      },
+      {
+        "text": "um",
+        "start": 6.88,
+        "end": 7.18
+      },
+      {
+        "text": "U",
+        "start": 7.18,
+        "end": 7.52
+      },
+      {
+        "text": "antes",
+        "start": 7.52,
+        "end": 8.1
+      },
+      {
+        "text": "do",
+        "start": 8.1,
+        "end": 8.32
+      },
+      {
+        "text": "R.",
+        "start": 8.32,
+        "end": 8.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01949",
+    "text": "De que cor é?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"De que cor é?\",\"pt-PT\"]]",
+      "[[\"De que cor é?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 146.56,
+    "end": 148.37,
+    "words": [
+      {
+        "text": "De",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "que",
+        "start": 0.64,
+        "end": 0.78
+      },
+      {
+        "text": "cor",
+        "start": 0.78,
+        "end": 1.04
+      },
+      {
+        "text": "é?",
+        "start": 1.04,
+        "end": 1.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01951",
+    "text": "Center significa Centro. Os americanos terminam em e r. Os britânicos trocam para r e.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Center significa Centro. Os americanos terminam em e r. Os britânicos trocam para r e.\",\"pt-PT\"]]",
+      "[[\"Center significa Centro. Os americanos terminam em e r. Os britânicos trocam para r e.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 148.37,
+    "end": 156.97,
+    "words": [
+      {
+        "text": "Center",
+        "start": 0.63,
+        "end": 1.27
+      },
+      {
+        "text": "significa",
+        "start": 1.27,
+        "end": 2.23
+      },
+      {
+        "text": "centro.",
+        "start": 2.23,
+        "end": 2.87
+      },
+      {
+        "text": "Os",
+        "start": 3.67,
+        "end": 3.75
+      },
+      {
+        "text": "americanos",
+        "start": 3.75,
+        "end": 4.31
+      },
+      {
+        "text": "terminam",
+        "start": 4.31,
+        "end": 4.77
+      },
+      {
+        "text": "em",
+        "start": 4.77,
+        "end": 5.01
+      },
+      {
+        "text": "ER.",
+        "start": 5.01,
+        "end": 5.45
+      },
+      {
+        "text": "Os",
+        "start": 6.05,
+        "end": 6.23
+      },
+      {
+        "text": "britânicos",
+        "start": 6.23,
+        "end": 6.75
+      },
+      {
+        "text": "trocam",
+        "start": 6.75,
+        "end": 7.27
+      },
+      {
+        "text": "para",
+        "start": 7.27,
+        "end": 7.57
+      },
+      {
+        "text": "RE.",
+        "start": 7.57,
+        "end": 8.09
+      }
+    ],
+    "ratio": 0.8667
+  },
+  {
+    "id": "sulafat-c8-c16-01953",
+    "text": "O banco fica no centro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"O banco fica no centro.\",\"pt-PT\"]]",
+      "[[\"O banco fica no centro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 156.97,
+    "end": 159.64,
+    "words": [
+      {
+        "text": "O",
+        "start": 0.51,
+        "end": 0.93
+      },
+      {
+        "text": "banco",
+        "start": 0.93,
+        "end": 1.17
+      },
+      {
+        "text": "fica",
+        "start": 1.17,
+        "end": 1.51
+      },
+      {
+        "text": "no",
+        "start": 1.51,
+        "end": 1.67
+      },
+      {
+        "text": "centro.",
+        "start": 1.67,
+        "end": 1.97
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01955",
+    "text": "Organize significa Organizar. Os americanos escrevem com z. Os britânicos escrevem muitas vezes com s.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Organize significa Organizar. Os americanos escrevem com z. Os britânicos escrevem muitas vezes com s.\",\"pt-PT\"]]",
+      "[[\"Organize significa Organizar. Os americanos escrevem com z. Os britânicos escrevem muitas vezes com s.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 159.64,
+    "end": 168.04,
+    "words": [
+      {
+        "text": "Organize",
+        "start": 0.7,
+        "end": 1.34
+      },
+      {
+        "text": "significa",
+        "start": 1.34,
+        "end": 2.22
+      },
+      {
+        "text": "organizar.",
+        "start": 2.22,
+        "end": 3.02
+      },
+      {
+        "text": "Os",
+        "start": 3.02,
+        "end": 3.68
+      },
+      {
+        "text": "americanos",
+        "start": 3.68,
+        "end": 4.22
+      },
+      {
+        "text": "escrevem",
+        "start": 4.22,
+        "end": 4.68
+      },
+      {
+        "text": "com",
+        "start": 4.68,
+        "end": 4.9
+      },
+      {
+        "text": "Z,",
+        "start": 4.9,
+        "end": 5.2
+      },
+      {
+        "text": "os",
+        "start": 5.58,
+        "end": 5.82
+      },
+      {
+        "text": "britânicos",
+        "start": 5.82,
+        "end": 6.32
+      },
+      {
+        "text": "escrevem",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "muitas",
+        "start": 6.8,
+        "end": 7.06
+      },
+      {
+        "text": "vezes",
+        "start": 7.06,
+        "end": 7.38
+      },
+      {
+        "text": "com",
+        "start": 7.38,
+        "end": 7.66
+      },
+      {
+        "text": "S.",
+        "start": 7.66,
+        "end": 7.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01957",
+    "text": "Preciso de organizar o meu dia.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Preciso de organizar o meu dia.\",\"pt-PT\"]]",
+      "[[\"Preciso de organizar o meu dia.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 168.04,
+    "end": 170.82,
+    "words": [
+      {
+        "text": "Preciso",
+        "start": 0.46,
+        "end": 1.08
+      },
+      {
+        "text": "de",
+        "start": 1.08,
+        "end": 1.22
+      },
+      {
+        "text": "organizar",
+        "start": 1.22,
+        "end": 1.74
+      },
+      {
+        "text": "o",
+        "start": 1.74,
+        "end": 1.84
+      },
+      {
+        "text": "meu",
+        "start": 1.84,
+        "end": 1.9
+      },
+      {
+        "text": "dia.",
+        "start": 1.9,
+        "end": 2.16
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01959",
+    "text": "Program significa Programa. Os americanos escrevem program. Os britânicos escrevem uma forma mais longa, com m, m, e no fim.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Program significa Programa. Os americanos escrevem program. Os britânicos escrevem uma forma mais longa, com m, m, e no fim.\",\"pt-PT\"]]",
+      "[[\"Program significa Programa. Os americanos escrevem program. Os britânicos escrevem uma forma mais longa, com m, m, e no fim.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 170.82,
+    "end": 180.48,
+    "words": [
+      {
+        "text": "Program",
+        "start": 0.62,
+        "end": 0.98
+      },
+      {
+        "text": "significa",
+        "start": 0.98,
+        "end": 2.02
+      },
+      {
+        "text": "programa.",
+        "start": 2.02,
+        "end": 2.6
+      },
+      {
+        "text": "Os",
+        "start": 3.28,
+        "end": 3.34
+      },
+      {
+        "text": "americanos",
+        "start": 3.34,
+        "end": 3.88
+      },
+      {
+        "text": "escrevem",
+        "start": 3.88,
+        "end": 4.28
+      },
+      {
+        "text": "program.",
+        "start": 4.28,
+        "end": 4.74
+      },
+      {
+        "text": "Os",
+        "start": 5.32,
+        "end": 5.44
+      },
+      {
+        "text": "britânicos",
+        "start": 5.44,
+        "end": 5.96
+      },
+      {
+        "text": "escrevem",
+        "start": 5.96,
+        "end": 6.44
+      },
+      {
+        "text": "uma",
+        "start": 6.44,
+        "end": 6.64
+      },
+      {
+        "text": "forma",
+        "start": 6.64,
+        "end": 6.9
+      },
+      {
+        "text": "mais",
+        "start": 6.9,
+        "end": 7.14
+      },
+      {
+        "text": "longa,",
+        "start": 7.14,
+        "end": 7.64
+      },
+      {
+        "text": "com",
+        "start": 7.68,
+        "end": 7.86
+      },
+      {
+        "text": "M",
+        "start": 7.86,
+        "end": 8.3
+      },
+      {
+        "text": "e",
+        "start": 8.3,
+        "end": 8.44
+      },
+      {
+        "text": "M",
+        "start": 8.44,
+        "end": 8.54
+      },
+      {
+        "text": "e",
+        "start": 8.54,
+        "end": 8.7
+      },
+      {
+        "text": "no",
+        "start": 8.7,
+        "end": 8.86
+      },
+      {
+        "text": "fim.",
+        "start": 8.86,
+        "end": 9.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01961",
+    "text": "Gosto deste programa de televisão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Gosto deste programa de televisão.\",\"pt-PT\"]]",
+      "[[\"Gosto deste programa de televisão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 180.48,
+    "end": 183.44,
+    "words": [
+      {
+        "text": "Gosto",
+        "start": 0.58,
+        "end": 0.98
+      },
+      {
+        "text": "deste",
+        "start": 0.98,
+        "end": 1.24
+      },
+      {
+        "text": "programa",
+        "start": 1.24,
+        "end": 1.64
+      },
+      {
+        "text": "de",
+        "start": 1.64,
+        "end": 1.84
+      },
+      {
+        "text": "televisão.",
+        "start": 1.84,
+        "end": 2.36
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01963",
+    "text": "Traveled significa Viajou, viajado. Os americanos escrevem com um l. Os britânicos dobram o l.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Traveled significa Viajou, viajado. Os americanos escrevem com um l. Os britânicos dobram o l.\",\"pt-PT\"]]",
+      "[[\"Traveled significa Viajou, viajado. Os americanos escrevem com um l. Os britânicos dobram o l.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 183.44,
+    "end": 191.78,
+    "words": [
+      {
+        "text": "Travel",
+        "start": 0.6,
+        "end": 1.0
+      },
+      {
+        "text": "significa",
+        "start": 1.0,
+        "end": 2.06
+      },
+      {
+        "text": "viajou,",
+        "start": 2.06,
+        "end": 3.04
+      },
+      {
+        "text": "viajado.",
+        "start": 3.3,
+        "end": 3.9
+      },
+      {
+        "text": "Os",
+        "start": 4.52,
+        "end": 4.64
+      },
+      {
+        "text": "americanos",
+        "start": 4.64,
+        "end": 5.18
+      },
+      {
+        "text": "escrevem",
+        "start": 5.18,
+        "end": 5.6
+      },
+      {
+        "text": "com",
+        "start": 5.6,
+        "end": 5.82
+      },
+      {
+        "text": "um",
+        "start": 5.82,
+        "end": 6.18
+      },
+      {
+        "text": "L,",
+        "start": 6.18,
+        "end": 6.4
+      },
+      {
+        "text": "os",
+        "start": 6.84,
+        "end": 6.98
+      },
+      {
+        "text": "britânicos",
+        "start": 6.98,
+        "end": 7.48
+      },
+      {
+        "text": "dobram",
+        "start": 7.48,
+        "end": 8.04
+      },
+      {
+        "text": "um",
+        "start": 8.04,
+        "end": 8.18
+      },
+      {
+        "text": "L.",
+        "start": 8.18,
+        "end": 8.34
+      }
+    ],
+    "ratio": 0.9333
+  },
+  {
+    "id": "sulafat-c8-c16-01965",
+    "text": "Ela viajou muito.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ela viajou muito.\",\"pt-PT\"]]",
+      "[[\"Ela viajou muito.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 191.78,
+    "end": 194.33,
+    "words": [
+      {
+        "text": "Ela",
+        "start": 0.0,
+        "end": 1.28
+      },
+      {
+        "text": "viajou",
+        "start": 1.28,
+        "end": 1.7
+      },
+      {
+        "text": "muito.",
+        "start": 1.7,
+        "end": 2.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01967",
+    "text": "Check significa Cheque. O papel do banco. Os americanos escrevem check; os britânicos terminam em q, u, e. Check também é verificar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Check significa Cheque. O papel do banco. Os americanos escrevem check; os britânicos terminam em q, u, e. Check também é verificar.\",\"pt-PT\"]]",
+      "[[\"Check significa Cheque. O papel do banco. Os americanos escrevem check; os britânicos terminam em q, u, e. Check também é verificar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 194.33,
+    "end": 205.6,
+    "words": [
+      {
+        "text": "Check",
+        "start": 0.51,
+        "end": 1.01
+      },
+      {
+        "text": "significa",
+        "start": 1.01,
+        "end": 1.87
+      },
+      {
+        "text": "check,",
+        "start": 1.87,
+        "end": 2.57
+      },
+      {
+        "text": "o",
+        "start": 3.07,
+        "end": 3.15
+      },
+      {
+        "text": "papel",
+        "start": 3.15,
+        "end": 3.37
+      },
+      {
+        "text": "do",
+        "start": 3.37,
+        "end": 3.59
+      },
+      {
+        "text": "banco.",
+        "start": 3.59,
+        "end": 3.87
+      },
+      {
+        "text": "Os",
+        "start": 4.49,
+        "end": 4.61
+      },
+      {
+        "text": "americanos",
+        "start": 4.61,
+        "end": 5.11
+      },
+      {
+        "text": "escrevem",
+        "start": 5.11,
+        "end": 5.55
+      },
+      {
+        "text": "check.",
+        "start": 5.55,
+        "end": 5.95
+      },
+      {
+        "text": "Os",
+        "start": 6.49,
+        "end": 6.59
+      },
+      {
+        "text": "britânicos",
+        "start": 6.59,
+        "end": 7.03
+      },
+      {
+        "text": "terminam",
+        "start": 7.03,
+        "end": 7.59
+      },
+      {
+        "text": "em",
+        "start": 7.59,
+        "end": 7.83
+      },
+      {
+        "text": "que",
+        "start": 7.83,
+        "end": 8.19
+      },
+      {
+        "text": "o",
+        "start": 8.19,
+        "end": 8.53
+      },
+      {
+        "text": "é.",
+        "start": 8.53,
+        "end": 8.81
+      },
+      {
+        "text": "Check",
+        "start": 9.33,
+        "end": 9.65
+      },
+      {
+        "text": "também",
+        "start": 9.65,
+        "end": 10.07
+      },
+      {
+        "text": "é",
+        "start": 10.07,
+        "end": 10.23
+      },
+      {
+        "text": "verificar.",
+        "start": 10.23,
+        "end": 10.75
+      }
+    ],
+    "ratio": 0.9545
+  },
+  {
+    "id": "sulafat-c8-c16-01969",
+    "text": "Posso pagar com cheque?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Posso pagar com cheque?\",\"pt-PT\"]]",
+      "[[\"Posso pagar com cheque?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 205.6,
+    "end": 207.77,
+    "words": [
+      {
+        "text": "Posso",
+        "start": 0.52,
+        "end": 0.8
+      },
+      {
+        "text": "pagar",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "text": "com",
+        "start": 1.02,
+        "end": 1.26
+      },
+      {
+        "text": "check?",
+        "start": 1.26,
+        "end": 1.52
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01971",
+    "text": "A minha cor favorita é azul",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A minha cor favorita é azul\",\"pt-PT\"]]",
+      "[[\"A minha cor favorita é azul\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 207.77,
+    "end": 210.77,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.65,
+        "end": 0.85
+      },
+      {
+        "text": "minha",
+        "start": 0.85,
+        "end": 0.99
+      },
+      {
+        "text": "cor",
+        "start": 0.99,
+        "end": 1.29
+      },
+      {
+        "text": "favorita",
+        "start": 1.29,
+        "end": 1.91
+      },
+      {
+        "text": "é",
+        "start": 1.91,
+        "end": 2.07
+      },
+      {
+        "text": "azul.",
+        "start": 2.07,
+        "end": 2.39
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01973",
+    "text": "Nós viajámos para o centro da cidade",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós viajámos para o centro da cidade\",\"pt-PT\"]]",
+      "[[\"Nós viajámos para o centro da cidade\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 210.77,
+    "end": 213.87,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.61,
+        "end": 0.87
+      },
+      {
+        "text": "viajamos",
+        "start": 0.87,
+        "end": 1.39
+      },
+      {
+        "text": "para",
+        "start": 1.39,
+        "end": 1.61
+      },
+      {
+        "text": "o",
+        "start": 1.61,
+        "end": 1.73
+      },
+      {
+        "text": "centro",
+        "start": 1.73,
+        "end": 2.01
+      },
+      {
+        "text": "da",
+        "start": 2.01,
+        "end": 2.19
+      },
+      {
+        "text": "cidade.",
+        "start": 2.19,
+        "end": 2.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01974",
+    "text": "Cor",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cor\",\"pt-PT\"]]",
+      "[[\"Cor\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 213.87,
+    "end": 215.12,
+    "words": [
+      {
+        "text": "Cor.",
+        "start": 0.51,
+        "end": 0.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01975",
+    "text": "Centro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Centro\",\"pt-PT\"]]",
+      "[[\"Centro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 215.12,
+    "end": 216.66,
+    "words": [
+      {
+        "text": "Centro.",
+        "start": 0.5,
+        "end": 1.08
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01976",
+    "text": "Organizar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Organizar\",\"pt-PT\"]]",
+      "[[\"Organizar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 216.66,
+    "end": 218.17,
+    "words": [
+      {
+        "text": "Organizar.",
+        "start": 0.46,
+        "end": 1.0
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01977",
+    "text": "Programa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Programa\",\"pt-PT\"]]",
+      "[[\"Programa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 218.17,
+    "end": 219.58,
+    "words": [
+      {
+        "text": "Programa.",
+        "start": 0.51,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01978",
+    "text": "Viajou, viajado",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Viajou, viajado\",\"pt-PT\"]]",
+      "[[\"Viajou, viajado\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 219.58,
+    "end": 221.98,
+    "words": [
+      {
+        "text": "Viajou.",
+        "start": 0.38,
+        "end": 0.86
+      },
+      {
+        "text": "VIAJADO",
+        "start": 0.86,
+        "end": 1.94
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01979",
+    "text": "Cheque",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Cheque\",\"pt-PT\"]]",
+      "[[\"Cheque\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.10"
+    ],
+    "batch": "21",
+    "start": 221.98,
+    "end": 223.04,
+    "words": [
+      {
+        "text": "CHECK",
+        "start": 0.46,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01980",
+    "text": "Tema 11. Situação real: serviços online. Palavras para criar uma conta, entrar e gerir uma assinatura em sites e aplicações.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 11. Situação real: serviços online. Palavras para criar uma conta, entrar e gerir uma assinatura em sites e aplicações.\",\"pt-PT\"]]",
+      "[[\"Tema 11. Situação real: serviços online. Palavras para criar uma conta, entrar e gerir uma assinatura em sites e aplicações.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 223.04,
+    "end": 232.81,
+    "words": [
+      {
+        "text": "TEMA",
+        "start": 0.0,
+        "end": 0.72
+      },
+      {
+        "text": "11",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "SITUACIÃO",
+        "start": 1.04,
+        "end": 2.02
+      },
+      {
+        "text": "REAL",
+        "start": 2.02,
+        "end": 2.26
+      },
+      {
+        "text": "SERVICIOS",
+        "start": 2.26,
+        "end": 3.22
+      },
+      {
+        "text": "ONLINE",
+        "start": 3.22,
+        "end": 3.66
+      },
+      {
+        "text": "Palavras",
+        "start": 4.14,
+        "end": 4.56
+      },
+      {
+        "text": "para",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "CRIAR",
+        "start": 4.8,
+        "end": 5.22
+      },
+      {
+        "text": "UMA",
+        "start": 5.22,
+        "end": 5.4
+      },
+      {
+        "text": "CONTA,",
+        "start": 5.4,
+        "end": 5.9
+      },
+      {
+        "text": "ENTRAR",
+        "start": 6.14,
+        "end": 6.6
+      },
+      {
+        "text": "E",
+        "start": 6.6,
+        "end": 7.0
+      },
+      {
+        "text": "GERIR",
+        "start": 7.0,
+        "end": 7.36
+      },
+      {
+        "text": "UMA",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "assinatura",
+        "start": 7.52,
+        "end": 8.04
+      },
+      {
+        "text": "em",
+        "start": 8.04,
+        "end": 8.3
+      },
+      {
+        "text": "sites",
+        "start": 8.3,
+        "end": 8.56
+      },
+      {
+        "text": "e",
+        "start": 8.56,
+        "end": 8.78
+      },
+      {
+        "text": "aplicações",
+        "start": 8.78,
+        "end": 9.34
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01982",
+    "text": "Sign up significa Registar-se, criar conta. Criar uma conta nova.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sign up significa Registar-se, criar conta. Criar uma conta nova.\",\"pt-PT\"]]",
+      "[[\"Sign up significa Registar-se, criar conta. Criar uma conta nova.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 232.81,
+    "end": 238.93,
+    "words": [
+      {
+        "text": "SIGN",
+        "start": 0.43,
+        "end": 0.85
+      },
+      {
+        "text": "UP",
+        "start": 0.85,
+        "end": 1.11
+      },
+      {
+        "text": "Significa",
+        "start": 1.53,
+        "end": 1.95
+      },
+      {
+        "text": "REGISTRAR",
+        "start": 1.95,
+        "end": 2.73
+      },
+      {
+        "text": "-SE",
+        "start": 2.73,
+        "end": 2.95
+      },
+      {
+        "text": "CRIAR",
+        "start": 2.95,
+        "end": 3.51
+      },
+      {
+        "text": "CONTA",
+        "start": 3.51,
+        "end": 3.95
+      },
+      {
+        "text": "CRIAR",
+        "start": 4.27,
+        "end": 4.69
+      },
+      {
+        "text": "UMA",
+        "start": 4.69,
+        "end": 4.87
+      },
+      {
+        "text": "CONTA",
+        "start": 4.87,
+        "end": 5.17
+      },
+      {
+        "text": "NOVA",
+        "start": 5.17,
+        "end": 5.63
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01984",
+    "text": "Regista-te com o teu e-mail.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Regista-te com o teu e-mail.\",\"pt-PT\"]]",
+      "[[\"Regista-te com o teu e-mail.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 238.93,
+    "end": 240.54,
+    "words": [
+      {
+        "text": "Regista",
+        "start": 0.49,
+        "end": 0.91
+      },
+      {
+        "text": "-te",
+        "start": 0.91,
+        "end": 1.05
+      },
+      {
+        "text": "com",
+        "start": 1.05,
+        "end": 1.29
+      },
+      {
+        "text": "o",
+        "start": 1.29,
+        "end": 1.45
+      },
+      {
+        "text": "teu",
+        "start": 1.45,
+        "end": 1.45
+      },
+      {
+        "text": "e",
+        "start": 1.45,
+        "end": 1.61
+      }
+    ],
+    "ratio": 0.8
+  },
+  {
+    "id": "sulafat-c8-c16-01986",
+    "text": "Log in significa Iniciar sessão, entrar. Entrar numa conta que já existe.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Log in significa Iniciar sessão, entrar. Entrar numa conta que já existe.\",\"pt-PT\"]]",
+      "[[\"Log in significa Iniciar sessão, entrar. Entrar numa conta que já existe.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 240.54,
+    "end": 247.32,
+    "words": [
+      {
+        "text": "-mail",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "text": "LOGIN",
+        "start": 0.9,
+        "end": 1.78
+      },
+      {
+        "text": "Significa",
+        "start": 1.78,
+        "end": 2.7
+      },
+      {
+        "text": "INICIAR",
+        "start": 2.7,
+        "end": 3.3
+      },
+      {
+        "text": "SESSÃO",
+        "start": 3.3,
+        "end": 3.9
+      },
+      {
+        "text": "ENTRAR",
+        "start": 3.9,
+        "end": 4.56
+      },
+      {
+        "text": "ENTRAR",
+        "start": 4.56,
+        "end": 5.54
+      },
+      {
+        "text": "numa",
+        "start": 5.54,
+        "end": 5.72
+      },
+      {
+        "text": "conta",
+        "start": 5.72,
+        "end": 6.02
+      },
+      {
+        "text": "que",
+        "start": 6.02,
+        "end": 6.22
+      },
+      {
+        "text": "já",
+        "start": 6.22,
+        "end": 6.4
+      },
+      {
+        "text": "existe",
+        "start": 6.4,
+        "end": 6.78
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-01988",
+    "text": "Não consigo iniciar sessão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não consigo iniciar sessão.\",\"pt-PT\"]]",
+      "[[\"Não consigo iniciar sessão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 247.32,
+    "end": 250.29,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "text": "consigo",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "iniciar",
+        "start": 1.68,
+        "end": 2.02
+      },
+      {
+        "text": "a",
+        "start": 2.02,
+        "end": 2.12
+      },
+      {
+        "text": "sessão.",
+        "start": 2.12,
+        "end": 2.42
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01990",
+    "text": "Reset password significa Redefinir a palavra-passe, redefinir a senha. Criar uma palavra-passe nova quando esqueces a antiga.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Reset password significa Redefinir a palavra-passe, redefinir a senha. Criar uma palavra-passe nova quando esqueces a antiga.\",\"pt-PT\"]]",
+      "[[\"Reset password significa Redefinir a palavra-passe, redefinir a senha. Criar uma palavra-passe nova quando esqueces a antiga.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 250.29,
+    "end": 259.44,
+    "words": [
+      {
+        "text": "Rayset",
+        "start": 0.55,
+        "end": 0.95
+      },
+      {
+        "text": "password",
+        "start": 0.95,
+        "end": 1.43
+      },
+      {
+        "text": "significa",
+        "start": 1.43,
+        "end": 2.11
+      },
+      {
+        "text": "redefinir",
+        "start": 2.11,
+        "end": 3.21
+      },
+      {
+        "text": "a",
+        "start": 3.21,
+        "end": 3.33
+      },
+      {
+        "text": "palavra",
+        "start": 3.33,
+        "end": 3.55
+      },
+      {
+        "text": "passe,",
+        "start": 3.55,
+        "end": 3.99
+      },
+      {
+        "text": "redefinir",
+        "start": 4.37,
+        "end": 4.95
+      },
+      {
+        "text": "a",
+        "start": 4.95,
+        "end": 5.05
+      },
+      {
+        "text": "senha.",
+        "start": 5.05,
+        "end": 5.47
+      },
+      {
+        "text": "Criar",
+        "start": 6.01,
+        "end": 6.27
+      },
+      {
+        "text": "uma",
+        "start": 6.27,
+        "end": 6.41
+      },
+      {
+        "text": "palavra",
+        "start": 6.41,
+        "end": 6.65
+      },
+      {
+        "text": "passe",
+        "start": 6.65,
+        "end": 7.03
+      },
+      {
+        "text": "nova",
+        "start": 7.03,
+        "end": 7.31
+      },
+      {
+        "text": "quando",
+        "start": 7.31,
+        "end": 7.71
+      },
+      {
+        "text": "esqueces",
+        "start": 7.71,
+        "end": 8.23
+      },
+      {
+        "text": "a",
+        "start": 8.23,
+        "end": 8.35
+      },
+      {
+        "text": "antiga.",
+        "start": 8.35,
+        "end": 8.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01992",
+    "text": "Preciso de redefinir a minha palavra-passe.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Preciso de redefinir a minha palavra-passe.\",\"pt-PT\"]]",
+      "[[\"Preciso de redefinir a minha palavra-passe.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 259.44,
+    "end": 262.36,
+    "words": [
+      {
+        "text": "Preciso",
+        "start": 0.44,
+        "end": 0.88
+      },
+      {
+        "text": "de",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "redefinir",
+        "start": 1.04,
+        "end": 1.56
+      },
+      {
+        "text": "a",
+        "start": 1.56,
+        "end": 1.7
+      },
+      {
+        "text": "minha",
+        "start": 1.7,
+        "end": 1.76
+      },
+      {
+        "text": "palavra",
+        "start": 1.76,
+        "end": 2.04
+      },
+      {
+        "text": "passe.",
+        "start": 2.04,
+        "end": 2.48
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01994",
+    "text": "Update significa Atualizar. Pôr a versão mais recente.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Update significa Atualizar. Pôr a versão mais recente.\",\"pt-PT\"]]",
+      "[[\"Update significa Atualizar. Pôr a versão mais recente.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 262.36,
+    "end": 267.63,
+    "words": [
+      {
+        "text": "Update",
+        "start": 0.44,
+        "end": 0.8
+      },
+      {
+        "text": "significa",
+        "start": 0.8,
+        "end": 1.78
+      },
+      {
+        "text": "atualizar,",
+        "start": 1.78,
+        "end": 2.66
+      },
+      {
+        "text": "por",
+        "start": 3.22,
+        "end": 3.44
+      },
+      {
+        "text": "a",
+        "start": 3.44,
+        "end": 3.58
+      },
+      {
+        "text": "versão",
+        "start": 3.58,
+        "end": 3.94
+      },
+      {
+        "text": "mais",
+        "start": 3.94,
+        "end": 4.34
+      },
+      {
+        "text": "recente.",
+        "start": 4.34,
+        "end": 4.9
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01996",
+    "text": "Atualiza a aplicação.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Atualiza a aplicação.\",\"pt-PT\"]]",
+      "[[\"Atualiza a aplicação.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 267.63,
+    "end": 269.64,
+    "words": [
+      {
+        "text": "Atualiza",
+        "start": 0.37,
+        "end": 0.97
+      },
+      {
+        "text": "a",
+        "start": 0.97,
+        "end": 1.11
+      },
+      {
+        "text": "aplicação.",
+        "start": 1.11,
+        "end": 1.47
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01998",
+    "text": "Subscription significa Assinatura, subscrição. O pagamento que se repete todos os meses ou anos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Subscription significa Assinatura, subscrição. O pagamento que se repete todos os meses ou anos.\",\"pt-PT\"]]",
+      "[[\"Subscription significa Assinatura, subscrição. O pagamento que se repete todos os meses ou anos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 269.64,
+    "end": 277.82,
+    "words": [
+      {
+        "text": "Subscription",
+        "start": 0.54,
+        "end": 1.22
+      },
+      {
+        "text": "significa",
+        "start": 1.22,
+        "end": 2.04
+      },
+      {
+        "text": "assinatura,",
+        "start": 2.04,
+        "end": 3.12
+      },
+      {
+        "text": "subscrição,",
+        "start": 3.58,
+        "end": 4.2
+      },
+      {
+        "text": "o",
+        "start": 4.84,
+        "end": 4.9
+      },
+      {
+        "text": "pagamento",
+        "start": 4.9,
+        "end": 5.34
+      },
+      {
+        "text": "que",
+        "start": 5.34,
+        "end": 5.56
+      },
+      {
+        "text": "se",
+        "start": 5.56,
+        "end": 5.68
+      },
+      {
+        "text": "repete",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "todos",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "text": "os",
+        "start": 6.56,
+        "end": 6.86
+      },
+      {
+        "text": "meses",
+        "start": 6.86,
+        "end": 7.2
+      },
+      {
+        "text": "ou",
+        "start": 7.2,
+        "end": 7.56
+      },
+      {
+        "text": "anos.",
+        "start": 7.56,
+        "end": 7.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-02000",
+    "text": "A minha assinatura acaba em maio.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"A minha assinatura acaba em maio.\",\"pt-PT\"]]",
+      "[[\"A minha assinatura acaba em maio.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "13.11"
+    ],
+    "batch": "21",
+    "start": 277.82,
+    "end": 280.4,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "minha",
+        "start": 0.56,
+        "end": 0.76
+      },
+      {
+        "text": "assinatura",
+        "start": 0.76,
+        "end": 1.34
+      },
+      {
+        "text": "acaba",
+        "start": 1.34,
+        "end": 1.78
+      },
+      {
+        "text": "em",
+        "start": 1.78,
+        "end": 1.98
+      },
+      {
+        "text": "maio.",
+        "start": 1.98,
+        "end": 2.3
+      }
+    ],
+    "ratio": 1.0
+  }
+]

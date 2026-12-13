@@ -1,0 +1,2 @@
+CREATE OR REPLACE FUNCTION public.validate_lilas_purchase_limit() RETURNS trigger LANGUAGE plpgsql SET search_path=public AS $$ BEGIN IF NEW.country NOT IN ('MZ','BR') OR NEW.amount IS NULL OR NEW.amount > (CASE NEW.country WHEN 'BR' THEN 500 ELSE 2000 END) THEN RAISE EXCEPTION 'Maximum standalone Lilas purchase exceeded'; END IF; RETURN NEW; END; $$;
+CREATE TRIGGER validate_lilas_purchase_limit BEFORE INSERT OR UPDATE OF amount,country ON public.lilas_purchase_requests FOR EACH ROW EXECUTE FUNCTION public.validate_lilas_purchase_limit();

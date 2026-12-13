@@ -1,0 +1,3 @@
+# Validating the existing Class 1 pack
+
+Use `src/lib/voice-pack-greetings.json` in first-URL-occurrence order. The first 16 recordings were reported as previously checked. Download only the remaining 313 from this project's asset paths; measure durations and segment bounds with ffprobe. Concatenate unchanged recordings in batches below seven minutes and transcribe with the media CLI using `openai/gpt-transcribe`. Save service output before comparing; do not replay pending or uncertain jobs. Normalize accents and punctuation, align words and flag unmatched spans for human listening. Preserve the recorded audio and curriculum text. Results of the December 2026 run live in `docs/validation/`.

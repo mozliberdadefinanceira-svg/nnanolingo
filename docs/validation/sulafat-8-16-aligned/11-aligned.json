@@ -1,0 +1,4171 @@
+[
+  {
+    "id": "sulafat-c8-c16-00996",
+    "text": "Há um caixa automático aqui perto?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há um caixa automático aqui perto?\",\"pt-PT\"]]",
+      "[[\"Há um caixa automático aqui perto?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 0,
+    "end": 2.62,
+    "words": [
+      {
+        "text": "Há",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "text": "um",
+        "start": 0.3,
+        "end": 0.46
+      },
+      {
+        "text": "caixa",
+        "start": 0.46,
+        "end": 0.84
+      },
+      {
+        "text": "automático",
+        "start": 0.84,
+        "end": 1.44
+      },
+      {
+        "text": "aqui",
+        "start": 1.44,
+        "end": 1.62
+      },
+      {
+        "text": "perto.",
+        "start": 1.62,
+        "end": 2.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-00998",
+    "text": "Withdraw significa Levantar. Tirar dinheiro da conta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Withdraw significa Levantar. Tirar dinheiro da conta.\",\"pt-PT\"]]",
+      "[[\"Withdraw significa Levantar. Tirar dinheiro da conta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 3.8,
+    "end": 7.94,
+    "words": [
+      {
+        "text": "draw",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "text": "significa",
+        "start": 0.48,
+        "end": 1.06
+      },
+      {
+        "text": "levantar,",
+        "start": 1.06,
+        "end": 2.02
+      },
+      {
+        "text": "tirar",
+        "start": 2.4,
+        "end": 2.68
+      },
+      {
+        "text": "dinheiro",
+        "start": 2.68,
+        "end": 3.0
+      },
+      {
+        "text": "da",
+        "start": 3.0,
+        "end": 3.2
+      },
+      {
+        "text": "conta.",
+        "start": 3.2,
+        "end": 3.54
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01000",
+    "text": "Eu preciso de levantar dinheiro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu preciso de levantar dinheiro.\",\"pt-PT\"]]",
+      "[[\"Eu preciso de levantar dinheiro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 7.94,
+    "end": 10.78,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.6,
+        "end": 0.7
+      },
+      {
+        "text": "preciso",
+        "start": 0.7,
+        "end": 1.04
+      },
+      {
+        "text": "de",
+        "start": 1.04,
+        "end": 1.26
+      },
+      {
+        "text": "levantar",
+        "start": 1.26,
+        "end": 1.68
+      },
+      {
+        "text": "dinheiro.",
+        "start": 1.68,
+        "end": 2.04
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01002",
+    "text": "Deposit significa Depositar. Pôr dinheiro na conta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Deposit significa Depositar. Pôr dinheiro na conta.\",\"pt-PT\"]]",
+      "[[\"Deposit significa Depositar. Pôr dinheiro na conta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 10.78,
+    "end": 15.77,
+    "words": [
+      {
+        "text": "Deposit",
+        "start": 0.8,
+        "end": 1.56
+      },
+      {
+        "text": "significa",
+        "start": 1.56,
+        "end": 2.32
+      },
+      {
+        "text": "depositar,",
+        "start": 2.32,
+        "end": 2.92
+      },
+      {
+        "text": "por",
+        "start": 3.44,
+        "end": 3.54
+      },
+      {
+        "text": "dinheiro",
+        "start": 3.54,
+        "end": 3.88
+      },
+      {
+        "text": "na",
+        "start": 3.88,
+        "end": 4.1
+      },
+      {
+        "text": "conta.",
+        "start": 4.1,
+        "end": 4.44
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01004",
+    "text": "Eu queria depositar isto.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu queria depositar isto.\",\"pt-PT\"]]",
+      "[[\"Eu queria depositar isto.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 15.77,
+    "end": 18.16,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.55,
+        "end": 0.67
+      },
+      {
+        "text": "queria",
+        "start": 0.67,
+        "end": 0.87
+      },
+      {
+        "text": "depositar",
+        "start": 0.87,
+        "end": 1.45
+      },
+      {
+        "text": "isto.",
+        "start": 1.45,
+        "end": 1.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01006",
+    "text": "Fee significa Taxa. O que o banco cobra pelo serviço.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Fee significa Taxa. O que o banco cobra pelo serviço.\",\"pt-PT\"]]",
+      "[[\"Fee significa Taxa. O que o banco cobra pelo serviço.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 18.16,
+    "end": 23.16,
+    "words": [
+      {
+        "text": "Fi",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "text": "significa",
+        "start": 0.88,
+        "end": 1.9
+      },
+      {
+        "text": "taxa,",
+        "start": 1.9,
+        "end": 2.56
+      },
+      {
+        "text": "o",
+        "start": 2.98,
+        "end": 3.06
+      },
+      {
+        "text": "que",
+        "start": 3.06,
+        "end": 3.1
+      },
+      {
+        "text": "o",
+        "start": 3.1,
+        "end": 3.22
+      },
+      {
+        "text": "banco",
+        "start": 3.22,
+        "end": 3.38
+      },
+      {
+        "text": "cobra",
+        "start": 3.38,
+        "end": 3.76
+      },
+      {
+        "text": "pelo",
+        "start": 3.76,
+        "end": 4.0
+      },
+      {
+        "text": "serviço.",
+        "start": 4.0,
+        "end": 4.56
+      }
+    ],
+    "ratio": 0.9
+  },
+  {
+    "id": "sulafat-c8-c16-01008",
+    "text": "Há alguma taxa?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Há alguma taxa?\",\"pt-PT\"]]",
+      "[[\"Há alguma taxa?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 23.16,
+    "end": 25.3,
+    "words": [
+      {
+        "text": "Alguma",
+        "start": 0.44,
+        "end": 1.12
+      },
+      {
+        "text": "taxa?",
+        "start": 1.12,
+        "end": 1.84
+      }
+    ],
+    "ratio": 0.6667
+  },
+  {
+    "id": "sulafat-c8-c16-01010",
+    "text": "Eu queria abrir uma conta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu queria abrir uma conta\",\"pt-PT\"]]",
+      "[[\"Eu queria abrir uma conta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 25.3,
+    "end": 27.12,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.3,
+        "end": 0.78
+      },
+      {
+        "text": "queria",
+        "start": 0.78,
+        "end": 1.0
+      },
+      {
+        "text": "abrir",
+        "start": 1.0,
+        "end": 1.26
+      },
+      {
+        "text": "uma",
+        "start": 1.26,
+        "end": 1.5
+      },
+      {
+        "text": "conta.",
+        "start": 1.5,
+        "end": 1.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01011",
+    "text": "Conta",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Conta\",\"pt-PT\"]]",
+      "[[\"Conta\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 27.12,
+    "end": 28.21,
+    "words": [
+      {
+        "text": "conta,",
+        "start": 0.0,
+        "end": 0.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01012",
+    "text": "Dinheiro vivo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Dinheiro vivo\",\"pt-PT\"]]",
+      "[[\"Dinheiro vivo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 28.21,
+    "end": 31.11,
+    "words": [
+      {
+        "text": "dinheiro",
+        "start": 0.91,
+        "end": 1.91
+      },
+      {
+        "text": "vivo,",
+        "start": 1.91,
+        "end": 2.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01013",
+    "text": "Caixa automático",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Caixa automático\",\"pt-PT\"]]",
+      "[[\"Caixa automático\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 31.11,
+    "end": 33.13,
+    "words": [
+      {
+        "text": "caixa",
+        "start": 0.55,
+        "end": 0.85
+      },
+      {
+        "text": "automático,",
+        "start": 0.85,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01014",
+    "text": "Levantar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Levantar\",\"pt-PT\"]]",
+      "[[\"Levantar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 33.13,
+    "end": 34.73,
+    "words": [
+      {
+        "text": "levantar,",
+        "start": 0.51,
+        "end": 1.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01015",
+    "text": "Depositar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Depositar\",\"pt-PT\"]]",
+      "[[\"Depositar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 34.73,
+    "end": 36.37,
+    "words": [
+      {
+        "text": "depositar,",
+        "start": 0.47,
+        "end": 1.17
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01016",
+    "text": "Taxa",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Taxa\",\"pt-PT\"]]",
+      "[[\"Taxa\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 36.37,
+    "end": 37.87,
+    "words": [
+      {
+        "text": "taxa,",
+        "start": 0.47,
+        "end": 1.15
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01018",
+    "text": "Dinheiro",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Dinheiro\",\"pt-PT\"]]",
+      "[[\"Dinheiro\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.14"
+    ],
+    "batch": "11",
+    "start": 37.87,
+    "end": 39.37,
+    "words": [
+      {
+        "text": "dinheiro.",
+        "start": 0.35,
+        "end": 0.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01019",
+    "text": "Tema 15. Situação de vida: entrevista de emprego. Vais apresentar-te e falar da tua experiência numa entrevista.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 15. Situação de vida: entrevista de emprego. Vais apresentar-te e falar da tua experiência numa entrevista.\",\"pt-PT\"]]",
+      "[[\"Tema 15. Situação de vida: entrevista de emprego. Vais apresentar-te e falar da tua experiência numa entrevista.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 39.37,
+    "end": 48.2,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.65,
+        "end": 1.01
+      },
+      {
+        "text": "15",
+        "start": 1.01,
+        "end": 1.37
+      },
+      {
+        "text": "–",
+        "start": 1.37,
+        "end": 1.97
+      },
+      {
+        "text": "situação",
+        "start": 1.97,
+        "end": 2.39
+      },
+      {
+        "text": "de",
+        "start": 2.39,
+        "end": 2.77
+      },
+      {
+        "text": "vida,",
+        "start": 2.77,
+        "end": 3.05
+      },
+      {
+        "text": "entrevista",
+        "start": 3.49,
+        "end": 4.09
+      },
+      {
+        "text": "de",
+        "start": 4.09,
+        "end": 4.23
+      },
+      {
+        "text": "emprego.",
+        "start": 4.23,
+        "end": 4.63
+      },
+      {
+        "text": "Vais",
+        "start": 5.33,
+        "end": 5.65
+      },
+      {
+        "text": "apresentar",
+        "start": 5.65,
+        "end": 6.27
+      },
+      {
+        "text": "-te",
+        "start": 6.27,
+        "end": 6.51
+      },
+      {
+        "text": "e",
+        "start": 6.51,
+        "end": 6.61
+      },
+      {
+        "text": "falar",
+        "start": 6.61,
+        "end": 6.77
+      },
+      {
+        "text": "da",
+        "start": 6.77,
+        "end": 7.01
+      },
+      {
+        "text": "tua",
+        "start": 7.01,
+        "end": 7.13
+      },
+      {
+        "text": "experiência",
+        "start": 7.13,
+        "end": 7.59
+      },
+      {
+        "text": "numa",
+        "start": 7.59,
+        "end": 7.79
+      },
+      {
+        "text": "entrevista.",
+        "start": 7.79,
+        "end": 8.31
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01021",
+    "text": "Job interview significa Entrevista de emprego. A conversa para conseguir um trabalho.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Job interview significa Entrevista de emprego. A conversa para conseguir um trabalho.\",\"pt-PT\"]]",
+      "[[\"Job interview significa Entrevista de emprego. A conversa para conseguir um trabalho.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 48.2,
+    "end": 53.8,
+    "words": [
+      {
+        "text": "Job",
+        "start": 0.52,
+        "end": 0.96
+      },
+      {
+        "text": "interview",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "significa",
+        "start": 1.44,
+        "end": 2.2
+      },
+      {
+        "text": "entrevista",
+        "start": 2.2,
+        "end": 2.92
+      },
+      {
+        "text": "de",
+        "start": 2.92,
+        "end": 3.1
+      },
+      {
+        "text": "emprego,",
+        "start": 3.1,
+        "end": 3.5
+      },
+      {
+        "text": "a",
+        "start": 3.98,
+        "end": 4.06
+      },
+      {
+        "text": "conversa",
+        "start": 4.06,
+        "end": 4.62
+      },
+      {
+        "text": "para",
+        "start": 4.62,
+        "end": 4.74
+      },
+      {
+        "text": "conseguir",
+        "start": 4.74,
+        "end": 5.08
+      },
+      {
+        "text": "um",
+        "start": 5.08,
+        "end": 5.24
+      },
+      {
+        "text": "trabalho.",
+        "start": 5.24,
+        "end": 5.6
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01023",
+    "text": "Eu tenho uma entrevista de emprego amanhã.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho uma entrevista de emprego amanhã.\",\"pt-PT\"]]",
+      "[[\"Eu tenho uma entrevista de emprego amanhã.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 53.8,
+    "end": 57.09,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 1.24
+      },
+      {
+        "text": "tenho",
+        "start": 1.24,
+        "end": 1.46
+      },
+      {
+        "text": "uma",
+        "start": 1.46,
+        "end": 1.6
+      },
+      {
+        "text": "entrevista",
+        "start": 1.6,
+        "end": 1.98
+      },
+      {
+        "text": "de",
+        "start": 1.98,
+        "end": 2.14
+      },
+      {
+        "text": "emprego",
+        "start": 2.14,
+        "end": 2.44
+      },
+      {
+        "text": "amanhã.",
+        "start": 2.44,
+        "end": 2.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01025",
+    "text": "Experience significa Experiência. O que já fizeste no trabalho.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Experience significa Experiência. O que já fizeste no trabalho.\",\"pt-PT\"]]",
+      "[[\"Experience significa Experiência. O que já fizeste no trabalho.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 57.09,
+    "end": 62.32,
+    "words": [
+      {
+        "text": "Experience",
+        "start": 0.51,
+        "end": 1.15
+      },
+      {
+        "text": "significa",
+        "start": 1.15,
+        "end": 1.93
+      },
+      {
+        "text": "experiência,",
+        "start": 1.93,
+        "end": 2.89
+      },
+      {
+        "text": "o",
+        "start": 3.51,
+        "end": 3.55
+      },
+      {
+        "text": "que",
+        "start": 3.55,
+        "end": 3.63
+      },
+      {
+        "text": "já",
+        "start": 3.63,
+        "end": 3.79
+      },
+      {
+        "text": "fizeste",
+        "start": 3.79,
+        "end": 4.21
+      },
+      {
+        "text": "no",
+        "start": 4.21,
+        "end": 4.35
+      },
+      {
+        "text": "trabalho.",
+        "start": 4.35,
+        "end": 4.69
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01027",
+    "text": "Eu tenho três anos de experiência.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho três anos de experiência.\",\"pt-PT\"]]",
+      "[[\"Eu tenho três anos de experiência.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 62.32,
+    "end": 65.18,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.54,
+        "end": 0.62
+      },
+      {
+        "text": "tenho",
+        "start": 0.62,
+        "end": 0.82
+      },
+      {
+        "text": "3",
+        "start": 0.82,
+        "end": 1.12
+      },
+      {
+        "text": "anos",
+        "start": 1.12,
+        "end": 1.4
+      },
+      {
+        "text": "de",
+        "start": 1.4,
+        "end": 1.58
+      },
+      {
+        "text": "experiência.",
+        "start": 1.58,
+        "end": 2.04
+      }
+    ],
+    "ratio": 0.8333
+  },
+  {
+    "id": "sulafat-c8-c16-01029",
+    "text": "Skills significa Competências. O que sabes fazer bem.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Skills significa Competências. O que sabes fazer bem.\",\"pt-PT\"]]",
+      "[[\"Skills significa Competências. O que sabes fazer bem.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 65.18,
+    "end": 69.88,
+    "words": [
+      {
+        "text": "Skills",
+        "start": 0.82,
+        "end": 0.82
+      },
+      {
+        "text": "significa",
+        "start": 0.82,
+        "end": 1.78
+      },
+      {
+        "text": "competências,",
+        "start": 1.78,
+        "end": 2.62
+      },
+      {
+        "text": "o",
+        "start": 3.18,
+        "end": 3.24
+      },
+      {
+        "text": "que",
+        "start": 3.24,
+        "end": 3.34
+      },
+      {
+        "text": "sabes",
+        "start": 3.34,
+        "end": 3.56
+      },
+      {
+        "text": "fazer",
+        "start": 3.56,
+        "end": 3.86
+      },
+      {
+        "text": "bem.",
+        "start": 3.86,
+        "end": 4.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01031",
+    "text": "Quais são as suas competências?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Quais são as suas competências?\",\"pt-PT\"]]",
+      "[[\"Quais são as suas competências?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 69.88,
+    "end": 72.39,
+    "words": [
+      {
+        "text": "Quais",
+        "start": 0.56,
+        "end": 0.76
+      },
+      {
+        "text": "são",
+        "start": 0.76,
+        "end": 0.98
+      },
+      {
+        "text": "as",
+        "start": 0.98,
+        "end": 1.14
+      },
+      {
+        "text": "suas",
+        "start": 1.14,
+        "end": 1.24
+      },
+      {
+        "text": "competências?",
+        "start": 1.24,
+        "end": 1.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01033",
+    "text": "Salary significa Salário. O que se recebe pelo trabalho.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Salary significa Salário. O que se recebe pelo trabalho.\",\"pt-PT\"]]",
+      "[[\"Salary significa Salário. O que se recebe pelo trabalho.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 72.39,
+    "end": 77.39,
+    "words": [
+      {
+        "text": "Salary",
+        "start": 0.59,
+        "end": 1.21
+      },
+      {
+        "text": "significa",
+        "start": 1.21,
+        "end": 2.13
+      },
+      {
+        "text": "salário,",
+        "start": 2.13,
+        "end": 2.73
+      },
+      {
+        "text": "o",
+        "start": 3.35,
+        "end": 3.39
+      },
+      {
+        "text": "que",
+        "start": 3.39,
+        "end": 3.49
+      },
+      {
+        "text": "se",
+        "start": 3.49,
+        "end": 3.61
+      },
+      {
+        "text": "recebe",
+        "start": 3.61,
+        "end": 3.97
+      },
+      {
+        "text": "pelo",
+        "start": 3.97,
+        "end": 4.17
+      },
+      {
+        "text": "trabalho.",
+        "start": 4.17,
+        "end": 4.55
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01035",
+    "text": "Qual é o salário?",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Qual é o salário?\",\"pt-PT\"]]",
+      "[[\"Qual é o salário?\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 77.39,
+    "end": 79.25,
+    "words": [
+      {
+        "text": "Qual",
+        "start": 0.45,
+        "end": 0.73
+      },
+      {
+        "text": "é",
+        "start": 0.73,
+        "end": 0.91
+      },
+      {
+        "text": "o",
+        "start": 0.91,
+        "end": 0.97
+      },
+      {
+        "text": "salário?",
+        "start": 0.97,
+        "end": 1.37
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01037",
+    "text": "Resume significa Currículo. O documento com os teus estudos e trabalhos. É a palavra americana.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Resume significa Currículo. O documento com os teus estudos e trabalhos. É a palavra americana.\",\"pt-PT\"]]",
+      "[[\"Resume significa Currículo. O documento com os teus estudos e trabalhos. É a palavra americana.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 79.25,
+    "end": 86.77,
+    "words": [
+      {
+        "text": "Resume",
+        "start": 0.49,
+        "end": 1.07
+      },
+      {
+        "text": "significa",
+        "start": 1.07,
+        "end": 2.27
+      },
+      {
+        "text": "currículo,",
+        "start": 2.27,
+        "end": 2.81
+      },
+      {
+        "text": "o",
+        "start": 3.45,
+        "end": 3.53
+      },
+      {
+        "text": "documento",
+        "start": 3.53,
+        "end": 4.07
+      },
+      {
+        "text": "com",
+        "start": 4.07,
+        "end": 4.21
+      },
+      {
+        "text": "os",
+        "start": 4.21,
+        "end": 4.33
+      },
+      {
+        "text": "teus",
+        "start": 4.33,
+        "end": 4.51
+      },
+      {
+        "text": "estudos",
+        "start": 4.51,
+        "end": 5.01
+      },
+      {
+        "text": "e",
+        "start": 5.01,
+        "end": 5.15
+      },
+      {
+        "text": "trabalhos.",
+        "start": 5.15,
+        "end": 5.67
+      },
+      {
+        "text": "É",
+        "start": 5.87,
+        "end": 6.17
+      },
+      {
+        "text": "a",
+        "start": 6.17,
+        "end": 6.23
+      },
+      {
+        "text": "palavra",
+        "start": 6.23,
+        "end": 6.45
+      },
+      {
+        "text": "americana.",
+        "start": 6.45,
+        "end": 6.99
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01039",
+    "text": "Aqui está o meu currículo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Aqui está o meu currículo.\",\"pt-PT\"]]",
+      "[[\"Aqui está o meu currículo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 86.77,
+    "end": 89.24,
+    "words": [
+      {
+        "text": "Aqui",
+        "start": 0.53,
+        "end": 0.95
+      },
+      {
+        "text": "está",
+        "start": 0.95,
+        "end": 1.19
+      },
+      {
+        "text": "o",
+        "start": 1.19,
+        "end": 1.29
+      },
+      {
+        "text": "meu",
+        "start": 1.29,
+        "end": 1.37
+      },
+      {
+        "text": "currículo.",
+        "start": 1.37,
+        "end": 1.85
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01041",
+    "text": "I have worked as a driver significa Eu trabalhei como motorista. Present perfect para falar da experiência. As a mais a profissão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have worked as a driver significa Eu trabalhei como motorista. Present perfect para falar da experiência. As a mais a profissão.\",\"pt-PT\"]]",
+      "[[\"I have worked as a driver significa Eu trabalhei como motorista. Present perfect para falar da experiência. As a mais a profissão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 89.24,
+    "end": 99.19,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.62,
+        "end": 0.78
+      },
+      {
+        "text": "have",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "text": "worked",
+        "start": 0.96,
+        "end": 1.18
+      },
+      {
+        "text": "as",
+        "start": 1.18,
+        "end": 1.42
+      },
+      {
+        "text": "a",
+        "start": 1.42,
+        "end": 1.5
+      },
+      {
+        "text": "driver.",
+        "start": 1.5,
+        "end": 1.84
+      },
+      {
+        "text": "Significa",
+        "start": 2.24,
+        "end": 2.82
+      },
+      {
+        "text": "eu",
+        "start": 2.82,
+        "end": 3.06
+      },
+      {
+        "text": "trabalhei",
+        "start": 3.06,
+        "end": 3.5
+      },
+      {
+        "text": "como",
+        "start": 3.5,
+        "end": 3.72
+      },
+      {
+        "text": "motorista.",
+        "start": 3.72,
+        "end": 4.3
+      },
+      {
+        "text": "Present",
+        "start": 4.96,
+        "end": 5.18
+      },
+      {
+        "text": "perfect,",
+        "start": 5.18,
+        "end": 5.62
+      },
+      {
+        "text": "para",
+        "start": 5.86,
+        "end": 6.0
+      },
+      {
+        "text": "falar",
+        "start": 6.0,
+        "end": 6.2
+      },
+      {
+        "text": "da",
+        "start": 6.2,
+        "end": 6.34
+      },
+      {
+        "text": "experiência.",
+        "start": 6.34,
+        "end": 6.82
+      },
+      {
+        "text": "As,",
+        "start": 7.38,
+        "end": 7.72
+      },
+      {
+        "text": "a,",
+        "start": 8.02,
+        "end": 8.26
+      },
+      {
+        "text": "mais",
+        "start": 8.54,
+        "end": 8.92
+      },
+      {
+        "text": "a",
+        "start": 8.92,
+        "end": 9.04
+      },
+      {
+        "text": "profissão.",
+        "start": 9.04,
+        "end": 9.46
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01043",
+    "text": "Eu trabalhei como professor durante dois anos",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu trabalhei como professor durante dois anos\",\"pt-PT\"]]",
+      "[[\"Eu trabalhei como professor durante dois anos\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 99.19,
+    "end": 102.54,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.49,
+        "end": 0.73
+      },
+      {
+        "text": "trabalhei",
+        "start": 0.73,
+        "end": 1.11
+      },
+      {
+        "text": "como",
+        "start": 1.11,
+        "end": 1.31
+      },
+      {
+        "text": "professor",
+        "start": 1.31,
+        "end": 1.75
+      },
+      {
+        "text": "durante",
+        "start": 1.75,
+        "end": 2.19
+      },
+      {
+        "text": "dois",
+        "start": 2.19,
+        "end": 2.47
+      },
+      {
+        "text": "anos.",
+        "start": 2.47,
+        "end": 2.75
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01045",
+    "text": "Eu tenho uma entrevista de emprego amanhã",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu tenho uma entrevista de emprego amanhã\",\"pt-PT\"]]",
+      "[[\"Eu tenho uma entrevista de emprego amanhã\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 102.54,
+    "end": 105.34,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.6,
+        "end": 0.78
+      },
+      {
+        "text": "tenho",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "text": "uma",
+        "start": 0.96,
+        "end": 1.14
+      },
+      {
+        "text": "entrevista",
+        "start": 1.14,
+        "end": 1.52
+      },
+      {
+        "text": "de",
+        "start": 1.52,
+        "end": 1.66
+      },
+      {
+        "text": "emprego",
+        "start": 1.66,
+        "end": 1.98
+      },
+      {
+        "text": "amanhã.",
+        "start": 1.98,
+        "end": 2.32
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01046",
+    "text": "Entrevista de emprego",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Entrevista de emprego\",\"pt-PT\"]]",
+      "[[\"Entrevista de emprego\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 105.34,
+    "end": 107.87,
+    "words": [
+      {
+        "text": "Entrevista",
+        "start": 0.48,
+        "end": 1.06
+      },
+      {
+        "text": "de",
+        "start": 1.06,
+        "end": 1.22
+      },
+      {
+        "text": "emprego,",
+        "start": 1.22,
+        "end": 1.62
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01047",
+    "text": "Experiência",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Experiência\",\"pt-PT\"]]",
+      "[[\"Experiência\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 107.87,
+    "end": 109.46,
+    "words": [
+      {
+        "text": "Experiência,",
+        "start": 0.91,
+        "end": 1.59
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01048",
+    "text": "Competências",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Competências\",\"pt-PT\"]]",
+      "[[\"Competências\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 109.46,
+    "end": 110.59,
+    "words": [
+      {
+        "text": "competências,",
+        "start": 0.0,
+        "end": 0.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01049",
+    "text": "Salário",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Salário\",\"pt-PT\"]]",
+      "[[\"Salário\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 110.59,
+    "end": 112.07,
+    "words": [
+      {
+        "text": "salário,",
+        "start": 0.45,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01050",
+    "text": "Currículo",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Currículo\",\"pt-PT\"]]",
+      "[[\"Currículo\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15",
+      "16.4"
+    ],
+    "batch": "11",
+    "start": 112.07,
+    "end": 113.45,
+    "words": [
+      {
+        "text": "currículo.",
+        "start": 0.45,
+        "end": 1.03
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01051",
+    "text": "Eu trabalhei como motorista",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu trabalhei como motorista\",\"pt-PT\"]]",
+      "[[\"Eu trabalhei como motorista\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.15"
+    ],
+    "batch": "11",
+    "start": 113.45,
+    "end": 116.01,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.35,
+        "end": 0.73
+      },
+      {
+        "text": "trabalhei",
+        "start": 0.73,
+        "end": 1.13
+      },
+      {
+        "text": "como",
+        "start": 1.13,
+        "end": 1.35
+      },
+      {
+        "text": "motorista.",
+        "start": 1.35,
+        "end": 1.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01052",
+    "text": "Tema 16. Phrasal verbs do dia a dia (1). Um phrasal verb é um verbo mais uma partícula que lhe muda o sentido. Aprende a ideia da partícula: on é ligar ou vestir, off é desligar ou tirar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 16. Phrasal verbs do dia a dia (1). Um phrasal verb é um verbo mais uma partícula que lhe muda o sentido. Aprende a ideia da partícula: on é ligar ou vestir, off é desligar ou tirar.\",\"pt-PT\"]]",
+      "[[\"Tema 16. Phrasal verbs do dia a dia (1). Um phrasal verb é um verbo mais uma partícula que lhe muda o sentido. Aprende a ideia da partícula: on é ligar ou vestir, off é desligar ou tirar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 116.01,
+    "end": 131.34,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.63,
+        "end": 0.83
+      },
+      {
+        "text": "16.",
+        "start": 0.83,
+        "end": 1.27
+      },
+      {
+        "text": "Phrasal",
+        "start": 2.01,
+        "end": 2.47
+      },
+      {
+        "text": "verbs",
+        "start": 2.47,
+        "end": 2.77
+      },
+      {
+        "text": "do",
+        "start": 2.77,
+        "end": 2.95
+      },
+      {
+        "text": "dia",
+        "start": 2.95,
+        "end": 3.15
+      },
+      {
+        "text": "a",
+        "start": 3.15,
+        "end": 3.29
+      },
+      {
+        "text": "dia.",
+        "start": 3.29,
+        "end": 3.39
+      },
+      {
+        "text": "1.",
+        "start": 3.75,
+        "end": 3.93
+      },
+      {
+        "text": "Um",
+        "start": 4.73,
+        "end": 4.93
+      },
+      {
+        "text": "phrasal",
+        "start": 4.93,
+        "end": 5.29
+      },
+      {
+        "text": "verb",
+        "start": 5.29,
+        "end": 5.55
+      },
+      {
+        "text": "é",
+        "start": 5.55,
+        "end": 5.77
+      },
+      {
+        "text": "um",
+        "start": 5.77,
+        "end": 5.87
+      },
+      {
+        "text": "verbo,",
+        "start": 5.87,
+        "end": 6.25
+      },
+      {
+        "text": "mais",
+        "start": 6.27,
+        "end": 6.41
+      },
+      {
+        "text": "uma",
+        "start": 6.41,
+        "end": 6.57
+      },
+      {
+        "text": "partícula",
+        "start": 6.57,
+        "end": 7.15
+      },
+      {
+        "text": "que",
+        "start": 7.15,
+        "end": 7.29
+      },
+      {
+        "text": "lhe",
+        "start": 7.29,
+        "end": 7.41
+      },
+      {
+        "text": "muda",
+        "start": 7.41,
+        "end": 7.63
+      },
+      {
+        "text": "o",
+        "start": 7.63,
+        "end": 7.71
+      },
+      {
+        "text": "sentido.",
+        "start": 7.71,
+        "end": 8.03
+      },
+      {
+        "text": "Aprenda",
+        "start": 8.73,
+        "end": 9.17
+      },
+      {
+        "text": "a",
+        "start": 9.17,
+        "end": 9.27
+      },
+      {
+        "text": "ideia",
+        "start": 9.27,
+        "end": 9.51
+      },
+      {
+        "text": "da",
+        "start": 9.51,
+        "end": 9.65
+      },
+      {
+        "text": "partícula.",
+        "start": 9.65,
+        "end": 10.45
+      },
+      {
+        "text": "On",
+        "start": 10.93,
+        "end": 11.25
+      },
+      {
+        "text": "é",
+        "start": 11.25,
+        "end": 11.53
+      },
+      {
+        "text": "ligar",
+        "start": 11.53,
+        "end": 11.95
+      },
+      {
+        "text": "ou",
+        "start": 11.95,
+        "end": 12.21
+      },
+      {
+        "text": "vestir.",
+        "start": 12.21,
+        "end": 12.69
+      },
+      {
+        "text": "Off",
+        "start": 13.29,
+        "end": 13.67
+      },
+      {
+        "text": "é",
+        "start": 13.67,
+        "end": 13.89
+      },
+      {
+        "text": "desligar",
+        "start": 13.89,
+        "end": 14.45
+      },
+      {
+        "text": "ou",
+        "start": 14.45,
+        "end": 14.59
+      },
+      {
+        "text": "tirar.",
+        "start": 14.59,
+        "end": 14.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01054",
+    "text": "Turn on significa Ligar. On dá a ideia de pôr a funcionar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Turn on significa Ligar. On dá a ideia de pôr a funcionar.\",\"pt-PT\"]]",
+      "[[\"Turn on significa Ligar. On dá a ideia de pôr a funcionar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 131.34,
+    "end": 136.5,
+    "words": [
+      {
+        "text": "Turn",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "text": "on",
+        "start": 0.68,
+        "end": 1.06
+      },
+      {
+        "text": "significa",
+        "start": 1.06,
+        "end": 1.58
+      },
+      {
+        "text": "ligar.",
+        "start": 1.58,
+        "end": 2.52
+      },
+      {
+        "text": "On",
+        "start": 3.02,
+        "end": 3.24
+      },
+      {
+        "text": "da",
+        "start": 3.24,
+        "end": 3.46
+      },
+      {
+        "text": "ideia",
+        "start": 3.46,
+        "end": 3.7
+      },
+      {
+        "text": "de",
+        "start": 3.7,
+        "end": 3.9
+      },
+      {
+        "text": "por",
+        "start": 3.9,
+        "end": 4.18
+      },
+      {
+        "text": "a",
+        "start": 4.18,
+        "end": 4.3
+      },
+      {
+        "text": "funcionar.",
+        "start": 4.3,
+        "end": 4.94
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-01056",
+    "text": "Liga a luz.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Liga a luz.\",\"pt-PT\"]]",
+      "[[\"Liga a luz.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 136.5,
+    "end": 138.0,
+    "words": [
+      {
+        "text": "Liga",
+        "start": 0.22,
+        "end": 0.68
+      },
+      {
+        "text": "a",
+        "start": 0.68,
+        "end": 0.82
+      },
+      {
+        "text": "luz.",
+        "start": 0.82,
+        "end": 1.02
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01058",
+    "text": "Turn off significa Desligar. Off dá a ideia de parar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Turn off significa Desligar. Off dá a ideia de parar.\",\"pt-PT\"]]",
+      "[[\"Turn off significa Desligar. Off dá a ideia de parar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 138.0,
+    "end": 142.75,
+    "words": [
+      {
+        "text": "Turn",
+        "start": 0.48,
+        "end": 0.7
+      },
+      {
+        "text": "off",
+        "start": 0.7,
+        "end": 1.18
+      },
+      {
+        "text": "significa",
+        "start": 1.18,
+        "end": 1.5
+      },
+      {
+        "text": "desligar.",
+        "start": 1.5,
+        "end": 2.5
+      },
+      {
+        "text": "Off",
+        "start": 2.86,
+        "end": 3.34
+      },
+      {
+        "text": "da",
+        "start": 3.34,
+        "end": 3.54
+      },
+      {
+        "text": "ideia",
+        "start": 3.54,
+        "end": 3.82
+      },
+      {
+        "text": "de",
+        "start": 3.82,
+        "end": 3.98
+      },
+      {
+        "text": "parar.",
+        "start": 3.98,
+        "end": 4.3
+      }
+    ],
+    "ratio": 0.9
+  },
+  {
+    "id": "sulafat-c8-c16-01060",
+    "text": "Desliga a televisão.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Desliga a televisão.\",\"pt-PT\"]]",
+      "[[\"Desliga a televisão.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 142.75,
+    "end": 144.56,
+    "words": [
+      {
+        "text": "Desliga",
+        "start": 0.45,
+        "end": 0.81
+      },
+      {
+        "text": "a",
+        "start": 0.81,
+        "end": 0.95
+      },
+      {
+        "text": "televisão.",
+        "start": 0.95,
+        "end": 1.35
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01062",
+    "text": "Put on significa Vestir. On: pôr em cima do corpo.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Put on significa Vestir. On: pôr em cima do corpo.\",\"pt-PT\"]]",
+      "[[\"Put on significa Vestir. On: pôr em cima do corpo.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 144.56,
+    "end": 148.95,
+    "words": [
+      {
+        "text": "Por",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "text": "on",
+        "start": 0.58,
+        "end": 0.82
+      },
+      {
+        "text": "significa",
+        "start": 0.82,
+        "end": 1.24
+      },
+      {
+        "text": "vestir.",
+        "start": 1.24,
+        "end": 1.94
+      },
+      {
+        "text": "On,",
+        "start": 2.52,
+        "end": 2.76
+      },
+      {
+        "text": "por",
+        "start": 2.98,
+        "end": 3.1
+      },
+      {
+        "text": "em",
+        "start": 3.1,
+        "end": 3.24
+      },
+      {
+        "text": "cima",
+        "start": 3.24,
+        "end": 3.54
+      },
+      {
+        "text": "do",
+        "start": 3.54,
+        "end": 3.7
+      },
+      {
+        "text": "corpo.",
+        "start": 3.7,
+        "end": 4.02
+      }
+    ],
+    "ratio": 0.9
+  },
+  {
+    "id": "sulafat-c8-c16-01064",
+    "text": "Veste o casaco.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Veste o casaco.\",\"pt-PT\"]]",
+      "[[\"Veste o casaco.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 148.95,
+    "end": 150.49,
+    "words": [
+      {
+        "text": "Veste",
+        "start": 0.37,
+        "end": 0.61
+      },
+      {
+        "text": "o",
+        "start": 0.61,
+        "end": 0.73
+      },
+      {
+        "text": "casaco.",
+        "start": 0.73,
+        "end": 1.11
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01066",
+    "text": "Take off significa Tirar. Off: tirar do corpo. Também é descolar, no avião.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Take off significa Tirar. Off: tirar do corpo. Também é descolar, no avião.\",\"pt-PT\"]]",
+      "[[\"Take off significa Tirar. Off: tirar do corpo. Também é descolar, no avião.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 150.49,
+    "end": 156.78,
+    "words": [
+      {
+        "text": "Take",
+        "start": 0.43,
+        "end": 0.65
+      },
+      {
+        "text": "off",
+        "start": 0.65,
+        "end": 1.07
+      },
+      {
+        "text": "significa",
+        "start": 1.07,
+        "end": 1.55
+      },
+      {
+        "text": "tirar.",
+        "start": 1.55,
+        "end": 2.09
+      },
+      {
+        "text": "Off,",
+        "start": 2.53,
+        "end": 2.95
+      },
+      {
+        "text": "tirar",
+        "start": 3.13,
+        "end": 3.35
+      },
+      {
+        "text": "do",
+        "start": 3.35,
+        "end": 3.57
+      },
+      {
+        "text": "corpo.",
+        "start": 3.57,
+        "end": 3.97
+      },
+      {
+        "text": "Também",
+        "start": 4.35,
+        "end": 4.67
+      },
+      {
+        "text": "é",
+        "start": 4.67,
+        "end": 4.75
+      },
+      {
+        "text": "descolar",
+        "start": 4.75,
+        "end": 5.25
+      },
+      {
+        "text": "no",
+        "start": 5.25,
+        "end": 5.57
+      },
+      {
+        "text": "avião.",
+        "start": 5.57,
+        "end": 5.87
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01068",
+    "text": "Tira os sapatos.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tira os sapatos.\",\"pt-PT\"]]",
+      "[[\"Tira os sapatos.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 156.78,
+    "end": 158.34,
+    "words": [
+      {
+        "text": "Tira",
+        "start": 0.42,
+        "end": 0.64
+      },
+      {
+        "text": "os",
+        "start": 0.64,
+        "end": 0.76
+      },
+      {
+        "text": "sapatos.",
+        "start": 0.76,
+        "end": 1.14
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01070",
+    "text": "Pick up significa Apanhar. Levantar algo do chão, ou ir buscar alguém.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Pick up significa Apanhar. Levantar algo do chão, ou ir buscar alguém.\",\"pt-PT\"]]",
+      "[[\"Pick up significa Apanhar. Levantar algo do chão, ou ir buscar alguém.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 158.34,
+    "end": 163.26,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0.42,
+        "end": 0.62
+      },
+      {
+        "text": "up",
+        "start": 0.62,
+        "end": 0.92
+      },
+      {
+        "text": "significa",
+        "start": 0.92,
+        "end": 1.4
+      },
+      {
+        "text": "apanhar.",
+        "start": 1.4,
+        "end": 2.24
+      },
+      {
+        "text": "Levantar",
+        "start": 2.64,
+        "end": 3.0
+      },
+      {
+        "text": "algo",
+        "start": 3.0,
+        "end": 3.24
+      },
+      {
+        "text": "do",
+        "start": 3.24,
+        "end": 3.38
+      },
+      {
+        "text": "chão.",
+        "start": 3.38,
+        "end": 3.78
+      },
+      {
+        "text": "Ou",
+        "start": 4.04,
+        "end": 4.2
+      },
+      {
+        "text": "ir",
+        "start": 4.2,
+        "end": 4.32
+      },
+      {
+        "text": "buscar",
+        "start": 4.32,
+        "end": 4.6
+      },
+      {
+        "text": "alguém.",
+        "start": 4.6,
+        "end": 4.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01072",
+    "text": "Eu vou buscar-te às seis.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu vou buscar-te às seis.\",\"pt-PT\"]]",
+      "[[\"Eu vou buscar-te às seis.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 163.26,
+    "end": 165.56,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.0,
+        "end": 0.98
+      },
+      {
+        "text": "vou",
+        "start": 0.98,
+        "end": 1.12
+      },
+      {
+        "text": "buscar",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "-te",
+        "start": 1.36,
+        "end": 1.56
+      },
+      {
+        "text": "as",
+        "start": 1.56,
+        "end": 1.64
+      },
+      {
+        "text": "seis.",
+        "start": 1.64,
+        "end": 1.82
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01074",
+    "text": "Look for significa Procurar. For: à procura de.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Look for significa Procurar. For: à procura de.\",\"pt-PT\"]]",
+      "[[\"Look for significa Procurar. For: à procura de.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 165.56,
+    "end": 170.15,
+    "words": [
+      {
+        "text": "Look",
+        "start": 0.48,
+        "end": 0.74
+      },
+      {
+        "text": "for",
+        "start": 0.74,
+        "end": 1.08
+      },
+      {
+        "text": "significa",
+        "start": 1.08,
+        "end": 1.5
+      },
+      {
+        "text": "procurar.",
+        "start": 1.5,
+        "end": 2.38
+      },
+      {
+        "text": "For",
+        "start": 2.78,
+        "end": 3.16
+      },
+      {
+        "text": "a",
+        "start": 3.16,
+        "end": 3.48
+      },
+      {
+        "text": "procura",
+        "start": 3.48,
+        "end": 4.02
+      },
+      {
+        "text": "de.",
+        "start": 4.02,
+        "end": 4.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01076",
+    "text": "Estou à procura das minhas chaves.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Estou à procura das minhas chaves.\",\"pt-PT\"]]",
+      "[[\"Estou à procura das minhas chaves.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 170.15,
+    "end": 172.37,
+    "words": [
+      {
+        "text": "Estou",
+        "start": 0.33,
+        "end": 0.61
+      },
+      {
+        "text": "à",
+        "start": 0.61,
+        "end": 0.71
+      },
+      {
+        "text": "procura",
+        "start": 0.71,
+        "end": 0.97
+      },
+      {
+        "text": "das",
+        "start": 0.97,
+        "end": 1.17
+      },
+      {
+        "text": "minhas",
+        "start": 1.17,
+        "end": 1.39
+      },
+      {
+        "text": "chaves.",
+        "start": 1.39,
+        "end": 1.71
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01078",
+    "text": "Desliga a luz, por favor",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Desliga a luz, por favor\",\"pt-PT\"]]",
+      "[[\"Desliga a luz, por favor\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 172.37,
+    "end": 174.22,
+    "words": [
+      {
+        "text": "Desliga",
+        "start": 0.51,
+        "end": 0.83
+      },
+      {
+        "text": "a",
+        "start": 0.83,
+        "end": 0.95
+      },
+      {
+        "text": "luz,",
+        "start": 0.95,
+        "end": 1.07
+      },
+      {
+        "text": "por",
+        "start": 1.17,
+        "end": 1.25
+      },
+      {
+        "text": "favor.",
+        "start": 1.25,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01080",
+    "text": "Estou à procura do meu telefone",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Estou à procura do meu telefone\",\"pt-PT\"]]",
+      "[[\"Estou à procura do meu telefone\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 174.22,
+    "end": 176.47,
+    "words": [
+      {
+        "text": "Estou",
+        "start": 0.34,
+        "end": 0.66
+      },
+      {
+        "text": "à",
+        "start": 0.66,
+        "end": 0.76
+      },
+      {
+        "text": "procura",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "text": "do",
+        "start": 1.04,
+        "end": 1.18
+      },
+      {
+        "text": "meu",
+        "start": 1.18,
+        "end": 1.28
+      },
+      {
+        "text": "telefone.",
+        "start": 1.28,
+        "end": 1.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01081",
+    "text": "Ligar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Ligar\",\"pt-PT\"]]",
+      "[[\"Ligar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 176.47,
+    "end": 177.77,
+    "words": [
+      {
+        "text": "Ligar.",
+        "start": 0.47,
+        "end": 0.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01082",
+    "text": "Desligar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Desligar\",\"pt-PT\"]]",
+      "[[\"Desligar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 177.77,
+    "end": 179.07,
+    "words": [
+      {
+        "text": "Desligar.",
+        "start": 0.39,
+        "end": 0.91
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01083",
+    "text": "Vestir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Vestir\",\"pt-PT\"]]",
+      "[[\"Vestir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 179.07,
+    "end": 180.18,
+    "words": [
+      {
+        "text": "Vestir.",
+        "start": 0.39,
+        "end": 0.81
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01084",
+    "text": "Tirar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tirar\",\"pt-PT\"]]",
+      "[[\"Tirar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 180.18,
+    "end": 181.3,
+    "words": [
+      {
+        "text": "Tirar.",
+        "start": 0.3,
+        "end": 0.78
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01085",
+    "text": "Apanhar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Apanhar\",\"pt-PT\"]]",
+      "[[\"Apanhar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 181.3,
+    "end": 182.42,
+    "words": [
+      {
+        "text": "Apanhar.",
+        "start": 0.34,
+        "end": 0.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01086",
+    "text": "Procurar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Procurar\",\"pt-PT\"]]",
+      "[[\"Procurar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.16"
+    ],
+    "batch": "11",
+    "start": 182.42,
+    "end": 183.65,
+    "words": [
+      {
+        "text": "Procurar.",
+        "start": 0.38,
+        "end": 0.86
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01087",
+    "text": "Tema 17. Phrasal verbs do dia a dia (2). Mais seis phrasal verbs. A partícula out dá a ideia de sair; back, de voltar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 17. Phrasal verbs do dia a dia (2). Mais seis phrasal verbs. A partícula out dá a ideia de sair; back, de voltar.\",\"pt-PT\"]]",
+      "[[\"Tema 17. Phrasal verbs do dia a dia (2). Mais seis phrasal verbs. A partícula out dá a ideia de sair; back, de voltar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 183.65,
+    "end": 194.5,
+    "words": [
+      {
+        "text": "Tema",
+        "start": 0.37,
+        "end": 0.59
+      },
+      {
+        "text": "17.",
+        "start": 0.59,
+        "end": 1.13
+      },
+      {
+        "text": "Phrasal",
+        "start": 1.51,
+        "end": 1.93
+      },
+      {
+        "text": "verbs",
+        "start": 1.93,
+        "end": 2.19
+      },
+      {
+        "text": "do",
+        "start": 2.19,
+        "end": 2.35
+      },
+      {
+        "text": "dia",
+        "start": 2.35,
+        "end": 2.57
+      },
+      {
+        "text": "a",
+        "start": 2.57,
+        "end": 2.69
+      },
+      {
+        "text": "dia.",
+        "start": 2.69,
+        "end": 2.85
+      },
+      {
+        "text": "Dois.",
+        "start": 3.49,
+        "end": 3.99
+      },
+      {
+        "text": "Mais",
+        "start": 4.63,
+        "end": 4.91
+      },
+      {
+        "text": "seis",
+        "start": 4.91,
+        "end": 5.17
+      },
+      {
+        "text": "phrasal",
+        "start": 5.17,
+        "end": 5.59
+      },
+      {
+        "text": "verbs.",
+        "start": 5.59,
+        "end": 5.87
+      },
+      {
+        "text": "A",
+        "start": 6.41,
+        "end": 6.59
+      },
+      {
+        "text": "Partícula",
+        "start": 6.59,
+        "end": 7.09
+      },
+      {
+        "text": "out",
+        "start": 7.09,
+        "end": 7.47
+      },
+      {
+        "text": "da",
+        "start": 7.47,
+        "end": 7.93
+      },
+      {
+        "text": "ideia",
+        "start": 7.93,
+        "end": 8.19
+      },
+      {
+        "text": "de",
+        "start": 8.19,
+        "end": 8.39
+      },
+      {
+        "text": "sair,",
+        "start": 8.39,
+        "end": 8.75
+      },
+      {
+        "text": "back",
+        "start": 9.21,
+        "end": 9.61
+      },
+      {
+        "text": "de",
+        "start": 9.61,
+        "end": 10.05
+      },
+      {
+        "text": "voltar.",
+        "start": 10.05,
+        "end": 10.39
+      }
+    ],
+    "ratio": 0.9167
+  },
+  {
+    "id": "sulafat-c8-c16-01089",
+    "text": "Find out significa Descobrir. Ficar a saber uma informação.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Find out significa Descobrir. Ficar a saber uma informação.\",\"pt-PT\"]]",
+      "[[\"Find out significa Descobrir. Ficar a saber uma informação.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 194.5,
+    "end": 199.16,
+    "words": [
+      {
+        "text": "Find",
+        "start": 0.46,
+        "end": 0.78
+      },
+      {
+        "text": "out",
+        "start": 0.78,
+        "end": 1.12
+      },
+      {
+        "text": "significa",
+        "start": 1.12,
+        "end": 1.46
+      },
+      {
+        "text": "descobrir,",
+        "start": 1.46,
+        "end": 2.4
+      },
+      {
+        "text": "ficar",
+        "start": 2.76,
+        "end": 3.06
+      },
+      {
+        "text": "a",
+        "start": 3.06,
+        "end": 3.2
+      },
+      {
+        "text": "saber",
+        "start": 3.2,
+        "end": 3.46
+      },
+      {
+        "text": "uma",
+        "start": 3.46,
+        "end": 3.66
+      },
+      {
+        "text": "informação.",
+        "start": 3.66,
+        "end": 4.18
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01091",
+    "text": "Eu descobri a verdade.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Eu descobri a verdade.\",\"pt-PT\"]]",
+      "[[\"Eu descobri a verdade.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 199.16,
+    "end": 201.07,
+    "words": [
+      {
+        "text": "Eu",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "descobri",
+        "start": 0.56,
+        "end": 1.0
+      },
+      {
+        "text": "a",
+        "start": 1.0,
+        "end": 1.08
+      },
+      {
+        "text": "verdade.",
+        "start": 1.08,
+        "end": 1.4
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01093",
+    "text": "Give up significa Desistir. Parar de tentar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Give up significa Desistir. Parar de tentar.\",\"pt-PT\"]]",
+      "[[\"Give up significa Desistir. Parar de tentar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 201.07,
+    "end": 204.94,
+    "words": [
+      {
+        "text": "Give",
+        "start": 0.51,
+        "end": 0.63
+      },
+      {
+        "text": "up",
+        "start": 0.63,
+        "end": 0.93
+      },
+      {
+        "text": "significa",
+        "start": 0.93,
+        "end": 1.49
+      },
+      {
+        "text": "desistir,",
+        "start": 1.49,
+        "end": 2.31
+      },
+      {
+        "text": "parar",
+        "start": 2.75,
+        "end": 2.87
+      },
+      {
+        "text": "de",
+        "start": 2.87,
+        "end": 3.11
+      },
+      {
+        "text": "tentar.",
+        "start": 3.11,
+        "end": 3.43
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01095",
+    "text": "Não desistas.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não desistas.\",\"pt-PT\"]]",
+      "[[\"Não desistas.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 204.94,
+    "end": 206.46,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.44,
+        "end": 0.58
+      },
+      {
+        "text": "desistas.",
+        "start": 0.58,
+        "end": 1.06
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01097",
+    "text": "Come back significa Voltar. Back: de volta.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Come back significa Voltar. Back: de volta.\",\"pt-PT\"]]",
+      "[[\"Come back significa Voltar. Back: de volta.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 206.46,
+    "end": 210.52,
+    "words": [
+      {
+        "text": "Come",
+        "start": 0.46,
+        "end": 0.62
+      },
+      {
+        "text": "back",
+        "start": 0.62,
+        "end": 0.92
+      },
+      {
+        "text": "significa",
+        "start": 0.92,
+        "end": 1.58
+      },
+      {
+        "text": "voltar,",
+        "start": 1.58,
+        "end": 2.14
+      },
+      {
+        "text": "back",
+        "start": 2.68,
+        "end": 3.04
+      },
+      {
+        "text": "de",
+        "start": 3.04,
+        "end": 3.4
+      },
+      {
+        "text": "volta.",
+        "start": 3.4,
+        "end": 3.68
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01099",
+    "text": "Volta depressa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Volta depressa.\",\"pt-PT\"]]",
+      "[[\"Volta depressa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 210.52,
+    "end": 212.11,
+    "words": [
+      {
+        "text": "Volta",
+        "start": 0.38,
+        "end": 0.66
+      },
+      {
+        "text": "de",
+        "start": 0.66,
+        "end": 0.8
+      },
+      {
+        "text": "pressa.",
+        "start": 0.8,
+        "end": 1.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01101",
+    "text": "Go out significa Sair. Out: para fora. Também é sair para se divertir.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Go out significa Sair. Out: para fora. Também é sair para se divertir.\",\"pt-PT\"]]",
+      "[[\"Go out significa Sair. Out: para fora. Também é sair para se divertir.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 212.11,
+    "end": 217.7,
+    "words": [
+      {
+        "text": "Go",
+        "start": 0.33,
+        "end": 0.49
+      },
+      {
+        "text": "out",
+        "start": 0.49,
+        "end": 0.79
+      },
+      {
+        "text": "significa",
+        "start": 0.79,
+        "end": 1.21
+      },
+      {
+        "text": "sair,",
+        "start": 1.21,
+        "end": 1.79
+      },
+      {
+        "text": "out",
+        "start": 2.33,
+        "end": 2.57
+      },
+      {
+        "text": "pra",
+        "start": 2.57,
+        "end": 2.91
+      },
+      {
+        "text": "fora.",
+        "start": 2.91,
+        "end": 3.25
+      },
+      {
+        "text": "Também",
+        "start": 3.77,
+        "end": 4.09
+      },
+      {
+        "text": "é",
+        "start": 4.09,
+        "end": 4.19
+      },
+      {
+        "text": "sair",
+        "start": 4.19,
+        "end": 4.43
+      },
+      {
+        "text": "pra",
+        "start": 4.43,
+        "end": 4.63
+      },
+      {
+        "text": "se",
+        "start": 4.63,
+        "end": 4.77
+      },
+      {
+        "text": "divertir.",
+        "start": 4.77,
+        "end": 5.25
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01103",
+    "text": "Nós saímos ontem à noite.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós saímos ontem à noite.\",\"pt-PT\"]]",
+      "[[\"Nós saímos ontem à noite.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 217.7,
+    "end": 219.26,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.34,
+        "end": 0.6
+      },
+      {
+        "text": "saímos",
+        "start": 0.6,
+        "end": 0.94
+      },
+      {
+        "text": "ontem",
+        "start": 0.94,
+        "end": 1.24
+      },
+      {
+        "text": "à",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "text": "noite.",
+        "start": 1.36,
+        "end": 1.56
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01105",
+    "text": "Get in significa Entrar. Entrar num carro ou num táxi.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Get in significa Entrar. Entrar num carro ou num táxi.\",\"pt-PT\"]]",
+      "[[\"Get in significa Entrar. Entrar num carro ou num táxi.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 219.26,
+    "end": 224.27,
+    "words": [
+      {
+        "text": "Get",
+        "start": 0.0,
+        "end": 1.04
+      },
+      {
+        "text": "in",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "significa",
+        "start": 1.28,
+        "end": 1.66
+      },
+      {
+        "text": "entrar,",
+        "start": 1.66,
+        "end": 2.5
+      },
+      {
+        "text": "entrar",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "num",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "carro",
+        "start": 3.44,
+        "end": 3.86
+      },
+      {
+        "text": "ou",
+        "start": 3.86,
+        "end": 4.12
+      },
+      {
+        "text": "num",
+        "start": 4.12,
+        "end": 4.26
+      },
+      {
+        "text": "taxi.",
+        "start": 4.26,
+        "end": 4.58
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01107",
+    "text": "Entra no carro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Entra no carro.\",\"pt-PT\"]]",
+      "[[\"Entra no carro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 224.27,
+    "end": 225.73,
+    "words": [
+      {
+        "text": "Entra",
+        "start": 0.43,
+        "end": 0.65
+      },
+      {
+        "text": "no",
+        "start": 0.65,
+        "end": 0.77
+      },
+      {
+        "text": "carro.",
+        "start": 0.77,
+        "end": 1.05
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01109",
+    "text": "Get out significa Sair. Sair de um carro ou de um lugar.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Get out significa Sair. Sair de um carro ou de um lugar.\",\"pt-PT\"]]",
+      "[[\"Get out significa Sair. Sair de um carro ou de um lugar.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 225.73,
+    "end": 229.94,
+    "words": [
+      {
+        "text": "Get",
+        "start": 0.41,
+        "end": 0.53
+      },
+      {
+        "text": "out",
+        "start": 0.53,
+        "end": 0.79
+      },
+      {
+        "text": "significa",
+        "start": 0.79,
+        "end": 1.25
+      },
+      {
+        "text": "sair,",
+        "start": 1.25,
+        "end": 1.81
+      },
+      {
+        "text": "sair",
+        "start": 2.17,
+        "end": 2.45
+      },
+      {
+        "text": "de",
+        "start": 2.45,
+        "end": 2.63
+      },
+      {
+        "text": "um",
+        "start": 2.63,
+        "end": 2.75
+      },
+      {
+        "text": "carro",
+        "start": 2.75,
+        "end": 3.09
+      },
+      {
+        "text": "ou",
+        "start": 3.09,
+        "end": 3.35
+      },
+      {
+        "text": "de",
+        "start": 3.35,
+        "end": 3.47
+      },
+      {
+        "text": "um",
+        "start": 3.47,
+        "end": 3.55
+      },
+      {
+        "text": "lugar.",
+        "start": 3.55,
+        "end": 3.79
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01111",
+    "text": "Sai do carro.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sai do carro.\",\"pt-PT\"]]",
+      "[[\"Sai do carro.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 229.94,
+    "end": 231.33,
+    "words": [
+      {
+        "text": "Sai",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "text": "do",
+        "start": 0.54,
+        "end": 0.66
+      },
+      {
+        "text": "carro.",
+        "start": 0.66,
+        "end": 0.92
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01113",
+    "text": "Não desistas. Volta amanhã",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Não desistas. Volta amanhã\",\"pt-PT\"]]",
+      "[[\"Não desistas. Volta amanhã\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 231.33,
+    "end": 233.81,
+    "words": [
+      {
+        "text": "Não",
+        "start": 0.47,
+        "end": 0.57
+      },
+      {
+        "text": "desistas.",
+        "start": 0.57,
+        "end": 1.05
+      },
+      {
+        "text": "Volta",
+        "start": 1.61,
+        "end": 1.81
+      },
+      {
+        "text": "amanhã.",
+        "start": 1.81,
+        "end": 2.13
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01115",
+    "text": "Nós saímos ontem à noite",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Nós saímos ontem à noite\",\"pt-PT\"]]",
+      "[[\"Nós saímos ontem à noite\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 233.81,
+    "end": 235.79,
+    "words": [
+      {
+        "text": "Nós",
+        "start": 0.35,
+        "end": 0.49
+      },
+      {
+        "text": "saímos",
+        "start": 0.49,
+        "end": 0.91
+      },
+      {
+        "text": "ontem",
+        "start": 0.91,
+        "end": 1.19
+      },
+      {
+        "text": "à",
+        "start": 1.19,
+        "end": 1.33
+      },
+      {
+        "text": "noite.",
+        "start": 1.33,
+        "end": 1.51
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01116",
+    "text": "Descobrir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Descobrir\",\"pt-PT\"]]",
+      "[[\"Descobrir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 235.79,
+    "end": 237.11,
+    "words": [
+      {
+        "text": "Descobrir.",
+        "start": 0.47,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01117",
+    "text": "Desistir",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Desistir\",\"pt-PT\"]]",
+      "[[\"Desistir\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 237.11,
+    "end": 238.4,
+    "words": [
+      {
+        "text": "Desistir.",
+        "start": 0.39,
+        "end": 0.93
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01118",
+    "text": "Voltar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Voltar\",\"pt-PT\"]]",
+      "[[\"Voltar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 238.4,
+    "end": 239.5,
+    "words": [
+      {
+        "text": "Voltar.",
+        "start": 0.36,
+        "end": 0.76
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01119",
+    "text": "Sair",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Sair\",\"pt-PT\"]]",
+      "[[\"Sair\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 239.5,
+    "end": 240.56,
+    "words": [
+      {
+        "text": "Sair.",
+        "start": 0.34,
+        "end": 0.74
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01120",
+    "text": "Entrar",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Entrar\",\"pt-PT\"]]",
+      "[[\"Entrar\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.17"
+    ],
+    "batch": "11",
+    "start": 241.67,
+    "end": 242.4,
+    "words": [
+      {
+        "text": "Entrar.",
+        "start": 0.33,
+        "end": 0.73
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01121",
+    "text": "Tema 18. Conversa final: conversa livre. Vais juntar conselhos, experiências e pedidos para conversar com as tuas próprias palavras.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Tema 18. Conversa final: conversa livre. Vais juntar conselhos, experiências e pedidos para conversar com as tuas próprias palavras.\",\"pt-PT\"]]",
+      "[[\"Tema 18. Conversa final: conversa livre. Vais juntar conselhos, experiências e pedidos para conversar com as tuas próprias palavras.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "11",
+    "start": 242.4,
+    "end": 252.66,
+    "words": [
+      {
+        "text": "tema",
+        "start": 0.0,
+        "end": 1.02
+      },
+      {
+        "text": "18",
+        "start": 1.02,
+        "end": 1.42
+      },
+      {
+        "text": "conversa",
+        "start": 1.42,
+        "end": 2.3
+      },
+      {
+        "text": "final",
+        "start": 2.3,
+        "end": 2.52
+      },
+      {
+        "text": "conversa",
+        "start": 2.52,
+        "end": 3.36
+      },
+      {
+        "text": "livre",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "vai",
+        "start": 3.6,
+        "end": 4.42
+      },
+      {
+        "text": "juntar",
+        "start": 4.42,
+        "end": 4.84
+      },
+      {
+        "text": "conselhos",
+        "start": 4.84,
+        "end": 5.76
+      },
+      {
+        "text": "experiências",
+        "start": 5.76,
+        "end": 6.8
+      },
+      {
+        "text": "e",
+        "start": 6.8,
+        "end": 7.14
+      },
+      {
+        "text": "pedidos",
+        "start": 7.14,
+        "end": 7.84
+      },
+      {
+        "text": "para",
+        "start": 7.84,
+        "end": 8.18
+      },
+      {
+        "text": "conversar",
+        "start": 8.18,
+        "end": 8.74
+      },
+      {
+        "text": "com",
+        "start": 8.74,
+        "end": 8.88
+      },
+      {
+        "text": "as",
+        "start": 8.88,
+        "end": 9.02
+      },
+      {
+        "text": "tuas",
+        "start": 9.02,
+        "end": 9.2
+      },
+      {
+        "text": "próprias",
+        "start": 9.2,
+        "end": 9.74
+      },
+      {
+        "text": "palavras",
+        "start": 9.74,
+        "end": 10.26
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01123",
+    "text": "Have you ever traveled by plane? significa Já alguma vez viajaste de avião?. Experiência de vida com ever.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Have you ever traveled by plane? significa Já alguma vez viajaste de avião?. Experiência de vida com ever.\",\"pt-PT\"]]",
+      "[[\"Have you ever traveled by plane? significa Já alguma vez viajaste de avião?. Experiência de vida com ever.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "11",
+    "start": 252.66,
+    "end": 261.88,
+    "words": [
+      {
+        "text": "have",
+        "start": 0.0,
+        "end": 1.26
+      },
+      {
+        "text": "you",
+        "start": 1.26,
+        "end": 1.44
+      },
+      {
+        "text": "ever",
+        "start": 1.44,
+        "end": 1.74
+      },
+      {
+        "text": "traveled",
+        "start": 1.74,
+        "end": 2.22
+      },
+      {
+        "text": "by",
+        "start": 2.22,
+        "end": 2.48
+      },
+      {
+        "text": "plane",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "significa",
+        "start": 2.96,
+        "end": 3.96
+      },
+      {
+        "text": "já",
+        "start": 3.96,
+        "end": 4.88
+      },
+      {
+        "text": "alguma",
+        "start": 4.88,
+        "end": 5.14
+      },
+      {
+        "text": "vez",
+        "start": 5.14,
+        "end": 5.48
+      },
+      {
+        "text": "viajaste",
+        "start": 5.48,
+        "end": 6.08
+      },
+      {
+        "text": "de",
+        "start": 6.08,
+        "end": 6.28
+      },
+      {
+        "text": "avião",
+        "start": 6.28,
+        "end": 6.58
+      },
+      {
+        "text": "experiência",
+        "start": 6.58,
+        "end": 7.72
+      },
+      {
+        "text": "de",
+        "start": 7.72,
+        "end": 8.02
+      },
+      {
+        "text": "vida",
+        "start": 8.02,
+        "end": 8.38
+      },
+      {
+        "text": "com",
+        "start": 8.38,
+        "end": 8.66
+      },
+      {
+        "text": "ever",
+        "start": 8.66,
+        "end": 9.22
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01125",
+    "text": "I think you should try it significa Eu acho que devias experimentar. Opinião mais conselho.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I think you should try it significa Eu acho que devias experimentar. Opinião mais conselho.\",\"pt-PT\"]]",
+      "[[\"I think you should try it significa Eu acho que devias experimentar. Opinião mais conselho.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "11",
+    "start": 261.88,
+    "end": 271.01,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.0,
+        "end": 1.54
+      },
+      {
+        "text": "think",
+        "start": 1.54,
+        "end": 1.8
+      },
+      {
+        "text": "you",
+        "start": 1.8,
+        "end": 1.98
+      },
+      {
+        "text": "should",
+        "start": 1.98,
+        "end": 2.16
+      },
+      {
+        "text": "try",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "it",
+        "start": 2.56,
+        "end": 2.82
+      },
+      {
+        "text": "significa",
+        "start": 2.82,
+        "end": 3.68
+      },
+      {
+        "text": "eu",
+        "start": 3.68,
+        "end": 4.58
+      },
+      {
+        "text": "acho",
+        "start": 4.58,
+        "end": 4.92
+      },
+      {
+        "text": "que",
+        "start": 4.92,
+        "end": 5.06
+      },
+      {
+        "text": "devias",
+        "start": 5.06,
+        "end": 5.48
+      },
+      {
+        "text": "experimentar.",
+        "start": 5.48,
+        "end": 6.32
+      },
+      {
+        "text": "Opinião",
+        "start": 6.9,
+        "end": 7.52
+      },
+      {
+        "text": "mais",
+        "start": 7.52,
+        "end": 7.94
+      },
+      {
+        "text": "conselho.",
+        "start": 7.94,
+        "end": 8.66
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01127",
+    "text": "I have to go now significa Eu tenho de ir agora. Obrigação, para terminar a conversa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"I have to go now significa Eu tenho de ir agora. Obrigação, para terminar a conversa.\",\"pt-PT\"]]",
+      "[[\"I have to go now significa Eu tenho de ir agora. Obrigação, para terminar a conversa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "11",
+    "start": 271.01,
+    "end": 278.92,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.47,
+        "end": 0.73
+      },
+      {
+        "text": "have",
+        "start": 0.73,
+        "end": 1.01
+      },
+      {
+        "text": "to",
+        "start": 1.01,
+        "end": 1.19
+      },
+      {
+        "text": "go",
+        "start": 1.19,
+        "end": 1.39
+      },
+      {
+        "text": "now.",
+        "start": 1.39,
+        "end": 1.75
+      },
+      {
+        "text": "Significa",
+        "start": 2.29,
+        "end": 3.03
+      },
+      {
+        "text": "eu",
+        "start": 3.03,
+        "end": 3.51
+      },
+      {
+        "text": "tenho",
+        "start": 3.51,
+        "end": 3.83
+      },
+      {
+        "text": "de",
+        "start": 3.83,
+        "end": 4.05
+      },
+      {
+        "text": "ir",
+        "start": 4.05,
+        "end": 4.17
+      },
+      {
+        "text": "agora.",
+        "start": 4.17,
+        "end": 4.55
+      },
+      {
+        "text": "Obrigação",
+        "start": 5.21,
+        "end": 5.79
+      },
+      {
+        "text": "para",
+        "start": 5.79,
+        "end": 6.29
+      },
+      {
+        "text": "terminar",
+        "start": 6.29,
+        "end": 6.75
+      },
+      {
+        "text": "a",
+        "start": 6.75,
+        "end": 6.95
+      },
+      {
+        "text": "conversa.",
+        "start": 6.95,
+        "end": 7.49
+      }
+    ],
+    "ratio": 1.0
+  },
+  {
+    "id": "sulafat-c8-c16-01129",
+    "text": "Could you tell me more? significa Podia contar-me mais?. Pedido educado para manter a conversa.",
+    "lang": "pt-PT",
+    "keys": [
+      "[[\"Could you tell me more? significa Podia contar-me mais?. Pedido educado para manter a conversa.\",\"pt-PT\"]]",
+      "[[\"Could you tell me more? significa Podia contar-me mais?. Pedido educado para manter a conversa.\",\"pt-BR\"]]"
+    ],
+    "topics": [
+      "10.18"
+    ],
+    "batch": "11",
+    "start": 278.92,
+    "end": 286.52,
+    "words": [
+      {
+        "text": "Could",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "text": "you",
+        "start": 0.54,
+        "end": 0.7
+      },
+      {
+        "text": "tell",
+        "start": 0.7,
+        "end": 0.94
+      },
+      {
+        "text": "me",
+        "start": 0.94,
+        "end": 1.08
+      },
+      {
+        "text": "more?",
+        "start": 1.08,
+        "end": 1.46
+      },
+      {
+        "text": "Significa",
+        "start": 1.96,
+        "end": 2.68
+      },
+      {
+        "text": "podia",
+        "start": 2.68,
+        "end": 3.34
+      },
+      {
+        "text": "contar",
+        "start": 3.34,
+        "end": 3.72
+      },
+      {
+        "text": "-me",
+        "start": 3.72,
+        "end": 3.94
+      },
+      {
+        "text": "mais?",
+        "start": 3.94,
+        "end": 4.26
+      },
+      {
+        "text": "Pedido",
+        "start": 5.06,
+        "end": 5.4
+      },
+      {
+        "text": "educado",
+        "start": 5.4,
+        "end": 6.06
+      },
+      {
+        "text": "para",
+        "start": 6.06,
+        "end": 6.32
+      },
+      {
+        "text": "manter",
+        "start": 6.32,
+        "end": 6.66
+      },
+      {
+        "text": "a",
+        "start": 6.66,
+        "end": 6.78
+      },
+      {
+        "text": "conversa.",
+        "start": 6.78,
+        "end": 7.34
+      }
+    ],
+    "ratio": 1.0
+  }
+]
