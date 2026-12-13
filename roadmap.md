@@ -1,7 +1,7 @@
 ## Ajustes do teste no telemóvel — 13/12/2026
-- [ ] Microfone abre mas não grava: só sinalizar "pode falar" quando o áudio abre; não ficar preso sem resultado.
-- [ ] Ecrã de pronúncia: sem espaço vazio nem rolagem; microfone sempre visível.
-- [ ] Preparação offline trava perto de 22 e é lenta: achar a causa, tornar retomável e mais rápida.
+- [x] Microfone abre mas não grava: "pode falar" só quando o áudio abre; turno fecha se não vier resultado. Testado por teste; falta confirmar em Android real.
+- [x] Ecrã de pronúncia: aviso offline só no início/definições; prática cabe sem rolagem em 360×640 e 360×800 (verificado no navegador).
+- [x] Preparação offline: causa era barra por nº de ficheiros a parar nos pacotes de 13 MB (WAV). 19 pacotes recomprimidos (222→37 MB), só áudios do país do aluno, barra por bytes, 4 descargas em paralelo, corte de ligações presas. Total ~774→~455 MB. Falta confirmar no site publicado/Cloudflare.
 
 ## OpenAI com chave própria — 13/12/2026
 - [x] Pedir e guardar OPENAI_API_KEY pelo campo seguro; preservar áudios gravados.

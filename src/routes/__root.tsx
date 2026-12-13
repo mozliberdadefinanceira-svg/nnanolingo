@@ -5,6 +5,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -173,10 +174,12 @@ function RootComponent() {
     return () => data.subscription.unsubscribe();
   }, [router, queryClient]);
 
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      {userId && <div className="mx-auto max-w-md px-5 pt-3"><OfflinePreparationNotice /></div>}
+      {/* Home and settings only: above a full-screen lesson it pushes the microphone below the fold. */}
+      {userId && (pathname === "/" || pathname === "/definicoes") && <div className="mx-auto max-w-md px-5 pt-3"><OfflinePreparationNotice /></div>}
       {userId && <LaunchOfferModal />}
       <Outlet key={userId ?? "signed-out"} />
     </QueryClientProvider>

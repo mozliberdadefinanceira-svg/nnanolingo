@@ -30,3 +30,34 @@ describe("verified offline preparation", () => {
     expect(fetcher).toHaveBeenCalledTimes(3);
   });
 });
+
+describe("offline preparation speed and progress", () => {
+  it("downloads only the learner's country packs and knows every file's size", async () => {
+    const { lessonAudioUrls } = await import("@/lib/audio-catalog");
+    const sizes = (await import("@/lib/audio-sizes.json")).default as Record<string, number>;
+    const mz = lessonAudioUrls("mz"); const br = lessonAudioUrls("br");
+    expect(mz.some((url) => /-br\.mp3$/.test(url))).toBe(false);
+    expect(br.some((url) => /-mz\.mp3$/.test(url))).toBe(false);
+    expect(mz.some((url) => /-mz\.mp3$/.test(url))).toBe(true);
+    for (const url of lessonAudioUrls()) expect(sizes[url], url).toBeGreaterThan(0);
+    // Uncompressed takes made the download several times heavier than needed.
+    const megabytes = (urls: string[]) => urls.reduce((sum, url) => sum + (sizes[url] ?? 0), 0) / 1e6;
+    expect(megabytes(mz)).toBeLessThan(480);
+    expect(Math.max(...mz.map((url) => sizes[url] ?? 0))).toBeLessThan(12e6);
+  });
+  it("moves the bar by bytes while a large file is still arriving", async () => {
+    const saved = new Map<string, Response>();
+    vi.stubGlobal("caches", { open: async () => ({ match: async (url: string) => saved.get(url), put: async (url: string, response: Response) => saved.set(url, response) }) });
+    vi.stubGlobal("fetch", vi.fn(async (url: string) => { if (url === "/big") await new Promise((resolve) => setTimeout(resolve, 30)); return new Response(new Uint8Array(url === "/big" ? 900 : 100), { status: 200 }); }));
+    const fractions: number[] = [];
+    expect(await downloadLessonAudio(["/small", "/big"], p => fractions.push(p.fraction), { "/small": 100, "/big": 900 })).toBe(true);
+    expect(fractions.at(-1)).toBe(1);
+    expect(fractions).toContain(0.1);
+    expect((await (saved.get("/big") as Response).arrayBuffer()).byteLength).toBe(900);
+  });
+  it("gives audio most of the bar", async () => {
+    const values: number[] = [];
+    await runOfflinePreparation([async report => { report(0.5); return true; }, async () => true], p => values.push(p), [90, 10]);
+    expect(values).toContain(45);
+  });
+});

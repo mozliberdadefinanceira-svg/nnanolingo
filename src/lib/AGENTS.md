@@ -79,3 +79,10 @@
 - All runtime inference uses `openai.server.ts` and the owner's server-only `OPENAI_API_KEY`, with no Gateway fallback, so app replies cannot spend Lovable AI credits. Preserve registered model IDs except provider prefixes until a replacement is approved.
 - `openai-live.server.ts` creates native OpenAI Live sessions and attaches a trusted sideband; keep app heartbeat/Stop, one-use tickets, delegation and native final usage, and restrict browser command capabilities so clients cannot bypass server-owned assessments.
 - Preserve recorded lesson assets and catalogs during provider changes; only dynamically generated tutor speech uses OpenAI audio.
+
+# Offline download and microphone readiness
+- Offline preparation downloads only the learner's country packs (`lessonAudioUrls(locale)`), reports progress in bytes from `audio-sizes.json` (regenerate with `scripts/audio-sizes.py` after adding or replacing a recording) and drops a file with no bytes for `DOWNLOAD_STALL_MS`, because a count-based bar froze on large packs and one hung request stopped everything.
+- Upload recordings as compressed MP3 (64 kbps mono), never WAV: uncompressed takes made the offline download hundreds of MB heavier on mobile data.
+- `listen()` reports ready on `onaudiostart` (fallback `AUDIO_OPEN_FALLBACK_MS`), not `onstart`, and closes a turn with no result `RESULT_WAIT_MS` after speech ends, so "speak now" never shows before the phone is really recording.
+- The offline/progress notice renders on home and settings only; above a full-screen lesson it pushes the microphone below the fold.
+

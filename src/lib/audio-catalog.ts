@@ -51,9 +51,11 @@ export function recordedSequence(parts: AudioKeyPart[], includeDuringTests = fal
   return output;
 }
 
-export const lessonAudioUrls = () => [...new Set([
+/** Portuguese packs come per country (…-mz.mp3, …-br.mp3): a learner downloads only their own. */
+const otherLocalePack = (url: string, locale?: "mz" | "br") => !!locale && new RegExp(`-${locale === "br" ? "mz" : "br"}\\.mp3$`).test(url);
+export const lessonAudioUrls = (locale?: "mz" | "br") => [...new Set([
   ...voiceAudioUrls(),
   assetUrl(promptAsset.url),
   ...Object.values(RECORDED_AUDIO).filter((clip) => /shared|class1|level-1-/.test(clip.url)).map((clip) => clip.url),
   ...Object.values(RECORDED_AUDIO).map((clip) => clip.url),
-])];
+])].filter((url) => !otherLocalePack(url, locale));

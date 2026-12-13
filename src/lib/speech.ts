@@ -744,6 +744,10 @@ export const isMobileDevice = () => typeof navigator !== "undefined" && /Android
 export const START_GRACE_MS = 8000;
 /** Phones need this long after app audio stops before the mic can record cleanly. */
 export const MOBILE_MIC_GAP_MS = 450;
+/** "Speak now" appears only when the microphone hardware opens; this is the wait for engines that never say so. */
+export const AUDIO_OPEN_FALLBACK_MS = 1200;
+/** After the learner stops talking, how long a result may take before the turn closes itself. */
+export const RESULT_WAIT_MS = 4000;
 
 /**
  * Second language to try when the first attempt heard nothing: Android devices often lack the
@@ -808,6 +812,8 @@ export function listen(lang: string, opts: ListenOpts = {}): { promise: Promise<
   const stop = () => { if (stopped) return; stopped = true; clearTimeout(silence); clearTimeout(cap); clearTimeout(startWatch); try { rec.stop(); } catch { /* already stopped */ } endWatch = setTimeout(() => finishNow(), 2000); };
   let audioOpened = false; let stalled = false;
   let startWatch: ReturnType<typeof setTimeout> | undefined;
+  let readyFallback: ReturnType<typeof setTimeout> | undefined;
+  let resultWatch: ReturnType<typeof setTimeout> | undefined;
   /** Recognition said it started but the microphone never opened: drop this engine so the caller retries with a fresh one. */
   const watchStart = () => {
     clearTimeout(startWatch);
@@ -823,7 +829,7 @@ export function listen(lang: string, opts: ListenOpts = {}): { promise: Promise<
   const promise = new Promise<string[]>((resolve) => {
     let done = false;
     const finish = () => {
-      if (done) return; done = true; clearTimeout(silence); clearTimeout(cap); clearTimeout(startWatch); clearTimeout(endWatch); opts.onSpeech?.(false); opts.onReady?.(false);
+      if (done) return; done = true; clearTimeout(silence); clearTimeout(cap); clearTimeout(startWatch); clearTimeout(endWatch); clearTimeout(readyFallback); clearTimeout(resultWatch); opts.onSpeech?.(false); opts.onReady?.(false);
       release();
       const out = combineAlternatives(interim.length ? [...finals, interim] : finals);
       if (!out.length && lastErr) opts.onError?.(lastErr);
@@ -831,13 +837,16 @@ export function listen(lang: string, opts: ListenOpts = {}): { promise: Promise<
       resolve(out);
     };
     // The phone's audio hardware takes 300-800 ms to open: only signal "speak now" once it really records.
-    rec.onstart = () => { t0 = Date.now(); opts.onReady?.(true); };
+    // "Speak now" waits for the hardware (onaudiostart); engines that never report it get a short fallback.
+    rec.onstart = () => { t0 = Date.now(); clearTimeout(readyFallback); readyFallback = setTimeout(() => { if (!stopped && !done) opts.onReady?.(true); }, AUDIO_OPEN_FALLBACK_MS); };
     finishNow = finish;
-    rec.onaudiostart = () => { audioOpened = true; opts.onReady?.(true); };
+    rec.onaudiostart = () => { audioOpened = true; t0 = Date.now(); clearTimeout(readyFallback); opts.onReady?.(true); };
     rec.onspeechstart = () => { heardAny = true; opts.onSpeech?.(true); };
     rec.onsoundstart = () => opts.onSpeech?.(true);
-    rec.onspeechend = () => opts.onSpeech?.(false);
+    // Some phones hear the learner but never deliver a result or an end: close the turn instead of hanging open.
+    rec.onspeechend = () => { opts.onSpeech?.(false); clearTimeout(resultWatch); resultWatch = setTimeout(() => { if (!done && !finals.length && !interim.length) stop(); }, RESULT_WAIT_MS); };
     rec.onresult = (e: any) => {
+      clearTimeout(resultWatch);
       heardAny = true; lastErr = null;
       finals = []; interim = [];
       for (let i = 0; i < e.results.length; i++) {
@@ -855,6 +864,7 @@ export function listen(lang: string, opts: ListenOpts = {}): { promise: Promise<
       lastErr = mapped === "not-allowed" && restarts > 0 ? "no-speech" : mapped;
     };
     rec.onend = () => {
+      clearTimeout(readyFallback); clearTimeout(resultWatch);
       if (stalled) { lastErr = "other"; finish(); return; }
       const early = !heardAny && !finals.length && !interim.length && Date.now() - t0 < graceMs;
       if (!stopped && early && restarts < 3 && (lastErr === null || lastErr === "no-speech")) {
