@@ -55,3 +55,13 @@ Os 37 lotes foram medidos (números por extenso comparados com algarismos via nu
 - Sequências mistas agora preservam cada gravação existente, em vez de abandonar o bloco completo quando uma fala nova não tem áudio. A 1ª Classe mantém o seu catálogo estrito sem substituição.
 - Produção local: preparação com percentagem real até 100%, worker ativo e páginas/áudios/imagens guardados; reabertura de Minijogos totalmente offline com a conta mantida. É uma verificação local, não uma publicação no domínio real nem escuta humana num telefone.
 - Os parágrafos históricos acima sobre lotes em falta e 62 linhas ainda excluídas não descrevem o catálogo atual: todos os 37 lotes e as revisões do catálogo atual estão presentes. O que resta sem gravação são as falas acrescentadas depois.
+
+## Falas acrescentadas — 13/12/2026
+
+O dono autorizou gravar as 2.018 falas sem gravação exata das Classes 4–7 e respondeu "só Classes 4–7" quanto às 1.394 das Classes 17–24 (grupo `b` do plano, não gravado).
+
+- Plano e blocos: `sulafat-additions-plan.json` (3.412 falas; grupo `a` = Classes 4–7) e `sulafat-additions-batches.json` (51 blocos do grupo `a`: 01–44 português, 45–51 inglês; 52–73 grupo `b`). Linhas separadas por `<short pause>`.
+- Pedido: `google/gemini-3.8-flash-tts`, voz Sulafat via `generationConfig.speechConfig.voiceConfig.voice`, sem `maxOutputTokens`. `speech_style` português: "A warm, calm teacher explaining in Brazilian Portuguese at an unhurried, clear pace. Pronounce every English word or example with native General American pronunciation. Read each line exactly as written, and leave a clear silent pause wherever the text says <short pause>; never speak the words short pause." Inglês: "Native General American pronunciation at natural conversational speed, never slowed down or over-enunciated." seguido da mesma frase sobre pausas.
+- Gravados: 45 blocos, 10,999 créditos (`sulafat-additions-jobs.json`). Recusados por `credits_exhausted`, sem trabalho criado: 41, 44, 47, 48, 50, 51 (427 falas).
+- Medição com `align-classes-two-seven-audio.py` (`SULAFAT_WORK=/tmp/sadd`): 44 falas sinalizadas; 22 aceites (números transcritos em algarismos, "sexta -feira", "A cor do" ouvido como "Acordo"), 22 excluídas e lidas pela voz do aparelho.
+- Empacotamento: `scripts/package-sulafat-additions.py` converte para MP3 64 kbit/s, guarda no CDN deste projeto e escreve `src/lib/voice-pack-sulafat-additions.json` (2.808 chaves, 1.569 falas). Só preenche chaves que não tinham gravação.

@@ -78,7 +78,12 @@
   - 37/37 lotes gerados e guardados no CDN deste projeto, aproximadamente 193 minutos e 10,523 créditos de geração (5,493 + 2,849 + 2,181). Os oito últimos (29, 30, 32–37; 39,9 minutos) foram gravados em 11/12/2026 a partir do plano aprovado, sem repetir lotes; os oito ficheiros respondem com áudio no servidor de pré-visualização. Falta medir estes oito lotes e os 17–19.
 - [x] Catálogo partilhado integrado no ensino/prática/exercícios/provinha/passagem: 3.447 falas do plano original resolvidas; sequências mistas preservam gravações existentes quando há explicações novas. 1ª Classe preservada.
 - [x] 37 lotes originais reproduzidos online e por Blob offline no Chromium; todas as URLs do catálogo incluídas no inventário offline. 3.421 falas originais Sulafat e 26 partilhadas.
-- [ ] Gravar as 2.018 falas sem gravação exata acrescentadas após o plano original: não gerar sem autorização; usam voz do aparelho e não anulam as gravações existentes.
+- [ ] Gravar em Sulafat as 2.018 falas sem gravação exata (Classes 4–7), autorizado pelo dono em 13/12/2026.
+  - [x] 45 de 51 blocos gravados (cerca de 3 h 10 min, 10,999 créditos), medidos e ligados às aulas e ao uso offline: 1.569 falas passam a usar Sulafat (`voice-pack-sulafat-additions.json`).
+  - [ ] Blocos 41, 44, 47, 48, 50 e 51 (427 falas, sobretudo palavras inglesas das Classes 5–7; ~1,5 créditos): recusados por `credits_exhausted`, sem trabalho criado. Retomar com `/tmp/sadd/lane.sh` recriado a partir de `docs/validation/sulafat-additions-batches.json` (mesmo modelo, voz e instruções descritas em `docs/validation/sulafat-classes-two-seven.md`), sem regravar os 45 existentes.
+  - [ ] 22 falas com limites duvidosos (lista em `docs/validation/sulafat-additions-review.json`, sobretudo horas como 3:15) ficam com a voz do aparelho até serem regravadas.
+  - [ ] Ouvir uma aula das Classes 4–7 no telemóvel do dono (não verificado por escuta humana).
+- [x] Classes 17–24 (1.394 falas sem gravação, ~5,5 créditos): o dono respondeu "só Classes 4–7"; ficam com a voz do aparelho, não gravar sem novo pedido.
   - [x] Vinte e nove ficheiros reproduzidos online e por Blob local sem internet; três testes do levantamento passam. Isto verifica os ficheiros, não as aulas ainda sem integração.
   - [x] 37 lotes medidos; 138 falas sinalizadas revistas (76 aceites, 62 excluídas, que ficam com a voz do aparelho); pacote `voice-pack-classes-2-7.json` ligado às aulas e ao uso offline; testes passam.
   - [x] (antigo) Rever 113 diferenças sinalizadas em 17 lotes medidos e medir os lotes 17–19 já gravados; detalhes e medições guardados em `docs/validation/sulafat-classes-two-seven-review.json`. Não são 113 erros confirmados da gravação.

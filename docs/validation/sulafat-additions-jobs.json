@@ -1,0 +1,227 @@
+{
+ "01": {
+  "id": "speech_3qhm61hf8c80wak4cbhdpmjm04",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 237
+ },
+ "02": {
+  "id": "speech_2sp0z8jak99z399n05ng7v25gc",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 234
+ },
+ "03": {
+  "id": "speech_37hj8mmajs9pt8b8zqkcsae1q7",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 232
+ },
+ "04": {
+  "id": "speech_6h043d5z5f8c2abqbdc330e5ef",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 256
+ },
+ "05": {
+  "id": "speech_30rqcy5p4w8qk8kkra2wkcha1f",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 272
+ },
+ "06": {
+  "id": "speech_6x3ctrffmg9b792sehcx3ttcgh",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 241
+ },
+ "07": {
+  "id": "speech_0bbb8trjsf81t8vamyh6anbpkf",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 255
+ },
+ "08": {
+  "id": "speech_1b2jgb4vnr951b6m1bv3t9ggyw",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 187
+ },
+ "09": {
+  "id": "speech_46dar0p37x9rwbdt2jbyxpgdnn",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 251
+ },
+ "10": {
+  "id": "speech_4xmkv08w658ynb51ezfq64sfpn",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 243
+ },
+ "11": {
+  "id": "speech_60pdky3zpn88av7ckw9f2bj9pz",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 247
+ },
+ "12": {
+  "id": "speech_4cqg0f7g0m8nxt4fw84nhry0zp",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 229
+ },
+ "13": {
+  "id": "speech_0tcrqtt4mt8nj8z3jn839a3e4r",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 227
+ },
+ "14": {
+  "id": "speech_6hpdncrge89jrrqb2njfbrfe18",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 366
+ },
+ "15": {
+  "id": "speech_2kzm0nb7ty9t6aah9fp8m22enn",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 387
+ },
+ "16": {
+  "id": "speech_48b5v9rt119jksaaz6f1b1e18w",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 229
+ },
+ "17": {
+  "id": "speech_1nevrhx0d19tqa5byxfb2yf5r9",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 254
+ },
+ "18": {
+  "id": "speech_77ey45m61n845tr4dsm1mk4s3s",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 223
+ },
+ "19": {
+  "id": "speech_7v6zzvhq5a96qak7xeat5pazd3",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 240
+ },
+ "20": {
+  "id": "speech_6v1zgm1z529869ewzfszvey4wc",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 243
+ },
+ "21": {
+  "id": "speech_4h1xy7evqw9fw8qaj2kxr6rf7a",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 219
+ },
+ "22": {
+  "id": "speech_6m8sef0yf18a5b7cw8q8rskt74",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 237
+ },
+ "23": {
+  "id": "speech_6wh18m5ngc8bps94qy6dz03wgp",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 260
+ },
+ "24": {
+  "id": "speech_2a4ekq5f289enr6ngsg394tk29",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 228
+ },
+ "25": {
+  "id": "speech_67fdwnhh538gxb7pmkt9wfr8fy",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 216
+ },
+ "26": {
+  "id": "speech_22p8zv783f8mg9c2xb346fp87g",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 253
+ },
+ "27": {
+  "id": "speech_6b09dscb9v97evd0a3w9690yhr",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 239
+ },
+ "28": {
+  "id": "speech_5qvbmv1g6b9b9vm64yzttktq04",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 239
+ },
+ "29": {
+  "id": "speech_37kk6svpj19vq9c6tt1ra9nsm5",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 233
+ },
+ "30": {
+  "id": "speech_0sr5c3kp2g9j7by89s987rdaz2",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 218
+ },
+ "31": {
+  "id": "speech_7n65w0xvve8gra3jwf1ddptzx7",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 225
+ },
+ "32": {
+  "id": "speech_2jqq7v77dy8769pjeazjyz0yhb",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 505
+ },
+ "33": {
+  "id": "speech_1422sm4wzt9drt54kq1ghq3b25",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 214
+ },
+ "34": {
+  "id": "speech_6gm5pdd1rn9sjt792g3trbv25y",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 220
+ },
+ "35": {
+  "id": "speech_5ppy69a3pc8vrasy5mmah387bd",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 220
+ },
+ "36": {
+  "id": "speech_45qd9rmv3p8tbbc0zpqz790jse",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 236
+ },
+ "37": {
+  "id": "speech_2pxbp9qzjx9z1vwhgper9dj7a9",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 224
+ },
+ "38": {
+  "id": "speech_0bbk5fg28y9r2vz97180bvdaap",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 218
+ },
+ "39": {
+  "id": "speech_5tzrpaa7xm9m7amp8nydj3kcav",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 232
+ },
+ "40": {
+  "id": "speech_5k8zk7d5b99k0v6ksmc06rn9gk",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 215
+ },
+ "42": {
+  "id": "speech_2cb5g733qg9qqb5cpsnxnxcmcw",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 226
+ },
+ "43": {
+  "id": "speech_4q2r9216z78fxvaba1t1nher87",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 235
+ },
+ "45": {
+  "id": "speech_2pk5h08y3j95vbhkaza0914t2x",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 224
+ },
+ "46": {
+  "id": "speech_3gs8ysvtk184m878g0ax931t8b",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 201
+ },
+ "49": {
+  "id": "speech_16276s3zts8yfb9wtzbqa7f13f",
+  "model": "google/gemini-3.8-flash-tts",
+  "billedMilliCredits": 209
+ }
+}

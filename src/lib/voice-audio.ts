@@ -3,6 +3,7 @@ import greetingsPack from './voice-pack-greetings.json';
 import franciscaPack from './voice-pack-francisca.json';
 import curriculumPack from './voice-pack-classes-8-16.json';
 import classesTwoSevenPack from './voice-pack-classes-2-7.json';
+import additionsPack from './voice-pack-sulafat-additions.json';
 import { assetUrl } from './asset-url';
 import { audioKey, type AudioKeyPart } from './audio-key';
 export type WordTiming = { text: string; start: number; end: number };
@@ -25,7 +26,8 @@ const indexPack = (rows: VoiceRecording[]) => {
 };
 const SCOPES = { greetings: indexPack(greetingsPack as VoiceRecording[]) };
 /** Sulafat takes for Classes 8–16 and the B1/B2 listening; preferred over older voices outside a scope. */
-const CURRICULUM = indexPack([...(curriculumPack as VoiceRecording[]), ...(classesTwoSevenPack as VoiceRecording[])]);
+// Additions come first so an earlier exact take always wins over a line recorded later.
+const CURRICULUM = indexPack([...(additionsPack as VoiceRecording[]), ...(curriculumPack as VoiceRecording[]), ...(classesTwoSevenPack as VoiceRecording[])]);
 export type VoiceScope = keyof typeof SCOPES;
 let scope: VoiceScope | null = null;
 export const setVoiceScope = (next: VoiceScope | null) => { scope = next; };

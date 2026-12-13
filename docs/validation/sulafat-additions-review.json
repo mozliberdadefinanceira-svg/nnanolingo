@@ -1,0 +1,194 @@
+{
+ "note": "Falas sinalizadas pela medição (Whisper small) ficam com a voz do aparelho até serem regravadas; 'accepted' lista as aceites após revisão.",
+ "packagedGroups": [
+  "a"
+ ],
+ "pendingBatches": [
+  "41",
+  "44",
+  "47",
+  "48",
+  "50",
+  "51"
+ ],
+ "accepted": [
+  "sulafat-add-00146",
+  "sulafat-add-00166",
+  "sulafat-add-00221",
+  "sulafat-add-00225",
+  "sulafat-add-00228",
+  "sulafat-add-00230",
+  "sulafat-add-00232",
+  "sulafat-add-00234",
+  "sulafat-add-00236",
+  "sulafat-add-00244",
+  "sulafat-add-00245",
+  "sulafat-add-00247",
+  "sulafat-add-00248",
+  "sulafat-add-00377",
+  "sulafat-add-00378",
+  "sulafat-add-00379",
+  "sulafat-add-00442",
+  "sulafat-add-00446",
+  "sulafat-add-00451",
+  "sulafat-add-00454",
+  "sulafat-add-01297",
+  "sulafat-add-01307"
+ ],
+ "excluded": [
+  {
+   "id": "sulafat-add-00171",
+   "batch": "04",
+   "text": "Isto é mês",
+   "ratio": 0.6667,
+   "heard": "Isto é month."
+  },
+  {
+   "id": "sulafat-add-00324",
+   "batch": "06",
+   "text": "Sugar significa Açúcar. Usa Sugar quando falas de açúcar no tema comida e bebida (2). Insere a palavra numa frase: I want sugar. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+   "ratio": 0.6571,
+   "heard": "Sugar significa açúcar. Inscere a palavra em uma frase, I want sugar, repara na ordem das palavras e no artigo ou preposição do exemplo."
+  },
+  {
+   "id": "sulafat-add-00398",
+   "batch": "08",
+   "text": "Three fifteen significa Três e quinze. 3:15: three fifteen. Experimenta esta expressão numa resposta completa, não só numa palavra.",
+   "ratio": 0.3684,
+   "heard": "3 .15 significa 3 .15. 3 .15."
+  },
+  {
+   "id": "sulafat-add-00400",
+   "batch": "08",
+   "text": "Isto é três e quinze",
+   "ratio": 0.4,
+   "heard": "3 .15."
+  },
+  {
+   "id": "sulafat-add-00401",
+   "batch": "08",
+   "text": "Three thirty significa Três e meia. 3:30: three thirty. Experimenta esta expressão numa resposta completa, não só numa palavra.",
+   "ratio": 0,
+   "heard": ""
+  },
+  {
+   "id": "sulafat-add-00402",
+   "batch": "08",
+   "text": "Three forty-five significa Três e quarenta e cinco. 3:45: three forty-five. Experimenta esta expressão numa resposta completa, não só numa palavra.",
+   "ratio": 0,
+   "heard": ""
+  },
+  {
+   "id": "sulafat-add-00404",
+   "batch": "08",
+   "text": "Isto é três e quarenta e cinco",
+   "ratio": 0,
+   "heard": ""
+  },
+  {
+   "id": "sulafat-add-00405",
+   "batch": "08",
+   "text": "Seven oh five significa Sete e cinco. 7:05: o zero lê-se oh. Experimenta esta expressão numa resposta completa, não só numa palavra.",
+   "ratio": 0.4545,
+   "heard": "Experimente essa expressão numa resposta completa, não só numa palavra."
+  },
+  {
+   "id": "sulafat-add-00703",
+   "batch": "13",
+   "text": "Eu quero um bilhete para a beira, por favor",
+   "ratio": 0.4444,
+   "heard": "Eu quero um bilhete"
+  },
+  {
+   "id": "sulafat-add-00730",
+   "batch": "14",
+   "text": "E tu? sou de Moçambique?",
+   "ratio": 0.2,
+   "heard": "I am from Mozambique."
+  },
+  {
+   "id": "sulafat-add-00941",
+   "batch": "20",
+   "text": "You were significa Tu eras, você era. You are vira you were, no singular e no plural. Experimenta esta expressão numa resposta completa, não só numa palavra.",
+   "ratio": 0.1111,
+   "heard": "em uma palavra."
+  },
+  {
+   "id": "sulafat-add-00943",
+   "batch": "20",
+   "text": "Isto é tu eras",
+   "ratio": 0.5,
+   "heard": "Isto é, ter o ar."
+  },
+  {
+   "id": "sulafat-add-01017",
+   "batch": "22",
+   "text": "Este é o meu perna",
+   "ratio": 0.6,
+   "heard": "Este é a minha perna."
+  },
+  {
+   "id": "sulafat-add-01284",
+   "batch": "27",
+   "text": "Décimo",
+   "ratio": 0,
+   "heard": ""
+  },
+  {
+   "id": "sulafat-add-01285",
+   "batch": "27",
+   "text": "Décimo primeiro",
+   "ratio": 0,
+   "heard": ""
+  },
+  {
+   "id": "sulafat-add-01286",
+   "batch": "27",
+   "text": "Décimo terceiro",
+   "ratio": 0.5,
+   "heard": "Décimo."
+  },
+  {
+   "id": "sulafat-add-01287",
+   "batch": "27",
+   "text": "Décimo quarto",
+   "ratio": 0.5,
+   "heard": "11º,"
+  },
+  {
+   "id": "sulafat-add-01288",
+   "batch": "27",
+   "text": "Décimo quinto",
+   "ratio": 0.5,
+   "heard": "13º,"
+  },
+  {
+   "id": "sulafat-add-01289",
+   "batch": "27",
+   "text": "Décimo sexto",
+   "ratio": 0.5,
+   "heard": "14º,"
+  },
+  {
+   "id": "sulafat-add-01291",
+   "batch": "27",
+   "text": "Décimo oitavo",
+   "ratio": 0.5,
+   "heard": "17º,"
+  },
+  {
+   "id": "sulafat-add-01299",
+   "batch": "27",
+   "text": "Isto é dois mil e vinte e seis",
+   "ratio": 0.25,
+   "heard": "Isso é 2026."
+  },
+  {
+   "id": "sulafat-add-01631",
+   "batch": "35",
+   "text": "Isto é rádio",
+   "ratio": 0.6667,
+   "heard": "Isto é a televisão."
+  }
+ ]
+}
