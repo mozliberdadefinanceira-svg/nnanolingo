@@ -28,7 +28,7 @@ export function Mascot({ crop = "full", celebrating = false, listening = false, 
 }
 
 /** All mascot surfaces open the same local notebook without interrupting the lesson. */
-export function Mentor({ welcome = false, message, celebrating = false, crop = "avatar", say, emotion = "ready", reactionSeed = 0, interactive = false, listening = false }: { welcome?: boolean; message?: string; celebrating?: boolean; crop?: Crop; say?: string; emotion?: MentorEmotion; reactionSeed?: number; interactive?: boolean; listening?: boolean }) {
+export function Mentor({ welcome = false, message, celebrating = false, crop = "avatar", say, emotion = "ready", reactionSeed = 0, interactive = false, listening = false, autoSay = true }: { welcome?: boolean; message?: string; celebrating?: boolean; crop?: Crop; say?: string; emotion?: MentorEmotion; reactionSeed?: number; interactive?: boolean; listening?: boolean; autoSay?: boolean }) {
   const p = useProgress();
   const [seed, setSeed] = useState(0);
   useEffect(() => { setSeed(Math.floor(Date.now() / 1000)); }, []);
@@ -38,20 +38,20 @@ export function Mentor({ welcome = false, message, celebrating = false, crop = "
   const lang = speechLang("pt", p.locale);
   const spokenLine = welcome ? hello.pt : say;
   useEffect(() => {
-    if (!spokenLine || !voice) return;
+    if (!spokenLine || !voice || !autoSay) return;
     let timer: ReturnType<typeof setTimeout> | undefined;
     let stop: (() => void) | undefined;
     const begin = () => {
-      window.removeEventListener("pointerdown", begin);
+      ["click", "touchend", "keydown"].forEach(event => window.removeEventListener(event, begin));
       const revision = speechRevision();
       timer = setTimeout(() => {
         if (speechRevision() === revision) stop = speakSequence([{ text: spokenLine, lang }]);
       }, 400);
     };
     if (navigator.userActivation?.hasBeenActive) begin();
-    else window.addEventListener("pointerdown", begin, { once: true });
-    return () => { clearTimeout(timer); window.removeEventListener("pointerdown", begin); stop?.(); };
-  }, [spokenLine, voice, lang]);
+    else ["click", "touchend", "keydown"].forEach(event => window.addEventListener(event, begin, { once: true }));
+    return () => { clearTimeout(timer); ["click", "touchend", "keydown"].forEach(event => window.removeEventListener(event, begin)); stop?.(); };
+  }, [spokenLine, voice, lang, autoSay]);
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<"words" | "notes" | "rules" | "rewards">("words");
   const [query, setQuery] = useState("");
@@ -81,7 +81,7 @@ export function Mentor({ welcome = false, message, celebrating = false, crop = "
           <DialogTrigger asChild><Button variant="link" size="sm" className="mt-1 px-0"><BookOpen /> Meu livro B2</Button></DialogTrigger>
         </> : <>
           {(message || emotion !== "ready") && <p aria-live="polite" className={cn("text-sm font-semibold", emotion === "support" ? "text-primary" : "text-muted-foreground")}>{message ?? reactionLine(emotion, reactionSeed)}</p>}
-          <DialogTrigger asChild><Button variant="link" size="sm" className="px-0"><BookOpen /> Livro B2</Button></DialogTrigger>
+          <div className="flex flex-wrap items-center justify-center gap-1">{say && <Button variant="ghost" size="sm" aria-label="Ouvir orientação do NanoLingo" onClick={() => speakSequence([{ text: say, lang }])}><Volume2 /> Ouvir orientação</Button>}<DialogTrigger asChild><Button variant="link" size="sm" className="px-0"><BookOpen /> Livro B2</Button></DialogTrigger></div>
         </>}
       </div>
     </div>

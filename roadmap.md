@@ -1,7 +1,7 @@
 ## Cópia fiel do projeto original — 13/12/2026
 - [x] Código, 28 migrações, 584 ficheiros de média, buckets, início de sessão e tarefa de notificações (15 min) copiados para este projeto.
 - [ ] Dados e utilizadores existentes: dependem de exportação das tabelas do projeto original.
-- [ ] Conta do dono: criar conta aqui e atribuir papel de administrador.
+- [x] Conta do dono criada e papel admin confirmado; seis áreas e ações administrativas verificadas com conta temporária com o mesmo papel.
 - [x] Cloudflare (nanolingo.ducma.online): ligação aponta para esta cópia e o domínio está autorizado aqui.
 - [ ] Cloudflare: publicar aqui, acrescentar o domínio aos Redirect URLs e implantar no Cloudflare a partir do repositório desta cópia (dono).
 
@@ -10,7 +10,7 @@
 - [x] Envio VAPID só no Lovable Cloud, eventos de conta, tarefa gerida de 15 minutos (96 verificações/dia), prioridades, limites, TTL, limpeza e cliques assinados.
 - [x] Push acrescentado ao worker offline gerado, Administração com teste/estatísticas, lembretes locais offline e ponte de cliques para nanolingo.ducma.online.
 - [x] Testes automáticos de horário, prioridade, limite diário, pagamento/retoma, deduplicação, sincronização, worker e transporte.
-- [ ] Verificação visual e envio simulado na pré-visualização, suite completa e build de exportação: créditos terminaram nesta etapa.
+- [x] Painel, contadores, envio simulado e regras de entrega verificados na pré-visualização; exportação/publicação continuam sob decisão do dono.
 - [ ] Receção real com app fechado em Android/iPhone: depende de publicação/deploy, aparelhos físicos e do domínio nanolingo.ducma.online deixar o erro 525. Não publicar sem autorização.
 
 ## Correções Teacher e auditoria do ensino — 12/12/2026 17:23
@@ -497,9 +497,17 @@
 - [x] Suite completa nesta retoma: 97 ficheiros, 1.102 testes passaram e 1 legado suspenso.
 - Permanecem bloqueados: telefone/microfone e voz Premium/defesas reais; publicação/redirect de login/domínio; dados reais de pagamento; exportação dos alunos antigos; arte lateral oficial; novas gravações não autorizadas. Pesquisa de notícias parada por decisão do dono.
 
-## Oito atualizações do dono — 13/12/2026 (interrompido: créditos terminaram)
-- [x] Escrito, por verificar: cartão da oferta compacto; criar conta sem ecrã de país e sem voltar atrás; seletor de país compacto; exame/conversa de nível repostos depois da escolha do nível; avisos do administrador e dos parceiros com contador vermelho.
-- [ ] Verificar a compilação e corrigir erros; correr os testes; testar no navegador (criar conta, cartão em ecrã pequeno, painel de administração, contadores).
-- [ ] Voz de orientação: no teste a voz tocou na página de boas-vindas; falta descobrir porque fica em silêncio no telemóvel do dono.
-- [ ] Conversa de nível com IA: confirmar que responde e coloca o aluno na classe certa.
-- [ ] Testes para as regras novas (país pré-selecionado, avisos).
+## Oito atualizações do dono — 13/12/2026
+- [x] Administração: papel do dono confirmado; seis áreas abertas; pesquisa, atribuição/revogação/reativação de acesso e rejeição de comprovativo fictício verificadas com conta temporária admin. Reativar não duplica prazo nem Lilas.
+- [x] Oferta flutuante: cartão com 351 px de altura em ecrã 360×640, sem rolagem e com as ações visíveis.
+- [x] Orientação: desbloqueio por toque completo, elogio iniciado no toque e botão de repetir; gravações de pergunta/elogio e primeira aula reproduzidas no navegador móvel.
+- [x] Avaliação inicial: escolhas encaminham para exame/conversa; teste curto concluído e colocação retida. IA real recomendou Classe 1 ao iniciante e Classe 16 ao avançado; áudio da chamada iniciou e parou com microfone simulado.
+- [x] Avisos: nova conta, comprovativo, exame, passagem, ranking e destaque gerados/verificados; deduplicação, leitura privada, reserva de envio e tentativa após falha cobertas.
+- [x] Criar conta: avançou às perguntas em 0,48 s sem voltar ao país; recolha de visitas deixou de atrasar a entrada.
+- [x] Login/país: seletor compacto, pré-seleção por região; mudar entre criar conta e entrar não reabre bandeiras.
+- [x] Contadores: 3 avisos admin e 2 parceiro mostrados em vermelho; abrir cada lista zerou apenas o contador correspondente.
+- [x] Verificação final: 1.152 testes passaram; 6 testes de integração privada/reativação passaram em execução separada, e 1 teste legado continua ignorado. Compilação sem erros.
+- [x] Avisos, comprovativos e benefícios fictícios da verificação removidos; papel admin temporário retirado. Ficou apenas a conta criada pelo formulário de teste.
+- [ ] Confirmação em Android físico e conversa completa com microfone real: depende do aparelho do dono; o navegador usa microfone simulado.
+- [ ] Receção push com aplicação fechada e domínio Cloudflare: depende de publicação/implantação e ativação de notificações no aparelho. Não publicar sem autorização.
+- [ ] Preços/contactos de pagamento e alunos antigos: dependem dos dados reais do dono/exportação; não foram inventados.

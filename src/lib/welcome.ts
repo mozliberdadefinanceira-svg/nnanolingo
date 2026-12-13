@@ -21,3 +21,8 @@ export const WELCOME_STEPS: WelcomeStep[] = [
     { id: "conversa", emoji: "🦅", label: "Converso um pouco", hint: "Quero fluência", reply: "Fantástico! Vamos levar-te à fluência." },
   ] },
 ];
+
+/** The initial choice selects the assessment, not an untested advanced starting class. */
+export function welcomeDestination(level: string): "/" | "/teste-de-nivel" | "/entrevista-de-nivel" {
+  return level === "conversa" ? "/entrevista-de-nivel" : level === "pouco" || level === "basico" ? "/teste-de-nivel" : "/";
+}

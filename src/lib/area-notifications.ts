@@ -11,8 +11,8 @@ export const areaInboxQuery = (area: NotificationArea, account: string | null) =
   retry: false,
 });
 
-/** Badge text: the exact count, capped so it never stretches a button. */
-export const unreadLabel = (count: number) => (count > 99 ? "99+" : String(count));
+/** Badge text is the exact unseen count, including when it exceeds 99. */
+export const unreadLabel = (count: number) => String(count);
 
 export function useAreaInbox(area: NotificationArea, enabled = true) {
   const account = localAccountId();

@@ -1,8 +1,8 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Mentor } from "@/components/Mentor";
-import { update } from "@/lib/progress";
-import { WELCOME_STEPS, type WelcomeOption } from "@/lib/welcome";
+import { update, useProgress } from "@/lib/progress";
+import { welcomeDestination, WELCOME_STEPS, type WelcomeOption } from "@/lib/welcome";
 import { WhatsAppContact } from "@/components/WhatsAppContact";
 import { Button } from "@/components/ui/button";
 import { InstallInvitation } from "@/components/InstallApp";
@@ -19,11 +19,17 @@ export const Route = createFileRoute("/_authenticated/boas-vindas")({
   component: Welcome,
 });
 
+import { mentorVoiceOn } from "@/lib/mentor";
+import { speakSequence, speechLang } from "@/lib/speech";
+
 const STEPS = WELCOME_STEPS;
 type Opt = WelcomeOption;
 
 function Welcome() {
   const nav = useNavigate();
+  const progress = useProgress();
+  const stopReply = useRef<(() => void) | undefined>(undefined);
+  useEffect(() => () => stopReply.current?.(), []);
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [seed, setSeed] = useState(0);
@@ -33,8 +39,15 @@ function Welcome() {
   const intro = step === 0 ? "Olá! Eu sou o NanoLingo. Vou conhecer-te em três passos. " : "";
   const message = chosen ? chosen.reply : intro + s.ask;
 
-  function pick(o: Opt) { if (!s) return; setAnswers({ ...answers, [s.key]: o.id }); setSeed(seed + 1); }
+  function pick(o: Opt) {
+    if (!s) return;
+    stopReply.current?.();
+    setAnswers({ ...answers, [s.key]: o.id }); setSeed(seed + 1);
+    // Start the praise inside the actual tap, not after rendering: mobile autoplay needs this gesture.
+    if (mentorVoiceOn(progress)) stopReply.current = speakSequence([{ text: o.reply, lang: speechLang("pt", progress.locale) }]);
+  }
   async function next() {
+    stopReply.current?.();
     if (step < STEPS.length - 1) { setStep(step + 1); return; }
     setStep(STEPS.length);
   }
@@ -42,9 +55,7 @@ function Welcome() {
     const level = answers["level"] ?? "zero";
     update((q) => ({ ...q, profile: { reason: answers["reason"] ?? "", dailyMinutes: Number(answers["dailyMinutes"] ?? 10), level } }));
     // 🥚 starts at Class 1; 🐣/🐥 take the short level test; 🦅 talks with the teacher who places them.
-    if (level === "pouco" || level === "basico") await nav({ to: "/teste-de-nivel", replace: true });
-    else if (level === "conversa") await nav({ to: "/entrevista-de-nivel", replace: true });
-    else await nav({ to: "/", replace: true });
+    await nav({ to: welcomeDestination(level), replace: true });
   }
 
   if (step === STEPS.length) return <div className="mx-auto flex min-h-dvh max-w-md items-center bg-background px-5 py-8"><InstallInvitation onContinue={() => setStep(STEPS.length + 1)} /></div>;
@@ -64,7 +75,7 @@ function Welcome() {
       <div className="mb-4 flex gap-2" aria-label={`Passo ${step + 1} de ${STEPS.length}`}>
         {STEPS.map((_, i) => <span key={i} className={`h-2 flex-1 rounded-full transition-colors ${i <= step ? "bg-primary" : "bg-muted"}`} />)}
       </div>
-      <Mentor key={`${step}-${chosen?.id ?? "ask"}`} crop="full" message={message} say={message} emotion={chosen ? "success" : "ready"} reactionSeed={seed} celebrating={!!chosen && step === STEPS.length - 1} />
+      <Mentor crop="full" message={message} say={message} autoSay={!chosen} emotion={chosen ? "success" : "ready"} reactionSeed={seed} celebrating={!!chosen && step === STEPS.length - 1} />
       <h1 className="mb-4 mt-4 font-display text-2xl font-bold">{s.ask}</h1>
       <div className="grid grid-cols-2 gap-3">
         {s.options.map((o) => {

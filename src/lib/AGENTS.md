@@ -67,3 +67,10 @@
 
 - Mixed recorded/new teaching sequences retain each available recording and synthesize only missing parts; strict Class 1 scope and cancellation remain unchanged.
 - Render launch offers once in the signed-in root so onboarding and trial journeys share the same server-owned deadline.
+
+# Area notifications and onboarding
+
+- Area notifications are recipient-owned Cloud rows; claim push deliveries in bounded, leased batches and acknowledge only actual delivery, so failures retry without duplicate pushes.
+- Notification read acknowledgements carry the inbox observation time, so later arrivals remain unseen; red badges use the exact unread count and disappear at zero.
+- Onboarding praise starts inside the completed tap; shared Mentor/AudioInstruction and recorded playback use click/touchend/keydown for mobile unlock, preserving voice preferences and explicit replay.
+- Reusing an administrator plan assignment restores its access row from the existing entitlement without extending expiry or granting Lilas again, so revoke/regrant remains idempotent.

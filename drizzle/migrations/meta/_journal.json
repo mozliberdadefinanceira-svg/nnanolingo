@@ -204,6 +204,27 @@
       "when": 1797154229417,
       "tag": "0028_area_notifications_admin_partner_events",
       "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1797155811635,
+      "tag": "0029_reliable_area_notification_delivery",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1797155975855,
+      "tag": "0030_notification_read_snapshot",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1797156421966,
+      "tag": "0031_restore_existing_admin_plan_assignment",
+      "breakpoints": true
     }
   ]
 }

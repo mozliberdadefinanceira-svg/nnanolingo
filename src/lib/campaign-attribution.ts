@@ -92,7 +92,7 @@ export async function signupCampaignMetadata() {
   if (!active) active = currentVisit();
   if (!reusableVisit(active, Date.now())) active = currentVisit();
   // Retry at signup: telemetry must never prevent account creation.
-  await Promise.race([initialRequest ?? Promise.resolve(), new Promise(resolve => setTimeout(resolve, 2000))]);
-  await Promise.race([send('start').catch(() => undefined), new Promise(resolve => setTimeout(resolve, 2000))]);
+  // Linking is completed by the signup trigger; visit telemetry must never delay authentication.
+  void send('start').catch(() => undefined);
   return { campaign_visit: active.token };
 }

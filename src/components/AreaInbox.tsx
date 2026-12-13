@@ -30,14 +30,14 @@ export function AreaInbox({ area }: { area: NotificationArea }) {
     if (!data || data.unread === 0 || marking.current) return;
     marking.current = true;
     setFresh(previous => new Set([...previous, ...data.items.filter(item => item.unread).map(item => item.id)]));
-    void mark({ data: { area } }).then(() => {
-      client.setQueryData(areaInboxQuery(area, localAccountId()).queryKey, current => current ? { unread: 0, items: current.items.map(item => ({ ...item, unread: false })) } : current);
+    void mark({ data: { area, through: data.observedAt } }).then(() => {
+      client.setQueryData(areaInboxQuery(area, localAccountId()).queryKey, current => current ? { ...current, unread: 0, items: current.items.map(item => ({ ...item, unread: false })) } : current);
     }).catch(() => undefined).finally(() => { marking.current = false; });
   }, [data, area, mark, client]);
   if (!data) return null;
   const items = all ? data.items : data.items.slice(0, 5);
   return <section aria-labelledby={`inbox-${area}`} className="mb-6 rounded-lg border border-border bg-card p-4">
-    <h2 id={`inbox-${area}`} className="flex items-center gap-2 font-display text-xl font-bold"><Bell className="size-5 text-primary" />Avisos{fresh.size > 0 && <span className="rounded-full bg-destructive px-2 py-0.5 text-xs font-extrabold text-destructive-foreground">{fresh.size} {fresh.size === 1 ? "novo" : "novos"}</span>}</h2>
+    <h2 id={`inbox-${area}`} className="flex items-center gap-2 font-display text-xl font-bold"><Bell className="size-5 text-primary" />Avisos</h2>
     {items.length === 0 ? <p className="mt-2 text-sm text-muted-foreground">Ainda não há avisos. Os próximos movimentos importantes aparecem aqui.</p> : <ul className="mt-3 divide-y divide-border">
       {items.map(item => {
         const target = area === "admin" && item.kind in TARGETS ? TARGETS[item.kind as keyof typeof TARGETS] : null;

@@ -6,7 +6,7 @@ import { accountNotification, localParts, scheduledNotifications, type Notificat
 import type { Progress } from "./progress";
 
 type Admin = SupabaseClient<Database>;
-type DeliveryResult = { status: "sent" | "duplicate" | "disabled" | "no-devices"; delivered: number; devices: number };
+type DeliveryResult = { status: "sent" | "duplicate" | "disabled" | "no-devices" | "failed"; delivered: number; devices: number };
 
 function privateKey(): string {
   const value = process.env["VAPID_PRIVATE_KEY"];
@@ -40,13 +40,13 @@ export async function deliverNotification(admin: Admin, userId: string, item: No
   if (deviceError) throw new Error("Não foi possível consultar os aparelhos.");
   if (!devices?.length) return { status: "no-devices", delivered: 0, devices: 0 };
 
+  const webpush = await sender();
   const { data: log, error: logError } = await admin.from("notification_log").insert({ user_id: userId, kind: item.kind, category: item.category, dedupe_key: item.dedupeKey, title: item.title, body: item.body, url: item.url, local_day: item.localDay }).select("id").maybeSingle();
-  if (logError?.code === "23505" || !log) return { status: "duplicate", delivered: 0, devices: devices.length };
-  if (logError) throw new Error("Não foi possível registar a notificação.");
+  if (logError?.code === "23505") return { status: "duplicate", delivered: 0, devices: devices.length };
+  if (logError || !log) throw new Error("Não foi possível registar a notificação.");
 
   const signature = createHmac("sha256", privateKey()).update(log.id).digest("hex");
   const payload = JSON.stringify({ title: item.title, body: item.body, url: item.url, logId: log.id, signature, kind: item.kind, category: item.category });
-  const webpush = await sender();
   let delivered = 0;
   for (const device of devices) {
     try {
@@ -63,7 +63,12 @@ export async function deliverNotification(admin: Admin, userId: string, item: No
       }
     }
   }
-  return { status: "sent", delivered, devices: devices.length };
+  if (!delivered) {
+    // A failed transport is not a delivered message: release deduplication for the next scheduled attempt.
+    const { error: cleanupError } = await admin.from("notification_log").delete().eq("id", log.id);
+    if (cleanupError) throw new Error("Não foi possível preparar uma nova tentativa do aviso.");
+  }
+  return { status: delivered ? "sent" : "failed", delivered, devices: devices.length };
 }
 
 async function person(admin: Admin, userId: string): Promise<NotificationCandidate> {

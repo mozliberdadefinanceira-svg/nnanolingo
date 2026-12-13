@@ -21,6 +21,21 @@ beforeEach(() => { vi.useFakeTimers(); vi.stubGlobal("Audio", TestAudio); vi.stu
 afterEach(() => { vi.useRealTimers(); vi.unstubAllGlobals(); });
 
 describe("uma gravação só termina com a expressão inteira", () => {
+  it("recupera autoplay bloqueado com click/touchend, nunca com pointerdown", async () => {
+    const stop = playRecordedClip({ url: "/audio.mp3", start: 0, end: 2 });
+    const audio = TestAudio.last;
+    if (!audio) throw new Error("Missing audio");
+    audio.play.mockRejectedValueOnce(new DOMException("Tap needed", "NotAllowedError"));
+    audio.onloadedmetadata?.();
+    await Promise.resolve(); await Promise.resolve();
+    document.dispatchEvent(new Event("pointerdown"));
+    expect(audio.play).toHaveBeenCalledTimes(1);
+    document.dispatchEvent(new Event("touchend"));
+    expect(audio.play).toHaveBeenCalledTimes(2);
+    stop();
+    document.dispatchEvent(new Event("click"));
+    expect(audio.play).toHaveBeenCalledTimes(2);
+  });
   it("não considera um ficheiro interrompido como áudio ouvido", () => {
     const onEnd = vi.fn();
     const onError = vi.fn();

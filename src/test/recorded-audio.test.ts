@@ -112,7 +112,7 @@ describe("recorded bilingual lessons", () => {
     vi.advanceTimersByTime(400); audio.onseeked?.();
     await Promise.resolve(); await Promise.resolve();
     expect(failed).not.toHaveBeenCalled();
-    document.dispatchEvent(new Event("pointerdown"));
+    document.dispatchEvent(new Event("click"));
     await Promise.resolve();
     audio.onplaying?.();
     expect(audio.play).toHaveBeenCalledTimes(2);

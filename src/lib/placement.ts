@@ -40,7 +40,7 @@ export function placementStep(state: PlacementState): { done: false; level: numb
   const pending = state.answers.at(-1);
   if (pending && !passed.has(pending.level) && !failed.has(pending.level)) return { done: false, level: pending.level };
   const highestPassed = Math.max(0, ...passed);
-  if (state.answers.length >= PLACEMENT_MAX_QUESTIONS) return { done: true, result: Math.min(PLACEMENT_MAX_CLASS, highestPassed + 1) };
+  if (state.answers.length >= PLACEMENT_MAX_QUESTIONS) return { done: true, result: Math.min(PLACEMENT_MAX_CLASS, highestPassed + 1, ...failed) };
   if (failed.size) {
     const lowest = Math.min(...failed);
     if (lowest === 1 || passed.has(lowest - 1)) return { done: true, result: lowest };

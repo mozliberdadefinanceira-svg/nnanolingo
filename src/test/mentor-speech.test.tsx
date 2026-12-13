@@ -24,6 +24,22 @@ beforeEach(() => {
 afterEach(() => { cleanup(); vi.useRealTimers(); });
 
 describe("Portuguese mascot speech", () => {
+  it("replays onboarding orientation on a real tap even when automatic voice is off", () => {
+    update((p) => ({ ...p, mentorVoice: false }));
+    render(<Mentor message="Porque queres aprender inglês?" say="Porque queres aprender inglês?" />);
+    fireEvent.click(screen.getByRole("button", { name: "Ouvir orientação do NanoLingo" }));
+    expect(speech.speakSequence).toHaveBeenCalledWith([{ text: "Porque queres aprender inglês?", lang: "pt-PT" }]);
+  });
+  it("waits for a completed tap, not touch pointerdown, to start orientation", () => {
+    Object.defineProperty(navigator, "userActivation", { configurable: true, value: { hasBeenActive: false } });
+    render(<Mentor say="Vamos começar juntos." />);
+    fireEvent.pointerDown(window);
+    act(() => vi.advanceTimersByTime(400));
+    expect(speech.speakSequence).not.toHaveBeenCalled();
+    fireEvent.click(window);
+    act(() => vi.advanceTimersByTime(400));
+    expect(speech.speakSequence).toHaveBeenCalledWith([{ text: "Vamos começar juntos.", lang: "pt-PT" }]);
+  });
   it.each([["mz", "pt-PT"], ["br", "pt-BR"]] as const)("speaks automatic welcomes and replay in Portuguese for %s", (locale, lang) => {
     update((p) => ({ ...p, locale }));
     render(<Mentor welcome />);

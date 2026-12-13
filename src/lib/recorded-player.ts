@@ -85,10 +85,12 @@ export function playRecordedClip(clip: RecordedClip, callbacks: RecordedPlayback
         startWatchdog();
         attemptPlay();
       };
-      document.addEventListener("pointerdown", retry, { once: true });
+      document.addEventListener("click", retry, { once: true });
+      document.addEventListener("touchend", retry, { once: true });
       document.addEventListener("keydown", retry, { once: true });
       removeGestureListeners = () => {
-        document.removeEventListener("pointerdown", retry);
+        document.removeEventListener("click", retry);
+        document.removeEventListener("touchend", retry);
         document.removeEventListener("keydown", retry);
       };
     });

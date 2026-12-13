@@ -50,6 +50,8 @@ export type Database = {
           dedupe_key: string
           id: string
           kind: string
+          push_claimed_at: string | null
+          push_retry_at: string | null
           pushed_at: string | null
           read_at: string | null
           title: string
@@ -64,6 +66,8 @@ export type Database = {
           dedupe_key: string
           id?: string
           kind: string
+          push_claimed_at?: string | null
+          push_retry_at?: string | null
           pushed_at?: string | null
           read_at?: string | null
           title: string
@@ -77,6 +81,8 @@ export type Database = {
           dedupe_key?: string
           id?: string
           kind?: string
+          push_claimed_at?: string | null
+          push_retry_at?: string | null
           pushed_at?: string | null
           read_at?: string | null
           title?: string
@@ -1437,6 +1443,30 @@ export type Database = {
         Args: { _reason: string; _user: string }
         Returns: undefined
       }
+      claim_area_notification_pushes: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          area: string
+          body: string
+          created_at: string
+          dedupe_key: string
+          id: string
+          kind: string
+          push_claimed_at: string | null
+          push_retry_at: string | null
+          pushed_at: string | null
+          read_at: string | null
+          title: string
+          url: string
+          user_id: string
+        }[]
+        SetofOptions: {
+          from: "*"
+          to: "area_notifications"
+          isOneToOne: false
+          isSetofReturn: true
+        }
+      }
       claim_launch_offer: { Args: Record<PropertyKey, never>; Returns: Json }
       class_exercises_passed: {
         Args: { _class: number; _user: string }
@@ -1503,6 +1533,10 @@ export type Database = {
       }
       mark_area_notifications_read: {
         Args: { _area: string }
+        Returns: undefined
+      }
+      mark_area_notifications_seen: {
+        Args: { _area: string; _through: string }
         Returns: undefined
       }
       money: { Args: { t: string }; Returns: number }

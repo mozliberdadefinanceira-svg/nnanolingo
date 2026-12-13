@@ -18,14 +18,14 @@ export function AudioInstruction({ text, auto = true, onPlay, firstVisitKey, com
       if (firstVisitKey) update((q) => ({ ...q, guidesSeen: guideSeen(q.guidesSeen, firstVisitKey) }));
     };
     const begin = () => {
-      window.removeEventListener("pointerdown", begin);
+      ["click", "touchend", "keydown"].forEach(event => window.removeEventListener(event, begin));
       const revision = speechRevision();
       timer = setTimeout(() => { if (speechRevision() === revision) play(); }, 300);
     };
     // Phones require a first tap before automatic speech is allowed.
     if (navigator.userActivation?.hasBeenActive) begin();
-    else window.addEventListener("pointerdown", begin, { once: true });
-    return () => { clearTimeout(timer); window.removeEventListener("pointerdown", begin); stop?.(); };
+    else ["click", "touchend", "keydown"].forEach(event => window.addEventListener(event, begin, { once: true }));
+    return () => { clearTimeout(timer); ["click", "touchend", "keydown"].forEach(event => window.removeEventListener(event, begin)); stop?.(); };
   }, [text, lang, auto, enabled, firstVisitKey]);
 
   if (compact) return <div className="mb-1 flex items-center gap-1 rounded-xl bg-secondary px-2 py-1 text-secondary-foreground" data-audio-instruction>
