@@ -1,5 +1,7 @@
 # NanoLingo no Cloudflare — mesmo Lovable Cloud
 
+> Cópia de 13/12/2026: `CLOUD_PUBLIC.origin` e as configurações públicas apontam para o Lovable Cloud **desta cópia**, não para o projeto original. `NANOLINGO_ALLOWED_ORIGINS=https://nanolingo.ducma.online` foi cadastrado nesta cópia. Falta publicar aqui, acrescentar o domínio aos Redirect URLs e implantar no Cloudflare a partir do repositório desta cópia.
+
 ## O que esta alteração faz
 
 O Cloudflare serve o aplicativo. As tabelas, contas, progresso sincronizado, comprovativos e carteiras continuam no **mesmo Lovable Cloud**, sem exportação ou segunda base de dados. As chamadas do Teacher (texto, áudio Económico e Premium), professor de classe, exames, defesa, leitura com IA, comprovativos e administração são encaminhadas ao aplicativo alojado no Lovable. A autorização e as transações continuam nos mesmos handlers e tabelas.

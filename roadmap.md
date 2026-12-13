@@ -2,6 +2,8 @@
 - [x] Código, 28 migrações, 584 ficheiros de média, buckets, início de sessão e tarefa de notificações (15 min) copiados para este projeto.
 - [ ] Dados e utilizadores existentes: dependem de exportação das tabelas do projeto original.
 - [ ] Conta do dono: criar conta aqui e atribuir papel de administrador.
+- [x] Cloudflare (nanolingo.ducma.online): ligação aponta para esta cópia e o domínio está autorizado aqui.
+- [ ] Cloudflare: publicar aqui, acrescentar o domínio aos Redirect URLs e implantar no Cloudflare a partir do repositório desta cópia (dono).
 
 ## Notificações Web Push em segundo plano — 13/12/2026
 - [x] Três tabelas protegidas, inscrição/preferências, permissão após a primeira aula ou teste, definições e instruções para iPhone; sem alterar planos, pagamentos ou Lilas.
