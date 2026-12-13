@@ -1,0 +1,112 @@
+[
+  {
+    "url": "/__l5e/assets-v1/1f156cde-e176-46a0-87bf-b778be7272bb/sulafat-additions-41.mp3",
+    "status": 200,
+    "bytes": 1997229,
+    "offlinePlayback": {
+      "duration": 249.56,
+      "time": 0.168763,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/37d94aab-96f0-4fe9-890d-f8a8adbbbe3c/sulafat-additions-44.mp3",
+    "status": 200,
+    "bytes": 2138349,
+    "offlinePlayback": {
+      "duration": 267.2,
+      "time": 0.178251,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/374edbde-2667-480f-a3bb-8804ffded3ef/sulafat-additions-47.mp3",
+    "status": 200,
+    "bytes": 1663149,
+    "offlinePlayback": {
+      "duration": 207.8,
+      "time": 0.187854,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/4641c251-60b3-4998-9084-d3d4efa93869/sulafat-additions-48.mp3",
+    "status": 200,
+    "bytes": 1803309,
+    "offlinePlayback": {
+      "duration": 225.32,
+      "time": 0.176373,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/63b4aeab-41c8-4886-94cc-0de5a95d0867/sulafat-additions-50.mp3",
+    "status": 200,
+    "bytes": 1636461,
+    "offlinePlayback": {
+      "duration": 204.48,
+      "time": 0.185778,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/32213023-378c-4644-969b-40d3dbc1ac5b/sulafat-additions-51.mp3",
+    "status": 200,
+    "bytes": 1097325,
+    "offlinePlayback": {
+      "duration": 137.08,
+      "time": 0.174045,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/0efec4f9-6b01-403b-b201-515fc68a0d42/sulafat-additions-repair-01.mp3",
+    "status": 200,
+    "bytes": 461805,
+    "offlinePlayback": {
+      "duration": 57.64,
+      "time": 0.183587,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/b3e5ee5d-07d9-4a6d-b17d-30ea19eb6ffc/sulafat-additions-repair-02.mp3",
+    "status": 200,
+    "bytes": 319725,
+    "offlinePlayback": {
+      "duration": 39.88,
+      "time": 0.171938,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/fc01ddd0-673a-46ba-b457-ea6a2baf69c6/sulafat-additions-repair-05.mp3",
+    "status": 200,
+    "bytes": 19821,
+    "offlinePlayback": {
+      "duration": 2.4,
+      "time": 0.214385,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/2178b0e9-daef-47dc-baa5-ae6a7bc02540/sulafat-additions-repair-03.mp3",
+    "status": 200,
+    "bytes": 130605,
+    "offlinePlayback": {
+      "duration": 16.24,
+      "time": 0.196908,
+      "source": "cached Blob"
+    }
+  },
+  {
+    "url": "/__l5e/assets-v1/ac5dd88e-8214-430d-831d-b6457c6fb39f/sulafat-additions-repair-04.mp3",
+    "status": 200,
+    "bytes": 83949,
+    "offlinePlayback": {
+      "duration": 10.4,
+      "time": 0.185334,
+      "source": "cached Blob"
+    }
+  }
+]

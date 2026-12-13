@@ -78,10 +78,10 @@
   - 37/37 lotes gerados e guardados no CDN deste projeto, aproximadamente 193 minutos e 10,523 créditos de geração (5,493 + 2,849 + 2,181). Os oito últimos (29, 30, 32–37; 39,9 minutos) foram gravados em 11/12/2026 a partir do plano aprovado, sem repetir lotes; os oito ficheiros respondem com áudio no servidor de pré-visualização. Falta medir estes oito lotes e os 17–19.
 - [x] Catálogo partilhado integrado no ensino/prática/exercícios/provinha/passagem: 3.447 falas do plano original resolvidas; sequências mistas preservam gravações existentes quando há explicações novas. 1ª Classe preservada.
 - [x] 37 lotes originais reproduzidos online e por Blob offline no Chromium; todas as URLs do catálogo incluídas no inventário offline. 3.421 falas originais Sulafat e 26 partilhadas.
-- [ ] Gravar em Sulafat as 2.018 falas sem gravação exata (Classes 4–7), autorizado pelo dono em 13/12/2026.
+- [x] Gravar em Sulafat as 2.018 falas sem gravação exata (Classes 4–7), autorizado pelo dono em 13/12/2026: cobertura completa, zero blocos pendentes e zero exclusões.
   - [x] 45 de 51 blocos gravados (cerca de 3 h 10 min, 10,999 créditos), medidos e ligados às aulas e ao uso offline: 1.569 falas passam a usar Sulafat (`voice-pack-sulafat-additions.json`).
-  - [ ] Retoma autorizada em 13/12/2026 às 11:41 UTC: gravar apenas blocos 41, 44, 47, 48, 50 e 51 (427 falas) e corrigir as 22 exclusões. Primeiros três trabalhos iniciados; validação e integração aguardam resultados. Blocos antes recusados por `credits_exhausted`, sem trabalho criado. Retomar com `/tmp/sadd/lane.sh` recriado a partir de `docs/validation/sulafat-additions-batches.json` (mesmo modelo, voz e instruções descritas em `docs/validation/sulafat-classes-two-seven.md`), sem regravar os 45 existentes.
-  - [ ] 22 falas com limites duvidosos (lista em `docs/validation/sulafat-additions-review.json`, sobretudo horas como 3:15) ficam com a voz do aparelho até serem regravadas.
+  - [x] Blocos 41, 44, 47, 48, 50 e 51 concluídos: 427 falas; os 45 blocos anteriores e as suas 2.808 chaves foram preservados sem alteração.
+  - [x] As 22 falas antes excluídas foram corrigidas e ligadas, incluindo horas; números transcritos em algarismos foram comparados por extenso sem repetir tomadas válidas. Onze ficheiros novos reproduziram offline por Blob; 15 testes passaram.
   - [ ] Ouvir uma aula das Classes 4–7 no telemóvel do dono (não verificado por escuta humana).
 - [x] Classes 17–24 (1.394 falas sem gravação, ~5,5 créditos): o dono respondeu "só Classes 4–7"; ficam com a voz do aparelho, não gravar sem novo pedido.
   - [x] Vinte e nove ficheiros reproduzidos online e por Blob local sem internet; três testes do levantamento passam. Isto verifica os ficheiros, não as aulas ainda sem integração.

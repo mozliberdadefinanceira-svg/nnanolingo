@@ -19,7 +19,12 @@ describe("Sulafat recordings for lines added after the original plans", () => {
     expect(review.packagedGroups).toContain("a");
     expect(plan.filter(row => row.group === "a")).toHaveLength(2018);
   });
-  it("plays Sulafat for every recorded line and leaves only reviewed exclusions on the device voice", () => {
+  it("finishes all 2,018 authorised lines without pending batches or exclusions", () => {
+    expect(review.pendingBatches).toEqual([]);
+    expect(review.excluded).toEqual([]);
+    expect(recordedRows).toHaveLength(2018);
+  });
+  it("plays Sulafat for every authorised line", () => {
     const missing = recordedRows.flatMap(row => row.keys).filter(key => voiceClip(parts(key))?.voice !== "Sulafat" || !recordedClip(parts(key), true));
     expect(missing).toEqual([]);
   });
@@ -28,5 +33,10 @@ describe("Sulafat recordings for lines added after the original plans", () => {
     const downloads = new Set(lessonAudioUrls());
     const urls = [...new Set((pack as { url: string }[]).map(row => row.url))];
     expect(urls.filter(url => !own.has(url) || !downloads.has(url))).toEqual([]);
+  });
+  it("does not generate the unapproved Classes 17–24 additions", () => {
+    const keys = new Set(pack.map(row => row.key));
+    const unapproved = plan.filter(row => row.group === "b").flatMap(row => row.keys);
+    expect(unapproved.filter(key => keys.has(key))).toEqual([]);
   });
 });

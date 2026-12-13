@@ -65,3 +65,13 @@ O dono autorizou gravar as 2.018 falas sem gravação exata das Classes 4–7 e 
 - Gravados: 45 blocos, 10,999 créditos (`sulafat-additions-jobs.json`). Recusados por `credits_exhausted`, sem trabalho criado: 41, 44, 47, 48, 50, 51 (427 falas).
 - Medição com `align-classes-two-seven-audio.py` (`SULAFAT_WORK=/tmp/sadd`): 44 falas sinalizadas; 22 aceites (números transcritos em algarismos, "sexta -feira", "A cor do" ouvido como "Acordo"), 22 excluídas e lidas pela voz do aparelho.
 - Empacotamento: `scripts/package-sulafat-additions.py` converte para MP3 64 kbit/s, guarda no CDN deste projeto e escreve `src/lib/voice-pack-sulafat-additions.json` (2.808 chaves, 1.569 falas). Só preenche chaves que não tinham gravação.
+
+## Pendências concluídas — 13/12/2026
+
+- Concluídos exclusivamente os seis blocos 41, 44, 47, 48, 50 e 51 (427 falas) e as 22 exclusões. Os 45 blocos anteriores não foram gerados de novo; as 2.808 chaves anteriores são byte-equivalentes como objetos no catálogo final.
+- Correções em quatro pequenos blocos e uma tomada individual para a única frase com uma palavra trocada na primeira correção. Dez tomadas iniciais e uma corretiva custaram 1,292 créditos; duas transcrições independentes custaram 0,013 créditos (total de media nesta retoma: 1,305).
+- Todas as 2.018 falas do grupo a resolvem Sulafat, 3.329 chaves no catálogo de acréscimos; zero blocos pendentes e zero exclusões. Grupo b (Classes 17–24) intacto e não gravado.
+- Todos os 449 limites novos estão dentro da duração real do ficheiro. As duas diferenças numéricas restantes foram resolvidas pela expansão cardinal portuguesa da transcrição (3 e 45; 2026), sem deslocar os limites medidos.
+- Os onze MP3 novos responderam com ficheiro completo, foram guardados no cache lesson-audio e reproduziram por Blob no Chromium com a internet desligada. Inventário offline e seleção Sulafat verificados por 15 testes em cinco ficheiros.
+- Script de retoma: package-sulafat-finish.py apenas acrescenta chaves, nunca substitui tomadas anteriores. Medições e trabalhos ficam em sulafat-additions-finish-measurements.json e sulafat-additions-jobs.json; estados em sulafat-additions-review.json.
+- Escuta humana no telefone do dono e atualização da implantação Cloudflare continuam por fazer; não confundir as verificações locais com publicação.
