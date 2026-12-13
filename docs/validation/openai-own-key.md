@@ -19,9 +19,16 @@
 - Nenhuma resposta bem-sucedida, transcrição, áudio dinâmico ou conversa Live confirmada com esta chave. Sem tentativas repetidas de geração após a negação.
 - Áudios gravados sem alterações no diff.
 
+## Reverificação após o dono libertar os modelos — 13/12/2026, 19:46 UTC
+
+- Nenhuma alteração de código foi necessária: o aplicativo já usava OPENAI_API_KEY nos modelos registados.
+- Pedido mínimo direto a cada modelo: responderam gpt-6-luna, gpt-6-astra, gpt-6-sol, gpt-5.6-luna/sol/terra, gpt-5.5, gpt-5.5-pro, gpt-5.4, gpt-5.4-mini/nano/pro, gpt-5.2, gpt-4o-mini, gpt-4o-mini-tts, gpt-transcribe, gpt-4o-transcribe e gpt-4o-mini-transcribe.
+- Pelo adaptador do aplicativo (`openai.server.ts`): `streamResponse` concluiu com gpt-6-luna e gpt-6-astra; `generateSpeech` (coral) devolveu áudio; `transcribeAudio` (gpt-transcribe) transcreveu esse áudio corretamente.
+- gpt-5, gpt-5-mini e gpt-5-nano estão descontinuados na OpenAI; o aplicativo não os usa.
+- A chave não tem o âmbito `api.model.read` (listar modelos); o aplicativo não precisa dele.
+- gpt-live-1.1 por confirmar: a OpenAI valida a oferta de áudio antes do modelo, por isso só uma conversa real com microfone o confirma. Imagens não testadas.
+
 ## Pendente do dono
 
-- Decidir se substitui os modelos de texto por gpt-4o-mini (pergunta enviada), ou concede acesso aos modelos já registados. Não substituídos silenciosamente.
-- Permitir modelos de transcrição, TTS e Live na OpenAI; a disponibilidade atual não está confirmada.
-- Publicar a mesma revisão no Lovable e no Cloudflare após resolver acesso; nenhuma implantação feita. A ponte externa permanece, e a chave só fica no Lovable Cloud.
-- Confirmar a voz num aparelho físico depois de a OpenAI permitir a chamada.
+- Abrir uma conversa por voz ao vivo no aplicativo para confirmar gpt-live-1.1.
+- Publicar a mesma revisão no Lovable e no Cloudflare; nenhuma implantação feita. A chave só fica no Lovable Cloud.
