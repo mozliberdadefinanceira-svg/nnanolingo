@@ -3,7 +3,7 @@ import {
   GatewayError,
   type ResponsesInputItem,
   type ResponsesResponse,
-} from "@lovable.dev/ai-gateway";
+} from "./openai.server";
 import { z } from "zod";
 import { defensePlan, defenseCurriculum } from "./defense-plan";
 import { roundPassed, DEFENSE_PASS } from "./certification";

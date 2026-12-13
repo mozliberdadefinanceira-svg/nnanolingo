@@ -74,3 +74,8 @@
 - Notification read acknowledgements carry the inbox observation time, so later arrivals remain unseen; red badges use the exact unread count and disappear at zero.
 - Onboarding praise starts inside the completed tap; shared Mentor/AudioInstruction and recorded playback use click/touchend/keydown for mobile unlock, preserving voice preferences and explicit replay.
 - Reusing an administrator plan assignment restores its access row from the existing entitlement without extending expiry or granting Lilas again, so revoke/regrant remains idempotent.
+
+# AI provider
+- All runtime inference uses `openai.server.ts` and the owner's server-only `OPENAI_API_KEY`, with no Gateway fallback, so app replies cannot spend Lovable AI credits. Preserve registered model IDs except provider prefixes until a replacement is approved.
+- `openai-live.server.ts` creates native OpenAI Live sessions and attaches a trusted sideband; keep app heartbeat/Stop, one-use tickets, delegation and native final usage, and restrict browser command capabilities so clients cannot bypass server-owned assessments.
+- Preserve recorded lesson assets and catalogs during provider changes; only dynamically generated tutor speech uses OpenAI audio.

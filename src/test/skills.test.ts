@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 const ai = vi.hoisted(() => ({ stream: vi.fn() }));
-vi.mock("@lovable.dev/ai-gateway", () => ({ streamResponse: ai.stream, GatewayError: class extends Error {} }));
+vi.mock("@/lib/openai.server", () => ({ streamResponse: ai.stream, GatewayError: class extends Error {} }));
 import { SKILL_CLASSES, skillsForClass } from "@/lib/skills";
 import { skillKinds } from "@/lib/skills/spec";
 import { conversationInput, mediationInput, writingInput, wordInput } from "@/lib/skills/shared";

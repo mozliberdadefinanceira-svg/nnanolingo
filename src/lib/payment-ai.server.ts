@@ -1,4 +1,4 @@
-import { streamResponse, GatewayError } from "@lovable.dev/ai-gateway";
+import { streamResponse, GatewayError } from "./openai.server";
 import { receiptMatches } from "./payment-ai";
 
 type Read = { payer_name: string; amount: string; is_receipt: boolean };

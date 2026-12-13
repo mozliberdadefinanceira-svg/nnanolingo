@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
 const stream = vi.hoisted(() => vi.fn());
-vi.mock("@lovable.dev/ai-gateway", () => ({ streamResponse: stream, GatewayError: class extends Error {} }));
+vi.mock("@/lib/openai.server", () => ({ streamResponse: stream, GatewayError: class extends Error {} }));
 import { placementSession } from "@/lib/placement-session.server";
 
 const turn = { say: "Welcome", estimatedClass: 5, complete: true, b2End: false, waitC1: false, summary: "Intermédio" };

@@ -1,4 +1,4 @@
-import { streamResponse, GatewayError, type ResponsesInputItem } from "@lovable.dev/ai-gateway";
+import { streamResponse, GatewayError, type ResponsesInputItem } from "./openai.server";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
 import { z } from "zod";

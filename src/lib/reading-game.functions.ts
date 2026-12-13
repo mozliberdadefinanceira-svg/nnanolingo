@@ -1,5 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
-import { GatewayError, streamResponse } from "@lovable.dev/ai-gateway";
+import { GatewayError, streamResponse } from "./openai.server";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { AI_UPDATE_MESSAGE } from "./lilas";

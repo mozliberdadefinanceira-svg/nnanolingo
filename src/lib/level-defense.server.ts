@@ -3,7 +3,7 @@ import {
   GatewayError,
   type ResponsesInputItem,
   type ResponsesResponse,
-} from "@lovable.dev/ai-gateway";
+} from "./openai.server";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { z } from "zod";
 import type { Database } from "@/integrations/supabase/types";

@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
-import { GatewayError, generateSpeech, streamResponse, transcribeAudio } from "@lovable.dev/ai-gateway";
+import { GatewayError, generateSpeech, streamResponse, transcribeAudio } from "./openai.server";
 import { readRecentTeacherHistory as readHistory } from "./teacher-nano-history";
 import { measureTeacherRecording, teacherWavSpeechSeconds } from "./teacher-nano-audio";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
@@ -18,8 +18,8 @@ const kind = z.enum(["learn", "chat"]);
 const mode = z.enum(["premium", "economy"]);
 const voice = z.enum(["female", "male"]);
 
-// Gemini's calm, warm prebuilt voices: Kore reads as a woman's voice, Puck as a man's.
-const VOICE_NAMES: Record<TeacherNanoVoice, string> = { female: "Kore", male: "Puck" };
+// Dynamic tutor speech uses OpenAI; existing lesson recordings are untouched.
+const VOICE_NAMES: Record<TeacherNanoVoice, "coral" | "onyx"> = { female: "coral", male: "onyx" };
 
 
 const MAX_AUDIO_BYTES = 4 * 1024 * 1024;
@@ -182,14 +182,7 @@ export const teacherNanoTurn = createServerFn({ method: "POST" })
     let voiceUnavailable = false;
     try {
       const spoken = await generateSpeech({
-        model: "google/gemini-3.1-flash-tts-preview",
-        contents: [{ role: "user", parts: [{ text: reply.trim() }] }],
-        generationConfig: {
-          speechConfig: {
-            languageCode: "en-US",
-            voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE_NAMES[data.voice] } },
-          },
-        },
+        input: reply.trim(), voice: VOICE_NAMES[data.voice],
       });
       audioMime = spoken.contentType || "audio/mpeg";
       const buffer = new Uint8Array(await spoken.arrayBuffer());
@@ -240,14 +233,7 @@ export const teacherNanoSpeak = createServerFn({ method: "POST" })
   .handler(async ({ data }) => {
     try {
       const spoken = await generateSpeech({
-        model: "google/gemini-3.1-flash-tts-preview",
-        contents: [{ role: "user", parts: [{ text: data.text }] }],
-        generationConfig: {
-          speechConfig: {
-            languageCode: "en-US",
-            voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE_NAMES[data.voice] } },
-          },
-        },
+        input: data.text, voice: VOICE_NAMES[data.voice],
       });
       const buffer = new Uint8Array(await spoken.arrayBuffer());
       let binary = "";

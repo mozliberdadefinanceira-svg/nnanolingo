@@ -1,4 +1,4 @@
-import { GatewayError, streamResponse } from "@lovable.dev/ai-gateway";
+import { GatewayError, streamResponse } from "./openai.server";
 import { z } from "zod";
 import { correctionSchema, type conversationInput, type mediationInput, type wordInput, type writingInput } from "./skills/shared";
 

@@ -11,7 +11,7 @@ const mocks = vi.hoisted(() => ({
     nextQuestion: "",
   },
 }));
-vi.mock("@lovable.dev/ai-gateway", () => ({
+vi.mock("@/lib/openai.server", () => ({
   streamResponse: mocks.stream,
   GatewayError: class extends Error {},
 }));

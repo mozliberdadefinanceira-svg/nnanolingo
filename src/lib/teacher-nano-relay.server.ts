@@ -1,12 +1,11 @@
 // Premium mode: the tutor speaks live over WebRTC. The browser owns the microphone and the
-// audio; this relay owns the Gateway session, the memory-backed answer and the saved transcript.
+// audio; this relay owns the OpenAI session, the memory-backed answer and the saved transcript.
 import {
   connectLive,
-  streamResponse,
   type LiveEvent,
   type LiveModel,
-  type ResponsesInputItem,
-} from "@lovable.dev/ai-gateway";
+} from "./openai-live.server";
+import { streamResponse, type ResponsesInputItem } from "./openai.server";
 import { createClient } from "@supabase/supabase-js";
 import {
   commentaryChunks,

@@ -1,3 +1,10 @@
+## OpenAI com chave própria — 13/12/2026
+- [x] Pedir e guardar OPENAI_API_KEY pelo campo seguro; preservar áudios gravados.
+- [x] Migrar respostas, avaliações, comprovativos, transcrição, voz dinâmica e Live sem fallback Lovable.
+- [x] Testar os contratos migrados (suite: 1.171 testes passam, 7 ignorados; 77 testes focados repetidos após última revisão) e um pedido real no navegador: OpenAI negou acesso; o aluno mantém a resposta e pode tentar de novo.
+- [ ] Escolha do dono: a chave lista só gpt-4o-mini; modelos registados, Live, transcrição e voz dinâmica não têm acesso confirmado. Sem substituição não autorizada nem retorno ao Lovable.
+- [ ] Confirmar resposta e áudio reais após resolver acesso/modelos; publicar e implantar a mesma revisão no Cloudflare quando o dono autorizar.
+
 ## Cópia fiel do projeto original — 13/12/2026
 - [x] Código, 28 migrações, 584 ficheiros de média, buckets, início de sessão e tarefa de notificações (15 min) copiados para este projeto.
 - [ ] Dados e utilizadores existentes: dependem de exportação das tabelas do projeto original.

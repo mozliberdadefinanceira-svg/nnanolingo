@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 const mocks=vi.hoisted(()=>({ stream:vi.fn(), score:70, completed:true, writes:[] as Record<string,unknown>[] }));
-vi.mock("@lovable.dev/ai-gateway",()=>({ streamResponse:mocks.stream, GatewayError:class extends Error {} }));
+vi.mock("@/lib/openai.server",()=>({ streamResponse:mocks.stream, GatewayError:class extends Error {} }));
 import { classVoiceSession } from "@/lib/class-voice-session.server";
 type Attempt=Parameters<typeof classVoiceSession>[0];
 const attempt:Attempt={id:"attempt",user_id:"test",class_number:2,mode:"teacher",status:"connecting",score:null,feedback:"",mistakes:[],review_completed_at:null,duration_ms:180000,created_at:"2026-12-12T00:00:00Z",expires_at:"2026-12-12T01:00:00Z",started_at:null,finished_at:null};

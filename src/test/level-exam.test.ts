@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 const mocks = vi.hoisted(() => ({ stream: vi.fn(), writes: [] as Array<Record<string, unknown>>, score: 10 }));
-vi.mock("@lovable.dev/ai-gateway", () => ({ streamResponse: mocks.stream, GatewayError: class extends Error {} }));
+vi.mock("@/lib/openai.server", () => ({ streamResponse: mocks.stream, GatewayError: class extends Error {} }));
 import {
   AI_DAILY_LIMIT,
   examPassed,

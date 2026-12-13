@@ -2,14 +2,12 @@ import { claimDefense, type DefenseSession, type DefenseReport } from "./defense
 
 import {
   connectLive,
-  streamResponse,
   type LiveCommand,
   type LiveEvent,
   type LiveModel,
-  type ResponsesInputItem,
-  type ResponsesRequest,
-  type ResponsesResponse,
-} from "@lovable.dev/ai-gateway";
+} from "./openai-live.server";
+
+import { streamResponse, type ResponsesInputItem, type ResponsesRequest, type ResponsesResponse } from "./openai.server";
 
 export type LiveConfig = {
   defense?: DefenseSession;
