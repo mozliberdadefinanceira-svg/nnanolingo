@@ -529,3 +529,7 @@
 - [ ] Confirmação em Android físico e conversa completa com microfone real: depende do aparelho do dono; o navegador usa microfone simulado.
 - [ ] Receção push com aplicação fechada e domínio Cloudflare: depende de publicação/implantação e ativação de notificações no aparelho. Não publicar sem autorização.
 - [ ] Preços/contactos de pagamento e alunos antigos: dependem dos dados reais do dono/exportação; não foram inventados.
+
+## Offline por nível — 14/12/2026
+- [x] Não guardar aulas de C1/C2 (Em breve) na preparação offline.
+- [x] Baixar por nível (A1, A2, B1, B2): por padrão o nível atual e o seguinte; botões para baixar mais níveis ou todos. Testado por testes; falta ver no site publicado (a prévia não prepara offline).

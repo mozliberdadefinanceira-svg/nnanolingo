@@ -1,7 +1,10 @@
 import { LEVELS } from "./content";
+import { comingSoon } from "./level-bands";
 
 const PREVIEW_LABEL = /^(?:id-preview|preview)(?:-[a-z0-9]+)?--.+$/;
-export const OFFLINE_ROUTES = ["/", "/jogos", "/coisas", "/definicoes", "/aquecimento", "/dialogos", "/voz", ...LEVELS.flatMap((level) => level.topics.map((topic) => `/licao/${topic.id}`))];
+/** Offline study covers only open classes: bands still marked "Em breve" (C1, C2) are never downloaded. */
+export const OFFLINE_LEVELS = LEVELS.filter((level) => !comingSoon(level.n));
+export const OFFLINE_ROUTES = ["/", "/jogos", "/coisas", "/definicoes", "/aquecimento", "/dialogos", "/voz", ...OFFLINE_LEVELS.flatMap((level) => level.topics.map((topic) => `/licao/${topic.id}`))];
 
 /** Normal fetch requests do not match Workbox's navigation rule: put their HTML explicitly. */
 export async function saveOfflinePage(pages: Cache, path: string): Promise<boolean> {
@@ -39,15 +42,15 @@ export async function registerOffline() {
 }
 
 /** Called only after account activation; never cache a signed-out sales response as lesson HTML. */
-export async function downloadOfflinePages(onProgress: (completed: number, total: number) => void): Promise<boolean> {
+export async function downloadOfflinePages(onProgress: (completed: number, total: number) => void, routes: string[] = OFFLINE_ROUTES): Promise<boolean> {
   const registration = await registerOffline();
   if (!registration?.active) return false;
   const pages = await caches.open(`workbox-runtime-${registration.scope}`);
   let completed = 0;
-  for (const route of OFFLINE_ROUTES) {
+  for (const route of routes) {
     if (!navigator.onLine) return false;
     if (await saveOfflinePage(pages, route)) completed++;
-    onProgress(completed, OFFLINE_ROUTES.length);
+    onProgress(completed, routes.length);
   }
-  return completed === OFFLINE_ROUTES.length;
+  return completed === routes.length;
 }
