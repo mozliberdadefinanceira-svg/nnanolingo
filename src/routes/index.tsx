@@ -35,6 +35,7 @@ import { hasSkillTracks } from "@/lib/skills";
 import { SalesPage } from "@/components/SalesPage";
 import { salesPricesQuery } from "@/lib/sales.functions";
 import { cleanCode } from "@/lib/referral";
+import { loadCurriculumVoices } from "@/lib/voice-audio";
 import salesVideo from "@/assets/nanolingo-life.mp4.asset.json";
 import salesPoster from "@/assets/nanolingo-life-poster.jpg.asset.json";
 
@@ -52,7 +53,8 @@ export const Route = createFileRoute("/")({
   ssr: false,
   pendingComponent: () => <main className="grid min-h-dvh place-items-center bg-background font-display text-3xl font-bold text-primary">NanoLingo</main>,
   beforeLoad: async () => ({ learnerId: typeof window === "undefined" ? null : await signedInUserId() }),
-  loader: ({ context }) => context.learnerId ? null : context.queryClient.ensureQueryData(salesPricesQuery),
+  // The learner home plays lesson words, so it waits for the recordings catalog behind the splash; the sales page does not.
+  loader: ({ context }) => context.learnerId ? loadCurriculumVoices().then(() => null) : context.queryClient.ensureQueryData(salesPricesQuery),
   errorComponent: () => <div className="p-8 text-center">Não foi possível abrir a página. Atualize para tentar novamente.</div>,
   notFoundComponent: () => <div className="p-8 text-center">Página não encontrada.</div>,
   component: Entry,

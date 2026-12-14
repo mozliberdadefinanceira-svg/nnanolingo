@@ -87,3 +87,4 @@
 - The offline/progress notice renders on home and settings only; above a full-screen lesson it pushes the microphone below the fold.
 
 - Offline preparation downloads by CEFR level (`offline-levels.ts`): the current level plus the next by default, extra levels on request, never "Em breve" bands; `audio-levels.json` (from `scripts/export-audio-levels.ts`, rerun after adding recordings or lessons) maps files to levels and unmapped files always download, so shared guidance is never missing.
+- The Sulafat catalogs for Classes 2–16 load on demand (`loadCurriculumVoices`, awaited by lesson routes, offline preparation and scripts) and offline downloads wait for `offlinePreparationAllowed`, because loading them at sign-up left new accounts on a blank screen.

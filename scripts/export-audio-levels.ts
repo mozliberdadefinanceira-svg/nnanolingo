@@ -7,7 +7,9 @@ import { writeFileSync } from "node:fs";
 import { publicExam } from "../src/lib/level-exam-content.server";
 import { LEVELS, ptOf } from "../src/lib/content";
 import { CLASS_ONE_GENERIC, classOneBlocks, classOneOpeningParts, classOneQuiz, classOneShortTeaching, passageWords } from "../src/lib/class-one-lessons";
-import { setVoiceScope } from "../src/lib/voice-audio";
+import { setVoiceScope, loadCurriculumVoices } from "../src/lib/voice-audio";
+// The Sulafat catalogs load on demand in the app; scripts need them before any lookup.
+await loadCurriculumVoices();
 import { lessonAudioUrls, recordedSequence } from "../src/lib/audio-catalog";
 import { speechLang } from "../src/lib/speech";
 import { bandOf, comingSoon } from "../src/lib/level-bands";

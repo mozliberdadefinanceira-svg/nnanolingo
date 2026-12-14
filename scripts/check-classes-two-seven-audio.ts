@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { recordedClip, lessonAudioUrls } from "../src/lib/audio-catalog";
-import { voiceClip, setVoiceScope } from "../src/lib/voice-audio";
+import { voiceClip, setVoiceScope, loadCurriculumVoices } from "../src/lib/voice-audio";
+// The Sulafat catalogs load on demand in the app; scripts need them before any lookup.
+await loadCurriculumVoices();
 import pack from "../src/lib/voice-pack-classes-2-7.json";
 setVoiceScope(null);
 const plan = JSON.parse(readFileSync(process.argv[2] ?? "docs/validation/sulafat-classes-two-seven-plan.json", "utf8")) as { text: string; keys: string[]; topics: string[] }[];

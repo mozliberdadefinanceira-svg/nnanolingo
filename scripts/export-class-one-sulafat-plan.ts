@@ -9,7 +9,9 @@ import {
   classOneTopics,
 } from "../src/lib/class-one-lessons";
 import { GREETINGS_EXERCISE_EN_PT, GREETINGS_EXERCISE_PT_EN } from "../src/lib/greetings-lesson";
-import { setVoiceScope, voiceClip } from "../src/lib/voice-audio";
+import { setVoiceScope, voiceClip, loadCurriculumVoices } from "../src/lib/voice-audio";
+// The Sulafat catalogs load on demand in the app; scripts need them before any lookup.
+await loadCurriculumVoices();
 import { speechLang, type SpokenPart } from "../src/lib/speech";
 import { ptOf } from "../src/lib/content";
 import { CLASS_ONE_AUDIO_QUIZ_START, CLASS_ONE_AUDIO_REVIEW_START, CLASS_ONE_AUTO_PRACTICE_PROMPT, SULAFAT_READY_TOPICS } from "../src/lib/class-one-experience";

@@ -25,6 +25,9 @@ import { prepareOfflineRecognition } from "../lib/offline-recognition";
 import { lessonAccessQuery } from "../lib/lesson-access-query";
 import { observeInstallation } from "../lib/install";
 import { observeCampaignVisits } from "../lib/campaign-attribution";
+import { useProgress } from "../lib/progress";
+import { loadCurriculumVoices } from "../lib/voice-audio";
+import { BACKGROUND_START_MS, offlinePreparationAllowed } from "../lib/startup-load";
 
 function NotFoundComponent() {
   return (
@@ -140,8 +143,20 @@ function RootComponent() {
   const router = useRouter();
   useEffect(() => { void registerOffline().catch(() => undefined); primeSpeechOnFirstTap(); return observeInstallation(); }, []);
   useEffect(() => observeCampaignVisits(), []);
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const progress = useProgress();
+  // Accounts older than the welcome questions have lessons but no profile: they are past onboarding too.
+  const hasProfile = !!progress.profile || progress.topicsDone.length > 0;
+  // The recordings catalog is large: fetch it once the first screen is up, never before it.
   useEffect(() => {
     if (!userId) return;
+    const timer = setTimeout(() => void loadCurriculumVoices(), 1500);
+    return () => clearTimeout(timer);
+  }, [userId]);
+  // Hundreds of MB of audio must not compete with sign-up or the welcome questions for a phone's connection.
+  const mayPrepare = !!userId && offlinePreparationAllowed({ pathname, hasProfile });
+  useEffect(() => {
+    if (!userId || !mayPrepare) return;
     const download = () => {
       void prepareOfflineForAccount(userId);
       void prepareOfflineRecognition();
@@ -151,10 +166,10 @@ function RootComponent() {
         void queryClient.prefetchQuery(lessonAccessQuery(userId));
       }
     };
-    download();
+    const timer = setTimeout(download, BACKGROUND_START_MS);
     window.addEventListener("online", download);
-    return () => window.removeEventListener("online", download);
-  }, [userId, router, queryClient]);
+    return () => { clearTimeout(timer); window.removeEventListener("online", download); };
+  }, [userId, mayPrepare, router, queryClient]);
   useEffect(() => {
     const { data } = supabase.auth.onAuthStateChange((event, session) => {
       if (session?.user && (event === "INITIAL_SESSION" || event === "SIGNED_IN")) {
@@ -174,7 +189,6 @@ function RootComponent() {
     return () => data.subscription.unsubscribe();
   }, [router, queryClient]);
 
-  const pathname = useRouterState({ select: (state) => state.location.pathname });
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}

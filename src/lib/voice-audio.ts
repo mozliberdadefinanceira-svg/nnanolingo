@@ -1,9 +1,6 @@
 import pack from './voice-pack.json';
 import greetingsPack from './voice-pack-greetings.json';
 import franciscaPack from './voice-pack-francisca.json';
-import curriculumPack from './voice-pack-classes-8-16.json';
-import classesTwoSevenPack from './voice-pack-classes-2-7.json';
-import additionsPack from './voice-pack-sulafat-additions.json';
 import { assetUrl } from './asset-url';
 import { audioKey, type AudioKeyPart } from './audio-key';
 export type WordTiming = { text: string; start: number; end: number };
@@ -25,9 +22,24 @@ const indexPack = (rows: VoiceRecording[]) => {
  return { exact, loose };
 };
 const SCOPES = { greetings: indexPack(greetingsPack as VoiceRecording[]) };
-/** Sulafat takes for Classes 8–16 and the B1/B2 listening; preferred over older voices outside a scope. */
-// Additions come first so an earlier exact take always wins over a line recorded later.
-const CURRICULUM = indexPack([...(additionsPack as VoiceRecording[]), ...(curriculumPack as VoiceRecording[]), ...(classesTwoSevenPack as VoiceRecording[])]);
+/** Sulafat takes for Classes 2–16 and the B1/B2 listening; preferred over older voices outside a scope. */
+let CURRICULUM = indexPack([]);
+let curriculumReady = false;
+let curriculumLoad: Promise<void> | undefined;
+export const curriculumVoicesReady = () => curriculumReady;
+/**
+ * The Sulafat catalogs are a separate download (see voice-curriculum.ts). Every screen that plays
+ * lesson lines awaits this first; a failed download resolves too, so navigation never hangs, and the
+ * next call tries again.
+ */
+export function loadCurriculumVoices(): Promise<void> {
+ if (curriculumReady) return Promise.resolve();
+ return curriculumLoad ??= import('./voice-curriculum').then(module => {
+  CURRICULUM = indexPack(module.CURRICULUM_ROWS as VoiceRecording[]); curriculumReady = true;
+ }).catch(() => { curriculumLoad = undefined; });
+}
+// Tests and scripts read recordings synchronously; the application loads them after the first screen.
+if (import.meta.env?.MODE === "test") await loadCurriculumVoices();
 export type VoiceScope = keyof typeof SCOPES;
 let scope: VoiceScope | null = null;
 export const setVoiceScope = (next: VoiceScope | null) => { scope = next; };

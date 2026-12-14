@@ -2,6 +2,7 @@ import { useSyncExternalStore } from "react";
 import { downloadLessonAudio } from "./audio-downloads";
 import { lessonAudioUrls } from "./audio-catalog";
 import { MASCOT_ASSETS } from "./mentor";
+import { loadCurriculumVoices } from "./voice-audio";
 import { downloadOfflinePages, offlineRegistrationRefused, OFFLINE_ROUTES } from "./pwa";
 import { chooseOfflineLevels, levelAudioUrls, levelRoutes, offlineLevelsFor } from "./offline-levels";
 import { localAccountId } from "./local-account";
@@ -49,6 +50,7 @@ export async function prepareOfflineForAccount(userId: string) {
       success = await runOfflinePreparation([
         async progress => {
           const levelsOf = (await import("./audio-levels.json")).default as Record<string, string[]>;
+          await loadCurriculumVoices();
           const urls = levelAudioUrls(lessonAudioUrls(readProgress().locale), levelsOf, levels);
           const sizes = (await import("./audio-sizes.json")).default as Record<string, number>;
           for (let pass = 0; pass < OFFLINE_AUDIO_PASSES; pass++) {

@@ -5,7 +5,9 @@ import { LEVELS, ptOf } from "../src/lib/content";
 import { CLASS_ONE_GENERIC, classOneBlocks, classOneOpeningParts, classOneQuiz, classOneShortTeaching, passageWords } from "../src/lib/class-one-lessons";
 import { CLASS_ONE_AUTO_PRACTICE_PROMPT, CLASS_ONE_AUDIO_QUIZ_START, CLASS_ONE_AUDIO_REVIEW_START } from "../src/lib/class-one-experience";
 import { GREETINGS_EXERCISE_EN_PT, GREETINGS_EXERCISE_PT_EN } from "../src/lib/greetings-lesson";
-import { setVoiceScope, voiceClip } from "../src/lib/voice-audio";
+import { setVoiceScope, voiceClip, loadCurriculumVoices } from "../src/lib/voice-audio";
+// The Sulafat catalogs load on demand in the app; scripts need them before any lookup.
+await loadCurriculumVoices();
 import { speechLang } from "../src/lib/speech";
 
 // Planning only: never activates an incomplete pack or changes curriculum content.

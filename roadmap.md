@@ -533,3 +533,9 @@
 ## Offline por nível — 14/12/2026
 - [x] Não guardar aulas de C1/C2 (Em breve) na preparação offline.
 - [x] Baixar por nível (A1, A2, B1, B2): por padrão o nível atual e o seguinte; botões para baixar mais níveis ou todos. Testado por testes; falta ver no site publicado (a prévia não prepara offline).
+
+## Aplicativo leve na criação de conta — 14/12/2026 (interrompido: créditos terminaram)
+- [x] Causa: o ficheiro da voz trazia 10,3 MB de catálogos Sulafat antes do primeiro ecrã, e o download offline (centenas de MB) arrancava no instante em que a conta era criada.
+- [x] Catálogos das Classes 2–16 carregados à parte (`voice-curriculum.ts`); ficheiro da voz 10,3 → 2,2 MB. Offline só começa depois das perguntas de boas-vindas (`startup-load.ts`).
+- [x] 1.183 testes passam; compilação sem erros.
+- [ ] Falta ver no navegador: criar conta → perguntas → início → aula da Classe 4 com voz Sulafat. Não executado por falta de créditos.
