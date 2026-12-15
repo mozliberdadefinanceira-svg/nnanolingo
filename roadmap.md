@@ -539,3 +539,7 @@
 - [x] Catálogos das Classes 2–16 carregados à parte (`voice-curriculum.ts`); ficheiro da voz 10,3 → 2,2 MB. Offline só começa depois das perguntas de boas-vindas (`startup-load.ts`).
 - [x] 1.183 testes passam; compilação sem erros.
 - [ ] Falta ver no navegador: criar conta → perguntas → início → aula da Classe 4 com voz Sulafat. Não executado por falta de créditos.
+
+## Offline no domínio Cloudflare — 15/12/2026
+- [x] `sw.js` deixou de incluir `_worker.js/**` (ficheiros do servidor que o Cloudflare devolve como 404 e cancelavam a instalação offline); teste em `src/test/pwa-output.test.ts`.
+- [ ] Dono: publicar, implantar no Cloudflare e confirmar no telemóvel que o app abre sem internet (o formato com `_worker.js` não se reproduz no empacotamento daqui).

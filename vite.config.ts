@@ -7,7 +7,7 @@
 import { liveVoiceDev } from "./live-vite-plugin";
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { VitePWA } from "vite-plugin-pwa";
-import { pwaOutputIntegration } from "./scripts/pwa-output";
+import { pwaOutputIntegration, PWA_GLOB_IGNORES } from "./scripts/pwa-output";
 import { CLOUD_PUBLIC } from "./src/lib/cloud-public";
 import { portableFunctionId } from "./scripts/cloudflare-build";
 
@@ -36,6 +36,8 @@ export default defineConfig({
         devOptions: { enabled: false },
         workbox: {
           globPatterns: ["**/*.{js,css,png,svg,webmanifest,woff2}"],
+          // Server worker files in the public output are never served; precaching them breaks offline install.
+          globIgnores: PWA_GLOB_IGNORES,
           // Keep Web Push in the existing generated worker without changing offline caching.
           importScripts: ["/push-sw.js"],
           // Lesson scripts plus the bundled Sulafat/Class 1 voice packs exceed the 2 MiB default; keep them precached for offline lessons.
