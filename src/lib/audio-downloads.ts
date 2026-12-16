@@ -1,3 +1,5 @@
+import { whenMicrophoneIdle } from "./microphone";
+
 /** Public lesson recordings are device-wide; no learner recordings or account data enter this cache. */
 export const LESSON_AUDIO_CACHE = "lesson-audio";
 export type DownloadProgress = { completed: number; total: number; /** 0–1, by bytes when sizes are known. */ fraction: number };
@@ -21,11 +23,13 @@ export const DOWNLOAD_STALL_MS = 30_000;
 const DOWNLOAD_WORKERS = 4;
 
 /** Reads a whole response while reporting bytes, so a 10 MB pack moves the bar instead of looking frozen. */
-async function readWhole(response: Response, onBytes: (count: number) => void, touch: () => void): Promise<Response> {
+async function readWhole(response: Response, onBytes: (count: number) => void, touch: () => void, hold: () => void): Promise<Response> {
   const reader = response.body?.getReader?.();
   if (!reader) return response;
   const chunks: Uint8Array[] = []; let length = 0;
   for (;;) {
+    // While the learner is speaking the download stops reading, so the connection belongs to the voice service.
+    hold(); await whenMicrophoneIdle(); touch();
     const { done, value } = await reader.read();
     if (done) break;
     chunks.push(value); length += value.byteLength; onBytes(value.byteLength); touch();
@@ -65,6 +69,7 @@ export async function downloadLessonAudio(urls: string[], onProgress?: (progress
       report();
       const worker = async () => {
         while (navigator.onLine && pending.length) {
+          await whenMicrophoneIdle();
           const url = pending.shift();
           if (!url) break;
           const abort = typeof AbortController === "undefined" ? undefined : new AbortController();
@@ -76,7 +81,7 @@ export async function downloadLessonAudio(urls: string[], onProgress?: (progress
             // Whole responses, never partial ranges, so seeking works without a connection.
             const response = await fetch(url, { credentials: "same-origin", ...(abort ? { signal: abort.signal } : {}) });
             if (response.ok && response.status === 200) {
-              const whole = await readWhole(response, (count) => { partial.set(url, (partial.get(url) ?? 0) + count); report(false); }, touch);
+              const whole = await readWhole(response, (count) => { partial.set(url, (partial.get(url) ?? 0) + count); report(false); }, touch, () => clearTimeout(stall));
               await cache.put(url, whole); finished(url);
             } else { partial.delete(url); report(); }
           } catch { partial.delete(url); report(); /* Retried on the next pass or online/login event; keep completed collections. */ }

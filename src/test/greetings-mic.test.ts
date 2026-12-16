@@ -28,25 +28,57 @@ describe("Greetings microphone", () => {
 });
 
 describe("microphone only says 'speak now' when it is really recording", () => {
-  it("waits for the hardware to open, with a short fallback for engines that never report it", async () => {
-    vi.useFakeTimers();
-    const { listen, AUDIO_OPEN_FALLBACK_MS } = await import("@/lib/speech");
-    let engine: { onstart?: () => void; onaudiostart?: () => void; onend?: () => void } | undefined;
-    class Rec { constructor() { engine = this as never; } start() { (this as { onstart?: () => void }).onstart?.(); } stop() { (this as { onend?: () => void }).onend?.(); } abort() {} }
+  afterEach(() => { vi.useRealTimers(); vi.unstubAllGlobals(); });
+  type Engine = { onstart?: () => void; onaudiostart?: () => void; onsoundstart?: () => void; onend?: () => void };
+  function engineStub() {
+    const box: { engine?: Engine } = {};
+    class Rec { constructor() { box.engine = this as never; } start() { (this as Engine).onstart?.(); } stop() { (this as Engine).onend?.(); } abort() {} }
     vi.stubGlobal("SpeechRecognition", Rec); vi.stubGlobal("webkitSpeechRecognition", Rec);
+    return box;
+  }
+
+  it("never says 'speak now' on a timer: only when the hardware opens or sound is heard", async () => {
+    vi.useFakeTimers();
+    const box = engineStub();
     const ready: boolean[] = [];
     const first = listen("en-US", { onReady: (value) => ready.push(value) });
+    await vi.advanceTimersByTimeAsync(3000);
     expect(ready).not.toContain(true);
-    engine?.onaudiostart?.();
+    box.engine?.onaudiostart?.();
     expect(ready.at(-1)).toBe(true);
     first.stop(); await first.promise;
     ready.length = 0;
     const second = listen("en-US", { onReady: (value) => ready.push(value) });
-    await vi.advanceTimersByTimeAsync(AUDIO_OPEN_FALLBACK_MS - 100);
+    await vi.advanceTimersByTimeAsync(3000);
     expect(ready).not.toContain(true);
-    await vi.advanceTimersByTimeAsync(200);
+    box.engine?.onsoundstart?.();
     expect(ready.at(-1)).toBe(true);
     second.stop(); await second.promise;
-    vi.useRealTimers(); vi.unstubAllGlobals();
+  });
+
+  it("gives a phone longer to open the microphone before dropping the recogniser", async () => {
+    vi.useFakeTimers();
+    vi.stubGlobal("navigator", { userAgent: "Mozilla/5.0 (Linux; Android 13) Mobile", onLine: true });
+    const box = engineStub();
+    const onError = vi.fn(); const ready: boolean[] = [];
+    const run = listen("en-US", { onError, onReady: (value) => ready.push(value) });
+    await vi.advanceTimersByTimeAsync(5500);
+    expect(onError).not.toHaveBeenCalled();
+    box.engine?.onaudiostart?.();
+    expect(ready.at(-1)).toBe(true);
+    await vi.advanceTimersByTimeAsync(5000);
+    expect(onError).not.toHaveBeenCalled();
+    run.stop(); await run.promise;
+  });
+
+  it("holds offline downloads while the microphone is in use", async () => {
+    const { acquireMicrophone, whenMicrophoneIdle } = await import("@/lib/microphone");
+    const release = acquireMicrophone();
+    let resumed = false;
+    const waiting = whenMicrophoneIdle().then(() => { resumed = true; });
+    await Promise.resolve();
+    expect(resumed).toBe(false);
+    release(); await waiting;
+    expect(resumed).toBe(true);
   });
 });

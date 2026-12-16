@@ -744,8 +744,15 @@ export const isMobileDevice = () => typeof navigator !== "undefined" && /Android
 export const START_GRACE_MS = 8000;
 /** Phones need this long after app audio stops before the mic can record cleanly. */
 export const MOBILE_MIC_GAP_MS = 450;
-/** "Speak now" appears only when the microphone hardware opens; this is the wait for engines that never say so. */
-export const AUDIO_OPEN_FALLBACK_MS = 1200;
+/** How long a started recogniser may take to open the microphone before it is dropped for a fresh one. Phones start their voice service slowly. */
+export const micOpenWaitMs = () => (isMobileDevice() ? 7000 : 4000);
+/** A recogniser that never even reports "start" (permission prompt left open, dead engine). */
+export const MIC_START_WAIT_MS = 20000;
+const MIC_TRACE_KEY = "nanolingo:mic-trace";
+/** What the phone's recogniser reported on the last capture (event names and seconds only, never what was said). */
+export function lastMicTrace(): string | null {
+  try { return localStorage.getItem(MIC_TRACE_KEY); } catch { return null; }
+}
 /** After the learner stops talking, how long a result may take before the turn closes itself. */
 export const RESULT_WAIT_MS = 4000;
 
@@ -812,41 +819,51 @@ export function listen(lang: string, opts: ListenOpts = {}): { promise: Promise<
   const stop = () => { if (stopped) return; stopped = true; clearTimeout(silence); clearTimeout(cap); clearTimeout(startWatch); try { rec.stop(); } catch { /* already stopped */ } endWatch = setTimeout(() => finishNow(), 2000); };
   let audioOpened = false; let stalled = false;
   let startWatch: ReturnType<typeof setTimeout> | undefined;
-  let readyFallback: ReturnType<typeof setTimeout> | undefined;
   let resultWatch: ReturnType<typeof setTimeout> | undefined;
+  const born = Date.now(); const trace: string[] = [];
+  const mark = (name: string) => { if (trace.length < 40) trace.push(`${name} ${((Date.now() - born) / 1000).toFixed(1)}s`); };
   /** Recognition said it started but the microphone never opened: drop this engine so the caller retries with a fresh one. */
-  const watchStart = () => {
+  const watchStart = (ms: number) => {
     clearTimeout(startWatch);
     startWatch = setTimeout(() => {
       if (stopped || audioOpened || heardAny || finals.length || interim.length) return;
-      stalled = true; lastErr = "other";
+      stalled = true; lastErr = "other"; mark("stalled");
       try { rec.abort?.(); } catch { /* ended */ }
       endWatch = setTimeout(() => finishNow(), 1000);
-    }, 4000);
+    }, ms);
+  };
+  /** "Speak now" only on proof that the phone is recording: the hardware opened, or it already heard something. */
+  const opened = (event: string) => {
+    mark(event);
+    if (audioOpened) return;
+    audioOpened = true; t0 = Date.now(); clearTimeout(startWatch); opts.onReady?.(true);
   };
   const cap = setTimeout(stop, maxMs);
   preempted = () => { stop(); try { rec.abort?.(); } catch { /* already ended */ } };
   const promise = new Promise<string[]>((resolve) => {
     let done = false;
     const finish = () => {
-      if (done) return; done = true; clearTimeout(silence); clearTimeout(cap); clearTimeout(startWatch); clearTimeout(endWatch); clearTimeout(readyFallback); clearTimeout(resultWatch); opts.onSpeech?.(false); opts.onReady?.(false);
+      if (done) return; done = true; clearTimeout(silence); clearTimeout(cap); clearTimeout(startWatch); clearTimeout(endWatch); clearTimeout(resultWatch); opts.onSpeech?.(false); opts.onReady?.(false);
       release();
+      try { localStorage.setItem(MIC_TRACE_KEY, `${lang}: ${trace.join(" · ") || "sem eventos"}`); } catch { /* storage unavailable */ }
       const out = combineAlternatives(interim.length ? [...finals, interim] : finals);
       if (!out.length && lastErr) opts.onError?.(lastErr);
       else if (!out.length && !stopped) opts.onError?.("no-speech");
       resolve(out);
     };
     // The phone's audio hardware takes 300-800 ms to open: only signal "speak now" once it really records.
-    // "Speak now" waits for the hardware (onaudiostart); engines that never report it get a short fallback.
-    rec.onstart = () => { t0 = Date.now(); clearTimeout(readyFallback); readyFallback = setTimeout(() => { if (!stopped && !done) opts.onReady?.(true); }, AUDIO_OPEN_FALLBACK_MS); };
+    // "start" only means the request was accepted (phones report it before the voice service is up): never
+    // show "speak now" on a timer, because the learner then talks to a microphone that is not recording.
+    rec.onstart = () => { mark("start"); t0 = Date.now(); if (!audioOpened) watchStart(micOpenWaitMs()); };
     finishNow = finish;
-    rec.onaudiostart = () => { audioOpened = true; t0 = Date.now(); clearTimeout(readyFallback); opts.onReady?.(true); };
-    rec.onspeechstart = () => { heardAny = true; opts.onSpeech?.(true); };
-    rec.onsoundstart = () => opts.onSpeech?.(true);
+    rec.onaudiostart = () => opened("audiostart");
+    rec.onspeechstart = () => { opened("speechstart"); heardAny = true; opts.onSpeech?.(true); };
+    rec.onsoundstart = () => { opened("soundstart"); opts.onSpeech?.(true); };
     // Some phones hear the learner but never deliver a result or an end: close the turn instead of hanging open.
-    rec.onspeechend = () => { opts.onSpeech?.(false); clearTimeout(resultWatch); resultWatch = setTimeout(() => { if (!done && !finals.length && !interim.length) stop(); }, RESULT_WAIT_MS); };
+    rec.onspeechend = () => { mark("speechend"); opts.onSpeech?.(false); clearTimeout(resultWatch); resultWatch = setTimeout(() => { if (!done && !finals.length && !interim.length) stop(); }, RESULT_WAIT_MS); };
     rec.onresult = (e: any) => {
       clearTimeout(resultWatch);
+      opened("result");
       heardAny = true; lastErr = null;
       finals = []; interim = [];
       for (let i = 0; i < e.results.length; i++) {
@@ -858,33 +875,34 @@ export function listen(lang: string, opts: ListenOpts = {}): { promise: Promise<
       if (!mobile) { clearTimeout(silence); silence = setTimeout(stop, silenceMs); }
     };
     rec.onerror = (e: any) => {
+      mark(`error:${String(e?.error)}`);
       if (e?.error === "aborted") return;
       const mapped = ERROR_MAP[e?.error as string] ?? "other";
       // A restart outside the tap gesture can be refused on iOS: that is still silence, not a blocked mic.
       lastErr = mapped === "not-allowed" && restarts > 0 ? "no-speech" : mapped;
     };
     rec.onend = () => {
-      clearTimeout(readyFallback); clearTimeout(resultWatch);
+      mark("end"); clearTimeout(resultWatch); clearTimeout(startWatch);
       if (stalled) { lastErr = "other"; finish(); return; }
       const early = !heardAny && !finals.length && !interim.length && Date.now() - t0 < graceMs;
       if (!stopped && early && restarts < 3 && (lastErr === null || lastErr === "no-speech")) {
-        restarts++; lastErr = null; opts.onReady?.(false);
+        restarts++; lastErr = null; audioOpened = false; opts.onReady?.(false);
         setTimeout(() => {
           if (stopped) return finish();
-          try { rec.start(); watchStart(); } catch { finish(); }
+          try { watchStart(MIC_START_WAIT_MS); rec.start(); } catch { finish(); }
         }, 700);
         return;
       }
       // Mobile voice servers drop single requests on weak data: retry twice while still online.
       if (!stopped && lastErr === "network" && netRetries < 2 && !heardAny && navigator.onLine !== false) {
-        netRetries++; lastErr = null;
-        setTimeout(() => { if (stopped) return finish(); try { rec.start(); } catch { finish(); } }, 400);
+        netRetries++; lastErr = null; audioOpened = false; opts.onReady?.(false);
+        setTimeout(() => { if (stopped) return finish(); try { watchStart(MIC_START_WAIT_MS); rec.start(); } catch { finish(); } }, 400);
         return;
       }
       finish();
     };
   });
-  try { rec.start(); watchStart(); } catch { lastErr = "other"; stop(); release(); rec.onend(); }
+  try { watchStart(MIC_START_WAIT_MS); rec.start(); } catch { lastErr = "other"; stop(); release(); rec.onend(); }
   return { promise, stop };
 }
 

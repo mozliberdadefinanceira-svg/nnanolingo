@@ -23,7 +23,7 @@
 - Install invitations treat Lovable preview hosts/iframes as installed (`isPreviewHost`); only the published site asks to install.
 - In Sulafat-ready Class 1 themes, exercise/quiz English prefers `brisk` recordings (`<lang>-brisk` keys in the scoped pack); every Portuguese prompt must be spoken, and missing/failed recordings expose only audio retry with capture disabled, never written quiz answers.
 - Class 1 English recordings are native-speed General American Sulafat takes and play at rate 1 regardless of the calm pace; the shared remembered auto-mic switch (default on) drives practice, exercise and quiz in ready themes.
-- `listen()` aborts a recogniser whose mic never opens (no audiostart in 4 s) or never ends after stop, reporting "other" so capture retries with a fresh engine instead of a dead mic.
+- `listen()` aborts a recogniser whose mic never opens (no audiostart within `micOpenWaitMs`) or never ends after stop, reporting "other" so capture retries with a fresh engine instead of a dead mic.
 
 # Level exams and certificates
 
@@ -83,7 +83,10 @@
 # Offline download and microphone readiness
 - Offline preparation downloads only the learner's country packs (`lessonAudioUrls(locale)`), reports progress in bytes from `audio-sizes.json` (regenerate with `scripts/audio-sizes.py` after adding or replacing a recording) and drops a file with no bytes for `DOWNLOAD_STALL_MS`, because a count-based bar froze on large packs and one hung request stopped everything.
 - Upload recordings as compressed MP3 (64 kbps mono), never WAV: uncompressed takes made the offline download hundreds of MB heavier on mobile data.
-- `listen()` reports ready on `onaudiostart` (fallback `AUDIO_OPEN_FALLBACK_MS`), not `onstart`, and closes a turn with no result `RESULT_WAIT_MS` after speech ends, so "speak now" never shows before the phone is really recording.
+- `listen()` reports ready only on proof of recording (`audiostart`, or sound/speech/result), never on `onstart` or a timer, and closes a turn with no result `RESULT_WAIT_MS` after speech ends, because Android reports "start" before its voice service is up and learners spoke to a closed microphone.
+- The open-microphone watchdog counts from `onstart` (`micOpenWaitMs`, longer on phones; `MIC_START_WAIT_MS` before it), so a slow phone or an open permission prompt is not aborted in a loop.
+- Offline downloads wait on `whenMicrophoneIdle()` between files and chunks, because parallel downloads starved the online voice service on mobile data.
+- `listen()` saves the last capture's event names and timings (`lastMicTrace`, no transcript) for the settings microphone diagnosis.
 - The offline/progress notice renders on home and settings only; above a full-screen lesson it pushes the microphone below the fold.
 
 - Offline preparation downloads by CEFR level (`offline-levels.ts`): the current level plus the next by default, extra levels on request, never "Em breve" bands; `audio-levels.json` (from `scripts/export-audio-levels.ts`, rerun after adding recordings or lessons) maps files to levels and unmapped files always download, so shared guidance is never missing.

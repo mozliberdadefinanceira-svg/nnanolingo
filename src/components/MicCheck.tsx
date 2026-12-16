@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Mic, Play } from "lucide-react";
-import { listen, recognitionSupported, isMobileDevice, LISTEN_MESSAGES, type ListenError } from "@/lib/speech";
+import { lastMicTrace, listen, recognitionSupported, isMobileDevice, LISTEN_MESSAGES, type ListenError } from "@/lib/speech";
 import { startRecording, recorderSupported } from "@/lib/mirror";
 
 type Row = { label: string; ok: boolean | null; detail: string };
@@ -17,6 +17,8 @@ export function MicCheck({ lang }: { lang: string }) {
     const out: Row[] = [];
     const push = (r: Row) => { out.push(r); setRows([...out]); };
     const supported = recognitionSupported();
+    const previous = lastMicTrace();
+    if (previous) push({ label: "Última escuta numa aula", ok: null, detail: previous });
     push({ label: "Reconhecimento de voz", ok: supported, detail: supported ? "Este navegador suporta." : "Este navegador não reconhece voz (comum dentro do WhatsApp/Facebook). Abre no Chrome (Android) ou Safari (iPhone). A prática offline continua a funcionar." });
     let perm = "desconhecida";
     try { perm = (await navigator.permissions.query({ name: "microphone" as PermissionName })).state; } catch { /* Safari: unknown until asked */ }

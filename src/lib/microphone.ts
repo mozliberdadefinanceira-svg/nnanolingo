@@ -9,6 +9,15 @@ export function acquireMicrophone(preempt?: () => void): () => void {
   const token = Symbol("microphone");
   owner = { token, preempt };
   if (previous) { try { previous.preempt?.(); } catch { /* best effort */ } }
-  return () => { if (owner?.token === token) owner = null; };
+  return () => {
+    if (owner?.token !== token) return;
+    owner = null;
+    idleWaiters.splice(0).forEach((resume) => resume());
+  };
+}
+const idleWaiters: Array<() => void> = [];
+/** Resolves once nothing is recording. Background downloads wait on it, so they never starve the voice service of data. */
+export function whenMicrophoneIdle(): Promise<void> {
+  return owner ? new Promise((resolve) => { idleWaiters.push(resolve); }) : Promise.resolve();
 }
 export const microphoneBusy = () => owner !== null;
