@@ -69,6 +69,7 @@ export function ReadingChallenge({ onExit }: { onExit: () => void }) {
     {stage === "read" && <div className="grid gap-3">
       <p className="text-sm font-semibold">1. Lê o texto em voz alta. A correção offline é uma estimativa baseada nas palavras reconhecidas.</p>
       <Button size="lg" onClick={() => voice.on ? voice.stop() : void capture()} className={voice.on ? "bg-destructive text-destructive-foreground" : ""}>{voice.on ? <><Square />Parar e avaliar</> : <><Mic />Começar a ler</>}</Button>
+      {voice.on && !voice.interim && <p role="status" className="text-sm font-semibold text-muted-foreground">{voice.ready ? "🟢 Pode ler agora" : "🎙️ A abrir o microfone…"}</p>}
       {voice.interim && <p className="text-sm text-muted-foreground">A ouvir: {voice.interim}</p>}
       {voice.message && <p role="alert" className="text-sm text-destructive">{voice.message}</p>}
       <details className="rounded-2xl border border-border p-3"><summary className="cursor-pointer text-sm font-semibold">Sem reconhecimento de voz? Usa o modo offline</summary><Textarea className="mt-3" value={typed} onChange={(event) => setTyped(event.target.value)} placeholder="Escreve o texto que leste…" rows={4} /><Button className="mt-2" disabled={!typed.trim()} onClick={() => assessReading(typed)}>Avaliar leitura escrita</Button></details>

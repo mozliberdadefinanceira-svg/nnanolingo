@@ -6,6 +6,7 @@ import { loadCurriculumVoices } from "./voice-audio";
 import { downloadOfflinePages, offlineRegistrationRefused, OFFLINE_ROUTES } from "./pwa";
 import { chooseOfflineLevels, levelAudioUrls, levelRoutes, offlineLevelsFor } from "./offline-levels";
 import { localAccountId } from "./local-account";
+import { whenMicrophoneIdle } from "./microphone";
 import { readProgress } from "./progress";
 
 export type OfflinePreparation = { userId: string | null; percent: number; /** Levels (A1…B2) this preparation covers. */ levels: string[]; phase: "idle" | "preparing" | "complete" | "paused" | "preview" | "unsupported" };
@@ -64,6 +65,7 @@ export async function prepareOfflineForAccount(userId: string) {
           const urls = [...new Set(Object.values(MASCOT_ASSETS))];
           let done = 0;
           for (const url of urls) {
+            await whenMicrophoneIdle();
             if (!navigator.onLine || localAccountId() !== userId) return false;
             if (!await art.match(url)) { const r = await fetch(url); if (!r.ok) return false; await art.put(url, r); }
             progress(++done / urls.length);

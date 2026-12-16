@@ -17,6 +17,8 @@ const AUTO_STOP_MS = 6000;
 export function OfflinePractice({ text, lang, hidden = false, onDone }: PracticeTarget) {
   const [phase, setPhase] = useState<"idle" | "recording" | "done">("idle");
   const [level, setLevel] = useState(0);
+  /** True only once the microphone really opened, so "fala agora" never shows while it is still opening. */
+  const [open, setOpen] = useState(false);
   const [url, setUrl] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
   const [take, setTake] = useState<RecordedTake | null>(null);
@@ -31,11 +33,12 @@ export function OfflinePractice({ text, lang, hidden = false, onDone }: Practice
 
   async function record() {
     cancelSpeech();
-    setFailed(false); setUrl(null); setTake(null); setPhase("recording");
+    setFailed(false); setUrl(null); setTake(null); setOpen(false); setPhase("recording");
     const r = startRecording((value) => { if (mounted.current) setLevel(value); });
     rec.current = r;
     if (!(await r.ready)) { rec.current = null; if (mounted.current) { setFailed(true); setPhase("done"); } return; }
     if (!mounted.current) { void r.stop(); return; }
+    setOpen(true);
     timer.current = setTimeout(() => void finish(), AUTO_STOP_MS);
   }
   async function finish() {
@@ -69,7 +72,7 @@ export function OfflinePractice({ text, lang, hidden = false, onDone }: Practice
               <span key={i} className="w-1.5 rounded-full bg-destructive transition-[height] duration-75" style={{ height: `${Math.max(12, Math.min(100, level * f * 140))}%` }} />
             ))}
           </div>
-          <p className="font-display text-lg font-bold text-destructive">● Gravando… fala agora</p>
+          <p className="font-display text-lg font-bold text-destructive">{open ? "● Gravando… fala agora" : "🎙️ A abrir o microfone…"}</p>
           <button onClick={() => void finish()} className="flex items-center gap-1 rounded-xl bg-destructive px-4 py-2 text-sm font-bold text-primary-foreground"><Square className="h-4 w-4" />Parar</button>
         </div>
       )}

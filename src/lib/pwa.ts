@@ -1,5 +1,6 @@
 import { LEVELS } from "./content";
 import { comingSoon } from "./level-bands";
+import { whenMicrophoneIdle } from "./microphone";
 
 const PREVIEW_LABEL = /^(?:id-preview|preview)(?:-[a-z0-9]+)?--.+$/;
 /** Offline study covers only open classes: bands still marked "Em breve" (C1, C2) are never downloaded. */
@@ -48,6 +49,7 @@ export async function downloadOfflinePages(onProgress: (completed: number, total
   const pages = await caches.open(`workbox-runtime-${registration.scope}`);
   let completed = 0;
   for (const route of routes) {
+    await whenMicrophoneIdle();
     if (!navigator.onLine) return false;
     if (await saveOfflinePage(pages, route)) completed++;
     onProgress(completed, routes.length);

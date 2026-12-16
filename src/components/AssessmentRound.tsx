@@ -364,9 +364,9 @@ export function AssessmentRound({
         {a.kind !== "choose" && (
           <div className="flex items-center gap-2 text-primary">
             <Mic
-              className={mic.on ? "size-8 animate-pulse motion-reduce:animate-none" : "size-8"}
+              className={mic.on && mic.ready ? "size-8 animate-pulse motion-reduce:animate-none" : "size-8"}
             />
-            <span>{mic.on ? (a.target === "en" ? "🇺🇸" : "🇵🇹") : "A aguardar"}</span>
+            <span>{mic.on ? (mic.ready ? (a.target === "en" ? "🇺🇸" : "🇵🇹") : "A abrir o microfone…") : "A aguardar"}</span>
           </div>
         )}
         {mic.message && (

@@ -43,6 +43,8 @@ export function VoiceCapsule({ text, lang = "en-US" }: { text: string; lang?: st
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [recording, setRecording] = useState(false);
+  /** True only once the microphone really opened. */
+  const [open, setOpen] = useState(false);
   const [level, setLevel] = useState(0);
   const [take, setTake] = useState<RecordedTake | null>(null);
   const [oldId, setOldId] = useState("");
@@ -67,7 +69,7 @@ export function VoiceCapsule({ text, lang = "en-US" }: { text: string; lang?: st
   }
   async function record() {
     cancelSpeech(); document.querySelectorAll("audio").forEach((audio) => audio.pause());
-    setError(""); setTake(null); setRecording(true);
+    setError(""); setTake(null); setOpen(false); setRecording(true);
     const current = startRecording((value) => { if (mounted.current) setLevel(value); }); rec.current = current;
     if (!(await current.ready)) {
       rec.current = null;
@@ -75,6 +77,7 @@ export function VoiceCapsule({ text, lang = "en-US" }: { text: string; lang?: st
       return;
     }
     if (!mounted.current) { void current.stop(); return; }
+    setOpen(true);
     timer.current = setTimeout(() => void finish(), 15000);
   }
   const first = takes.find((item) => item.id === oldId) ?? takes[0];
@@ -97,7 +100,7 @@ export function VoiceCapsule({ text, lang = "en-US" }: { text: string; lang?: st
         document.querySelectorAll("audio").forEach((audio) => audio.pause()); speak(text, { lang });
       }}><Volume2 />Referência {lang.startsWith("en") ? "🇺🇸" : ""}</Button>
     </div>
-    {recording && <div role="status" className="flex items-center gap-3 text-destructive"><span className="flex h-10 items-center gap-1" aria-hidden="true">{[0.5, 0.8, 1, 0.7, 0.5].map((factor, i) => <span key={i} className="w-1.5 rounded-full bg-destructive transition-[height] duration-75" style={{ height: `${Math.max(12, Math.min(100, level * factor * 140))}%` }} />)}</span>Gravando… fala agora</div>}
+    {recording && <div role="status" className="flex items-center gap-3 text-destructive"><span className="flex h-10 items-center gap-1" aria-hidden="true">{[0.5, 0.8, 1, 0.7, 0.5].map((factor, i) => <span key={i} className="w-1.5 rounded-full bg-destructive transition-[height] duration-75" style={{ height: `${Math.max(12, Math.min(100, level * factor * 140))}%` }} />)}</span>{open ? "Gravando… fala agora" : "A abrir o microfone…"}</div>}
     {take?.blob && <>
       <TakeAudio take={{ id: "preview", text, lang, created: Date.now(), seconds: take.seconds, blob: take.blob }} label="Nova tentativa" />
       <SaveVoiceCapsule key={take.url} text={text} lang={lang} take={take} onSaved={(saved) => { setTakes((all) => [...all, saved]); setTake(null); }} />
