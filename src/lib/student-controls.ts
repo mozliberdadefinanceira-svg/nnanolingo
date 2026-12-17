@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { COUNTRIES, phoneDigits, validPhone } from "./account";
 import { freeTrialAllows, type FreeTrial } from "./free-trial";
-import { topicPosition } from "./plans";
+import { paidPlanSchema, topicPosition } from "./plans";
 
 export function whatsappNumber(national: string, countryCode: string) {
   const country = COUNTRIES.find(c => c.code === countryCode);
@@ -9,7 +9,7 @@ export function whatsappNumber(national: string, countryCode: string) {
   return `+${phoneDigits(national, country.dial)}`;
 }
 export const whatsappSchema = z.object({ phone: z.string().regex(/^\+[1-9]\d{7,14}$/).nullable() });
-export const manualPaymentSchema = z.object({ userId: z.string().uuid(), plan: z.enum(["basic", "advanced"]), amount: z.number().positive().max(99999999).refine(n => Math.abs(n * 100 - Math.round(n * 100)) < 0.00001), commission: z.boolean(), key: z.string().uuid() });
+export const manualPaymentSchema = z.object({ userId: z.string().uuid(), plan: paidPlanSchema, amount: z.number().positive().max(99999999).refine(n => Math.abs(n * 100 - Math.round(n * 100)) < 0.00001), commission: z.boolean(), key: z.string().uuid() });
 export const grantSchema = z.object({ userId: z.string().uuid(), until: z.string().datetime().nullable(), from: z.number().int().min(0).max(59).nullable(), to: z.number().int().min(0).max(59).nullable() }).refine(v => (v.from === null && v.to === null) || (v.from !== null && v.to !== null && v.to >= v.from), "Escolhe uma faixa válida de aulas.");
 export type LessonAccess = { temporaryExpiresAt: string | null; freeFrom: number | null; freeTo: number | null; trial?: FreeTrial | null };
 export function grantedLesson(access: LessonAccess | undefined, id: string, now = Date.now()) {

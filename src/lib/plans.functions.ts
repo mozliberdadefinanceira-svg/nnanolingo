@@ -1,4 +1,4 @@
-import { planPrice } from "./launch-offer";
+import { launchOfferSchema, planPrice } from "./launch-offer";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
@@ -31,13 +31,13 @@ export const getMyPlan = createServerFn({ method: "POST" }).middleware([requireS
 export const getLaunchOffer = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
   const { data, error } = await context.supabase.rpc("claim_launch_offer");
   if (error) throw new Error("Não foi possível verificar a tua promoção.");
-  return data ? z.object({ basic_price: z.number(), advanced_price: z.number(), created_at: z.string(), expires_at: z.string() }).parse(data) : null;
+  return data ? launchOfferSchema.parse(data) : null;
 });
 
 export const claimLaunchOffer = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
   const { data, error } = await context.supabase.rpc("claim_launch_offer");
   if (error) throw new Error("Não foi possível verificar a tua promoção.");
-  return data ? z.object({ basic_price: z.number(), advanced_price: z.number(), created_at: z.string(), expires_at: z.string() }).parse(data) : null;
+  return data ? launchOfferSchema.parse(data) : null;
 });
 
 export const getCheckout = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
@@ -50,7 +50,7 @@ export const getCheckout = createServerFn({ method: "POST" }).middleware([requir
     context.supabase.from("plan_entitlements").select("plan,paid_amount,expires_at,months,lilas_granted").eq("user_id",context.userId).is("revoked_at",null).order("expires_at",{ascending:false}).limit(1).maybeSingle(),
   ]);
   if (plan.error || info.error || profile.error || requests.error || offer.error || entitlements.error) throw new Error("Não foi possível carregar os planos.");
-  return { plan: asPlan(plan.data), settings: readPaymentSettings(info.data), whatsapp: profile.data?.whatsapp ?? "", country: profile.data?.country === "BR" ? "BR" as const : "MZ" as const, requests: requests.data ?? [], expiresAt: expiry.error ? null : (expiry.data as string | null), offer: offer.data ? z.object({ basic_price: z.number(), advanced_price: z.number(), created_at: z.string(), expires_at: z.string() }).parse(offer.data) : null, entitlement: entitlements.data };
+  return { plan: asPlan(plan.data), settings: readPaymentSettings(info.data), whatsapp: profile.data?.whatsapp ?? "", country: profile.data?.country === "BR" ? "BR" as const : "MZ" as const, requests: requests.data ?? [], expiresAt: expiry.error ? null : (expiry.data as string | null), offer: offer.data ? launchOfferSchema.parse(offer.data) : null, entitlement: entitlements.data };
 });
 
 export const submitPaymentRequest = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).inputValidator((i: unknown) => paymentRequestSchema.parse(i)).handler(async ({ context, data }) => {
@@ -62,7 +62,7 @@ export const submitPaymentRequest = createServerFn({ method: "POST" }).middlewar
   // Cloud enforces signup eligibility and expiry again inside the payment transaction.
   const offer = await context.supabase.rpc("claim_launch_offer");
   if (offer.error) throw new Error("Não foi possível verificar a promoção.");
-  const amount = planPrice(s, data.plan, data.country === "BR" ? "br" : "mz", offer.data ? z.object({ basic_price: z.number(), advanced_price: z.number(), created_at: z.string(), expires_at: z.string() }).parse(offer.data) : null, new Date());
+  const amount = planPrice(s, data.plan, data.country === "BR" ? "br" : "mz", offer.data ? launchOfferSchema.parse(offer.data) : null, new Date());
   const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
   // Resending replaces a request that is still waiting for the admin (never one the AI already approved).
   await supabaseAdmin.from("payment_requests").delete().eq("user_id", context.userId).eq("status", "pending").is("ai_approved_at", null);

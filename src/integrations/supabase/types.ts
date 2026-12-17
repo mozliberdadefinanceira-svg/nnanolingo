@@ -241,6 +241,7 @@ export type Database = {
           basic_price: number
           created_at: string
           expires_at: string
+          premium_price: number
           reset_v2: boolean
           signup_country: string
           user_id: string
@@ -251,6 +252,7 @@ export type Database = {
           basic_price: number
           created_at?: string
           expires_at: string
+          premium_price?: number
           reset_v2?: boolean
           signup_country?: string
           user_id: string
@@ -260,6 +262,7 @@ export type Database = {
           basic_price?: number
           created_at?: string
           expires_at?: string
+          premium_price?: number
           reset_v2?: boolean
           signup_country?: string
           user_id?: string

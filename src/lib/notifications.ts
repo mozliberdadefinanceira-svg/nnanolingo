@@ -25,7 +25,7 @@ export type NotificationCandidate = {
   lastActivityAt: string | null;
   progressUpdatedAt: string | null;
   progress: Progress;
-  paidPlan: "free" | "basic" | "advanced";
+  paidPlan: "free" | "basic" | "advanced" | "premium";
   planExpiresAt: string | null;
   trial: { started_at: string; expires_at: string; last_progress_at: string; revoked_at: string | null } | null;
   launchOfferExpiresAt: string | null;

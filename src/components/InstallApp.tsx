@@ -43,13 +43,13 @@ export function InstallBanner() {
   </>;
 }
 
-export function StartLessonButton({ id, children, className }: { id: string; children: ReactNode; className?: string }) {
+export function StartLessonButton({ id, children, className, onStart }: { id: string; children: ReactNode; className?: string; onStart?: () => void }) {
   const nav = useNavigate();
   const { standalone } = useInstallation();
   const [open, setOpen] = useState(false);
   const start = () => { setOpen(false); void nav({ to: "/licao/$id", params: { id } }); };
   return <>
-    <Button className={className} onClick={() => { if (standalone) start(); else setOpen(true); }}>{children}</Button>
+    <Button className={className} onClick={() => { onStart?.(); if (standalone) start(); else setOpen(true); }}>{children}</Button>
     <Dialog open={open} onOpenChange={setOpen}><DialogContent className="max-h-[90dvh] w-[calc(100%-2rem)] max-w-md overflow-y-auto pt-10"><DialogTitle className="sr-only">Começar no NanoLingo</DialogTitle><DialogDescription className="sr-only">Instala ou continua a aprendizagem neste navegador.</DialogDescription><InstallInvitation onContinue={start} later="Continuar no navegador" /><p className="mt-2 text-center text-xs text-muted-foreground">Já instalado? Abre o ícone NanoLingo na tela de início para entrar pelo aplicativo.</p></DialogContent></Dialog>
   </>;
 }

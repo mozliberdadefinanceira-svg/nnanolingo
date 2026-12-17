@@ -31,6 +31,7 @@ import { LaunchOfferBanner } from "@/components/LaunchOfferModal";
 import { WhatsAppShare } from "@/components/WhatsAppShare";
 import { StartLessonButton } from "@/components/InstallApp";
 import { hasSkillTracks } from "@/lib/skills";
+import { homeOpened, openHome } from "@/lib/home-start";
 
 import { SalesPage } from "@/components/SalesPage";
 import { salesPricesQuery } from "@/lib/sales.functions";
@@ -90,18 +91,18 @@ function Home() {
   const here = activeLevel ?? 10;
   const advanceClass = advanceExamClass(p);
 
-  // First visit: only the start button; the rest appears once learning begins.
-  if (firstLesson && current && !accessPending && !access?.isAdmin) return (
-    <Shell guide={false}>
+  // First visit: only the start button, with nothing to scroll. Tapping it once (even if the lesson is
+  // then cancelled) opens the full home and its tabs for good.
+  if (firstLesson && current && !accessPending && !access?.isAdmin && !homeOpened(p)) return (
+    <Shell guide={false} nav={false} payments="status">
       <LaunchOfferBanner />
-      {p.profile && <p className="mb-4 rounded-2xl bg-secondary p-3 text-sm">{PROMOTIONAL_NOTICE}</p>}
-      <div className="flex flex-1 flex-col items-center justify-center gap-6 pb-8 text-center">
+      <div className="flex flex-1 flex-col items-center justify-center gap-5 text-center">
         <div>
           <h1 className="font-display text-4xl font-bold text-primary">NanoLingo</h1>
           <p className="text-sm font-semibold text-muted-foreground">Do zero à vida real · inglês americano</p>
         </div>
         <Mentor crop="half" />
-        <StartLessonButton id={current.id} className="h-auto w-full whitespace-normal rounded-3xl py-7 font-display text-2xl font-extrabold shadow-lg ring-4 ring-primary/25 animate-pulse motion-reduce:animate-none [animation-duration:2.5s] active:scale-95">
+        <StartLessonButton id={current.id} onStart={() => update(openHome)} className="h-auto w-full whitespace-normal rounded-3xl py-7 font-display text-2xl font-extrabold shadow-lg ring-4 ring-primary/25 animate-pulse motion-reduce:animate-none [animation-duration:2.5s] active:scale-95">
           <Play className="size-8! fill-current" /> Começar a aprender
         </StartLessonButton>
         <p className="text-sm text-muted-foreground">{current.emoji} {topicLabel(current)} · ~5 min</p>

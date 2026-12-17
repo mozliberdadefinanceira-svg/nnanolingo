@@ -1,16 +1,17 @@
 import { useEffect, useState } from "react";
+import { z } from "zod";
 import type { PaymentSettings } from "./payments";
-import type { Plan } from "./plans";
+import type { PaidPlan } from "./plans";
 
-export type LaunchOffer = {
-  basic_price: number;
-  advanced_price: number;
-  created_at: string;
-  expires_at: string;
-};
+/** The 24-hour welcome prices the server snapshot holds for one account. */
+export const launchOfferSchema = z.object({ basic_price: z.number(), advanced_price: z.number(), premium_price: z.number().default(497), created_at: z.string(), expires_at: z.string() });
+export type LaunchOffer = z.infer<typeof launchOfferSchema>;
+export const offerPrice = (offer: LaunchOffer, plan: PaidPlan) => (plan === "basic" ? offer.basic_price : plan === "advanced" ? offer.advanced_price : offer.premium_price);
 
 export const LAUNCH_OFFER_NOTICE = "Esta promoção é válida por 24 horas. Depois desse período, o preço voltará ao normal.";
-export const REGULAR_MT = { basic: "197", advanced: "329" } as const;
+export const REGULAR_MT = { basic: "197", advanced: "329", premium: "549" } as const;
+/** Brazil has no welcome promotion; only the annual plan has a built-in price, the others come from the administrator. */
+export const REGULAR_BR = { basic: "", advanced: "", premium: "59,90" } as const;
 
 export const activeLaunchOffer = (offer: LaunchOffer | null | undefined, now: Date) =>
   !!offer && new Date(offer.expires_at).getTime() > now.getTime();
@@ -25,10 +26,10 @@ export function useNow() {
 }
 
 /** Personalized prices apply only to active Mozambican direct-account offers. */
-export function planPrice(settings: PaymentSettings, plan: Exclude<Plan, "free">, country: "mz" | "br", offer: LaunchOffer | null | undefined, now: Date): string {
+export function planPrice(settings: PaymentSettings, plan: PaidPlan, country: "mz" | "br", offer: LaunchOffer | null | undefined, now: Date): string {
 
-  if (country === "mz" && activeLaunchOffer(offer, now) && offer) return String(plan === "basic" ? offer.basic_price : offer.advanced_price);
-  return settings[country][plan] || (country === "mz" ? REGULAR_MT[plan] : "");
+  if (country === "mz" && activeLaunchOffer(offer, now) && offer) return String(offerPrice(offer, plan));
+  return settings[country][plan] || (country === "mz" ? REGULAR_MT[plan] : REGULAR_BR[plan]);
 }
 
 export function countdownText(expiresAt: string, now: Date): string {

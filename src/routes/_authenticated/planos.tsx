@@ -6,7 +6,7 @@ import { useServerFn } from "@tanstack/react-start";
 import { ArrowLeft, Check, Copy, Upload } from "lucide-react";
 import { PlanOffers } from "@/components/PlanOffers";
 import { FreeTrialCheckout } from "@/components/FreeTrialCheckout";
-import { paymentDestinationReady } from "@/lib/payments";
+import { paymentDestinationReady, pixCodeFor, pixQrFor } from "@/lib/payments";
 import { planPrice, useNow } from "@/lib/launch-offer";
 import { checkoutQuery } from "@/lib/checkout-query";
 import { Shell } from "@/components/Shell";
@@ -14,16 +14,16 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { supabase } from "@/integrations/supabase/client";
 import { getPaymentImageUrl, submitPaymentRequest } from "@/lib/plans.functions";
-import { asPlan, countryForMethod, daysLeft, maskPixCode, METHODS, paymentSupportLink, PLAN_LABEL, purchasablePlans, type Method } from "@/lib/plans";
+import { asPlan, countryForMethod, daysLeft, maskPixCode, METHODS, paidPlanSchema, paymentSupportLink, PLAN_LABEL, planBenefitText, purchasablePlans, type Method, type PaidPlan } from "@/lib/plans";
 import { PaymentLogo } from "@/components/PaymentLogos";
 import { useLessonAccess } from "@/lib/lesson-access-query";
 import { recordPaymentCheckout } from "@/lib/notifications.functions";
 
 export const Route = createFileRoute("/_authenticated/planos")({
-  validateSearch: z.object({ plan: z.enum(["basic", "advanced"]).optional(), step: z.enum(["method", "pay", "proof"]).optional(), method: z.enum(["mpesa", "emola", "bank", "pix"]).optional(), explore: z.boolean().optional() }),
+  validateSearch: z.object({ plan: paidPlanSchema.optional(), step: z.enum(["method", "pay", "proof"]).optional(), method: z.enum(["mpesa", "emola", "bank", "pix"]).optional(), explore: z.boolean().optional() }),
   head: () => ({ meta: [
     { title: "Planos e pagamento — NanoLingo" },
-    { name: "description", content: "Assina o Plano Básico ou Avançado do NanoLingo com M-Pesa, e-Mola, banco ou Pix." },
+    { name: "description", content: "Assina o Plano Básico, Avançado ou Prémio do NanoLingo com M-Pesa, e-Mola, banco ou Pix." },
     { property: "og:title", content: "Planos e pagamento — NanoLingo" },
     { property: "og:description", content: "Escolhe o teu plano NanoLingo e envia o comprovativo." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" },
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/_authenticated/planos")({
 });
 
 const STATUS: Record<string, string> = { pending: "Em análise", approved: "Aprovado", rejected: "Recusado" };
-type Paid = "basic" | "advanced"; type PayMethod = "mpesa" | "emola" | "bank" | "pix";
+type Paid = PaidPlan; type PayMethod = "mpesa" | "emola" | "bank" | "pix";
 
 function SignedImage({ path, alt, className = "max-h-56 rounded-lg border border-border object-contain" }: { path: string; alt: string; className?: string }) {
   const [url, setUrl] = useState("");
@@ -117,7 +117,7 @@ function Checkout() {
     </>}
 
     {step === "method" && plan && <section>
-      <p className="text-sm font-semibold text-primary">Plano {PLAN_LABEL[plan]}</p>
+      <p className="text-sm font-semibold text-primary">Plano {PLAN_LABEL[plan]} · {planBenefitText(plan)}</p>
       <h1 className="font-display text-3xl font-bold">Escolha o seu método de pagamento</h1>
       <div className="mt-6 grid gap-3">
         {(["emola", "mpesa", "bank", "pix"] as const).map(m => <Button key={m} variant="outline" disabled={!paymentDestinationReady(s, m, plan)} className="h-auto justify-start gap-4 rounded-2xl border-2 p-4 text-left [&_svg]:size-12" onClick={() => go({ plan, step: "pay", method: m })}>
@@ -133,8 +133,8 @@ function Checkout() {
       <div className="mt-5 rounded-2xl border border-border bg-card p-5">
         <Row label="Valor a pagar" value={amountFor(plan, method)} />
         {method === "pix" ? <>
-          <div className="my-3 flex justify-center"><SignedImage path={plan === "basic" ? s.br.qrBasic : s.br.qrAdvanced} alt="QR Code Pix" /></div>
-          {(() => { const code = plan === "basic" ? s.br.pixBasic : s.br.pixAdvanced; return <Row label="Pix copia e cola" value={code} shown={maskPixCode(code)} />; })()}
+          <div className="my-3 flex justify-center"><SignedImage path={pixQrFor(s, plan)} alt="QR Code Pix" /></div>
+          {(() => { const code = pixCodeFor(s, plan); return <Row label="Pix copia e cola" value={code} shown={maskPixCode(code)} />; })()}
           <Row label="Nome do titular" value={s.br.holder} />
           <p className="mt-3 text-sm text-muted-foreground">Lê o QR Code ou cola o código Pix no app do teu banco e confirma o valor.</p>
         </> : method === "bank" ? <>

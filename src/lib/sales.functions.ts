@@ -17,6 +17,6 @@ export const getSalesPrices = createServerFn({ method: 'GET' }).handler(async ()
   if (error) return null;
   const settings = readPaymentSettings(data);
   // Public page exposes prices only, never payment account details.
-  return { mz: { basic: settings.mz.basic, advanced: settings.mz.advanced }, br: { basic: settings.br.basic, advanced: settings.br.advanced } };
+  return { mz: { basic: settings.mz.basic, advanced: settings.mz.advanced, premium: settings.mz.premium }, br: { basic: settings.br.basic, advanced: settings.br.advanced, premium: settings.br.premium } };
 });
 export const salesPricesQuery = queryOptions({ queryKey: ['sales-prices'], queryFn: () => getSalesPrices(), staleTime: 60000, refetchInterval: 60000 });

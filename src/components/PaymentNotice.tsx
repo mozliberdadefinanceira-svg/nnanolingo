@@ -8,7 +8,9 @@ import { asPlan, paymentSupportLink, pendingSupportLink, PLAN_LABEL } from "@/li
 import { Button } from "@/components/ui/button";
 import { useLessonAccess } from "@/lib/lesson-access-query";
 
-export function PaymentNotice() {
+const paidOr = (value: unknown) => { const plan = asPlan(value); return plan === "free" ? "basic" : plan; };
+
+export function PaymentNotice({ statusOnly = false }: { statusOnly?: boolean } = {}) {
   const id = useSyncExternalStore(subscribeAccount, localAccountId, () => null);
   const client = useQueryClient();
   const { data: access } = useLessonAccess();
@@ -31,11 +33,11 @@ export function PaymentNotice() {
     <p className="mt-1">O administrador vai analisar o teu pagamento. Para acelerar, fala com o suporte no WhatsApp. Se só enviaste o número da transação, reenvia com a imagem do comprovativo.</p>
     <div className="mt-3 flex flex-wrap gap-2">
       <Button asChild size="sm" className="h-auto whitespace-normal"><a href={pendingSupportLink(request.id)} target="_blank" rel="noopener noreferrer"><MessageCircle />Falar com o suporte no WhatsApp</a></Button>
-      {!onPlans && <Button asChild size="sm" variant="outline"><Link to="/planos" search={{ plan: asPlan(request.plan) === "advanced" ? "advanced" : "basic", step: "method" }}>Reenviar comprovativo</Link></Button>}
+      {!onPlans && <Button asChild size="sm" variant="outline"><Link to="/planos" search={{ plan: paidOr(request.plan), step: "method" }}>Reenviar comprovativo</Link></Button>}
     </div>
   </aside>;
   if (!request || request.status === "approved") {
-    if (data.plan !== "free") return null;
+    if (data.plan !== "free" || statusOnly) return null;
     return <aside role="status" className="sticky top-0 z-30 -mx-5 mb-4 flex items-center justify-between gap-3 border-b border-primary/30 bg-primary px-5 py-3 text-sm text-primary-foreground shadow-md">
       <p className="min-w-0 font-semibold">Ainda não tens um plano ativo. Ativa um plano para continuar.</p>
       {!onPlans && <Button asChild size="sm" variant="secondary" className="shrink-0"><Link to="/planos">Ativar plano</Link></Button>}

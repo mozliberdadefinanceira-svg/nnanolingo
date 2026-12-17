@@ -192,8 +192,8 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      {/* Home and settings only: above a full-screen lesson it pushes the microphone below the fold. */}
-      {userId && (pathname === "/" || pathname === "/definicoes") && <div className="mx-auto max-w-md px-5 pt-3"><OfflinePreparationNotice /></div>}
+      {/* Home and settings only: above a full-screen lesson it pushes the microphone below the fold. On home it is one discreet line. */}
+      {userId && (pathname === "/" || pathname === "/definicoes") && <div className="mx-auto max-w-md px-5 pt-3"><OfflinePreparationNotice compact={pathname === "/"} /></div>}
       {userId && <LaunchOfferModal />}
       <Outlet key={userId ?? "signed-out"} />
     </QueryClientProvider>

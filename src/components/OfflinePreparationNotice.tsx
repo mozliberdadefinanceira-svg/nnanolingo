@@ -1,11 +1,13 @@
 import { useSyncExternalStore } from "react";
+import { Link } from "@tanstack/react-router";
 import { localAccountId, subscribeAccount } from "@/lib/local-account";
 import { addOfflineLevels, prepareOfflineForAccount, useOfflinePreparation } from "@/lib/offline-preparation";
 import { OFFLINE_LEVEL_IDS } from "@/lib/offline-levels";
 import { useCloudSyncStatus } from "@/lib/cloud-sync";
 import { Button } from "@/components/ui/button";
 
-export function OfflinePreparationNotice() {
+/** `compact` is the home version: one discreet line, with the details left to the settings page. */
+export function OfflinePreparationNotice({ compact = false }: { compact?: boolean } = {}) {
   const userId = useSyncExternalStore(subscribeAccount, localAccountId, () => null);
   const preparation = useOfflinePreparation();
   const sync = useCloudSyncStatus();
@@ -14,6 +16,15 @@ export function OfflinePreparationNotice() {
   const levels = mine ? preparation.levels : [];
   const missing = OFFLINE_LEVEL_IDS.filter((id) => !levels.includes(id));
   const named = levels.join(", ");
+  if (compact) {
+    if (!mine || (preparation.phase !== "preparing" && preparation.phase !== "paused")) return null;
+    const paused = preparation.phase === "paused";
+    return <section aria-label="Offline e progresso" className="mb-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 text-xs text-muted-foreground">
+      <p className="truncate">{paused ? "Download offline em pausa" : "A baixar para uso offline"} · {preparation.percent}%</p>
+      {paused ? <button type="button" className="font-semibold text-primary" onClick={() => void prepareOfflineForAccount(userId)}>Continuar</button> : <Link to="/definicoes" className="font-semibold text-primary">Detalhes</Link>}
+      <progress aria-label="Progresso da instalação offline" max={100} value={preparation.percent} className="col-span-2 mt-1 h-1 w-full accent-primary" />
+    </section>;
+  }
   return <section aria-label="Offline e progresso" className="mb-4 rounded-2xl border border-border bg-card p-3 text-sm">
     {preparation.userId === userId && <>
       {preparation.phase === "preparing" && <><p className="font-semibold">A preparar o uso offline{named ? ` (${named})` : ""} · {preparation.percent}%</p><progress aria-label="Progresso da instalação offline" max={100} value={preparation.percent} className="mt-2 h-2 w-full accent-primary" /><p className="mt-1 text-muted-foreground">Se queres usar offline, por favor deixa terminar de processar. Mantém esta página aberta e os dados ligados.</p></>}

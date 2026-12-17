@@ -543,3 +543,10 @@
 ## Offline no domínio Cloudflare — 15/12/2026
 - [x] `sw.js` deixou de incluir `_worker.js/**` (ficheiros do servidor que o Cloudflare devolve como 404 e cancelavam a instalação offline); teste em `src/test/pwa-output.test.ts`.
 - [ ] Dono: publicar, implantar no Cloudflare e confirmar no telemóvel que o app abre sem internet (o formato com `_worker.js` não se reproduz no empacotamento daqui).
+
+## Quatro melhorias — 17/12/2026 (interrompido: créditos terminaram)
+- [x] Plano Prémio (1 ano, 80 Lilas; MZ 549 MT, 497 MT nas primeiras 24 h; BR R$ 59,90 só Pix): banco de dados, planos, pagamento, administração (preço, Pix e QR do Prémio), página de vendas, pagamento manual. Comissão de parceiro definida em 275 MT / R$ 29,95 (metade do preço normal) — confirmar com o dono.
+- [x] Cartão de promoção: depois de fechado não volta (oferta de 24 h) ou só volta 3 dias depois (cartão de preços normais); barra de promoção numa só linha no topo.
+- [x] Tela inicial de quem ainda não começou: só o botão Começar, sem abas; aviso de download numa linha; tocar em Começar abre a tela completa para sempre.
+- [ ] Nada disto foi visto no navegador nem coberto por testes novos; falta correr a suite completa e medir a tela inicial em 360×640.
+- [ ] Microfone offline: NÃO feito. Só ficaram guardados os dois modelos de voz (inglês 41 MB, português 32 MB) em `src/assets/voice-models/` e instalado o pacote `vosk-browser`; falta o módulo que capta e reconhece a fala, ligá-lo a `listen()`, o download do modelo e o teste.

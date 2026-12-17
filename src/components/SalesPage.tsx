@@ -6,7 +6,13 @@ import { Button } from '@/components/ui/button';
 import { Mascot } from '@/components/Mentor';
 import { salesPricesQuery } from '@/lib/sales.functions';
 import { dailyPrice, salesAuthSearch, yearCountdown } from '@/lib/sales';
-import { PLAN_BENEFITS, PROMOTIONAL_NOTICE, ADVANCED_NOTICE } from '@/lib/plans';
+import { PAID_PLANS, PLAN_BENEFITS, PLAN_LABEL, PROMOTIONAL_NOTICE, ADVANCED_NOTICE } from '@/lib/plans';
+
+const SALES_PLAN = {
+  basic: { tag: '', desc: 'A base para começar a falar com confiança.', perks: ['3 meses de acesso a todas as classes', '10 Lilas para o Teacher Nano', 'Certificado oficial ao concluir o nível elegível'], renew: 'Para continuar depois dos 3 meses, renove ou faça upgrade.', cta: 'Começar com o Básico' },
+  advanced: { tag: 'A experiência completa', desc: 'Do primeiro passo às conversas e aos filmes sem legendas.', perks: ['6 meses de acesso a todas as classes', '30 Lilas para o Teacher Nano', 'Certificado oficial ao concluir o nível elegível'], renew: ADVANCED_NOTICE, cta: 'Quero o acesso completo' },
+  premium: { tag: '1 ano · curso inteiro', desc: 'Um ano inteiro para estudar o curso até terminar.', perks: ['1 ano de acesso a todas as classes', '80 Lilas para o Teacher Nano', 'Certificado oficial ao concluir o nível elegível'], renew: 'Um único pagamento por ano. Ao completar um ano, renove para continuar.', cta: 'Quero o ano inteiro' },
+} as const;
 import { cleanCode, REFERRAL_KEY } from '@/lib/referral';
 
 function Wave({ tone }: { tone: 'welcome' | 'learn' | 'pricing' }) {
@@ -56,19 +62,19 @@ export function SalesPage({ refCode, videoSrc, posterSrc }: { refCode?: string |
       {!expired && <div className="sales-urgency"><div><span>PREÇOS PROMOCIONAIS DE LANÇAMENTO</span><b>Até 31 de dezembro de 2026</b></div>{clock(true)}</div>}
       <div className="sales-pricing-heading"><p className="sales-eyebrow">UM PEQUENO INVESTIMENTO. UM NOVO HORIZONTE.</p><h2>Seu inglês merece<br/><em>esse primeiro passo.</em></h2><p>Comece grátis. Quando estiver pronto, escolha seu caminho.</p></div>
       <p className="mb-5 text-sm font-semibold">{PROMOTIONAL_NOTICE}</p>
-      <div className="sales-plan-grid">{(['basic','advanced'] as const).map(plan => {
+      <div className="sales-plan-grid">{PAID_PLANS.map(plan => {
         const mz = prices?.mz[plan] ?? ''; const br = prices?.br[plan] ?? '';
         const mzDaily = dailyPrice(mz, PLAN_BENEFITS[plan].months); const brDaily = dailyPrice(br, PLAN_BENEFITS[plan].months);
         const fmt = (n:number) => n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
         return <article key={plan} className={`sales-plan ${plan === 'advanced' ? 'sales-plan-featured' : ''}`}>
-          <div className="sales-plan-title"><h3>{plan === 'basic' ? 'Básico' : 'Avançado'}</h3>{plan === 'advanced' && <span>A experiência completa</span>}</div>
-          <p className="sales-plan-desc">{plan === 'basic' ? 'A base para começar a falar com confiança.' : 'Do primeiro passo às conversas e aos filmes sem legendas.'}</p>
+          <div className="sales-plan-title"><h3>{PLAN_LABEL[plan]}</h3>{SALES_PLAN[plan].tag && <span>{SALES_PLAN[plan].tag}</span>}</div>
+          <p className="sales-plan-desc">{SALES_PLAN[plan].desc}</p>
           {mzDaily !== null || brDaily !== null ? <><div className="sales-price">{mzDaily !== null && <p><b>{fmt(mzDaily)}</b> MT <small>/ dia</small></p>}{brDaily !== null && <p className="sales-price-br">R$ <b>{fmt(brDaily)}</b> <small>/ dia no Brasil</small></p>}</div><p className="sales-total">{mzDaily !== null && `${mz} MT`}{mzDaily !== null && brDaily !== null && ' · '}{brDaily !== null && `R$ ${fmt(Number(br.replace(',','.')))}`}<span>Pagamento por comprovante · {PLAN_BENEFITS[plan].months} meses de acesso</span></p></> : <p className="sales-price-unavailable">Preços disponíveis ao criar sua conta.</p>}
-          <ul>{(plan === 'basic' ? ['3 meses de acesso a todas as classes','10 Lilas para o Teacher Nano','Certificado oficial ao concluir o nível elegível'] : ['6 meses de acesso a todas as classes','30 Lilas para o Teacher Nano','Certificado oficial ao concluir o nível elegível']).map(item=><li key={item}><Check/>{item}</li>)}</ul>
-          <p className="sales-plan-renew">{plan === 'basic' ? 'Para continuar depois dos 3 meses, renove ou faça upgrade.' : ADVANCED_NOTICE}</p>{cta(plan === 'basic' ? 'Começar com o Básico' : 'Quero o acesso completo', plan === 'basic' ? 'soft' : 'primary')}
+          <ul>{SALES_PLAN[plan].perks.map(item=><li key={item}><Check/>{item}</li>)}</ul>
+          <p className="sales-plan-renew">{SALES_PLAN[plan].renew}</p>{cta(SALES_PLAN[plan].cta, plan === 'advanced' ? 'primary' : 'soft')}
         </article>;
       })}</div>
-      <div className="sales-lifetime"><ShieldCheck/><h3>Você paga uma vez.<br className="sm:hidden"/> O inglês fica com você para a vida inteira.</h3><p>O Básico dura 3 meses e o Avançado dura 6 meses. O conhecimento que você conquista continua com você.</p></div>
+      <div className="sales-lifetime"><ShieldCheck/><h3>Você paga uma vez.<br className="sm:hidden"/> O inglês fica com você para a vida inteira.</h3><p>O Básico dura 3 meses, o Avançado 6 meses e o Prémio 1 ano. O conhecimento que você conquista continua com você.</p></div>
       <div className="sales-last-call"><h2>{expired ? '2027 começou. E você?' : 'O próximo ano começa com você.'}</h2><p>Seu primeiro “Hello” pode ser hoje.</p>{cta()}<p>Comece grátis, sem cartão</p><Button asChild variant="link"><Link to="/auth" search={login}>Já tem conta? Entrar</Link></Button></div>
     </div></section>
     <footer className="sales-footer sales-container"><span className="font-display text-xl font-bold">NanoLingo</span><p>Inglês americano. Sua voz. Seu ritmo.</p><span>© {now ? new Date(now).getUTCFullYear() : 2026} NanoLingo</span></footer>

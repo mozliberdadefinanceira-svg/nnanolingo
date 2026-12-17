@@ -2,6 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { requireAdminRole } from "./admin";
+import { paidPlanSchema } from "./plans";
 
 const preferencesSchema = z.object({
   studyReminders: z.boolean(), sales: z.boolean(), account: z.boolean(),
@@ -44,7 +45,7 @@ export const updateNotificationPreferences = createServerFn({ method: "POST" }).
   return data;
 });
 
-export const recordPaymentCheckout = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).inputValidator((input: unknown) => z.object({ plan: z.enum(["basic", "advanced"]) }).parse(input)).handler(async ({ context, data }) => {
+export const recordPaymentCheckout = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).inputValidator((input: unknown) => z.object({ plan: paidPlanSchema }).parse(input)).handler(async ({ context, data }) => {
   const { error } = await context.supabase.rpc("record_payment_checkout", { _plan: data.plan });
   if (error) throw new Error("Não foi possível registar o início do pagamento.");
   return { ok: true };

@@ -22,7 +22,7 @@ describe("plan access rules", () => {
   });
   it("basic opens every class", () => { expect(planAllows("basic", "4.2")).toBe(true); expect(planAllows("basic", "4.3")).toBe(true); });
   it("advanced opens 4.3 through level 10", () => { expect(planAllows("advanced", "4.3")).toBe(true); expect(planAllows("advanced", "10.1")).toBe(true); });
-  it("both plans can be renewed by a new payment", () => { expect(purchasablePlans("basic")).toEqual(["basic", "advanced"]); expect(purchasablePlans("advanced")).toEqual(["basic", "advanced"]); });
+  it("every paid plan, including the annual Prémio, can be renewed by a new payment", () => { expect(purchasablePlans("basic")).toEqual(["basic", "advanced", "premium"]); expect(purchasablePlans("advanced")).toEqual(["basic", "advanced", "premium"]); });
   it("a request needs a transaction number or receipt", () => {
     expect(paymentRequestSchema.safeParse({ plan: "basic", country: "MZ", method: "mpesa" }).success).toBe(false);
     expect(paymentRequestSchema.safeParse({ plan: "basic", country: "MZ", method: "mpesa", reference: "ABC123" }).success).toBe(true);

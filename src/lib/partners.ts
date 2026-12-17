@@ -2,14 +2,14 @@ import { z } from "zod";
 
 export type Currency = "MZN" | "BRL";
 /** Commission per approved first-level sale; mirrored in the database trigger. */
-export const COMMISSION: Record<Currency, { basic: number; advanced: number }> = { MZN: { basic: 100, advanced: 165 }, BRL: { basic: 10, advanced: 16.9 } };
+export const COMMISSION: Record<Currency, { basic: number; advanced: number; premium: number }> = { MZN: { basic: 100, advanced: 165, premium: 275 }, BRL: { basic: 10, advanced: 16.9, premium: 29.95 } };
 export const WITHDRAW_MIN: Record<Currency, number> = { MZN: 120, BRL: 12 };
 export const PENDING_HOURS = 0;
 export const PIX_KEY_TYPES = { phone: "Telefone", email: "E-mail", cpf: "CPF", random: "Chave aleatória" } as const;
 export type PixKeyType = keyof typeof PIX_KEY_TYPES;
 
 export const money = (v: number, c: Currency) => c === "BRL" ? `R$ ${v.toFixed(2).replace(".", ",")}` : `${Number.isInteger(v) ? v : v.toFixed(2)} MT`;
-export const commissionFor = (c: Currency, plan: "basic" | "advanced") => COMMISSION[c][plan];
+export const commissionFor = (c: Currency, plan: "basic" | "advanced" | "premium") => COMMISSION[c][plan];
 export const commissionStatus = (availableAt: string | null, now: Date, status?: string) => status === "removed" ? "Retirada" : status === "available" ? "Disponível" : status === "pending" || !availableAt ? "Pendente" : new Date(availableAt) <= now ? "Disponível" : "Pendente";
 
 export type Wallet = { pending: number; earned: number; inReview: number; withdrawn: number };

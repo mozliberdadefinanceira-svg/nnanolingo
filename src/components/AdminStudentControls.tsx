@@ -8,6 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { LEVELS } from "@/lib/content";
 import type { Student } from "@/lib/admin";
+import { asPlan, PAID_PLANS, PLAN_LABEL, planBenefitText, type PaidPlan } from "@/lib/plans";
 import { manualSplit, MESSAGE_TEMPLATES, studentWhatsAppLink } from "@/lib/student-controls";
 import { cancelFreeTrial } from "@/lib/free-trial.functions";
 import { grantStudentAccess, recordManualPayment } from "@/lib/student-controls.functions";
@@ -17,7 +18,7 @@ const selectClass = "mt-1 h-11 w-full rounded-md border border-input bg-backgrou
 export function AdminStudentControls({ student: s }: { student: Student }) {
   const [open, setOpen] = useState(false), [tab, setTab] = useState<"contact" | "payment" | "access">("contact");
   const [message, setMessage] = useState<string>(MESSAGE_TEMPLATES.welcome.text.replace("{nome}", s.name));
-  const [plan, setPlan] = useState<"basic" | "advanced">("basic"), [amount, setAmount] = useState("");
+  const [plan, setPlan] = useState<PaidPlan>("basic"), [amount, setAmount] = useState("");
   const [commission, setCommission] = useState(true), [key, setKey] = useState("");
   const [until, setUntil] = useState(s.temporaryExpiresAt ? new Date(Date.parse(s.temporaryExpiresAt) - new Date().getTimezoneOffset() * 60000).toISOString().slice(0,16) : "");
   const [from, setFrom] = useState(s.freeFrom?.toString() ?? ""), [to, setTo] = useState(s.freeTo?.toString() ?? "");
@@ -44,11 +45,11 @@ export function AdminStudentControls({ student: s }: { student: Student }) {
         <p className="text-xs text-muted-foreground">Revê a mensagem e confirma o envio no WhatsApp. Contacta o aluno apenas para apoio e acompanhamento.</p>
       </div>}
       {tab === "payment" && <form className="space-y-4" onSubmit={e => { e.preventDefault(); payment.mutate(); }}>
-        <label className="block text-sm font-bold">Plano<select aria-label="Plano do pagamento manual" className={selectClass} value={plan} onChange={e => setPlan(e.target.value === "advanced" ? "advanced" : "basic")}><option value="basic">Básico</option><option value="advanced">Avançado</option></select></label>
+        <label className="block text-sm font-bold">Plano<select aria-label="Plano do pagamento manual" className={selectClass} value={plan} onChange={e => { const chosen = asPlan(e.target.value); setPlan(chosen === "free" ? "basic" : chosen); }}>{PAID_PLANS.map(id => <option key={id} value={id}>{PLAN_LABEL[id]}</option>)}</select></label>
         <label className="block text-sm font-bold">Valor recebido ({s.country === "BR" ? "R$" : "MT"})<Input aria-label="Valor recebido" className="mt-1" type="number" min="0.01" max="99999999" step="0.01" required value={amount} onChange={e => setAmount(e.target.value)} /></label>
         <label className="flex items-start gap-2 text-sm"><input type="checkbox" checked={commission} onChange={e => setCommission(e.target.checked)} className="mt-1" />Comissão de 50% para quem indicou</label>
         <p className="text-sm text-muted-foreground">{commission ? `Com indicação: ${split.partner.toFixed(2)} para o indicador e ${split.platform.toFixed(2)} para a plataforma. Sem indicador, 100% para a plataforma.` : "Sem comissão: 100% do valor para a plataforma."}</p>
-        <p className="text-sm">O plano será ativado por {plan === "advanced" ? "6 meses e 30 Lilas" : "3 meses e 10 Lilas"}, com todas as classes. Regista apenas valores já recebidos.</p>
+        <p className="text-sm">O plano será ativado por {planBenefitText(plan)}, com todas as classes. Regista apenas valores já recebidos.</p>
         <Button type="submit" disabled={busy || Number(amount)<=0 || !amount} className="w-full">{payment.isPending ? "A confirmar…" : "Confirmar pagamento manual"}</Button>
       </form>}
       {tab === "access" && <form className="space-y-4" onSubmit={e => { e.preventDefault(); access.mutate(); }}>

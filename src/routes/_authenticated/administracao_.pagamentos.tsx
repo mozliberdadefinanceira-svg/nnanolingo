@@ -60,9 +60,9 @@ function PaymentsPanel() {
   return <div className="min-h-screen bg-background">
     <header className="border-b border-border bg-card"><div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-5 py-5"><div className="flex items-center gap-3"><span className="flex size-11 items-center justify-center rounded-md bg-secondary text-primary"><CreditCard className="size-6" /></span><div><p className="text-sm font-bold text-primary">NanoLingo · Administração</p><h1 className="font-display text-2xl font-bold">Pagamentos e planos</h1></div></div><Button variant="outline" asChild><Link to="/administracao"><ArrowLeft />Alunos</Link></Button></div></header>
     <main className="mx-auto grid max-w-5xl gap-6 px-5 py-7">
-      <p className="text-sm text-muted-foreground">Estes preços e dados de pagamento são usados nos planos dos alunos. Alterações valem para novos pagamentos e renovações; não mudam o prazo nem o preço já pago. Básico: 3 meses e 10 Lilas. Avançado: 6 meses e 30 Lilas. Última alteração: {updated}.</p>
+      <p className="text-sm text-muted-foreground">Estes preços e dados de pagamento são usados nos planos dos alunos. Alterações valem para novos pagamentos e renovações; não mudam o prazo nem o preço já pago. Básico: 3 meses e 10 Lilas. Avançado: 6 meses e 30 Lilas. Prémio: 1 ano e 80 Lilas. Última alteração: {updated}.</p>
       <h2 className="font-display text-2xl font-bold">🇲🇿 Moçambique</h2>
-      <Card title="Preços dos planos (MT)"><Field label="Plano Básico (MT)" value={s.mz.basic} placeholder="500" onChange={v => mz("basic", v)} /><Field label="Plano Avançado (MT)" value={s.mz.advanced} placeholder="900" onChange={v => mz("advanced", v)} /></Card>
+      <Card title="Preços dos planos (MT)"><Field label="Plano Básico (MT)" value={s.mz.basic} placeholder="500" onChange={v => mz("basic", v)} /><Field label="Plano Avançado (MT)" value={s.mz.advanced} placeholder="900" onChange={v => mz("advanced", v)} /><Field label="Plano Prémio — 1 ano (MT)" value={s.mz.premium} placeholder="549" onChange={v => mz("premium", v)} /></Card>
       {(["mpesa", "emola"] as const).map(k => <Card key={k} title={k === "mpesa" ? "M-Pesa" : "e-Mola"}>
         <Field label="Número de transferência" value={s.mz[k].number} onChange={v => mz(k, { ...s.mz[k], number: v })} />
         <Field label="Nome do titular" value={s.mz[k].holder} onChange={v => mz(k, { ...s.mz[k], holder: v })} />
@@ -75,12 +75,14 @@ function PaymentsPanel() {
         <Field label="Nome do titular" value={s.mz.bank.holder} onChange={v => mz("bank", { ...s.mz.bank, holder: v })} />
       </Card>
       <h2 className="mt-4 font-display text-2xl font-bold">🇧🇷 Brasil</h2>
-      <Card title="Preços dos planos (R$)"><Field label="Plano Básico (R$)" value={s.br.basic} placeholder="29,90" onChange={v => br("basic", v)} /><Field label="Plano Avançado (R$)" value={s.br.advanced} placeholder="49,90" onChange={v => br("advanced", v)} /></Card>
+      <Card title="Preços dos planos (R$)"><Field label="Plano Básico (R$)" value={s.br.basic} placeholder="29,90" onChange={v => br("basic", v)} /><Field label="Plano Avançado (R$)" value={s.br.advanced} placeholder="49,90" onChange={v => br("advanced", v)} /><Field label="Plano Prémio — 1 ano (R$)" value={s.br.premium} placeholder="59,90" onChange={v => br("premium", v)} /></Card>
       <Card title="Pix">
         <Field area label="Chave Pix / Copia e Cola — Básico" value={s.br.pixBasic} onChange={v => br("pixBasic", v)} />
         <Field area label="Chave Pix / Copia e Cola — Avançado" value={s.br.pixAdvanced} onChange={v => br("pixAdvanced", v)} />
+        <Field area label="Chave Pix / Copia e Cola — Prémio" value={s.br.pixPremium} onChange={v => br("pixPremium", v)} />
         <ImageField label="QR Code — Básico" path={s.br.qrBasic} onChange={v => br("qrBasic", v)} />
         <ImageField label="QR Code — Avançado" path={s.br.qrAdvanced} onChange={v => br("qrAdvanced", v)} />
+        <ImageField label="QR Code — Prémio" path={s.br.qrPremium} onChange={v => br("qrPremium", v)} />
         <Field label="Nome do titular" value={s.br.holder} onChange={v => br("holder", v)} />
       </Card>
       <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t border-border bg-background py-4">

@@ -12,7 +12,7 @@ import { InstallBanner } from "@/components/InstallApp";
 import { PushPermissionCard } from "@/components/PushPermissionCard";
 import { LocalDailyReminders } from "@/components/LocalDailyReminders";
 
-export function Shell({ children, nav = true, fullScreen = false, guide = true, payments = true }: { children: ReactNode; nav?: boolean; fullScreen?: boolean; guide?: boolean; payments?: boolean }) {
+export function Shell({ children, nav = true, fullScreen = false, guide = true, payments = true }: { children: ReactNode; nav?: boolean; fullScreen?: boolean; guide?: boolean; /** "status" keeps payment decisions but hides the "no plan yet" bar. */ payments?: boolean | "status" }) {
   const [missingVoice, setMissingVoice] = useState(false);
   const progress = useProgress();
   const pace = progress.speechPace;
@@ -31,7 +31,7 @@ export function Shell({ children, nav = true, fullScreen = false, guide = true, 
       <main className={fullScreen ? "flex min-h-0 flex-1 flex-col px-4 pb-3 pt-3" : "flex flex-1 flex-col px-5 pb-24 pt-3"}>
         {missingVoice && <p role="alert" className="mb-4 border-l-4 border-primary bg-secondary p-3 text-sm text-secondary-foreground">Não encontrei uma voz portuguesa neste aparelho. Nas definições de voz do aparelho, ativa português (Portugal ou Brasil) e depois toca em Ouvir novamente. Podes continuar com as mensagens na tela.</p>}
         {nav && <AdminLink />}
-        {guide && <FirstVisitGuide />}{payments && <PaymentNotice />}{nav && <AppNotifications />}{nav && <LocalDailyReminders />}{nav && <PushPermissionCard />}{children}
+        {guide && <FirstVisitGuide />}{payments && <PaymentNotice statusOnly={payments === "status"} />}{nav && <AppNotifications />}{nav && <LocalDailyReminders />}{nav && <PushPermissionCard />}{children}
       </main>
       {nav && (
         <nav className="fixed inset-x-0 bottom-0 mx-auto flex max-w-md justify-around border-t border-border bg-card/95 py-3 backdrop-blur">

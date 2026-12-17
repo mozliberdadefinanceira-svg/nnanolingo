@@ -4,6 +4,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
 import { accountNotification, localParts, scheduledNotifications, type NotificationCandidate, type NotificationDraft, type NotificationKind } from "./notifications";
 import type { Progress } from "./progress";
+import { asPlan, PLAN_BENEFITS, PLAN_LABEL, type PaidPlan } from "./plans";
 
 type Admin = SupabaseClient<Database>;
 type DeliveryResult = { status: "sent" | "duplicate" | "disabled" | "no-devices" | "failed"; delivered: number; devices: number };
@@ -99,9 +100,9 @@ export async function notifyAccount(admin: Admin, userId: string, kind: Notifica
 }
 
 /** Called after the existing payment transaction commits; commissions keep their current rules. */
-export async function notifyPlanPayment(admin: Admin, input: { paymentId: string; userId: string; plan: "basic" | "advanced"; approved: boolean; reason?: string }) {
-  const plan = input.plan === "advanced" ? "Avançado" : "Básico";
-  const lilas = input.plan === "advanced" ? 30 : 10;
+export async function notifyPlanPayment(admin: Admin, input: { paymentId: string; userId: string; plan: PaidPlan; approved: boolean; reason?: string }) {
+  const plan = PLAN_LABEL[input.plan];
+  const lilas = PLAN_BENEFITS[input.plan].lilas;
   const result = await notifyAccount(admin, input.userId, input.approved ? "payment_approved" : "payment_rejected", `${input.approved ? "payment_approved" : "payment_rejected"}:${input.paymentId}`, input.approved ? { plano: plan, lilas } : { motivo: input.reason || "Consulta o pedido" });
   if (!input.approved) return result;
   const { data: commission } = await admin.from("partner_commissions").select("partner_id,status").eq("payment_request_id", input.paymentId).maybeSingle();
@@ -114,10 +115,10 @@ export async function notifyPlanPayment(admin: Admin, input: { paymentId: string
 
 export async function notifyPaymentById(admin: Admin, paymentId: string) {
   const { data: payment, error } = await admin.from("payment_requests").select("id,user_id,plan,status,ai_approved_at,rejection_reason").eq("id", paymentId).single();
-  if (error || !payment || (payment.plan !== "basic" && payment.plan !== "advanced")) return;
+  if (error || !payment || asPlan(payment.plan) === "free") return;
   const approved = payment.status === "approved" || (!!payment.ai_approved_at && payment.status === "pending");
   if (!approved && payment.status !== "rejected") return;
-  await notifyPlanPayment(admin, { paymentId: payment.id, userId: payment.user_id, plan: payment.plan, approved, ...(approved ? {} : { reason: payment.rejection_reason || "Consulta o pedido" }) });
+  await notifyPlanPayment(admin, { paymentId: payment.id, userId: payment.user_id, plan: asPlan(payment.plan) as PaidPlan, approved, ...(approved ? {} : { reason: payment.rejection_reason || "Consulta o pedido" }) });
 }
 
 async function subscribedUserIds(admin: Admin): Promise<string[]> {
@@ -166,14 +167,14 @@ export async function runNotificationScheduler(now = new Date()) {
       const progressRow = progressRows.data?.find(row => row.user_id === profile.id);
       const trial = trials.data?.find(row => row.user_id === profile.id) ?? null;
       const accessRow = access.data?.find(row => row.user_id === profile.id);
-      const activePaid = !!accessRow && (accessRow.plan === "basic" || accessRow.plan === "advanced") && (!accessRow.plan_expires_at || Date.parse(accessRow.plan_expires_at) > now.getTime());
+      const activePaid = !!accessRow && asPlan(accessRow.plan) !== "free" && (!accessRow.plan_expires_at || Date.parse(accessRow.plan_expires_at) > now.getTime());
       const candidate: NotificationCandidate = {
         userId: profile.id, name: profile.name, country: profile.country, createdAt: profile.created_at,
         timezone: preference?.timezone ?? (profile.country === "BR" ? "America/Sao_Paulo" : "Africa/Maputo"), preferredHour: preference?.preferred_hour ?? 18,
         studyReminders: preference?.study_reminders ?? true, sales: preference?.sales ?? true, account: preference?.account ?? true,
         lastActivityAt: activity.data?.find(row => row.user_id === profile.id)?.last_access_at ?? null,
         progressUpdatedAt: progressRow?.updated_at ?? null, progress: readProgress(progressRow?.data, profile.country),
-        paidPlan: activePaid ? accessRow.plan as "basic" | "advanced" : "free", planExpiresAt: accessRow?.plan_expires_at ?? null,
+        paidPlan: activePaid ? asPlan(accessRow.plan) : "free", planExpiresAt: accessRow?.plan_expires_at ?? null,
         trial, launchOfferExpiresAt: offers.data?.find(row => row.user_id === profile.id)?.expires_at ?? null,
         paymentCheckoutAt: events.data?.find(row => row.user_id === profile.id)?.created_at ?? null,
         latestPaymentAt: payments.data?.find(row => row.user_id === profile.id)?.created_at ?? null,

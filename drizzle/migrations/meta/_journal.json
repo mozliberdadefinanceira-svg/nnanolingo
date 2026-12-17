@@ -225,6 +225,13 @@
       "when": 1797156421966,
       "tag": "0031_restore_existing_admin_plan_assignment",
       "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1797489603839,
+      "tag": "0032_premium_annual_plan",
+      "breakpoints": true
     }
   ]
 }

@@ -6,6 +6,7 @@ const now = new Date("2026-12-01T11:59:59Z");
 const offer: LaunchOffer = {
   basic_price: 150,
   advanced_price: 250,
+  premium_price: 497,
   created_at: "2026-11-30T12:00:00Z",
   expires_at: "2026-12-01T12:00:00Z",
 };
