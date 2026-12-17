@@ -1,0 +1,11 @@
+{
+  "model": "google/gemini-3.8-flash-tts",
+  "voice": "Sulafat",
+  "jobs": [
+    { "batch": "pt-pt", "id": "speech_0s38tzseey883at09bkce3dfs9", "billedMilliCredits": 141 },
+    { "batch": "en-us", "id": "speech_4ysdrhvz0393wv5ddgtnakgkxe", "billedMilliCredits": 86 },
+    { "batch": "pt-br", "id": "speech_33n7dj64xy94dr659nfdfgmf29", "billedMilliCredits": 4 },
+    { "batch": "ele-repair", "id": "speech_1k3tp4a3a0803rhad6hn72m95c", "billedMilliCredits": 1 }
+  ],
+  "totalMilliCredits": 232
+}

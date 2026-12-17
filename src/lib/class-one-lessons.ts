@@ -6,6 +6,8 @@ import { containsPassage, passageHelp } from "./passage/catalog";
 import { isNewCurriculumTopic, newLesson } from "./lessons";
 import type { GreetingCombo } from "./greetings-lesson";
 import { CLASS_ONE_COMBOS, CLASS_ONE_HARD_WORDS, CLASS_ONE_OPENING_BACK, CLASS_ONE_OPENING_FIRST, hasCompleteClassOneSulafat } from "./class-one-experience";
+import { isFoundationTopic } from "./foundation-lessons";
+import { pronunciationGuide } from "./pronunciation";
 
 export type Scene = { icons: string[]; near?: boolean };
 export type WordTeaching = {
@@ -872,6 +874,12 @@ export function classOneTeacherBlock(
   const example: SpokenPart[] = isNewCurriculumTopic(topicId) && definition.exampleEn !== word.en
     ? [{ text: "Por exemplo...", lang }, { text: definition.exampleEn, lang: "en-US", translation: definition.examplePt }, { text: definition.examplePt, lang }]
     : [];
+  const extraCombo = isFoundationTopic(topicId)
+    ? guidedCombos(topicId).find((combo) => combo.sourceId === word.id && combo.en !== definition.exampleEn)
+    : undefined;
+  const secondExample: SpokenPart[] = extraCombo
+    ? [{ text: "Por exemplo...", lang }, { text: extraCombo.en, lang: "en-US", translation: extraCombo.pt }, { text: extraCombo.pt, lang }]
+    : [];
   return {
     id: `${recovery ? "recovery" : "teach"}-${word.id}`,
     sourceId: word.id,
@@ -883,6 +891,7 @@ export function classOneTeacherBlock(
       { text: word.en, lang: "en-US", translation: pt },
       ...(short.after ? [{ text: short.after, lang }] : []),
       ...example,
+      ...secondExample,
     ],
   };
 }
@@ -984,14 +993,15 @@ function guidedPronunciation(topicId: string, word: Word, locale: Locale): Teach
   const current = topic(topicId);
   const index = current?.words.findIndex((item) => item.id === word.id) ?? -1;
   const item = newLesson(topicId)?.spec.items[index];
-  if (!item?.say) return [];
-  const [note, reading] = item.say;
+  if (!item || (!isFoundationTopic(topicId) && !item.say)) return [];
+  const note = item.say?.[0];
+  const reading = item.say?.[1] ?? pronunciationGuide(item.en);
   const lang = speechLang("pt", locale);
   const translation = ptOf(word, locale);
   return [{
     id: `pronounce-${word.id}`, sourceId: word.id, title: word.en,
     scene: scene(...item.icons), example: { en: word.en, pt: translation },
-    parts: [{ text: note, lang }, { text: word.en, lang: "en-US", translation }, { text: GREETINGS_REPEAT, lang }],
+    parts: [...(note ? [{ text: note, lang }] : []), { text: word.en, lang: "en-US", translation }, { text: GREETINGS_REPEAT, lang }],
     repeat: { expression: word.en, translation, reading, seconds: classOneRepeatSeconds(word.en) },
   }];
 }

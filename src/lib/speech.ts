@@ -3,8 +3,8 @@ import { type Locale } from "./content";
 import { acquireMicrophone } from "./microphone";
 import { recordedClip, recordedSequence, legacySpeechTest, type RecordedClip } from "./audio-catalog";
 import { nativeSpeedEnglish, voiceScope } from "./voice-audio";
-/** Class 1 is recorded-only: never substitute the learner's browser voice for Sulafat. Other classes keep the safety fallback. */
-const synthAllowed = () => voiceScope() !== "greetings" && (import.meta.env.MODE !== "test" || legacySpeechTest());
+/** Approved recorded-only classrooms never substitute the learner's browser voice for Sulafat. Other classes keep the safety fallback. */
+const synthAllowed = () => voiceScope() === null && (import.meta.env.MODE !== "test" || legacySpeechTest());
 import { pauseRecordedPlayback, playRecordedClip, resumeRecordedPlayback } from "./recorded-player";
 
 
@@ -267,7 +267,7 @@ export function speak(text: string, opts: { slow?: boolean; lang?: string; voice
   if (recorded) {
     const run = newSpeechRun();
     const stop = playRecordedClip(recorded, {
-      rate: opts.slow ? (voiceScope() === "greetings" && part.lang.startsWith("en") ? 1 / paceFactor() : 0.85) : nativeSpeedEnglish([part]) ? 1 / paceFactor() : 1,
+      rate: opts.slow ? (voiceScope() !== null && part.lang.startsWith("en") ? 1 / paceFactor() : 0.85) : nativeSpeedEnglish([part]) ? 1 / paceFactor() : 1,
       onStart: () => { if (run === speechRun) setSpeechActive(true); },
       onEnd: () => { if (run === speechRun) { stopRecorded = undefined; setSpeechActive(false); } },
       onError: () => { if (run === speechRun) { stopRecorded = undefined; setSpeechActive(false); speakNative(text, opts); } },
@@ -390,7 +390,7 @@ export function speakSequence(parts: SpokenPart[], callbacks: SpeechSequenceCall
       const part = recorded.length === parts.length ? parts[index] : undefined;
       stopCurrent = playRecordedClip(clip, {
         // Class 1 English is recorded at native American speed; never slow it with the calm pace.
-        ...(part && (voiceScope() === "greetings" || !part.slow) && nativeSpeedEnglish([part]) ? { rate: 1 / paceFactor() } : {}),
+        ...(part && (voiceScope() !== null || !part.slow) && nativeSpeedEnglish([part]) ? { rate: 1 / paceFactor() } : {}),
         onStart: () => { if (run === speechRun && !stopped) setSpeechActive(true); },
         onProgress: (elapsed) => { if (run === speechRun && !stopped) callbacks.onProgress?.({ elapsed: before + elapsed, duration }); },
         onEnd: () => {
@@ -412,7 +412,7 @@ export function speakSequence(parts: SpokenPart[], callbacks: SpeechSequenceCall
     return () => { stopped = true; stopCurrent(); fallbackStop?.(); if (run === speechRun) cancelSpeech(); };
   }
   // New explanations must not discard already-generated vocabulary/quiz recordings.
-  if (!recorded && voiceScope() !== "greetings" && !legacySpeechTest() && parts.length > 1 && parts.some(part => recordedSequence([part])?.length)) {
+  if (!recorded && voiceScope() === null && !legacySpeechTest() && parts.length > 1 && parts.some(part => recordedSequence([part])?.length)) {
     let stopped = false; let stopCurrent = () => {}; let gapTimer: ReturnType<typeof setTimeout> | undefined;
     const durations = parts.map(part => {
       const clips = recordedSequence([part]);

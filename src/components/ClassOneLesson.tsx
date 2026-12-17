@@ -5,6 +5,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, Check, Mic, Volume2 } from "lucide-react";
 import { ClassOneStudio } from "@/components/ClassOneStudio";
 import { ClassOneRepetition } from "@/components/ClassOneRepetition";
+import { FoundationConversation } from "@/components/FoundationConversation";
+import { FoundationSentenceBuilder } from "@/components/FoundationSentenceBuilder";
 import { GreetingsExercise } from "@/components/GreetingsExercise";
 import { unlockRepetitionClock } from "@/lib/repetition-clock";
 import { classOneStudioFrame, estimateStudioDuration } from "@/lib/class-one-studio";
@@ -39,6 +41,7 @@ import { pronunciationGuide } from "@/lib/pronunciation";
 import { enAnswers } from "@/lib/content";
 import { cancelSpeech, pauseSpeech, resumeSpeech, speak, speakSequence, speechLang, type SpokenPart } from "@/lib/speech";
 import { unlockHandsFree } from "@/lib/handsfree";
+import { FOUNDATION_CONVERSATION_INTRO, isFoundationTopic } from "@/lib/foundation-lessons";
 
 export type ClassOneLessonResult = {
   correct: number;
@@ -46,7 +49,7 @@ export type ClassOneLessonResult = {
   wrongIds: string[];
   struggledIds: string[];
 };
-type Phase = "opening" | "teach" | "repeat" | "practice" | "exercise" | "quizIntro" | "quiz" | "recoveryIntro" | "break" | "complete";
+type Phase = "opening" | "teach" | "repeat" | "practice" | "exercise" | "sentences" | "quizIntro" | "quiz" | "conversationIntro" | "conversation" | "recoveryIntro" | "break" | "complete";
 
 export function ClassOneLesson({
   topic,
@@ -59,10 +62,11 @@ export function ClassOneLesson({
   returning: boolean;
   onFinish: (result: ClassOneLessonResult) => void;
 }) {
-  // Class 1 and the curriculum v6 classes share the approved classroom; only recorded Class 1 themes use the strict Sulafat pack.
+  // Class 1 keeps its approved journey; Classes 2–7 alone add sentence building and participated dialogue.
   const enhanced = usesApprovedFlow(topic.id);
-  const sulafat = isClassOneTopic(topic.id) && hasCompleteClassOneSulafat(topic.id);
-  setVoiceScope(sulafat ? "greetings" : null);
+  const foundation = isFoundationTopic(topic.id);
+  const sulafat = (isClassOneTopic(topic.id) && hasCompleteClassOneSulafat(topic.id)) || foundation;
+  setVoiceScope(foundation ? "foundation" : sulafat ? "greetings" : null);
   useEffect(() => () => setVoiceScope(null), []);
   const [started, setStarted] = useState(false);
   const [phase, setPhase] = useState<Phase>("opening");
@@ -127,12 +131,14 @@ export function ClassOneLesson({
     onError: () => {
       // Never freeze the class on an audio failure: show the notice and keep the lesson moving.
       setAudioProblem(true);
-      next();
+      // The A1/A2 classroom is recorded-only: a missing clip gets a retry, never a device-voice substitute.
+      if (foundation) setPaused(true);
+      else next();
     },
   });
 
   useEffect(() => {
-    if (!started || phase === "exercise" || phase === "quiz" || phase === "complete" || phase === "repeat" || phase === "break") return;
+    if (!started || phase === "exercise" || phase === "sentences" || phase === "quiz" || phase === "conversation" || phase === "complete" || phase === "repeat" || phase === "break") return;
     setAudioProblem(false);
     setPaused(false);
     let parts: SpokenPart[] = [];
@@ -163,6 +169,9 @@ export function ClassOneLesson({
     } else if (phase === "quizIntro") {
       parts = [{ text: enhanced ? CLASS_ONE_AUDIO_QUIZ_START : CLASS_ONE_GENERIC.quizStart, lang }];
       next = () => setPhase("quiz");
+    } else if (phase === "conversationIntro") {
+      parts = [{ text: FOUNDATION_CONVERSATION_INTRO, lang }];
+      next = () => setPhase("conversation");
     } else if (phase === "recoveryIntro") {
       parts = [{ text: CLASS_ONE_GENERIC.failed, lang }];
       next = () => setPhase("teach");
@@ -314,7 +323,7 @@ export function ClassOneLesson({
     if (passed) {
       passedScore.current = result.correct;
       wrongRef.current = result.wrongSources;
-      setPhase("complete");
+      setPhase(foundation ? "conversationIntro" : "complete");
       return;
     }
     // One targeted recovery round is allowed; another score below 85% ends the topic exam.
@@ -350,6 +359,10 @@ export function ClassOneLesson({
           ? "Prática guiada"
           : phase === "exercise"
             ? "Exercício de tradução"
+          : phase === "sentences"
+            ? "Completar e formar frases"
+          : phase === "conversation" || phase === "conversationIntro"
+            ? "Conversa simulada"
           : phase === "quiz"
             ? "Provinha"
             : phase === "complete"
@@ -553,8 +566,12 @@ export function ClassOneLesson({
           key={`exercise-${cycle}`}
           words={practiceWords}
           locale={locale}
-          onFinish={() => setPhase("quizIntro")}
+          onFinish={() => setPhase(foundation ? "sentences" : "quizIntro")}
         />
+      ) : phase === "sentences" && foundation ? (
+        <FoundationSentenceBuilder topicId={topic.id} locale={locale} onFinish={() => setPhase("quizIntro")} />
+      ) : phase === "conversation" && foundation ? (
+        <FoundationConversation topicId={topic.id} locale={locale} onFinish={() => setPhase("complete")} />
       ) : phase === "quiz" ? (
         <ClassOneQuiz key={`quiz-${cycle}`} questions={questions} onFinish={finishQuiz} />
       ) : phase === "complete" ? (
@@ -569,12 +586,16 @@ export function ClassOneLesson({
           <h2 className="font-display text-3xl font-extrabold">
             {phase === "recoveryIntro"
               ? "Vamos aprender o que faltou"
-              : "Estás pronto para a provinha?"}
+              : phase === "conversationIntro"
+                ? "Passaste! Agora vamos usar tudo numa conversa"
+                : "Estás pronto para a provinha?"}
           </h2>
           <p className="max-w-md text-muted-foreground">
             {phase === "recoveryIntro"
               ? "Só vamos rever as expressões que erraste. Depois praticas e tentas outra vez."
-              : `${fresh.length} perguntas novas: precisas de ${classOneQuizRequired(fresh.length)} certas (85%). Erros de temas anteriores aparecem com destaque e têm de ficar todos certos.`}
+              : phase === "conversationIntro"
+                ? "Ouve, compreende, forma a tua resposta e fala. Também vamos recordar um tema anterior."
+                : `${fresh.length} perguntas novas: precisas de ${classOneQuizRequired(fresh.length)} certas (85%). Erros de temas anteriores aparecem com destaque e têm de ficar todos certos.`}
           </p>
           <AudioProblem visible={audioProblem} onRetry={() => setReplay((value) => value + 1)} />
         </div>

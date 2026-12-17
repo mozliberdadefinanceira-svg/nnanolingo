@@ -50,11 +50,11 @@ export function ClassOneQuiz({
   const [wrongIds, setWrongIds] = useState<string[]>([]);
   const [heard, setHeard] = useState<string | null>(null);
   const [wasCorrect, setWasCorrect] = useState<boolean | null>(null);
-  const greetings = voiceScope() === "greetings";
+  const recordedOnly = voiceScope() !== null;
   const [localAutomatic, setLocalAutomatic] = useState(false);
   const [sharedAutomatic, setSharedAutomatic] = useGreetingsAutoMic();
-  const automatic = greetings ? sharedAutomatic : localAutomatic;
-  const setAutomatic = greetings ? setSharedAutomatic : setLocalAutomatic;
+  const automatic = recordedOnly ? sharedAutomatic : localAutomatic;
+  const setAutomatic = recordedOnly ? setSharedAutomatic : setLocalAutomatic;
   const [autoRequest, setAutoRequest] = useState(0);
   const automaticRef = useRef(automatic);
   automaticRef.current = automatic;

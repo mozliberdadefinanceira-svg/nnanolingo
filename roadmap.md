@@ -1,3 +1,12 @@
+## Classes 2–7 no modelo completo da Classe 1 — 17/12/2026
+- [x] Reutilizar a sala animada e dar explicação, exemplo e repetição sem microfone a todos os 742 itens.
+- [x] Manter prática de pronúncia e tradução nos dois sentidos; acrescentar formação de frases explicada com as 296 combinações oficiais.
+- [x] Depois da provinha a 85%, fazer conversa participada com o tema e conteúdo anterior: compreender, formar e falar.
+- [x] Voz Sulafat estrita nas Classes 2–7: 4.970 textos cobertos; só 80 falas novas (122 chaves), custo 0,232 créditos; quatro MP3 (~2 MB) no offline.
+- [x] Classe 1 e Classes 8–24 inalteradas; 360+ testes focados passam, incluindo o percurso integral da aula 2.1.
+- [ ] Navegador móvel: aula 2.1 abriu com áudio Sulafat real e avançou até à explicação 5 de 14; o percurso completo em tempo real não foi visto até ao fim.
+- [ ] Corrigir ~33 exemplos ingleses gerados com erro nas Classes 4–7 (ex.: "These are she watches", "This is a studying") e 8 perguntas de diálogo; regravar só essas falas.
+
 ## Ajustes do teste no telemóvel — 13/12/2026
 - [x] Microfone abre mas não grava: "pode falar" só quando o áudio abre; turno fecha se não vier resultado. Testado por teste; falta confirmar em Android real.
 - [x] Ecrã de pronúncia: aviso offline só no início/definições; prática cabe sem rolagem em 360×640 e 360×800 (verificado no navegador).

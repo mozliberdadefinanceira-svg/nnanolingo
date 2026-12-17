@@ -27,8 +27,8 @@ for (const [key, clip] of Object.entries({ ...RECORDED_AUDIO, ...extras })) {
 export function recordedClip(parts: AudioKeyPart[], includeDuringTests = false): RecordedClip | undefined {
   if (!includeDuringTests && legacySpeechTest()) return;
   const scoped = voiceClip(parts);
-  // The Class 1 scope is intentionally strict: never substitute Ava, Jenny or the browser for Sulafat.
-  if (voiceScope() === "greetings") return scoped;
+  // Recorded-only classrooms never substitute Ava, Jenny or the browser for Sulafat.
+  if (voiceScope() !== null) return scoped;
   return scoped ?? extras[audioKey(parts)] ?? RECORDED_AUDIO[audioKey(parts)] ?? normalized.get(normalizedKey(parts));
 }
 
@@ -39,7 +39,7 @@ export function recordedSequence(parts: AudioKeyPart[], includeDuringTests = fal
     const part = parts[i];
     const replacement = part && (includeDuringTests || !legacySpeechTest()) ? voiceClip([part]) : undefined;
     if (replacement) { output.push(replacement); i++; continue; }
-    if (voiceScope() === "greetings") return;
+    if (voiceScope() !== null) return;
     let found = false;
     for (let end = parts.length; end > i; end--) {
       if ((includeDuringTests || !legacySpeechTest()) && parts.slice(i, end).some((part) => voiceClip([part]))) continue;

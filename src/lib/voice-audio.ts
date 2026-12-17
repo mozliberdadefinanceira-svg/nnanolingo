@@ -40,14 +40,18 @@ export function loadCurriculumVoices(): Promise<void> {
 }
 // Tests and scripts read recordings synchronously; the application loads them after the first screen.
 if (import.meta.env?.MODE === "test") await loadCurriculumVoices();
-export type VoiceScope = keyof typeof SCOPES;
+export type VoiceScope = keyof typeof SCOPES | "foundation";
 let scope: VoiceScope | null = null;
 export const setVoiceScope = (next: VoiceScope | null) => { scope = next; };
 export const voiceScope = () => scope;
 export const voiceClip = (parts: AudioKeyPart[]) => {
  if (parts.some(part => part.voiceRole === "conversation")) return undefined;
- const scoped = scope ? SCOPES[scope] : undefined;
- if (scoped && parts.length === 1 && parts[0]?.brisk) {
+  const scoped = scope === "greetings" ? SCOPES.greetings : undefined;
+  if (scope === "foundation") {
+    const key = audioKey(parts);
+    return CURRICULUM.exact[key] ?? CURRICULUM.loose.get(normalizedKey(parts));
+  }
+  if (scoped && parts.length === 1 && parts[0]?.brisk) {
   const fast = [{ text: parts[0].text, lang: `${parts[0].lang}-brisk` }];
   const hit = scoped.exact[audioKey(fast)] ?? scoped.loose.get(normalizedKey(fast));
   if (hit) return hit;
@@ -57,7 +61,7 @@ export const voiceClip = (parts: AudioKeyPart[]) => {
 };
 /** Sulafat English is recorded at native American speed; only explicit slow buttons may slow it. */
 export const nativeSpeedEnglish = (parts: AudioKeyPart[]) => parts.length > 0 && parts.every(part => part.lang.startsWith('en')) &&
- (voiceScope() === 'greetings' || (!scope && !!voiceClip(parts) && (CURRICULUM.exact[audioKey(parts)] ?? CURRICULUM.loose.get(normalizedKey(parts))) !== undefined));
+ (voiceScope() !== null || (!scope && !!voiceClip(parts) && (CURRICULUM.exact[audioKey(parts)] ?? CURRICULUM.loose.get(normalizedKey(parts))) !== undefined));
 // Prepare the active first-class narrations and guidance before downloading legacy collections.
 export const voiceAudioUrls = () => [...new Set([
  ...Object.values(SCOPES.greetings.exact).map(row => row.url),
